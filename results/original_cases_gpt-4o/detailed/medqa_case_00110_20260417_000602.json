@@ -1,0 +1,80 @@
+{
+  "case_id": "medqa_case_00110",
+  "timestamp": "2026-04-17T00:05:45.319685",
+  "source_case_file": "cases\\original_cases\\medqa_case_00110.json",
+  "model": "gpt-4o",
+  "ground_truth": "Invasive Pulmonary Aspergillosis",
+  "hypothesis_result": "**Differential Diagnosis 1: Pulmonary Infection (Bacterial or Fungal)**\n- **Probability Estimate:** ~50%\n- **Supporting Evidence:** Patients undergoing pre-transplant conditioning and those with hematologic malignancies, such as non-Hodgkin lymphoma, are highly susceptible to infections due to neutropenia and immunosuppression. The symptoms of productive cough, hemoptysis, and pleuritic chest pain align with possible pneumonia or fungal infections like Aspergillus spp.\n\n**Differential Diagnosis 2: Pulmonary Embolism**\n- **Probability Estimate:** ~30%\n- **Supporting Evidence:** Chemotherapy and malignancies increase the risk of venous thromboembolism. Hemoptysis and pleuritic chest pain are classic symptoms of pulmonary embolism. The setting of pre-transplant conditioning possibly involves immobility, contributing to the risk.\n\n**Differential Diagnosis 3: Medication-induced Lung Injury**\n- **Probability Estimate:** ~20%\n- **Supporting Evidence:** Certain chemotherapeutic agents and immunosuppressive drugs used in conditioning regimens can cause pulmonary toxicity. The temporal relationship with new symptoms during conditioning suggests this possibility.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed medication history, including all drugs used during conditioning.\n- Imaging studies such as chest X-ray or CT scan to assess lung parenchyma and rule out infections or emboli.\n- Laboratory tests: Complete blood count, cultures (sputum, blood), and markers of fungal infections.\n- Pulmonary function tests and bronchoscopy for direct visualization and specimen collection may be warranted based on initial findings.",
+  "test_chooser_result": "To effectively diagnose the underlying cause of the patient's symptoms while considering cost-effectiveness, we need to balance the immediacy and potential yield of diagnostic tests. Here, I recommend:\n\n### 1. Chest CT Scan\n**Rationale:**\n- A chest CT scan is invaluable in this scenario as it can offer high-resolution images of the lung parenchyma, pleural spaces, and vascular structures. \n- This test will help distinguish between infection (e.g., focal consolidations or nodules in the case of fungal infections), pulmonary embolism (e.g., filling defects in the pulmonary vasculature), and any medication-induced lung injury patterns (e.g., ground-glass opacities).\n- It provides detailed imaging that can guide subsequent tests, like bronchoscopy, if needed.\n\n**Priority Ranking:** 1\n\n### 2. Fungal Markers and Cultures\n**Rationale:**\n- Given the high susceptibility to fungal infections (specifically Aspergillus spp.) during pre-transplant conditioning, fungal markers such as galactomannan or beta-D-glucan should be tested to check for invasive fungal infections.\n- Sputum cultures can help identify any bacterial pathogens, should an infection be present.\n- These tests are essential because they directly address one of the most probable diagnoses.\n\n**Priority Ranking:** 2\n\n### 3. Blood D-Dimer Test\n**Rationale:**\n- While a D-dimer test is not conclusive, it aids in ruling out a pulmonary embolism, especially given the high risk in this patient. A negative result can substantially lower the probability of PE in an otherwise high-risk individual.\n- This test is cost-effective and can be a preliminary step before considering more invasive tests like a CT pulmonary angiogram if embolism is suspected.\n\n**Priority Ranking:** 3\n\n**Additional Notes:**\n- Depending on results from the initial tests, further tests such as bronchoscopy could be warranted for direct visualization and obtaining cultures or biopsy specimens.\n- While imaging is crucial and often the most informative, the choice of additional laboratory tests should directly target highly probable conditions given the clinical context.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Invasive Aspergillosis \n\n2. **Diagnostic Basis:**\n   - **History & Clinical Presentation:**\n     - The patient is immunocompromised due to refractory non-Hodgkin lymphoma and is currently undergoing a pre-transplant conditioning regimen involving immunosuppressive treatment (cyclophosphamide and total body irradiation).\n     - New-onset symptoms include a productive cough with hemoptysis, pleuritic chest pain, and fever, all of which are suggestive of a pulmonary infectious process.\n   - **Physical Examination:**\n     - Tachycardia and fever are indicative of an ongoing infectious process.\n     - His oxygen saturation is stable, which may indicate an early stage of lung involvement.\n   - **Investigations:**\n     - Chest X-ray and CT show a focal area of consolidation/nodular opacity, and the presence of the CT halo sign, which is highly suggestive of a pulmonary fungal infection, specifically invasive aspergillosis.\n     - The CT halo sign is associated with angioinvasive fungi, commonly Aspergillus species, in immunocompromised patients.\n\n3. **Disease Staging/Severity:**\n   - Invasive aspergillosis in this setting can be considered severe due to the patient's immunocompromised state and the potential for rapid progression and dissemination without prompt treatment.\n\n4. **Treatment Recommendations:**\n   - Initiate antifungal therapy immediately with voriconazole, which is the first-line treatment for invasive aspergillosis.\n   - Consider additional supportive care measures, such as supplemental oxygen, analgesics for pain control, and close monitoring of respiratory status.\n   - Assess and manage any potential risks associated with continuing the current pre-transplant conditioning protocol, particularly with respect to further immunosuppression.\n\n5. **Prognosis Assessment:**\n   - The prognosis is guarded given the patient's already compromised immune system, ongoing need for immunosuppressive therapy, and the potential severity of invasive aspergillosis.\n   - Early initiation of appropriate antifungal therapy and close monitoring can lead to improved outcomes.\n   - Long-term prognosis will also depend on the successful treatment of the underlying non-Hodgkin lymphoma and the outcome of the bone marrow transplantation.",
+  "judge_evaluation": "1. **Score:** 5 - Completely correct, precise diagnosis\n\n2. **Justification:** The AI-generated diagnosis aligns with the ground truth of Invasive Pulmonary Aspergillosis. It correctly identifies the relevant clinical features and risk factors, such as the patient’s immunocompromised status due to refractory non-Hodgkin lymphoma and immunosuppressive therapy. The diagnostic basis presented, including clinical presentation and imaging findings such as the CT halo sign, accurately supports the diagnosis of invasive aspergillosis. The treatment recommendations and prognosis assessment are also appropriate and reflect standard clinical practice in these scenarios.\n\n3. **Strengths of AI Diagnosis:**\n   - **Comprehensive Analysis:** The AI diagnosis provides a thorough evaluation, incorporating history, clinical presentation, physical examination, and imaging results.\n   - **Consultation Integration:** It recognizes the significance of imaging findings like the CT halo sign, which is critical for diagnosing angioinvasive fungal infections, especially in immunocompromised individuals.\n   - **Appropriate Treatment Recommendations:** The AI recommends the first-line therapy, voriconazole, and discusses supportive care, accurately reflecting current guidelines for treating invasive aspergillosis.\n   - **Prognosis Consideration:** The assessment of prognosis is realistic, taking into account both the severity of the infection and the underlying condition of the patient.\n\n4. **Weaknesses:** None evident. The AI-generated diagnosis is accurate, consistent with the clinical presentation, and appropriately tailored to the case details provided.",
+  "token_usage": {
+    "hypothesis": 446,
+    "test_chooser": 875,
+    "final_diagnosis": 771,
+    "judge": 886,
+    "total": 2978
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 26-year-old man with refractory non-Hodgkin lymphoma presents with a new-onset productive cough, hemoptysis, and pleuritic chest pain during pre-transplant conditioning.",
+          "A 26-year-old man is undergoing a bone marrow transplantation for treatment of a non-Hodgkin lymphoma that has been refractory to several rounds of chemotherapy and radiation over the past 2 years.",
+          "This morning, he reports developing a productive cough and is concerned because he noted some blood in his sputum this morning."
+        ],
+        "hypothesis_snippets": [
+          "**Differential Diagnosis 1: Pulmonary Infection (Bacterial or Fungal)**\n- **Probability Estimate:** ~50%\n- **Supporting Evidence:** Patients undergoing pre-transplant conditioning and those with hematologic malignancies, such as non-Hodgkin lymphoma, are highly susceptible to infections due to neutropenia and immunosuppression.",
+          "The symptoms of productive cough, hemoptysis, and pleuritic chest pain align with possible pneumonia or fungal infections like Aspergillus spp."
+        ],
+        "test_chooser_snippets": [
+          "To effectively diagnose the underlying cause of the patient's symptoms while considering cost-effectiveness, we need to balance the immediacy and potential yield of diagnostic tests.",
+          "Chest CT Scan\n**Rationale:**\n- A chest CT scan is invaluable in this scenario as it can offer high-resolution images of the lung parenchyma, pleural spaces, and vascular structures."
+        ],
+        "final_diagnosis_snippets": [
+          "- The patient is immunocompromised due to refractory non-Hodgkin lymphoma and is currently undergoing a pre-transplant conditioning regimen involving immunosuppressive treatment (cyclophosphamide and total body irradiation).",
+          "- New-onset symptoms include a productive cough with hemoptysis, pleuritic chest pain, and fever, all of which are suggestive of a pulmonary infectious process."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Chest radiograph shows a focal area of consolidation or nodular opacity in the lung parenchyma Chest CT demonstrates a nodular lesion surrounded by a perimeter of ground-glass opacity, consistent with the CT halo sign"
+        ],
+        "hypothesis_snippets": [
+          "- Imaging studies such as chest X-ray or CT scan to assess lung parenchyma and rule out infections or emboli."
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray and CT show a focal area of consolidation/nodular opacity, and the presence of the CT halo sign, which is highly suggestive of a pulmonary fungal infection, specifically invasive aspergillosis."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 26-year-old man with refractory non-Hodgkin lymphoma presents with a new-onset productive cough, hemoptysis, and pleuritic chest pain during pre-transplant conditioning.",
+    "full_case_details": "A 26-year-old man is undergoing a bone marrow transplantation for treatment of a non-Hodgkin lymphoma that has been refractory to several rounds of chemotherapy and radiation over the past 2 years. He has been undergoing a regimen of cyclophosphamide and total body irradiation for the past several weeks in anticipation of his future transplant. This morning, he reports developing a productive cough and is concerned because he noted some blood in his sputum this morning. The patient also reports pain with inspiration. His temperature is 101°F (38.3°C), blood pressure is 115/74 mmHg, pulse is 120/min, respirations are 19/min, and oxygen saturation is 98% on room air. Chest radiograph shows a focal area of consolidation or nodular opacity in the lung parenchyma Chest CT demonstrates a nodular lesion surrounded by a perimeter of ground-glass opacity, consistent with the CT halo sign",
+    "ground_truth": "Invasive Pulmonary Aspergillosis"
+  }
+}

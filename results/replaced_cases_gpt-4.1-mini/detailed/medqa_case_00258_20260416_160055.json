@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00258",
+  "timestamp": "2026-04-16T16:00:27.347599",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00258.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Enteral nutrition via nasogastric tube",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1) Traumatic Brain Injury (TBI) – Intracranial Hemorrhage (e.g., Subdural Hematoma)  \n      - Probability: 60%  \n      - Supporting Evidence: History of recent head trauma with fall from height; delayed onset of neurological symptoms such as somnolence and disorientation suggests evolving intracranial bleeding.\n\n   2) Post-Traumatic Cerebral Contusion or Edema  \n      - Probability: 20%  \n      - Supporting Evidence: Direct head trauma may cause localized brain injury and swelling leading to altered mental status days later.\n\n   3) Post-Concussive Syndrome or Delayed Post-Traumatic Encephalopathy  \n      - Probability: 15%  \n      - Supporting Evidence: Cognitive disturbances post head trauma may occur without overt bleeding but less likely to cause pronounced somnolence and disorientation.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Detailed neurological exam findings (pupil size/reactivity, focal signs)  \n   - Vital signs and level of consciousness (Glasgow Coma Scale)  \n   - History of loss of consciousness or seizure activity at time of injury  \n   - Imaging studies: urgent non-contrast head CT scan to identify intracranial hemorrhage or edema  \n   - Coagulation profile and medication history (e.g., anticoagulant use)  \n   - Past medical history including previous head injuries or neurological disorders",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, here are the recommended diagnostic tests:\n\n---\n\n### 1. Non-Contrast Head CT Scan  \n**Rationale:**  \n- The primary concern is an intracranial hemorrhage such as a subdural hematoma, which is a medical emergency requiring prompt diagnosis and intervention.  \n- CT is rapid, widely available, highly sensitive for detecting acute blood and brain edema.  \n- It will help rule in/out TBI-related bleeding or brain swelling.  \n**Priority:** 1 (highest urgency and diagnostic yield)  \n\n---\n\n### 2. Glasgow Coma Scale (GCS) Assessment & Detailed Neurological Examination  \n**Rationale:**  \n- Essential bedside tools to evaluate level of consciousness, neurological deficits, and pupil reactivity.  \n- Helps triage urgency for imaging and guides clinical management.  \n- No cost and immediately informative.  \n**Priority:** 2  \n\n---\n\n### 3. Coagulation Profile (PT/INR, aPTT)  \n**Rationale:**  \n- Important to identify coagulopathy which could increase risk or extent of intracranial bleeding.  \n- Influences treatment decisions (e.g., need to reverse anticoagulation).  \n- Moderately cost-effective given potential treatment impact.  \n**Priority:** 3  \n\n---\n\n### Summary of Priorities:  \n1. Non-contrast Head CT (highest priority and diagnostic value)  \n2. Neurological Examination including GCS  \n3. Coagulation Profile  \n\nOther tests (e.g., MRI, EEG) are not first-line given urgency and cost considerations. Blood counts and metabolic panels can be done subsequently based on initial findings.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute large left-sided subdural hematoma with mass effect and midline shift, status post-craniotomy and hematoma evacuation following traumatic brain injury (fall from height).\n\n2. Diagnostic Basis:\n- History: 27-year-old male with a significant head trauma due to a fall from a two-story roof three days prior, presenting with somnolence and disorientation.\n- Physical exam: Initial neurological impairment with decreased level of consciousness (somnolence) and disorientation (not oriented to person, place, or time).\n- Radiological investigations: CT brain showing a large, hyperdense subdural hematoma approximately 4 cm thick over the left cerebral hemisphere with mass effect, 1 cm midline shift to the right, and ipsilateral ventricular compression.\n- Perioperative findings: Bleeding vessel identified and ligated during emergency craniotomy and hematoma evacuation.\n- Postoperative clinical status: Intubated and sedated in ICU, stable vital signs (temp 37°C, pulse 67/min, BP 117/78 mmHg), ventilated with moderate oxygen support.\n\n3. Disease Staging/Severity:\n- Severe traumatic brain injury, given the large acute subdural hematoma with significant mass effect and midline shift causing decreased consciousness.\n- Postoperative critical status due to brain injury and surgical intervention; patient remains intubated and sedated.\n\n4. Treatment Recommendations:\n- Continue intensive neurocritical care monitoring in ICU, including:\n  - Neurological assessments and intracranial pressure monitoring if available.\n  - Maintaining adequate cerebral perfusion pressure through blood pressure control.\n  - Mechanical ventilation with appropriate oxygenation and ventilation parameters to avoid hypoxia/hypercapnia.\n  - Sedation and analgesia as required.\n  - Prophylaxis for seizures given traumatic intracranial hemorrhage.\n  - Prevention of secondary brain injury: manage intracranial pressure, avoid hypotension, hypoxia.\n  - Monitor for complications such as infection, re-bleeding, hydrocephalus.\n- Early mobilization and supportive care once stabilized.\n- Neurorehabilitation referral when appropriate.\n\n5. Prognosis Assessment:\n- Prognosis depends on initial injury severity, rapidity of surgical intervention, and postoperative neurological recovery.\n- The large hematoma, significant midline shift, and altered consciousness are associated with higher morbidity and risk of long-term neurological deficits.\n- Early surgical evacuation improves survival.\n- The patient's young age is favorable for potential recovery.\n- Close monitoring is essential to detect secondary complications.\n- Overall, guarded prognosis with potential for meaningful recovery if no further complications occur and neurological function improves over time.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis pertains to enteral nutrition via a nasogastric tube—a nutritional support intervention. The AI-generated diagnosis, however, focuses entirely on a severe acute neurological condition—large left-sided subdural hematoma with mass effect following traumatic brain injury—and its management. While the AI’s diagnosis is clinically comprehensive and well-articulated for that condition, it is unrelated to the provided ground truth diagnosis. Hence, the AI’s output is diagnostically incorrect relative to the ground truth.\n\n3. Strengths of AI diagnosis:  \n- Provides a detailed, coherent, and clinically appropriate diagnosis for a traumatic brain injury patient with a subdural hematoma.  \n- Includes relevant history, physical exam findings, imaging results, perioperative details, postoperative status, staging, treatment recommendations, and prognosis.  \n- Demonstrates sound clinical reasoning and understanding of neurocritical care management.\n\n4. Weaknesses:  \n- The AI diagnosis completely misses the target diagnosis of “enteral nutrition via nasogastric tube,” indicating a failure to recognize or identify the actual problem.  \n- Shows no acknowledgment of the nutritional management or related care aspect indicated in the ground truth.  \n- This represents a fundamental error in diagnostic alignment or system comprehension of the clinical context.",
+  "token_usage": {
+    "hypothesis": 403,
+    "test_chooser": 736,
+    "final_diagnosis": 929,
+    "judge": 926,
+    "total": 2994
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "There is associated mass effect with a midline shift to the right by about 1 cm.",
+          "The ventricles are compressed on the affected side, indicating increased intracranial pressure."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Direct head trauma may cause localized brain injury and swelling leading to altered mental status days later.",
+          "- Detailed neurological exam findings (pupil size/reactivity, focal signs)"
+        ],
+        "test_chooser_snippets": [
+          "Non-Contrast Head CT Scan  \n**Rationale:**  \n- The primary concern is an intracranial hemorrhage such as a subdural hematoma, which is a medical emergency requiring prompt diagnosis and intervention.",
+          "- CT is rapid, widely available, highly sensitive for detecting acute blood and brain edema."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nAcute large left-sided subdural hematoma with mass effect and midline shift, status post-craniotomy and hematoma evacuation following traumatic brain injury (fall from height).",
+          "- Radiological investigations: CT brain showing a large, hyperdense subdural hematoma approximately 4 cm thick over the left cerebral hemisphere with mass effect, 1 cm midline shift to the right, and ipsilateral ventricular compression."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 27-year-old man presents with somnolence and disorientation following a fall from a two-story roof three days ago.",
+    "full_case_details": "Three days after being admitted to the hospital because of a fall from the roof of a two-story building, a 27-year-old man is being monitored in the intensive care unit. On arrival, the patient was somnolent and not oriented to person, place, or time. The image is a CT scan of the brain. There is a large, hyperdense area in the left hemisphere, consistent with an acute subdural hematoma. The hematoma measures approximately 4 cm in thickness and extends over a significant portion of the cerebral convexity. There is associated mass effect with a midline shift to the right by about 1 cm. The ventricles are compressed on the affected side, indicating increased intracranial pressure. No other abnormalities such as fractures or additional hemorrhages are visible in this slice. Emergency surgery was performed with craniotomy and hematoma evacuation on the day of admission. Perioperatively, a bleeding vessel was identified and ligated. Postoperatively, the patient was transferred to the intensive care unit and placed on a ventilator. His temperature is 37°C (98.6°F), pulse is 67/min, and blood pressure is 117/78 mm Hg. The ventilator is set at a FiO2 of 55%, tidal volume of 520 mL, and positive end-expiratory pressure of 5.0 cm H2O.",
+    "ground_truth": "Enteral nutrition via nasogastric tube"
+  }
+}

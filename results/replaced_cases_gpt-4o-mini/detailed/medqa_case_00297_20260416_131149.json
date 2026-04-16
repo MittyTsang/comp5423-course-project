@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00297",
+  "timestamp": "2026-04-16T13:11:30.474853",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00297.json",
+  "ground_truth": "給予靜脈血栓溶解劑（rt-PA）治療",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Acute Ischemic Stroke**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** \n     - Sudden onset of speech difficulties and left-sided weakness.\n     - Patient's age (70), combined with a history of hypertension and diabetes, increases stroke risk.\n\n2. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** \n     - Similar symptoms to a stroke but typically resolve within 24 hours. \n     - Risk factors such as age, hypertension, and diabetes consider TIA as a possibility, especially if symptoms fluctuate.\n\n3. **Intracerebral Hemorrhage**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** \n     - Patients with hypertension are at risk for hemorrhagic strokes. \n     - Sudden onset of neurological deficits could indicate bleeding, albeit less common than ischemic events.\n\n### Key Information Needed for Further Evaluation\n- **Neurological Examination:** Assess the degree of weakness, speech difficulties, and any other neurological deficits.\n- **Imaging Studies:** CT or MRI of the brain to distinguish between ischemic stroke, TIA, and hemorrhage.\n- **Laboratory Tests:** CBC, coagulation profile, and glucose levels to assess for possible underlying causes and risks.\n- **History of Symptoms:** Duration of symptoms and any prior transient neurological events.",
+  "test_chooser_result": "Based on the case information provided, the following diagnostic tests are recommended to further evaluate the patient's condition. The tests are prioritized to ensure timely and accurate diagnosis while considering cost-effectiveness.\n\n### Recommended Diagnostic Tests\n\n1. **CT Scan of the Head (Non-Contrast)**\n   - **Rationale:** \n     - A CT scan is the first-line imaging modality for acute neurological events, particularly in the setting of suspected stroke. It can quickly differentiate between ischemic stroke and intracerebral hemorrhage. \n     - Given the patient's sudden onset of symptoms, a non-contrast CT can be performed quickly and is readily available in most emergency settings.\n     - It is also a cost-effective initial screening tool for assessing stroke. If ischemia or hemorrhage is found, appropriate management can be initiated.\n   - **Priority: 1**\n\n2. **Neurological Examination (Clinical Assessment)**\n   - **Rationale:**\n     - A thorough neurological examination is essential for assessing the severity of the patient's deficits (speech difficulties, left-sided weakness). This can help tailor the urgency of imaging and intervention.\n     - While it may not be a traditional \"test,\" clinical assessment informs next steps in management and reinforces suspicions raised by imaging results.\n     - It can provide immediate understanding of the patient's functional status and guide treatment protocols, including potential thrombolysis if an ischemic stroke is confirmed.\n   - **Priority: 2**\n\n3. **CBC (Complete Blood Count) and Coagulation Profile**\n   - **Rationale:**\n     - Laboratory tests, particularly CBC, can help evaluate for factors such as thrombocytopenia or anemia that may influence management. \n     - A coagulation profile is critical, especially if thrombolytic therapy is being considered for an ischemic stroke; it helps assess bleeding risk.\n     - Although these tests do not play a role in the immediate decision-making for imaging, they provide essential background information and can influence the acute management strategy after diagnosis.\n   - **Priority: 3**\n\n### Summary of Prioritization\n1. **CT Scan of the Head (Non-Contrast)** - Immediate imaging to differentiate stroke type.\n2. **Neurological Examination** - Assess and monitor the patient's clinical status continuously.\n3. **CBC and Coagulation Profile** - Evaluate underlying conditions and risks for intervention.\n\nBy following this prioritized testing approach, the healthcare team can efficiently diagnose and manage the patient's condition, maximizing the likelihood of a favorable outcome.",
+  "final_diagnosis": "**Final Diagnosis:**\nTransient Ischemic Attack (TIA)\n\n**Diagnostic Basis:**\n1. **History:**\n   - The patient is a 70-year-old female with a significant medical history of hypertension and diabetes, both of which are risk factors for cerebrovascular disease.\n   - She experienced acute-onset symptoms of speech difficulties and left-sided weakness upon waking, suggesting a focal neurological deficit.\n\n2. **Physical Examination:**\n   - Not detailed in the case, but clinical presentation would likely include findings consistent with left-sided hemiparesis and speech difficulties (dysarthria or expressive aphasia).\n\n3. **Investigations:**\n   - Head CT scan: The CT scan shows no acute ischemic changes or hemorrhage, indicating a lack of acute stroke. The brain structures appear normal with no visible abnormalities, which supports the likelihood of a transient ischemic event.\n   - Blood pressure: Elevated at 160/88 mmHg at the time of examination.\n   - Normal blood biochemistry and ECG, ruling out other acute medical conditions.\n\n**Disease Staging/Severity:**\n- Given that the patient's symptoms were transient (resolving in less than 24 hours), this is classified as a TIA rather than a full stroke. The absence of permanent neurological deficits and normal CT findings indicates a less severe cerebrovascular event.\n\n**Treatment Recommendations:**\n1. **Immediate Management:**\n   - Start antiplatelet therapy (e.g., aspirin) to reduce the risk of future strokes.\n   - Initiate or optimize management of hypertension and glycemic control in conjunction with her diabetes treatment plan.\n   - Patient education regarding recognition of symptoms (e.g., FAST - Face, Arms, Speech, Time) and the importance of seeking immediate medical attention if symptoms recur.\n  \n2. **Further Evaluation:**\n   - Consider conducting carotid Doppler ultrasounds and echocardiograms to identify sources of emboli or other contributing factors.\n   - Referral to a neurologist for assessment and further follow-up, possibly including MRI for more detailed imaging if indicated.\n\n**Prognosis Assessment:**\n- The 90-day risk of stroke following a TIA can be significant, with estimates ranging from 10-20%. Immediate treatment and aggressive management of vascular risk factors (hypertension and diabetes) can improve outcomes and decrease the risk of subsequent stroke.\n- Long-term prognosis varies based on the underlying causes and the effectiveness of interventions. Close follow-up and adherence to preventive measures will be essential in this patient’s ongoing care.",
+  "judge_evaluation": "1. **Score:** 3 - Partially correct\n\n2. **Justification:** The AI-generated diagnosis of Transient Ischemic Attack (TIA) is plausible given the patient's presentation and history. However, the indication for treatment with intravenous thrombolytic (rt-PA) is inappropriate for a TIA. rt-PA is typically reserved for patients with acute ischemic stroke who present within a specific time window. Since the diagnosis is accurate in terms of the symptoms and the nature of the event, it partially aligns with the clinical picture but diverges on the treatment protocol, suggesting the patient's circumstances warrant a more aggressive intervention than standard TIA management.\n\n3. **Strengths of AI diagnosis:**\n   - The AI effectively identified relevant risk factors (hypertension and diabetes) that contribute to cerebrovascular risk.\n   - The recognition of acute neurological symptoms (speech difficulties and left-sided weakness), which are consistent with TIA, demonstrates sound clinical reasoning.\n   - The diagnostic rationale is grounded in appropriate examinations and results, particularly the normal CT results ruling out hemorrhagic stroke.\n\n4. **Weaknesses (if any):**\n   - The recommendation to administer rt-PA for TIA is contraindicated, as TIA should not receive thrombolysis; this reflects a significant misunderstanding of management protocols.\n   - There’s insufficient detail in the physical examination, which ideally would support the diagnosis more robustly; clinical findings are essential for a comprehensive evaluation.\n   - The prognosis section lacks a tailored risk assessment protocol and may raise concerns about the long-term follow-up plan for patients diagnosed with TIA, suggesting a need for more clarity in post-event management strategies.",
+  "token_usage": {
+    "hypothesis": 401,
+    "test_chooser": 895,
+    "final_diagnosis": 813,
+    "judge": 981,
+    "total": 3090
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "70歲女性，有高血壓及糖尿病史，清晨起床發現說話不清及左側肢體無力。\n一位70歲女性患者，有高血壓、糖尿病病史多年，晚上11點入睡時皆正常，清晨6點起床時，卻發現說話不太清楚，左側肢體無力，早晨6點30分，被家人送至急診室，早晨7點20 分，血壓：160/88 mmHg，所有血液生化檢查、心電圖皆正常，The image is a CT scan of the brain.",
+          "The brain structures appear normal with no visible abnormalities or lesions.",
+          "There is no midline shift or mass effect observed.。"
+        ],
+        "hypothesis_snippets": [
+          "- Risk factors such as age, hypertension, and diabetes consider TIA as a possibility, especially if symptoms fluctuate.",
+          "- **Imaging Studies:** CT or MRI of the brain to distinguish between ischemic stroke, TIA, and hemorrhage."
+        ],
+        "test_chooser_snippets": [
+          "The tests are prioritized to ensure timely and accurate diagnosis while considering cost-effectiveness.",
+          "**CT Scan of the Head (Non-Contrast)**"
+        ],
+        "final_diagnosis_snippets": [
+          "- The patient is a 70-year-old female with a significant medical history of hypertension and diabetes, both of which are risk factors for cerebrovascular disease.",
+          "- Head CT scan: The CT scan shows no acute ischemic changes or hemorrhage, indicating a lack of acute stroke."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "70歲女性，有高血壓及糖尿病史，清晨起床發現說話不清及左側肢體無力。",
+    "full_case_details": "一位70歲女性患者，有高血壓、糖尿病病史多年，晚上11點入睡時皆正常，清晨6點起床時，卻發現說話不太清楚，左側肢體無力，早晨6點30分，被家人送至急診室，早晨7點20 分，血壓：160/88 mmHg，所有血液生化檢查、心電圖皆正常，The image is a CT scan of the brain. The brain structures appear normal with no visible abnormalities or lesions. The ventricles are symmetrical and there is no evidence of hydrocephalus. The sulci and gyri are well-defined, indicating no signs of atrophy or swelling. The basal ganglia, thalamus, and cerebellum also appear normal. There is no midline shift or mass effect observed.。",
+    "ground_truth": "給予靜脈血栓溶解劑（rt-PA）治療"
+  }
+}

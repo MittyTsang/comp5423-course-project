@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00266",
+  "timestamp": "2026-04-15T16:21:29.255441",
+  "source_case_file": "cases\\original_cases\\medqa_case_00266.json",
+  "ground_truth": "Cancel the surgery",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Peptic Ulcer Disease (PUD)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient has a history of episodic abdominal pain relieved by antacids, which is characteristic of peptic ulcers. The acute onset of severe abdominal pain and vomiting may indicate a complication such as perforation or bleeding.\n\n2. **Acute Cholecystitis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Severe abdominal pain, particularly in the right upper quadrant, associated with nausea and vomiting could suggest acute cholecystitis. The age of the patient and potential gallbladder disease history (if present) further support this diagnosis.\n\n3. **Pancreatitis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Sudden onset of severe abdominal pain and vomiting can indicate pancreatitis. Risk factors such as alcohol use or gallstones would be relevant, and the pain may be located in the upper abdomen, potentially radiating to the back.\n\n### Key Information Needed for Further Evaluation\n- Detailed history of pain location, character, and any associated symptoms (e.g., jaundice, fever).\n- History of alcohol use and gallbladder disease or previous abdominal surgeries.\n- Laboratory tests: Complete blood count (CBC), liver function tests (LFTs), amylase/lipase levels.\n- Imaging studies: Abdominal ultrasound or CT scan to assess for gallbladder inflammation, pancreatitis, or ulcer complications.",
+  "test_chooser_result": "In this case, the patient presents with acute abdominal pain and vomiting, combined with a history suggestive of a possible peptic ulcer. Given the differential diagnoses and the need for timely and cost-effective evaluation, the following diagnostic tests are recommended:\n\n### Recommended Diagnostic Tests\n\n1. **Abdominal Ultrasound**\n   - **Rationale:** An abdominal ultrasound is a non-invasive and cost-effective imaging modality that can help assess for gallbladder disease (such as acute cholecystitis) and any complications related to peptic ulcers (e.g., perforation). It can identify gallstones, gallbladder wall thickening, and fluid collections. Given the patient's age and symptomatology, this test should be prioritized.\n   - **Priority Ranking:** 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC can provide important information regarding the patient's overall health and help identify signs of infection (e.g., elevated white blood cell count) or anemia (e.g., low hemoglobin), which could indicate bleeding from a peptic ulcer. It is a routine test that can be quickly obtained and provides valuable baseline data for further management.\n   - **Priority Ranking:** 2\n\n3. **Amylase/Lipase Levels**\n   - **Rationale:** Measuring serum amylase and lipase levels is critical in evaluating for pancreatitis, particularly given the patient's presentation of severe abdominal pain and vomiting. Elevated lipase levels are more specific for pancreatitis and can help rule in or out this diagnosis. This test is relatively inexpensive and provides quick results.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Ranking\n1. **Abdominal Ultrasound** - To evaluate for gallbladder disease and complications of peptic ulcers.\n2. **Complete Blood Count (CBC)** - To assess for infection or anemia, which can guide treatment decisions.\n3. **Amylase/Lipase Levels** - To evaluate for pancreatitis, given the presenting symptoms.\n\nThese tests will provide a comprehensive initial assessment while maintaining a focus on cost-effectiveness and the urgency of the clinical situation.",
+  "final_diagnosis": "### 1. Final Diagnosis\n**Intestinal perforation**\n\n### 2. Diagnostic Basis\n- **History**: The patient has a history of episodic abdominal pain relieved by antacids, which raises suspicion for underlying gastrointestinal pathology, possibly related to peptic ulcer disease.\n- **Physical Examination**: The patient presents with severe abdominal pain, rigidity, diffuse tenderness, guarding, and rebound tenderness, indicating peritonitis. The collapsed rectum on examination suggests significant abdominal pathology.\n- **Investigations**: A CT scan of the abdomen confirms the diagnosis of intestinal perforation, which is a surgical emergency.\n\n### 3. Disease Staging/Severity\n- **Severity**: The patient exhibits signs of peritonitis, and hypotension (blood pressure 90/70 mm Hg) suggests possible septic shock or significant fluid loss. This indicates a critical condition requiring immediate intervention.\n\n### 4. Treatment Recommendations\n- **Immediate Action**: Emergent exploratory laparotomy is necessary to address the intestinal perforation and prevent further complications such as sepsis.\n- **Supportive Care**: Initiate intravenous fluids, monitor vital signs closely, and consider broad-spectrum antibiotics to manage potential infection.\n- **Postoperative Care**: Plan for postoperative monitoring in an intensive care setting due to the patient's hemodynamic instability.\n\n### 5. Prognosis Assessment\nThe prognosis in cases of intestinal perforation significantly depends on the timing of surgical intervention. Given the patient’s refusal for surgery, the risk of complications such as sepsis, peritonitis, and multi-organ failure is high, and mortality rates increase substantially. If she chooses not to undergo surgery, her prognosis is poor, with a high likelihood of rapid clinical deterioration. If she proceeds with surgery, the prognosis will depend on the extent of the perforation, the patient's overall health, and how quickly she receives surgical intervention.",
+  "judge_evaluation": "1. **Score**: 1\n\n2. **Justification**: The AI-generated diagnosis of intestinal perforation is fundamentally incorrect given the ground truth diagnosis which is to cancel the surgery. The presence of intestinal perforation typically necessitates urgent surgical intervention, contradicting the recommendation to cancel the surgery. Therefore, the AI's conclusion does not align with the ground truth diagnosis, leading to a score of 1 for being completely incorrect.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI accurately identifies key clinical signs and symptoms associated with intestinal perforation, such as severe abdominal pain, rigidity, and signs of peritonitis.\n   - The diagnostic basis is well-structured, detailing the history, physical examination findings, and supportive imaging that contribute to the diagnosis.\n   - The treatment recommendations align with standard medical protocols for managing intestinal perforation, highlighting the urgency of the situation.\n\n4. **Weaknesses**:\n   - The AI fails to recognize that the ground truth diagnosis explicitly states to cancel the surgery, which indicates a lack of understanding of the clinical context or decision-making process regarding the patient's care.\n   - The prognosis assessment does not consider the implications of the patient refusing surgery, which is critical in understanding the overall clinical picture and potential outcomes.\n   - There is a lack of exploration of alternative diagnoses or management strategies that could justify canceling surgery, which would be essential in a comprehensive evaluation.",
+  "token_usage": {
+    "hypothesis": 422,
+    "test_chooser": 847,
+    "final_diagnosis": 729,
+    "judge": 782,
+    "total": 2780
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The rectal examination shows a collapsed rectum.",
+          "Infusion of 0.9% saline is begun, and CT of the abdomen shows intestinal perforation."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The patient has a history of episodic abdominal pain relieved by antacids, which is characteristic of peptic ulcers.",
+          "Risk factors such as alcohol use or gallstones would be relevant, and the pain may be located in the upper abdomen, potentially radiating to the back."
+        ],
+        "test_chooser_snippets": [
+          "Given the differential diagnoses and the need for timely and cost-effective evaluation, the following diagnostic tests are recommended:",
+          "- **Rationale:** An abdominal ultrasound is a non-invasive and cost-effective imaging modality that can help assess for gallbladder disease (such as acute cholecystitis) and any complications related to peptic ulcers (e.g., perforation)."
+        ],
+        "final_diagnosis_snippets": [
+          "The collapsed rectum on examination suggests significant abdominal pathology.",
+          "- **Investigations**: A CT scan of the abdomen confirms the diagnosis of intestinal perforation, which is a surgical emergency."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 63-year-old woman presents with severe abdominal pain and vomiting for 3 hours, with a history of episodic abdominal pain relieved by antacids.",
+    "full_case_details": "A 63-year-old woman is brought to the emergency department because of severe abdominal pain and vomiting for the past 3 hours. She reports previous episodes of abdominal pain that lasted for 10–15 minutes and resolved with antacids. She lives with her daughter and grandchildren. She divorced her husband last year. She is alert and oriented. Her temperature is 37.3°C (99.1°F), the pulse is 134/min, and the blood pressure is 90/70 mm Hg. The abdomen is rigid and diffusely tender. Guarding and rebound tenderness is present. The rectal examination shows a collapsed rectum. Infusion of 0.9% saline is begun, and CT of the abdomen shows intestinal perforation. The surgeon discusses with the patient the need for emergent exploratory laparotomy and she agrees to the surgery. Written informed consent is obtained. While in the holding area awaiting emergent transport to the operating room, she calls for the surgeon and informs him that she no longer wants the surgery. He explains to her the risks of not performing the surgery and she indicates that she understands, but is adamant about not proceeding with surgery.",
+    "ground_truth": "Cancel the surgery"
+  }
+}

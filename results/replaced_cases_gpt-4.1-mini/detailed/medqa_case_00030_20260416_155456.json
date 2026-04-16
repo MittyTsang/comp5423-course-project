@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00030",
+  "timestamp": "2026-04-16T15:54:24.962093",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00030.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Pyrimethamine, sulfadiazine, and leucovorin",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n- Acute symptomatic seizure due to hypoglycemia  \n  - Probability: 40%  \n  - Supporting evidence: Sudden onset fatigue and confusion over days, generalized tonic-clonic seizure; hypoglycemia commonly presents with neuroglycopenic symptoms and seizures.\n\n- Central nervous system infection (e.g., viral encephalitis)  \n  - Probability: 30%  \n  - Supporting evidence: Subacute onset of confusion and new seizure; age group at risk; encephalitis can cause altered mental status and seizures.\n\n- Electrolyte disturbance, particularly hyponatremia or severe electrolyte imbalance  \n  - Probability: 20%  \n  - Supporting evidence: Fatigue and confusion over days followed by seizure can result from severe hyponatremia or other metabolic abnormalities.\n\n2. Key Information Needed:\n\n- Vital signs and complete neurological examination  \n- Recent illness, fever, infection, or exposure history  \n- Blood glucose measurement at presentation  \n- Serum electrolytes including sodium, calcium, magnesium  \n- Complete blood count and inflammatory markers  \n- Neuroimaging (head CT or MRI) to evaluate for structural lesions or encephalitis  \n- Lumbar puncture for CSF analysis if infection suspected  \n- Alcohol or drug use history, medication review (including anticonvulsants or withdrawal)",
+  "test_chooser_result": "Given the clinical presentation and differential diagnosis probabilities, here are the recommended diagnostic tests:\n\n**1. Blood glucose measurement (point-of-care glucose or serum glucose)  \n2. Serum electrolytes panel (including sodium, calcium, magnesium)  \n3. Non-contrast Head CT scan**\n\n---\n\n### Rationale:\n\n**1. Blood glucose measurement**  \n- *Why:* Hypoglycemia is the most likely immediate and reversible cause (40%). A rapid bedside glucose test is simple, low cost, and will immediately confirm or exclude hypoglycemia as the seizure etiology.  \n- *Impact:* Immediate diagnosis allows prompt treatment (glucose administration), preventing further neurological injury.\n\n**2. Serum electrolytes (Na+, Ca2+, Mg2+)**  \n- *Why:* Electrolyte abnormalities are a common, treatable cause (20%). Hyponatremia, hypocalcemia, or hypomagnesemia can cause seizures and altered mental status. A serum panel is relatively inexpensive and highly informative.  \n- *Impact:* Identifying and correcting electrolyte imbalances can rapidly improve the patient’s condition.\n\n**3. Non-contrast Head CT scan**  \n- *Why:* Neuroimaging is essential to exclude structural lesions (e.g., hemorrhage, tumor) or signs suggestive of encephalitis. Although MRI is more sensitive, CT is more widely available and faster. Given the risk of CNS infection (30%) and new-onset seizure, imaging is warranted before lumbar puncture.  \n- *Impact:* Guides further diagnostic testing and management, including the need for lumbar puncture.\n\n---\n\n### Priority Ranking:\n\n1. **Blood glucose measurement** (highest priority - immediate availability and highest yield for common, reversible cause)  \n2. **Serum electrolytes panel** (second priority - important, low-cost, guides urgent treatment)  \n3. **Head CT scan** (third priority - critical for ruling out structural causes and infection prior to invasive testing, though higher cost)\n\n---\n\n### Additional Testing:\n\n- Depending on these initial results and clinical assessment (e.g., fever, neck stiffness), lumbar puncture and CSF analysis would be the next step if CNS infection remains likely.\n\n---\n\n**Summary:**  \nStart with immediate blood glucose testing and electrolyte panel to identify reversible metabolic causes of seizure. Follow rapidly with head CT to exclude structural pathology or encephalitis before more invasive testing. This approach balances clinical urgency, diagnostic yield, and cost-effectiveness.",
+  "final_diagnosis": "1. Final Diagnosis:\n   Cerebral toxoplasmosis in the setting of advanced HIV infection (AIDS).\n\n2. Diagnostic Basis:\n   - History:\n     - 35-year-old man with a history of intravenous heroin use (multiple track marks).\n     - Presenting symptoms: fatigue for 3 days, confusion, and a generalized tonic-clonic seizure.\n     - No prior medical care for over 10 years, suggesting untreated chronic illness.\n   - Physical Examination:\n     - Fever (38.8°C), somnolence, appearing emaciated.\n     - No focal neurological examination possible due to altered mental status.\n   - Laboratory Studies:\n     - Leukopenia (WBC 3,000/mm³), mild anemia (hematocrit 34%), normal platelets.\n     - CD4+ T-cell count critically low at 84 cells/mm³, consistent with advanced immunosuppression (AIDS).\n     - Moderately elevated ESR (27 mm/h) indicative of inflammation.\n   - Imaging:\n     - Brain CT scan shows multiple ring-enhancing lesions scattered in both cerebral hemispheres and periventricular regions.\n     - Surrounding vasogenic edema without significant mass effect or midline shift.\n   \n   Interpretation:\n   In a patient with advanced HIV/AIDS (CD4 <100), multiple ring-enhancing lesions in the brain strongly suggest cerebral toxoplasmosis, especially with the history of IV drug use increasing infection risk and the acute neurological manifestation (seizure, confusion) plus fever.\n\n3. Disease Staging/Severity:\n   - Advanced stage HIV infection (AIDS) due to CD4 count <200 (actual 84).\n   - Central nervous system involvement causing seizures and encephalopathy indicates severe disease manifestation.\n   - No evidence of raised intracranial pressure or herniation currently.\n\n4. Treatment Recommendations (brief):\n   - Start empiric anti-toxoplasma therapy immediately:\n     - Pyrimethamine plus sulfadiazine with leucovorin (folinic acid) to prevent bone marrow suppression.\n     - Alternative: pyrimethamine plus clindamycin if sulfa allergy.\n   - Adjunctive corticosteroids if significant cerebral edema or mass effect present clinically (not indicated yet).\n   - Antiepileptic drugs for seizure control.\n   - Initiate or optimize antiretroviral therapy (ART) after acute CNS infection is controlled.\n   - Supportive care: hydration, nutrition, management of fever.\n   - Monitor for treatment response clinically and with follow-up neuroimaging.\n\n5. Prognosis Assessment:\n   - Prognosis depends heavily on immune reconstitution after ART initiation and response to anti-toxoplasma therapy.\n   - Untreated cerebral toxoplasmosis carries a high mortality and morbidity.\n   - Early diagnosis and prompt treatment typically lead to clinical improvement.\n   - Residual neurological deficits may persist depending on lesion severity and duration.\n   - The advanced immunosuppression (CD4<100) predisposes to opportunistic infections and worse outcomes without ART.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies cerebral toxoplasmosis as the final diagnosis, correlating the presenting clinical features (seizure, confusion, fever), immunosuppression (CD4 count 84), imaging findings (multiple ring-enhancing lesions with edema), and risk factors (IV drug use) consistent with the ground truth diagnosis. The diagnostic rationale is comprehensive and logically sound. Treatment recommendations align perfectly with standard of care for toxoplasmosis using pyrimethamine, sulfadiazine, and leucovorin, the exact regimen of the ground truth diagnosis. Disease staging and prognosis assessment are also appropriately described. There are no notable inaccuracies or omissions.\n\n3. Strengths of AI diagnosis:  \n- Thorough integration of clinical history, lab data, and imaging to arrive at diagnosis.  \n- Accurate identification of cerebral toxoplasmosis in the setting of advanced HIV/AIDS.  \n- Appropriate and guideline-consistent treatment recommendations, including first-line drugs and alternatives.  \n- Clear explanation of disease staging and prognosis reflecting current clinical understanding.  \n- Use of clinical reasoning and consideration of differential diagnoses implied by the findings.  \n- Structured and well-organized presentation enhancing clarity.\n\n4. Weaknesses (if any):  \n- None significant. The AI appropriately refrained from recommending corticosteroids in the absence of significant mass effect, demonstrating clinical judgment.  \n- Could have mentioned the potential need to exclude CNS lymphoma if lesions do not improve with therapy, but this is a minor detail beyond the initial diagnostic/treatment scope.  \nOverall, the diagnosis is complete, precise, and clinically appropriate.",
+  "token_usage": {
+    "hypothesis": 373,
+    "test_chooser": 863,
+    "final_diagnosis": 1053,
+    "judge": 1069,
+    "total": 3358
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "There is no significant midline shift or mass effect observed."
+        ],
+        "hypothesis_snippets": [
+          "- Central nervous system infection (e.g., viral encephalitis)",
+          "- Electrolyte disturbance, particularly hyponatremia or severe electrolyte imbalance"
+        ],
+        "test_chooser_snippets": [
+          "Serum electrolytes panel (including sodium, calcium, magnesium)  \n3.",
+          "Non-contrast Head CT scan**"
+        ],
+        "final_diagnosis_snippets": [
+          "Cerebral toxoplasmosis in the setting of advanced HIV infection (AIDS).",
+          "- Brain CT scan shows multiple ring-enhancing lesions scattered in both cerebral hemispheres and periventricular regions."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 35-year-old man presents with a 3-day history of fatigue and confusion, culminating in a generalized tonic-clonic seizure.",
+    "full_case_details": "A 35-year-old man is brought to the emergency department after experiencing a seizure. According to his girlfriend, he has had fatigue for the last 3 days and became confused this morning, after which he started having uncontrollable convulsions throughout his entire body. He was unconscious throughout the episode, which lasted about 4 minutes. He has not visited a physician for over 10 years. He has smoked one pack of cigarettes daily for 12 years. His girlfriend admits they occasionally use heroin together with their friends. His temperature is 38.8°C (101.8°F), pulse is 93/min, respirations are 20/min, and blood pressure is 110/70 mm Hg. The lungs are clear to auscultation and examination shows normal heart sounds and no carotid or femoral bruits. He appears emaciated and somnolent. There are multiple track marks on both his arms. He is unable to cooperate for a neurological exam. Laboratory studies show a leukocyte count of 3,000/mm3, a hematocrit of 34%, a platelet count of 354,000/mm3, and an erythrocyte sedimentation rate of 27 mm/h. His CD4+ T-lymphocyte count is 84/mm3 (normal ≥ 500). The image is a CT scan of the brain. It shows multiple ring-enhancing lesions scattered throughout both cerebral hemispheres, with some lesions located in the periventricular region. The lesions are surrounded by areas of hypodensity, which may represent vasogenic edema. There is no significant midline shift or mass effect observed.",
+    "ground_truth": "Pyrimethamine, sulfadiazine, and leucovorin"
+  }
+}

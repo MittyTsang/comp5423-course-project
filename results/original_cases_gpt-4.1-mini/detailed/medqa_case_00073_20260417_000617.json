@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00073",
+  "timestamp": "2026-04-17T00:05:48.696225",
+  "source_case_file": "cases\\original_cases\\medqa_case_00073.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Initiate or resume oral antihypertensive therapy to gradually lower blood pressure over 24 to 48 hours.",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- Essential (Primary) Hypertension  \n  - Probability: 70%  \n  - Supporting Evidence: Most common cause of hypertension in adults >60; asymptomatic elevated readings; patient known to have hypertension requiring medication.\n\n- Medication Non-adherence or Withdrawal Effect  \n  - Probability: 20%  \n  - Supporting Evidence: Patient ran out of antihypertensive medication, which can cause rebound or uncontrolled hypertension.\n\n- Secondary Hypertension (e.g., Renal artery stenosis, Primary aldosteronism)  \n  - Probability: 10%  \n  - Supporting Evidence: Although less likely without new symptoms, secondary causes should be considered if hypertension is refractory or abrupt in onset.\n\n2. Key Information Needed for Further Evaluation:\n\n- Detailed medication history including specific antihypertensive drugs and duration of therapy  \n- Blood pressure readings in the clinic and at home (trend and consistency)  \n- Symptoms suggestive of secondary causes: headaches, palpitations, flushing, muscle weakness, nocturia  \n- Past medical history including kidney disease, cardiovascular disease, endocrine disorders  \n- Physical examination focusing on cardiovascular, abdominal, and neurological systems  \n- Laboratory tests: renal function, electrolytes, plasma aldosterone/renin ratio if suspicion of secondary hypertension  \n- Imaging if indicated (e.g., renal artery Doppler ultrasound)",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Basic Metabolic Panel (BMP) including Renal Function and Electrolytes  \nb) Blood Pressure Measurement in Clinic (Repeated and/or Ambulatory BP Monitoring, if available)  \nc) Plasma Aldosterone-Renin Ratio (ARR)\n\n2. Rationale for Each Test:\n\na) Basic Metabolic Panel (renal function and electrolytes):  \n- Renal impairment can cause or worsen hypertension and may indicate chronic kidney disease or secondary hypertension.  \n- Electrolyte abnormalities (e.g., hypokalemia) may suggest primary aldosteronism, a treatable secondary cause.\n\nb) Blood Pressure Measurement in Clinic / Ambulatory Monitoring:  \n- Confirm elevated blood pressure readings under controlled settings, assess for white-coat effect or masked hypertension, and evaluate control status.  \n- Ambulatory BP monitoring is costlier but gold standard for diagnosis and evaluating treatment efficacy.\n\nc) Plasma Aldosterone-Renin Ratio:  \n- Screening test for primary aldosteronism, a common and potentially curable secondary hypertension cause in older adults.  \n- Given 10% probability of secondary hypertension, and ARR being cost-effective compared to full imaging upfront, it allows targeted further workup.\n\n3. Priority Ranking:\n\n1) Basic Metabolic Panel (renal function and electrolytes): First priority for baseline assessment of organ damage and secondary cause clues, low cost, widely available.  \n2) Blood Pressure Measurement in Clinic or Ambulatory Monitoring: Second priority to accurately assess BP control and ascertain need for treatment adjustment.  \n3) Plasma Aldosterone-Renin Ratio: Third priority, indicated if no improvement or suspicion remains after initial assessment, balancing cost-effectiveness and diagnostic yield.\n\nSummary:  \nStart with low-cost, high-yield laboratory tests and proper BP measurement to confirm diagnosis and identify reversible causes. Reserve hormonal assays and imaging for persistent or refractory hypertension.",
+  "final_diagnosis": "1. Final Diagnosis:\n   Hypertensive urgency secondary to abrupt discontinuation of antihypertensive medication (atenolol) in a patient with known hypertension.\n\n2. Diagnostic Basis:\n   - History: Known hypertension and hyperlipidemia; non-adherence to antihypertensive medication due to running out of atenolol; asymptomatic presentation.\n   - Physical examination: Severely elevated blood pressure at 201/139 mm Hg; pulse 65/min; no signs of end-organ damage such as papilledema or neurological deficits.\n   - Investigations: Normal non-contrast CT brain excluding intracranial hemorrhage or ischemia; absence of clinical signs indicating acute target organ damage.\n\n3. Disease Staging/Severity:\n   - Classified as hypertensive urgency (severe hypertension without evidence of acute target organ damage).\n   - Blood pressure level is in hypertensive crisis range but asymptomatic, no end-organ injury.\n\n4. Treatment Recommendations:\n   - Reinstitute antihypertensive therapy promptly; ideally restart atenolol if feasible or alternative beta-blocker or another suitable agent based on the patient’s clinical profile.\n   - Gradual blood pressure reduction over 24-48 hours using oral antihypertensives to avoid precipitous drop and ischemic complications.\n   - Monitor blood pressure closely and educate patient and family on medication adherence and importance of follow-up.\n   - Address barriers to medication access, possibly involving social services or assistance programs to ensure medication affordability.\n   - Initiate lifestyle modification counseling (diet, exercise, sodium restriction).\n\n5. Prognosis Assessment:\n   - Favorable if blood pressure is controlled and medication adherence is maintained.\n   - Risk of progression to hypertensive emergency or chronic end-organ damage if untreated.\n   - With proper management and follow-up, long-term cardiovascular risk can be reduced significantly.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis aligns precisely with the ground truth directions for managing hypertensive urgency. It identifies the correct clinical scenario—hypertensive urgency due to abrupt discontinuation of atenolol in a known hypertensive patient. The diagnostic basis is comprehensive, including history, physical exam, and investigations that support the absence of end-organ damage. The disease staging and severity classification are accurate, and the treatment recommendations emphasize gradual blood pressure control over 24-48 hours with oral agents, consistent with guidelines. Additional considerations such as patient education, adherence, social barriers, and lifestyle changes are appropriately included. Prognostic assessment is realistic and reflective of clinical expectations.\n\n3. Strengths of AI diagnosis:  \n- Thorough and structured presentation covering diagnosis, basis, staging, treatment, and prognosis  \n- Accurate classification of hypertensive urgency versus emergency  \n- Appropriate emphasis on gradual blood pressure reduction using oral therapy  \n- Inclusion of relevant clinical reasoning and supportive investigations  \n- Consideration of psychosocial factors and patient education in management plan\n\n4. Weaknesses (if any):  \n- No significant weaknesses noted; however, minor potential improvement could be specifying exact doses or choice criteria for alternative antihypertensives, but this is not necessary at the diagnostic summary level.",
+  "token_usage": {
+    "hypothesis": 380,
+    "test_chooser": 751,
+    "final_diagnosis": 624,
+    "judge": 769,
+    "total": 2524
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The CT scan shows no evidence of intracranial hemorrhage or ischemia."
+        ],
+        "hypothesis_snippets": [
+          "- Medication Non-adherence or Withdrawal Effect",
+          "- Supporting Evidence: Although less likely without new symptoms, secondary causes should be considered if hypertension is refractory or abrupt in onset."
+        ],
+        "test_chooser_snippets": [
+          "a) Basic Metabolic Panel (BMP) including Renal Function and Electrolytes  \nb) Blood Pressure Measurement in Clinic (Repeated and/or Ambulatory BP Monitoring, if available)  \nc) Plasma Aldosterone-Renin Ratio (ARR)",
+          "a) Basic Metabolic Panel (renal function and electrolytes):  \n- Renal impairment can cause or worsen hypertension and may indicate chronic kidney disease or secondary hypertension."
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Normal non-contrast CT brain excluding intracranial hemorrhage or ischemia; absence of clinical signs indicating acute target organ damage.",
+          "- Gradual blood pressure reduction over 24-48 hours using oral antihypertensives to avoid precipitous drop and ischemic complications."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 62-year-old man presents with asymptomatic high blood pressure readings at home after running out of his antihypertensive medication.",
+    "full_case_details": "A 62-year-old man is brought to the emergency department by his wife for high blood pressure readings at home. He is asymptomatic. He has a history of hypertension and hyperlipidemia for which he takes atenolol and atorvastatin, however, his wife reports that he recently ran out of atenolol and has not been able to refill it due to lack of health insurance. His temperature is 36.8°C (98.2°F), the pulse 65/min, the respiratory rate 22/min, and the blood pressure 201/139 mm Hg. He has no papilledema on fundoscopic examination. The CT scan shows no evidence of intracranial hemorrhage or ischemia.",
+    "ground_truth": "Initiate or resume oral antihypertensive therapy to gradually lower blood pressure over 24 to 48 hours."
+  }
+}

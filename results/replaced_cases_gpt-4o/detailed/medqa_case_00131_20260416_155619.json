@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00131",
+  "timestamp": "2026-04-16T15:56:00.034813",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00131.json",
+  "model": "gpt-4o",
+  "ground_truth": "Metastatic colorectal cancer",
+  "hypothesis_result": "1. **Colorectal Cancer**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** Weight loss over an extended period can be indicative of malignancy, particularly in older adults. The patient's age and gastrointestinal symptoms such as constipation and bloating may suggest an obstructive lesion in the colon.\n\n2. **Hypothyroidism**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Although weight loss may initially seem contradictory, long-term untreated hypothyroidism can lead to unexplained weight changes. Constipation and bloating are common symptoms due to slowed gastrointestinal motility in hypothyroid patients.\n\n3. **Chronic Pancreatitis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Weight loss can occur due to malabsorption and digestive issues common in chronic pancreatitis. Bloating and constipation might reflect pancreatic insufficiency affecting digestion.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed history of GI symptoms and any associated factors (e.g., frequency, severity).\n- Comprehensive dietary and lifestyle history.\n- Family history of gastrointestinal or thyroid disorders.\n- Recent results of complete blood count, thyroid function tests, and basic metabolic panel.\n- Imaging studies or endoscopic evaluations, if performed, to check for structural or functional abnormalities in the gastrointestinal tract.\n- Medication review for potential effects on gastrointestinal motility or unexplained weight changes.",
+  "test_chooser_result": "To further evaluate the differential diagnoses, here are the most valuable diagnostic tests, prioritized based on your described case:\n\n### 1. Colonoscopy\n**Rationale:**  \n- **Priority:** High\n- This test directly visualizes the interior of the colon and rectum, helping to detect colorectal cancer or other abnormalities such as polyps or inflammatory lesions. Given the patient’s age and gastrointestinal symptoms, it can effectively identify obstructive lesions, which are a concern given the probability of colorectal cancer.\n- **Cost-effectiveness:** While somewhat expensive, colonoscopy is highly specific in diagnosing colorectal cancer, potentially guiding targeted treatments that could prevent progression or complications.\n\n### 2. Thyroid Function Tests (TFTs)\n**Rationale:**\n- **Priority:** Moderate\n- Comprising TSH, free T4, and possibly free T3 levels, these tests are essential to confirm or rule out hypothyroidism, which has a reasonable probability given the patient's symptoms. TFTs can quickly and inexpensively identify dysfunction in thyroid activity, guiding appropriate treatment to manage symptoms like constipation and unexplained weight changes.\n- **Cost-effectiveness:** Cost-effective and non-invasive, TFTs offer clear insights into thyroid-related metabolism, directly addressing a common issue in older adults with similar symptoms.\n\n### 3. Abdominal CT Scan\n**Rationale:**\n- **Priority:** Low\n- An abdominal CT scan can assess structural abnormalities in the pancreas and surrounding structures, helping to diagnose chronic pancreatitis or detect any masses or lesions contributing to symptoms. While chronic pancreatitis has a lower probability in this case, CT imaging is comprehensive and can help rule out or confirm the presence of pancreatic issues.\n- **Cost-effectiveness:** Although more expensive than certain blood tests, a CT scan provides detailed anatomical information, essential for cases involving digestive organ abnormalities or unexplained weight loss.\n\nPrioritize these tests as follows:\n1. **Colonoscopy** - Essential for confirming colorectal cancer, which has the highest probability.\n2. **Thyroid Function Tests** - Quick and cost-effective, important for checking thyroid involvement.\n3. **Abdominal CT Scan** - Detailed examination of abdominal organs, useful if other tests are inconclusive.\n\nProceed based on clinical judgment and availability, while considering the patient's overall clinical picture and any additional findings from initial exams or tests.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Hepatic Echinococcosis (Hydatid Disease due to Echinococcus infection), likely complicated by secondary bacterial infection or cyst rupture leading to systemic symptoms.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Significant unintentional weight loss over 6 months, suggesting a chronic underlying condition.\n     - Recent travel to Mexico, a region where Echinococcus infections can be endemic.\n     - Gastrointestinal symptoms (constipation and bloating) which may be due to pressure effects from hepatic cysts.\n   - **Physical Exam:**\n     - Fever of 38.3°C (101°F) suggesting possible infection or inflammation.\n     - Enlarged liver with a palpable, hard, mildly tender nodule indicating possible presence of a cyst or mass.\n   - **Investigations:**\n     - CT scan showing multiple hepatic cystic lesions with septations and calcifications are classic imaging findings for echinococcal cysts.\n     - Positive stool for occult blood, which may suggest bowel involvement or pressure effects on gastrointestinal vasculature.\n     - Normal alkaline phosphatase but mildly elevated AST and ALT levels indicating some liver dysfunction.\n     - Negative hepatitis serologies rule out viral hepatitis.\n\n3. **Disease Staging/Severity:**\n   - The presence of multiple liver cysts with symptomatic presentation such as fever, weight loss, and gastrointestinal disturbance indicate a moderate to severe form of the disease. \n   - Potential complications like rupture or secondary bacterial infection add to the severity.\n\n4. **Treatment Recommendations:**\n   - **Medical Therapy:**\n     - Initiate antiparasitic therapy with Albendazole, as it is the mainstay treatment for echinococcal cysts.\n   - **Surgical/Radiological Interventions:**\n     - Consideration for surgical resection or percutaneous aspiration, injection, and re-aspiration (PAIR) technique, especially for large symptomatic cysts or if there is suspicion of rupture or infection.\n   - **Symptomatic Management:**\n     - Address constipation and bloating symptomatically with appropriate diet modifications and possible use of laxatives.\n   - **Infection Management:**\n     - If secondary bacterial infection is suspected (given the fever), initiate broad-spectrum antibiotics after appropriate cultures.\n\n5. **Prognosis Assessment:**\n   - With timely and appropriate medical and/or surgical intervention, the prognosis is generally favorable, particularly if complications are not advanced.\n   - Long-term follow-up is essential to monitor for recurrence or progression of the disease.\n   - Patient education on lifestyle modifications and regular follow-ups are crucial for optimal management outcomes.",
+  "judge_evaluation": "1. **Score:** 2 - Wrong diagnostic direction\n\n2. **Justification:**  \n   The AI-generated diagnosis of hepatic echinococcosis does not align with the ground truth diagnosis of metastatic colorectal cancer (CRC). Although hepatic cystic lesions could signal echinococcosis, they are also consistent with metastatic deposits from primary colorectal cancer. The AI's focus on echinococcosis overlooks the critical history and risk factors associated with colorectal cancer and its potential for liver metastasis, given that the liver is a common site for metastasis from colorectal cancer.\n\n3. **Strengths of AI diagnosis:**  \n   - The AI correctly identified features such as weight loss, gastrointestinal symptoms, and hepatic abnormalities, which require attention in differential diagnoses.\n   - The AI considered the travel history to Mexico, an area endemic for echinococcosis, which was prudent and relevant in evaluating possibilities for infectious diseases.\n\n4. **Weaknesses:**  \n   - The AI diagnosis emphasizes echinococcosis without adequately considering more common causes of hepatic cysts or lesions, such as metastatic disease, especially from colorectal cancer.\n   - There is a lack of consideration for colorectal cancer risk factors, despite the presence of occult blood in stool and GI symptoms, which are highly suggestive of a colorectal or metastatic process.\n   - The AI diagnosis overlooks other necessary imaging and biomarker evaluations that would lead to a more accurate diagnosis of metastatic colorectal cancer.\n   - The AI recommendation for antiparasitic and possible surgical management for echinococcosis is inappropriate given the confirmed diagnosis of metastatic colorectal cancer, which requires oncologic treatment modalities.",
+  "token_usage": {
+    "hypothesis": 392,
+    "test_chooser": 855,
+    "final_diagnosis": 959,
+    "judge": 988,
+    "total": 3194
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the abdomen.",
+          "The gastrointestinal tract is partially visualized, showing no obvious signs of obstruction or abnormality.",
+          "The vertebral column and surrounding musculature are intact, with no apparent fractures or deformities."
+        ],
+        "hypothesis_snippets": [
+          "**Colorectal Cancer**",
+          "The patient's age and gastrointestinal symptoms such as constipation and bloating may suggest an obstructive lesion in the colon."
+        ],
+        "test_chooser_snippets": [
+          "Colonoscopy\n**Rationale:**  \n- **Priority:** High\n- This test directly visualizes the interior of the colon and rectum, helping to detect colorectal cancer or other abnormalities such as polyps or inflammatory lesions.",
+          "Given the patient’s age and gastrointestinal symptoms, it can effectively identify obstructive lesions, which are a concern given the probability of colorectal cancer."
+        ],
+        "final_diagnosis_snippets": [
+          "Hepatic Echinococcosis (Hydatid Disease due to Echinococcus infection), likely complicated by secondary bacterial infection or cyst rupture leading to systemic symptoms.",
+          "- Recent travel to Mexico, a region where Echinococcus infections can be endemic."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 64-year-old woman presents with a 7.2-kg weight loss over 6 months, accompanied by intermittent constipation and bloating for 4 weeks.",
+    "full_case_details": "A 64-year-old woman comes to the physician because of a 7.2-kg (16-lb) weight loss over the past 6 months. For the last 4 weeks, she has also had intermittent constipation and bloating. Four months ago, she spent 2 weeks in Mexico with her daughter. She has never smoked. She drinks one glass of wine daily. She appears thin. Her temperature is 38.3°C (101°F), pulse is 80/min, and blood pressure is 136/78 mm Hg. The lungs are clear to auscultation. The abdomen is distended and the liver is palpable 4 cm below the right costal margin with a hard, mildly tender nodule in the left lobe. Test of the stool for occult blood is positive. Serum studies show: Alkaline phosphatase 67 U/L, AST 65 U/L, ALT 68 U/L, Hepatitis B surface antigen negative, and Hepatitis C antibody negative. The image is a CT scan of the abdomen. The liver shows multiple cystic lesions, varying in size and shape, with some appearing to have septations or calcifications. The largest lesion measures approximately 5 cm in diameter. The kidneys appear normal in size and shape, without any visible abnormalities. The spleen also appears normal. The gastrointestinal tract is partially visualized, showing no obvious signs of obstruction or abnormality. The vertebral column and surrounding musculature are intact, with no apparent fractures or deformities.",
+    "ground_truth": "Metastatic colorectal cancer"
+  }
+}

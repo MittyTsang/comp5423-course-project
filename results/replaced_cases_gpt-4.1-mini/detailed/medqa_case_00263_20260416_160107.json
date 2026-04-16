@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00263",
+  "timestamp": "2026-04-16T16:00:33.468663",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00263.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Vandetanib",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Carcinoid Syndrome  \n- Probability: 40%  \n- Supporting evidence: Frequent flushing is a hallmark symptom; associated fatigue is common; sudden shortness of breath may indicate carcinoid heart disease or bronchospasm.\n\nb) Pulmonary Embolism (PE)  \n- Probability: 30%  \n- Supporting evidence: Sudden onset of shortness of breath is classic; fatigue may reflect chronic cardiopulmonary strain; depression may be reactive.\n\nc) Chronic Heart Failure (possibly secondary to an underlying valvular or infiltrative disease)  \n- Probability: 20%  \n- Supporting evidence: Fatigue and shortness of breath are typical; flushing can be seen in vasodilatory states or secondary causes; depression is common in chronic illness.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed history: episodic nature of flushing, triggers, presence of diarrhea, wheezing, or palpitations  \n- Physical exam: signs of right heart failure, murmurs, skin changes  \n- Laboratory tests: serum serotonin or 5-HIAA levels, BNP, D-dimer  \n- Imaging: echocardiography, CT pulmonary angiography if PE suspected  \n- Additional tests: somatostatin receptor scintigraphy if carcinoid suspected",
+  "test_chooser_result": "1. **Plasma or 24-hour Urine 5-HIAA (5-Hydroxyindoleacetic acid) Test**  \n   - **Rationale:** This is a sensitive and specific biochemical marker for carcinoid syndrome, detecting excess serotonin metabolism. Given the high probability (40%) and hallmark symptom of flushing, this test directly targets the leading differential.  \n   - **Priority:** 1\n\n2. **BNP (B-type Natriuretic Peptide) Level**  \n   - **Rationale:** BNP elevation supports the diagnosis of heart failure, particularly if right-sided heart failure is suspected secondary to carcinoid heart disease or another cardiac cause. It is a relatively inexpensive and rapid test that helps stratify cardiac involvement.  \n   - **Priority:** 2\n\n3. **D-dimer Test**  \n   - **Rationale:** As pulmonary embolism is a significant differential with sudden dyspnea, a D-dimer test can help rule out PE in low-to-intermediate probability settings. If negative, it reduces the need for costly imaging; if positive, subsequent imaging with CT pulmonary angiography would be warranted.  \n   - **Priority:** 3\n\n**Summary of Prioritization:**  \n1) 5-HIAA test to identify carcinoid syndrome.  \n2) BNP to evaluate for heart failure.  \n3) D-dimer to assess PE risk before advanced imaging.\n\nThis approach balances diagnostic yield, cost-effectiveness, and clinical urgency.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Medullary thyroid carcinoma (MTC) with pulmonary metastases causing carcinoid syndrome-like symptoms (flushing and diarrhea).\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - 6 months of fatigue, depression, and frequent flushing (a symptom that can be related to carcinoid syndrome or hormonally active neuroendocrine tumors).\n     - Sudden onset of shortness of breath.\n\n   - **Physical Examination:**\n     - Palpable firm, non-tender 2.5 cm thyroid nodule with cervical lymphadenopathy.\n   \n   - **Investigations:**\n     - CT chest showing multiple well-defined nodules throughout both lungs consistent with metastatic lesions.\n     - Fine needle aspiration cytology indicating thyroid carcinoma.\n     - Elevated serum basal calcitonin at 620 pg/mL supports a diagnosis of medullary thyroid carcinoma (calcitonin is a sensitive and specific marker for MTC).\n     - Symptoms of flushing and diarrhea recur post-thyroidectomy, indicative of persistent hormone secretion (likely calcitonin or other peptides produced by tumor cells).\n\n3. **Disease Staging/Severity:**\n   \n   Based on the AJCC TNM system for medullary thyroid carcinoma:\n   - **Primary Tumor (T):** At least T2 (2.5 cm nodule in thyroid).\n   - **Regional Lymph Nodes (N):** Positive cervical lymphadenopathy.\n   - **Distant Metastasis (M):** Yes, pulmonary metastases.\n\n   Overall staging corresponds to Stage IV due to distant metastases (M1).\n\n4. **Treatment Recommendations:**\n   \n   - **Surgical:** Total thyroidectomy performed; cervical lymph node dissection if not already done.\n   - **Systemic therapy:**\n     - As the patient has metastatic disease with persistent symptoms, systemic therapy is indicated.\n     - Consider tyrosine kinase inhibitors (TKIs) approved for progressive/metastatic MTC (e.g., vandetanib or cabozantinib).\n     - Symptomatic control of flushing and diarrhea:\n       - Somatostatin analogs (e.g., octreotide or lanreotide) can be used for symptom control though their efficacy is variable in MTC.\n       - Antidiarrheal agents (e.g., loperamide).\n   - **Monitoring:**\n     - Serial serum calcitonin and carcinoembryonic antigen (CEA) for disease marker tracking.\n     - Imaging periodically to assess metastatic burden and response.\n   - **Multidisciplinary approach:** Oncology, endocrinology, pulmonology, and possibly palliative care.\n\n5. **Prognosis Assessment:**\n   \n   - Prognosis is guarded due to metastatic disease.\n   - MTC with distant metastases has a 10-year survival rate of approximately 40%.\n   - Elevated calcitonin and symptomatic hormone secretion indicate significant tumor burden.\n   - Early detection and complete surgical resection improve outcomes, but metastases limit curative potential.\n   - Targeted therapies can improve progression-free survival and quality of life but are not curative.\n\n---\n\n**Summary:**\n\nThis 54-year-old woman has metastatic medullary thyroid carcinoma presenting initially with a thyroid nodule, elevated calcitonin, and metastatic pulmonary nodules causing symptoms of hormone secretion. Post-thyroidectomy persistence of flushing and diarrhea suggests residual or metastatic disease activity. Management includes systemic targeted therapy and symptomatic control with a multidisciplinary approach. Prognosis is limited by stage IV disease.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI diagnosis accurately identifies medullary thyroid carcinoma (MTC) as the primary diagnosis with relevant metastatic involvement to the lungs and explains the carcinoid syndrome–like symptoms (flushing and diarrhea) in the context of hormone secretion from tumor cells. The diagnostic reasoning appropriately integrates clinical history, physical findings, imaging results, cytology, and relevant biochemical markers (elevated calcitonin) consistent with MTC. The staging aligns with established AJCC criteria, reflecting distant metastasis and lymph node involvement. Treatment recommendations correctly emphasize surgical management, targeted systemic therapy with tyrosine kinase inhibitors such as vandetanib, symptomatic control measures, and appropriate monitoring with calcitonin and CEA. Prognosis discussion is consistent with current data. Overall, the diagnosis and management plan are comprehensive, precise, and consistent with the ground truth of vandetanib treatment for metastatic MTC.\n\n3. Strengths of AI diagnosis:  \n- Correct identification of MTC as primary pathology with metastatic spread explaining symptoms.  \n- Appropriate use and interpretation of diagnostic markers (calcitonin).  \n- Accurate disease staging with reference to AJCC criteria.  \n- Clear, evidence-based treatment recommendations including appropriate indication for vandetanib.  \n- Inclusion of symptom control measures and multidisciplinary care.  \n- Well-rounded prognosis assessment aligned with clinical outcomes.\n\n4. Weaknesses (if any):  \n- None significant. The AI diagnosis is thorough and aligns well with current clinical practice guidelines for metastatic MTC. Minor additional details such as mentioning genetic testing for RET mutations could add precision but are not essential to the core diagnosis.",
+  "token_usage": {
+    "hypothesis": 371,
+    "test_chooser": 670,
+    "final_diagnosis": 1110,
+    "judge": 1171,
+    "total": 3322
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the chest.",
+          "The bony structures, such as the ribs and vertebrae, appear intact with no fractures or lesions..",
+          "A thyroidectomy is performed but the patient presents again to the ER with flushing and diarrhea within 6 weeks."
+        ],
+        "hypothesis_snippets": [
+          "b) Pulmonary Embolism (PE)  \n- Probability: 30%  \n- Supporting evidence: Sudden onset of shortness of breath is classic; fatigue may reflect chronic cardiopulmonary strain; depression may be reactive.",
+          "Key Information Needed for Further Evaluation:  \n- Detailed history: episodic nature of flushing, triggers, presence of diarrhea, wheezing, or palpitations  \n- Physical exam: signs of right heart failure, murmurs, skin changes  \n- Laboratory tests: serum serotonin or 5-HIAA levels, BNP, D-dimer  \n- Imaging: echocardiography, CT pulmonary angiography if PE suspected  \n- Additional tests: somatostatin receptor scintigraphy if carcinoid suspected"
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** This is a sensitive and specific biochemical marker for carcinoid syndrome, detecting excess serotonin metabolism.",
+          "Given the high probability (40%) and hallmark symptom of flushing, this test directly targets the leading differential."
+        ],
+        "final_diagnosis_snippets": [
+          "- 6 months of fatigue, depression, and frequent flushing (a symptom that can be related to carcinoid syndrome or hormonally active neuroendocrine tumors).",
+          "- CT chest showing multiple well-defined nodules throughout both lungs consistent with metastatic lesions."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 54-year-old woman presents with sudden shortness of breath, 6 months of fatigue, depression, and frequent flushing.",
+    "full_case_details": "A 54-year-old woman presents to the emergency department with sudden shortness of breath. The image is a CT scan of the chest. There are multiple round, well-defined nodules scattered throughout both lungs. The largest nodule measures approximately 1.5 cm in diameter and is located in the right upper lobe. Other nodules range from 0.5 to 1.2 cm in diameter. The lung parenchyma surrounding these nodules appears normal without any signs of consolidation or ground-glass opacities. The mediastinum, including the heart and major vessels, shows no abnormalities. The bony structures, such as the ribs and vertebrae, appear intact with no fractures or lesions.. She reports that for the past 6 months, she has been feeling tired and depressed. She also has frequently felt flushed, which she presumed is a symptom of getting closer to menopause. On physical examination, a nodule with a size of 2.5 cm is palpable in the left lobe of the thyroid gland; the nodule is firm and non-tender. Cervical lymphadenopathy is present. Cytology obtained by fine needle aspiration indicates a high likelihood of thyroid carcinoma. Laboratory findings show a serum basal calcitonin of 620 pg/mL. A thyroidectomy is performed but the patient presents again to the ER with flushing and diarrhea within 6 weeks.",
+    "ground_truth": "Vandetanib"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00146",
+  "timestamp": "2026-04-17T00:07:32.518324",
+  "source_case_file": "cases\\original_cases\\medqa_case_00146.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous hydrocortisone",
+  "hypothesis_result": "1. Differential Diagnoses\n\na) Acute Severe Ulcerative Colitis Flare  \n- Probability: 60%  \n- Supporting evidence: Known history of ulcerative colitis; presentation with numerous bloody stools and fever consistent with a severe flare.\n\nb) Infectious Colitis (e.g., Clostridioides difficile infection)  \n- Probability: 25%  \n- Supporting evidence: Fever and bloody diarrhea could indicate superimposed infection; immunosuppression or prior antibiotics increase risk.\n\nc) Toxic Megacolon  \n- Probability: 15%  \n- Supporting evidence: Severe UC flare with systemic toxicity (fever), may be complicated by colonic dilation; requires urgent identification.\n\n2. Key Information Needed  \n- Vital signs including hemodynamic stability  \n- Abdominal examination findings (distension, tenderness, peritonitis)  \n- Stool studies: C. difficile toxin, bacterial stool cultures  \n- Laboratory data: CBC, inflammatory markers, electrolytes, albumin  \n- Imaging: Abdominal X-ray or CT to assess colonic dilation or complications  \n- Medication history and recent antibiotic use  \n- History of prior flares and treatments including biologics or steroids",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Stool studies for Clostridioides difficile toxin (including PCR or toxin immunoassay)  \nb) Abdominal X-ray  \nc) Complete blood count (CBC) with inflammatory markers (e.g., CRP or ESR)\n\n2. Rationale:\n\na) Stool C. difficile toxin testing:  \n- Distinguishing infectious colitis (notably C. difficile) from a pure ulcerative colitis flare is critical because treatment differs significantly and C. difficile infection can worsen outcomes in UC patients.  \n- Fever and bloody diarrhea increase suspicion for superimposed infection.  \n- This test is relatively cost-effective and has high diagnostic yield in this clinical context.\n\nb) Abdominal X-ray:  \n- Rapid, inexpensive imaging to assess for colonic dilation suggestive of toxic megacolon, a severe and potentially life-threatening complication requiring urgent intervention.  \n- Helps evaluate severity and screen for perforation or other complications.\n\nc) Complete blood count and inflammatory markers:  \n- Provides insight into severity of systemic inflammation, anemia from bleeding, leukocytosis or leukopenia that might indicate infection or bone marrow suppression.  \n- Guides monitoring and treatment decisions.\n\n3. Priority Ranking:\n\n1) Stool C. difficile toxin test – to rule in/out infection, which drastically affects management.  \n2) Abdominal X-ray – to promptly identify toxic megacolon or other surgical emergencies.  \n3) CBC and inflammatory markers – to assess systemic involvement and severity.\n\nAdditional tests such as bacterial stool cultures and abdominal CT can be considered if initial tests are inconclusive or patient worsens, but initial focus should be on above prioritized, cost-effective diagnostics.",
+  "final_diagnosis": "1. Final Diagnosis:\nSevere acute fulminant ulcerative colitis complicated by toxic megacolon.\n\n2. Diagnostic Basis:\n- History: Known ulcerative colitis patient presenting with severe flare characterized by numerous bloody loose stools and fever for 2 days.\n- Physical Exam: Markedly distended abdomen, tympany on percussion, tenderness without peritoneal signs (no guarding or rebound).\n- Vital Signs: Febrile (T 101.9°F), borderline tachycardia (HR 98), and normal blood pressure.\n- Imaging:\n  - Abdominal X-ray (KUB): Colonic dilation consistent with megacolon.\n  - CT Abdomen: Marked dilation of descending and sigmoid colon without evidence of perforation.\n\nThese findings fulfill criteria for toxic megacolon as a complication of severe ulcerative colitis flare, confirmed by clinical symptoms, exam findings, and imaging.\n\n3. Disease Staging/Severity:\n- The patient meets criteria for severe ulcerative colitis flare (≥6 bloody stools/day, fever > 37.8°C, abdominal tenderness, tachycardia approaching 100 bpm).\n- Presence of colonic dilation (>6 cm) and systemic signs (fever) indicate toxic megacolon, a life-threatening complication requiring urgent management.\n\n4. Treatment Recommendations:\n- Hospital admission with close monitoring in a medical or surgical ward.\n- NPO status and fluid resuscitation to maintain electrolyte balance.\n- Initiate high-dose intravenous corticosteroids (e.g., methylprednisolone 60 mg IV daily).\n- Broad-spectrum intravenous antibiotics to prevent or treat secondary infections (e.g., ciprofloxacin and metronidazole).\n- Serial abdominal exams and imaging to monitor for signs of perforation or worsening colonic dilation.\n- Surgical consultation early for possible colectomy if no improvement within 48-72 hours or if worsening.\n- Avoid anti-motility agents and NSAIDs.\n- Supportive care includes correction of anemia, electrolyte abnormalities, and thromboprophylaxis.\n\n5. Prognosis Assessment:\n- Toxic megacolon is a serious complication with high morbidity and mortality risk.\n- Prompt aggressive medical therapy can lead to remission in some cases.\n- Approximately 20-40% may require urgent colectomy if medical therapy fails or complications arise.\n- Early recognition and treatment improve prognosis; delay increases risk of perforation, sepsis, and death.\n- Overall prognosis depends on response to medical therapy and timing of surgical intervention if necessary.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:\nThe AI-generated diagnosis correctly identifies a severe acute flare of ulcerative colitis complicated by toxic megacolon, which is a recognized and serious complication warranting urgent treatment. The diagnostic basis is solid, referencing appropriate clinical findings, vital signs, and imaging consistent with toxic megacolon. Furthermore, the disease severity categorization and treatment recommendations align with current clinical standards for managing toxic megacolon, including corticosteroids, antibiotics, monitoring, and surgical consultation. \n\nHowever, the ground truth diagnosis is \"Intravenous hydrocortisone,\" which is a treatment modality rather than a diagnosis. The AI's response, which frames the problem as a clinical diagnosis and incorporates therapeutic recommendations including corticosteroids, is thus not directly in line with the ground truth term if interpreted strictly as diagnosis versus treatment.\n\n3. Strengths of AI diagnosis:\n- Comprehensive and well-structured diagnostic reasoning based on clinical, physical, and imaging data.\n- Accurate identification of toxic megacolon as a severe complication.\n- Appropriate inclusion of disease severity criteria and prognostic considerations.\n- Detailed, evidence-based treatment plan consistent with accepted management guidelines.\n- Timely recognition of need for surgical consultation alongside medical therapy.\n\n4. Weaknesses:\n- The AI focused on providing a diagnostic label (toxic megacolon secondary to ulcerative colitis) rather than directly addressing the ground truth input, which is a treatment (intravenous hydrocortisone).\n- The AI recommends intravenous methylprednisolone rather than hydrocortisone specifically (though both are corticosteroids with similar effects), which is a minor inconsistency relative to the ground truth treatment name.\n- The AI could have explicitly stated the use of intravenous corticosteroids (including hydrocortisone) as first-line therapy, linking the diagnosis to the treatment noted in the ground truth.\n- The overall approach may reflect clinical decision-making rather than a strict diagnosis match.\n\nSummary: The AI output is clinically accurate, detailed, and mostly correct but differs somewhat in focus because the ground truth is a treatment, not a diagnosis. Therefore, the AI’s response, while medically sound, is not a direct match to the ground truth \"diagnosis.\"",
+  "token_usage": {
+    "hypothesis": 345,
+    "test_chooser": 680,
+    "final_diagnosis": 729,
+    "judge": 1071,
+    "total": 2825
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "KUB shows findings consistent with colonic dilation CT scan shows markedly dilated descending and sigmoid colon with no perforations"
+        ],
+        "hypothesis_snippets": [
+          "b) Infectious Colitis (e.g., Clostridioides difficile infection)  \n- Probability: 25%  \n- Supporting evidence: Fever and bloody diarrhea could indicate superimposed infection; immunosuppression or prior antibiotics increase risk.",
+          "difficile toxin, bacterial stool cultures  \n- Laboratory data: CBC, inflammatory markers, electrolytes, albumin  \n- Imaging: Abdominal X-ray or CT to assess colonic dilation or complications  \n- Medication history and recent antibiotic use  \n- History of prior flares and treatments including biologics or steroids"
+        ],
+        "test_chooser_snippets": [
+          "difficile toxin testing:  \n- Distinguishing infectious colitis (notably C.",
+          "difficile infection can worsen outcomes in UC patients."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- History: Known ulcerative colitis patient presenting with severe flare characterized by numerous bloody loose stools and fever for 2 days.",
+          "- CT Abdomen: Marked dilation of descending and sigmoid colon without evidence of perforation."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "difficile toxin, bacterial stool cultures  \n- Laboratory data: CBC, inflammatory markers, electrolytes, albumin  \n- Imaging: Abdominal X-ray or CT to assess colonic dilation or complications  \n- Medication history and recent antibiotic use  \n- History of prior flares and treatments including biologics or steroids"
+        ],
+        "test_chooser_snippets": [
+          "a) Stool studies for Clostridioides difficile toxin (including PCR or toxin immunoassay)  \nb) Abdominal X-ray  \nc) Complete blood count (CBC) with inflammatory markers (e.g., CRP or ESR)",
+          "b) Abdominal X-ray:  \n- Rapid, inexpensive imaging to assess for colonic dilation suggestive of toxic megacolon, a severe and potentially life-threatening complication requiring urgent intervention."
+        ],
+        "final_diagnosis_snippets": [
+          "- Abdominal X-ray (KUB): Colonic dilation consistent with megacolon."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 53-year-old woman with a history of ulcerative colitis presents with a severe flare, numerous bloody stools, and fever for two days.",
+    "full_case_details": "A 53 year-old woman with history of ulcerative colitis presents to the emergency department with a severe flare. The patient reports numerous bloody loose stools, and has been febrile for two days. Vital signs are: T 101.9 HR 98 BP 121/86 RR 17 Sat 100%. Abdominal exam is notable for markedly distended abdomen with tympani and tenderness to palpation without guarding or rebound. KUB shows findings consistent with colonic dilation CT scan shows markedly dilated descending and sigmoid colon with no perforations",
+    "ground_truth": "Intravenous hydrocortisone"
+  }
+}

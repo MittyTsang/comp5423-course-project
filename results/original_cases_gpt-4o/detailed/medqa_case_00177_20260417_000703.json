@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00177",
+  "timestamp": "2026-04-17T00:06:41.363274",
+  "source_case_file": "cases\\original_cases\\medqa_case_00177.json",
+  "model": "gpt-4o",
+  "ground_truth": "Plasmapheresis",
+  "hypothesis_result": "Based on the case information provided for the 61-year-old man, here are the top differential diagnoses:\n\n1. **Hypertensive Crisis**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The symptoms of dizziness, headaches, confusion, and nosebleeds suggest elevated blood pressure. Hypertension can lead to acute neurological symptoms and nosebleeds due to ruptured small blood vessels.\n\n2. **Intracranial Hemorrhage (e.g., subdural hematoma)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Symptoms of confusion, headaches, and loss of coordination can be indicative of a bleeding event in the brain, especially if there is a history of trauma or falls which are common in older adults. Frequent nosebleeds may be related due to increased pressure or coagulopathy.\n\n3. **Cerebral Vascular Accident (Stroke, possibly hemorrhagic)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** New-onset neurological symptoms like confusion, dizziness, and loss of coordination could signify stroke. Hemorrhagic strokes often present with severe headaches and potential nosebleeds might be coincidental or related due to vascular issues.\n\n**Key Information Needed for Further Evaluation:**\n- **Blood Pressure Measurement:** To evaluate for hypertension.\n- **Neuroimaging Studies:** CT or MRI of the brain to assess for intracranial hemorrhage or signs of stroke.\n- **Complete Blood Count and Coagulation Profile:** To evaluate for clotting disorders.\n- **Detailed Medical History:** Including any episodes of trauma, hypertension history, medication use, and cardiovascular risk factors.\n- **Neurological Examination:** To assess further details on coordination and cognitive function deficits.",
+  "test_chooser_result": "Given the symptoms and initial differential diagnoses, here are the recommended diagnostic tests with their rationale and priority ranking:\n\n1. **Blood Pressure Measurement**\n   - **Rationale:** This is a quick, cost-effective, and non-invasive test essential to determine if the patient is experiencing a hypertensive crisis, which is the highest probability diagnosis at 40%. Elevated blood pressure could account for most of the symptoms presented, including headache, dizziness, confusion, and nosebleeds.\n   - **Priority Ranking:** 1\n\n2. **CT Scan of the Brain**\n   - **Rationale:** A CT scan will help identify intracranial hemorrhage or a cerebrovascular accident. It is critical for rapidly assessing acute neurological events such as hemorrhagic stroke (probability 20%) or intracranial hemorrhage (probability 30%). This test is prioritized due to the potential severity and immediate risk associated with intracranial bleeding.\n   - **Priority Ranking:** 2\n\n3. **Complete Blood Count (CBC) and Coagulation Profile**\n   - **Rationale:** These tests are necessary to evaluate for any underlying clotting disorders, which could contribute to spontaneous bleeding events like nosebleeds and potentially intracranial hemorrhage. While less directly related to the immediate differential, it helps in understanding any secondary causative factors, especially in conjunction with CT findings.\n   - **Priority Ranking:** 3\n\n**Consideration of Cost-Effectiveness:** \n- Blood pressure measurement is inexpensive and rapid, providing immediate critical information.\n- CT of the brain, though more expensive, is urgent due to the risk of life-threatening intracranial adverse events.\n- CBC and coagulation profiles are moderately cost-effective but essential to rule out hematological causes that might require specific management interventions.\n\nThese tests are designed to quickly identify potentially life-threatening conditions and facilitate appropriate interventions.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Waldenström's Macroglobulinemia\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Patient is a 61-year-old male with new-onset dizziness, confusion, headaches, loss of coordination, and frequent nosebleeds. These symptoms suggest neurological involvement and bleeding tendency.\n  \n   - **Physical Examination:**\n     - Double vision (diplopia) suggests potential neurological effects and hyperviscosity syndrome.\n  \n   - **Investigations:**\n     - Slightly reduced platelet count, which could contribute to bleeding symptoms like nosebleeds.\n     - Noncontrast CT head scan is normal, discounting acute neurological events such as stroke or hemorrhage.\n     - Serum protein electrophoresis reveals an elevated IgM spike, highly suggestive of Waldenström's macroglobulinemia, a type of B-cell lymphoma characterized by excessive production of monoclonal IgM.\n\n3. **Disease Staging/Severity:**\n   Waldenström’s macroglobulinemia does not have a conventional staging system like other cancers. It is usually assessed based on clinical symptoms, laboratory findings (IgM level, blood cell counts), and evidence of organ dysfunction (e.g., neuropathy, hyperviscosity syndrome). In this case, symptoms such as confusion, dizziness, and physical exam findings likely indicate significant systemic involvement, possibly due to hyperviscosity syndrome.\n\n4. **Treatment Recommendations:**\n   - Initiate plasmapheresis if hyperviscosity syndrome is confirmed to reduce IgM levels rapidly and alleviate symptoms.\n   - Consider chemotherapy with agents such as rituximab, cyclophosphamide, bendamustine, or bortezomib depending on further hematological evaluation.\n   - Monitor and manage complications such as anemia and neuropathy.\n   - Regular follow-up with the hematologist for ongoing assessment and management.\n\n5. **Prognosis Assessment:**\n   The prognosis for Waldenström’s macroglobulinemia varies based on the extent of disease and response to treatment. As a generally indolent lymphoma, the condition can be managed for long periods with appropriate therapies. However, in cases with severe symptoms due to hyperviscosity or other complications, aggressive treatment may be needed to stabilize the patient. Overall, with current treatments, patients can often achieve good control over the disease, although it is considered incurable and may eventually progress. Regular monitoring and tailored treatment adjustments are essential for optimizing outcomes.",
+  "judge_evaluation": "1. **Score:** 4 - Mostly correct, minor details differ\n\n2. **Justification:**\n   - The AI-generated diagnosis of Waldenström’s Macroglobulinemia based on the presence of an elevated IgM spike and symptoms consistent with hyperviscosity syndrome is plausible and aligns well with the presented symptoms and investigation results. The symptoms described (e.g., dizziness, confusion, headaches, diplopia, nosebleeds) correspond with potential complications due to hyperviscosity, which is a known complication in Waldenström’s Macroglobulinemia.\n   \n   - The recommendation for plasmapheresis is appropriate as a treatment for hyperviscosity syndrome caused by high IgM levels, reflecting the accurate identification of a therapeutic intervention that aligns with the ground truth diagnosis.\n\n   - However, the final diagnosis focuses on Waldenström’s Macroglobulinemia without explicitly addressing whether this is the sole contributing factor or if other differential diagnoses were considered. While appropriate in the context provided, it lacks explicit validation against other potential causes of the symptoms.\n\n3. **Strengths of AI diagnosis:**\n   - Correctly identifies and elaborates on the correlation between the symptoms and the typical presentation of Waldenström’s Macroglobulinemia.\n   - Provides a detailed rationale for the diagnosis based on the presented symptoms, physical exam findings, and investigation results, particularly the elevated IgM.\n   - Offers relevant treatment recommendations, such as plasmapheresis and potential chemotherapy options, based not only on symptomatology but also on disease management guidelines.\n   - Appropriately discusses prognosis and emphasizes the importance of symptom monitoring and treatment adjustment.\n\n4. **Weaknesses:**\n   - The diagnosis and treatment plan could have benefited from a more detailed differential diagnosis process that explicitly considers other conditions presenting with similar symptoms (e.g., other causes of hyperviscosity syndrome or central nervous system involvement).\n   - Further clarification on how the AI determined the \"final diagnosis\" status could enhance understanding, as the ground truth diagnosis focuses on the therapeutic modality (plasmapheresis) rather than differentiating specific diseases.",
+  "token_usage": {
+    "hypothesis": 459,
+    "test_chooser": 828,
+    "final_diagnosis": 725,
+    "judge": 1057,
+    "total": 3069
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A noncontrast CT of the head is normal.",
+          "A serum protein electrophoresis is performed and shows an elevated IgM spike.",
+          "The consulting hematologist strongly suspects Waldenström’s macroglobulinemia."
+        ],
+        "hypothesis_snippets": [
+          "- **Neuroimaging Studies:** CT or MRI of the brain to assess for intracranial hemorrhage or signs of stroke.",
+          "- **Detailed Medical History:** Including any episodes of trauma, hypertension history, medication use, and cardiovascular risk factors."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** This is a quick, cost-effective, and non-invasive test essential to determine if the patient is experiencing a hypertensive crisis, which is the highest probability diagnosis at 40%.",
+          "**CT Scan of the Brain**"
+        ],
+        "final_diagnosis_snippets": [
+          "- Double vision (diplopia) suggests potential neurological effects and hyperviscosity syndrome.",
+          "- Noncontrast CT head scan is normal, discounting acute neurological events such as stroke or hemorrhage."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 61-year-old man presents with new-onset dizziness, confusion, headaches, loss of coordination, and frequent nosebleeds.",
+    "full_case_details": "A 61-year-old man presents to the emergency department with new-onset dizziness. He reports associated symptoms of confusion, headaches, and loss of coordination. The patient’s wife also mentions he has had recent frequent nosebleeds. Physical examination demonstrates a double vision. Routine blood work is significant for a slightly reduced platelet count. A noncontrast CT of the head is normal. A serum protein electrophoresis is performed and shows an elevated IgM spike. The consulting hematologist strongly suspects Waldenström’s macroglobulinemia.",
+    "ground_truth": "Plasmapheresis"
+  }
+}

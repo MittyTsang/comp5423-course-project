@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00091",
+  "timestamp": "2026-04-17T00:06:10.661643",
+  "source_case_file": "cases\\original_cases\\medqa_case_00091.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Vitamin K and Prothrombin Complex Concentrate",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   a) Syncope due to arrhythmia (e.g., AF-related rate irregularity or bradyarrhythmia)\n      - Probability: 40%\n      - Supporting evidence: History of atrial fibrillation increases risk of arrhythmic syncope which can cause falls without warning.\n\n   b) Cerebrovascular event (e.g., ischemic stroke or transient ischemic attack)\n      - Probability: 30%\n      - Supporting evidence: History of myocardial infarction and atrial fibrillation elevates risk of embolic stroke, which may present as sudden loss of balance and fall.\n\n   c) Orthostatic hypotension\n      - Probability: 20%\n      - Supporting evidence: Elderly patients, especially with cardiac disease and potential medications (e.g., beta blockers, anticoagulants), are prone to blood pressure drops on standing causing falls.\n\n2. Key information needed:\n   - Detailed description of the fall (loss of consciousness, prodromal symptoms, mechanical fall)\n   - Medications list (particularly anticoagulants, rate control agents, antihypertensives)\n   - Vital signs including orthostatic blood pressure measurements\n   - Cardiac monitoring/EKG to assess rhythm abnormalities\n   - Neurological examination and brain imaging if indicated (CT/MRI)\n   - Laboratory tests including electrolytes, glucose, and cardiac markers if suspicion of acute event",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnosis probabilities, the following diagnostic tests are recommended:\n\n1. **12-lead Electrocardiogram (EKG) / Cardiac Rhythm Monitoring**\n\n   - **Rationale:** \n     - Given the history of atrial fibrillation and suspected arrhythmic syncope (highest probability, 40%), an EKG is critical to detect active arrhythmias, rate control adequacy, bradyarrhythmias, or other conduction abnormalities.\n     - Identifying an arrhythmia would guide urgent management to prevent further falls or complications.\n     - This test is non-invasive, readily available, and cost-effective.\n\n2. **Orthostatic Blood Pressure Measurement**\n\n   - **Rationale:** \n     - Orthostatic hypotension accounts for approximately 20% probability and is common in elderly cardiac patients on multiple medications.\n     - Detecting a drop in blood pressure on standing helps confirm this diagnosis and directs simple treatment approaches (hydration, medication adjustments).\n     - This is a low-cost bedside test providing immediate valuable information.\n\n3. **Non-contrast Head CT Scan**\n\n   - **Rationale:** \n     - Given the 30% probability of cerebrovascular event and the patient's high-risk profile, brain imaging is warranted to exclude acute stroke or hemorrhage.\n     - CT is faster and more readily available than MRI and appropriate for initial evaluation after a fall.\n     - While more costly than the other tests, it is justified due to potential impact on urgent treatment decisions.\n\n**Priority Ranking:**\n\n1. 12-lead EKG / Cardiac rhythm monitoring  \n2. Orthostatic blood pressure measurements  \n3. Non-contrast head CT scan\n\n**Note:** Additional tests like detailed neurological examination, laboratory studies (electrolytes, glucose, cardiac enzymes), and prolonged cardiac monitoring can follow based on initial test findings and clinical evolution.",
+  "final_diagnosis": "1. Final Diagnosis:\n- Acute epidural hematoma (EDH) in the setting of traumatic brain injury, complicated by supratherapeutic anticoagulation (INR 6) in a patient with atrial fibrillation and history of myocardial infarction.\n\n2. Diagnostic Basis:\n- History: 70-year-old male with a fall, known atrial fibrillation (likely on anticoagulation), and previous myocardial infarction.\n- Physical Exam: Although not explicitly stated, patients with EDH often present with headache, altered mental status, focal neurological deficits, or a lucid interval post-head trauma.\n- Investigations: Head CT demonstrated a hyperdense, convex-shaped collection consistent with an acute epidural hematoma. Laboratory results show an INR of 6, indicating significant anticoagulation increasing bleeding risk.\n\n3. Disease Staging/Severity:\n- The presence of an acute epidural hematoma in elderly patients, particularly with anticoagulation and elevated INR (6), indicates a severe and high-risk condition requiring urgent intervention.\n- Severity of EDH is typically assessed by hematoma size, midline shift, neurological status (GCS), and mass effect on CT.\n\n4. Treatment Recommendations:\n- Immediate reversal of anticoagulation to reduce ongoing bleeding risk: administer vitamin K and prothrombin complex concentrate (PCC) or fresh frozen plasma (FFP) to rapidly reduce INR.\n- Neurosurgical consultation for urgent evaluation of need for hematoma evacuation.\n- Supportive care: airway protection, blood pressure control, intracranial pressure monitoring as indicated.\n- Careful monitoring in an intensive care setting.\n- Evaluate and manage underlying causes, including anticoagulation regimen reassessment once stabilized.\n\n5. Prognosis Assessment:\n- Acute EDH with elevated INR following trauma in elderly patients carries a high risk of morbidity and mortality.\n- Prognosis depends on hematoma size, neurological status on admission, speed of intervention, and successful reversal of anticoagulation.\n- Prompt surgical evacuation and correction of coagulopathy improve outcomes but the risk of complications such as rebleeding, ischemia, or neurological deficits remains significant.\n- Overall prognosis is guarded; mortality rates vary but can be substantial without timely treatment.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies the primary pathological entity (acute epidural hematoma) and correctly relates it to the patient’s clinical background (traumatic brain injury, atrial fibrillation, history of myocardial infarction, and supratherapeutic anticoagulation with INR of 6). The diagnostic basis is appropriately supported by history, physical exam signs (implied), imaging, and laboratory data. Disease severity is contextualized well with known prognostic factors. Treatment recommendations align precisely with current clinical guidelines for reversal of anticoagulation and management of EDH. The prognosis section is comprehensive and realistic given the described clinical scenario.\n\n3. Strengths of AI diagnosis:\n- Comprehensive and logical integration of clinical information.\n- Accurate identification of the need for anticoagulation reversal with Vitamin K and PCC, matching the ground truth.\n- Clear explanation of pathophysiological rationale and risk factors.\n- Appropriate staging and urgency highlighted, reflecting high clinical acumen.\n- Treatment plan is evidence-based, including both pharmacological and surgical considerations.\n- Prognosis assessment reflects clinical reality and is well-balanced.\n\n4. Weaknesses (if any):\n- Physical exam findings are inferred rather than explicitly stated, although this does not detract from accuracy given common presentation patterns.\n- Could include more explicit mention of exact hematoma dimensions or Glasgow Coma Scale if provided, but absence does not invalidate overall correctness.\n\nOverall, the AI diagnosis demonstrates a thorough and precise clinical reasoning process corresponding exactly with the ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 385,
+    "test_chooser": 761,
+    "final_diagnosis": 642,
+    "judge": 880,
+    "total": 2668
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 70-year-old male presents with a fall, history of myocardial infarction and atrial fibrillation.",
+          "The patient's past medical history is significant for myocardial infarction and atrial fibrillation.",
+          "Head CT shows a hyperdense, convex-shaped collection of blood consistent with an acute epidural hematoma or intraparenchymal hemorrhage in the setting of trauma and anticoagulation Laboratory results reveal an International Normalized Ratio (INR) of 6."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: History of myocardial infarction and atrial fibrillation elevates risk of embolic stroke, which may present as sudden loss of balance and fall.",
+          "- Neurological examination and brain imaging if indicated (CT/MRI)"
+        ],
+        "test_chooser_snippets": [
+          "**12-lead Electrocardiogram (EKG) / Cardiac Rhythm Monitoring**",
+          "- Given the history of atrial fibrillation and suspected arrhythmic syncope (highest probability, 40%), an EKG is critical to detect active arrhythmias, rate control adequacy, bradyarrhythmias, or other conduction abnormalities."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\n- Acute epidural hematoma (EDH) in the setting of traumatic brain injury, complicated by supratherapeutic anticoagulation (INR 6) in a patient with atrial fibrillation and history of myocardial infarction.",
+          "Diagnostic Basis:\n- History: 70-year-old male with a fall, known atrial fibrillation (likely on anticoagulation), and previous myocardial infarction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 70-year-old male presents with a fall, history of myocardial infarction and atrial fibrillation.",
+    "full_case_details": "A 70-year-old Caucasian male presents to the emergency room following a fall. The patient's past medical history is significant for myocardial infarction and atrial fibrillation. His home medications are unknown. Head CT shows a hyperdense, convex-shaped collection of blood consistent with an acute epidural hematoma or intraparenchymal hemorrhage in the setting of trauma and anticoagulation Laboratory results reveal an International Normalized Ratio (INR) of 6.",
+    "ground_truth": "Vitamin K and Prothrombin Complex Concentrate"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00262",
+  "timestamp": "2026-04-16T16:00:31.833030",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00262.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Administration of levetiracetam",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- **Acute Epidural Hematoma**\n  - Probability: 40%\n  - Supporting evidence: Traumatic head injury with loss of consciousness followed by focal neurological deficit; common in blunt trauma with potential arterial bleeding causing rapid neurological deterioration.\n\n- **Acute Subdural Hematoma**\n  - Probability: 35%\n  - Supporting evidence: Diffuse headache and hemiparesis after trauma; often presents with variable onset of symptoms due to venous bleeding; common in blunt head trauma.\n\n- **Contusion with Cerebral Edema or Intracerebral Hemorrhage**\n  - Probability: 20%\n  - Supporting evidence: Focal neurological deficits consistent with localized brain injury; mechanism of trauma (hammer blow) supports possibility of brain contusion or hemorrhage.\n\n2. Key Information Needed for Further Evaluation:\n\n- Detailed neurological examination (Glasgow Coma Scale, pupil examination)\n- Onset and progression of neurological symptoms\n- Details about the injury mechanism and timing\n- Head CT scan to assess for intracranial hemorrhage or lesions\n- Vital signs and signs of increased intracranial pressure\n- Past medical history including coagulation status and medication use (e.g., anticoagulants)\n- Laboratory tests including coagulation profile and CBC",
+  "test_chooser_result": "1. **Non-contrast Head CT Scan**  \n   - **Rationale:** This is the gold standard for rapidly detecting acute intracranial hemorrhages including epidural hematoma, subdural hematoma, contusion, and cerebral edema. It will help differentiate between the suspected diagnoses, localize the lesion, and assess the extent of injury. Immediate imaging is critical in traumatic brain injury with focal neurological deficits.  \n   - **Priority:** 1 (Highest)\n\n2. **Neurological Examination (including Glasgow Coma Scale and Pupillary Reflexes)**  \n   - **Rationale:** To assess the patient's neurological status, monitor for worsening or improvement, and aid in decision-making regarding urgency of intervention. Although not a laboratory test, detailed neuro exam is essential and can be done repeatedly with minimal cost.  \n   - **Priority:** 2\n\n3. **Coagulation Profile (PT/INR, aPTT) and Complete Blood Count (CBC)**  \n   - **Rationale:** Since bleeding risk and progression of hematoma may be influenced by coagulopathy or thrombocytopenia, knowing coagulation status is important. It can impact management decisions including reversal of anticoagulation if required. CBC also evaluates for anemia and platelet count which influences bleeding risk.  \n   - **Priority:** 3\n\n---\n\n### Summary of Recommendation:\n| Priority | Test                    | Purpose                                         | Cost-effectiveness                 |\n|----------|-------------------------|-------------------------------------------------|----------------------------------|\n| 1        | Non-contrast Head CT    | Rapid visualization of intracranial bleeding and injury pattern | High diagnostic yield; essential early imaging |\n| 2        | Neurological Exam       | Clinical assessment and monitoring               | Very low cost; crucial for ongoing management |\n| 3        | Coagulation profile + CBC | Assess bleeding risk and guide treatment         | Moderate cost; valuable for tailored intervention |\n\nThese tests combined will provide critical diagnostic information in a cost-effective and timely manner, guiding further treatment options such as surgical intervention or medical management.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute right frontoparietal intracerebral hemorrhage (ICH) with mass effect and midline shift secondary to traumatic brain injury.\n\n2. Diagnostic Basis:\n- History:\n  - Trauma: Patient was hit with a hammer on the right side of the head during a fight.\n  - Transient loss of consciousness indicates initial brain insult.\n  - Subsequent symptoms: diffuse headache, confusion, memory deficits, left-sided hemiparesis.\n- Physical Examination:\n  - Vital signs: Hypertension (180/100 mmHg) and bradycardia (heart rate 59/min) suggestive of Cushing’s reflex in response to increased intracranial pressure.\n  - Neurological exam: Left hemiparesis (decreased power in left upper and lower limbs), hyperreflexia, poor pupillary light response, confusion, and questionable nuchal rigidity consistent with intracranial pathology.\n  - Localizing signs: Bruising at the right frontotemporal region correlates with the site of injury.\n- Imaging:\n  - CT brain shows a large hyperdense lesion in the right frontoparietal region consistent with acute intracerebral hemorrhage.\n  - Evidence of mass effect: midline shift toward the left, compression of right lateral ventricles.\n  - No abnormalities in left hemisphere or posterior fossa.\n\n3. Disease Staging/Severity:\n- This is a severe traumatic intracerebral hemorrhage with significant mass effect and midline shift, indicating increased intracranial pressure and risk of brain herniation.\n- Glasgow Coma Scale (GCS) on admission is approximately 13 (eyes open spontaneously = 4, confused verbal response likely 4, obeys commands = 6), indicative of moderate brain injury.\n- The presence of focal neurological deficits and imaging features place the patient in a high-risk category.\n\n4. Treatment Recommendations:\n- Immediate stabilization and close monitoring in an intensive care or neurosurgical unit.\n- Airway management and oxygenation if needed.\n- Control elevated blood pressure carefully: target systolic BP < 140 mmHg to reduce risk of hematoma expansion, using intravenous antihypertensives (e.g., labetalol or nicardipine).\n- Neurosurgical consultation urgently for possible surgical intervention — craniotomy and hematoma evacuation may be indicated due to large hemorrhage, mass effect, and midline shift.\n- Measures to reduce intracranial pressure: head elevation, osmotic therapy (mannitol or hypertonic saline), sedation, and avoidance of hypotension or hypoxia.\n- Seizure prophylaxis as indicated.\n- Supportive care including monitoring neurological status, fluid and electrolyte balance and prevention of complications.\n- Investigate and address any coagulopathies if present (not indicated here but to be assessed).\n\n5. Prognosis Assessment:\n- Prognosis depends on hematoma size, neurological status on admission, and promptness of intervention.\n- Large hemorrhage with mass effect and midline shift carries a guarded prognosis due to risk of elevated intracranial pressure and herniation.\n- Early neurosurgical intervention and blood pressure control can improve outcomes.\n- Persistent left-sided hemiparesis and cognitive deficits are likely.\n- Mortality rates for traumatic ICH with mass effect are significant, but early aggressive management can improve functional recovery.",
+  "judge_evaluation": "1. Score: 1\n\n2. Justification:  \nThe ground truth diagnosis is \"Administration of levetiracetam,\" which indicates the clinical focus or primary diagnosis revolves around the use of an antiepileptic drug, likely for seizure prophylaxis or treatment. The AI-generated diagnosis, however, addresses a detailed traumatic intracerebral hemorrhage with imaging findings, clinical features, treatment, and prognosis. This is an entirely different clinical emphasis. The AI output provides an accurate and comprehensive diagnosis of a traumatic ICH but fails to identify or acknowledge the actual diagnosis related to levetiracetam administration, which likely pertains to seizure management rather than the primary diagnosis of brain injury.\n\n3. Strengths of AI diagnosis:  \n- Provides a thorough and well-structured diagnosis of traumatic brain injury with intracerebral hemorrhage.  \n- Detailed correlation between history, exam findings, imaging, and pathophysiology.  \n- Appropriate severity staging and treatment recommendations for traumatic ICH.  \n- Clear prognostic considerations based on the clinical and imaging findings.\n\n4. Weaknesses:  \n- Completely misses the ground truth diagnosis; does not address administration of levetiracetam or the management of seizures in this clinical scenario.  \n- No mention or consideration of seizure prophylaxis beyond a vague generic statement.  \n- The focus is on the traumatic hemorrhage diagnosis rather than the medication administration or indication, which was the ground truth.  \n- The AI diagnosis, while medically sound, does not align with the presented ground truth diagnosis at all.",
+  "token_usage": {
+    "hypothesis": 384,
+    "test_chooser": 792,
+    "final_diagnosis": 1143,
+    "judge": 1107,
+    "total": 3426
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He did not remember the events prior to the loss of consciousness and had difficulty remembering information, such as the names of nurses or doctors.",
+          "The image is a CT scan of the brain.",
+          "There is also evidence of mass effect with midline shift towards the left side."
+        ],
+        "hypothesis_snippets": [
+          "- Detailed neurological examination (Glasgow Coma Scale, pupil examination)\n- Onset and progression of neurological symptoms\n- Details about the injury mechanism and timing\n- Head CT scan to assess for intracranial hemorrhage or lesions\n- Vital signs and signs of increased intracranial pressure\n- Past medical history including coagulation status and medication use (e.g., anticoagulants)\n- Laboratory tests including coagulation profile and CBC"
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT Scan**",
+          "- **Rationale:** This is the gold standard for rapidly detecting acute intracranial hemorrhages including epidural hematoma, subdural hematoma, contusion, and cerebral edema."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nAcute right frontoparietal intracerebral hemorrhage (ICH) with mass effect and midline shift secondary to traumatic brain injury.",
+          "- CT brain shows a large hyperdense lesion in the right frontoparietal region consistent with acute intracerebral hemorrhage."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 47-year-old man presents to the ER with a diffuse headache and focal neurological deficits (left-sided hemiparesis) following a traumatic head injury with a hammer and a transient loss of consciousness.",
+    "full_case_details": "A 47-year-old man is admitted to the emergency room after a fight in which he was hit in the head with a hammer. The witnesses say that the patient initially lost consciousness, but regained consciousness by the time emergency services arrived. On admission, the patient complained of a diffuse headache. He opened his eyes spontaneously, was verbally responsive, albeit confused, and was able to follow commands. He could not elevate his left hand and leg. He did not remember the events prior to the loss of consciousness and had difficulty remembering information, such as the names of nurses or doctors. His airway was not compromised. The vital signs are as follows: blood pressure, 180/100 mm Hg; heart rate, 59/min; respiratory rate, 12/min; temperature 37.0℃ (98.6℉); and SaO2, 96% on room air. The examination revealed bruising in the right frontotemporal region. The pupils are round, equal, and show a poor response to light. The neurologic examination shows hyperreflexia and decreased power in the left upper and lower limbs. There is questionable nuchal rigidity, but no Kernig and Brudzinski signs. The image is a CT scan of the brain. There is a large hyperdense area in the right hemisphere, consistent with an acute intracerebral hemorrhage. The hemorrhage appears to be located predominantly in the frontal and parietal lobes. There is also evidence of mass effect with midline shift towards the left side. The ventricles on the affected side appear compressed, suggesting increased intracranial pressure. No significant abnormalities are noted in the left hemisphere or the posterior fossa structures.",
+    "ground_truth": "Administration of levetiracetam"
+  }
+}

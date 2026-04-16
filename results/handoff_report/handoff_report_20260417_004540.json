@@ -1,0 +1,683 @@
+{
+  "generated_at": "2026-04-17T00:45:40.965664",
+  "baseline_summary_default": "results\\original_cases\\summary\\summary_20260415_162301.json",
+  "baseline_summary_by_model": {
+    "gpt-4.1": "results\\original_cases_gpt-4.1\\summary\\summary_20260417_001129.json",
+    "gpt-4.1-mini": "results\\original_cases_gpt-4.1-mini\\summary\\summary_20260417_001232.json",
+    "gpt-4o": "results\\original_cases_gpt-4o\\summary\\summary_20260417_000842.json"
+  },
+  "models": [
+    {
+      "model": "gpt-4.1",
+      "baseline_source": "original_cases_gpt-4.1",
+      "cases_paired": 300,
+      "overall_accuracy": {
+        "baseline": {
+          "mean": 4.16,
+          "median": 4.0,
+          "p25": 4.0,
+          "p75": 5.0
+        },
+        "model": {
+          "mean": 3.94,
+          "median": 4.0,
+          "p25": 3.0,
+          "p75": 5.0
+        },
+        "delta_mean": -0.2200000000000002,
+        "delta_median": 0.0
+      },
+      "paired_delta": {
+        "min": -4.0,
+        "max": 4.0,
+        "mean": -0.22,
+        "median": 0.0,
+        "improved_cases": 45,
+        "degraded_cases": 76,
+        "unchanged_cases": 179,
+        "improved_ratio_pct": 15.0,
+        "degraded_ratio_pct": 25.333333333333332
+      },
+      "modality_usage_pct": {
+        "baseline_ct_pct": 100.0,
+        "model_ct_pct": 100.0,
+        "baseline_xray_pct": 57.0,
+        "model_xray_pct": 59.0,
+        "baseline_both_pct": 57.0,
+        "model_both_pct": 59.0
+      },
+      "stratified_delta_mean": {
+        "ct_used": {
+          "baseline_n": 300,
+          "model_n": 300,
+          "baseline_mean": 4.16,
+          "model_mean": 3.94,
+          "delta_mean": -0.2200000000000002
+        },
+        "xray_used": {
+          "baseline_n": 171,
+          "model_n": 177,
+          "baseline_mean": 4.1988304093567255,
+          "model_mean": 4.045197740112994,
+          "delta_mean": -0.15363266924373153
+        },
+        "both_or_none": {
+          "baseline_n": 171,
+          "model_n": 177,
+          "baseline_mean": 4.1988304093567255,
+          "model_mean": 4.045197740112994,
+          "delta_mean": -0.15363266924373153
+        }
+      },
+      "cost_effect": {
+        "baseline_total_tokens": 1192587.0,
+        "model_total_tokens": 1223836.0,
+        "delta_total_tokens": 31249.0,
+        "baseline_tokens_per_case": 3975.29,
+        "model_tokens_per_case": 4079.4533333333334,
+        "delta_tokens_per_case": 104.16333333333341,
+        "baseline_acc_per_1k_tokens": 1.04646453466288,
+        "model_acc_per_1k_tokens": 0.9658156811860412
+      },
+      "top5_improved": [
+        {
+          "case_id": "medqa_case_00213",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 4.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00239",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 4.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00097",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 4.0,
+          "delta_accuracy": 3.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00009",
+          "accuracy_baseline": 3.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 2.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00114",
+          "accuracy_baseline": 2.0,
+          "accuracy_model": 4.0,
+          "delta_accuracy": 2.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        }
+      ],
+      "top5_degraded": [
+        {
+          "case_id": "medqa_case_00218",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00162",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00047",
+          "accuracy_baseline": 4.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -3.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00028",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 2.0,
+          "delta_accuracy": -3.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00058",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 2.0,
+          "delta_accuracy": -3.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        }
+      ]
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "baseline_source": "original_cases_gpt-4.1-mini",
+      "cases_paired": 300,
+      "overall_accuracy": {
+        "baseline": {
+          "mean": 4.226666666666667,
+          "median": 5.0,
+          "p25": 4.0,
+          "p75": 5.0
+        },
+        "model": {
+          "mean": 3.93,
+          "median": 5.0,
+          "p25": 2.0,
+          "p75": 5.0
+        },
+        "delta_mean": -0.2966666666666664,
+        "delta_median": 0.0
+      },
+      "paired_delta": {
+        "min": -4.0,
+        "max": 3.0,
+        "mean": -0.2966666666666667,
+        "median": 0.0,
+        "improved_cases": 32,
+        "degraded_cases": 67,
+        "unchanged_cases": 201,
+        "improved_ratio_pct": 10.666666666666666,
+        "degraded_ratio_pct": 22.333333333333332
+      },
+      "modality_usage_pct": {
+        "baseline_ct_pct": 100.0,
+        "model_ct_pct": 100.0,
+        "baseline_xray_pct": 55.333333333333336,
+        "model_xray_pct": 55.666666666666664,
+        "baseline_both_pct": 55.333333333333336,
+        "model_both_pct": 55.666666666666664
+      },
+      "stratified_delta_mean": {
+        "ct_used": {
+          "baseline_n": 300,
+          "model_n": 300,
+          "baseline_mean": 4.226666666666667,
+          "model_mean": 3.93,
+          "delta_mean": -0.2966666666666664
+        },
+        "xray_used": {
+          "baseline_n": 166,
+          "model_n": 167,
+          "baseline_mean": 4.186746987951807,
+          "model_mean": 3.910179640718563,
+          "delta_mean": -0.27656734723324394
+        },
+        "both_or_none": {
+          "baseline_n": 166,
+          "model_n": 167,
+          "baseline_mean": 4.186746987951807,
+          "model_mean": 3.910179640718563,
+          "delta_mean": -0.27656734723324394
+        }
+      },
+      "cost_effect": {
+        "baseline_total_tokens": 987992.0,
+        "model_total_tokens": 1018008.0,
+        "delta_total_tokens": 30016.0,
+        "baseline_tokens_per_case": 3293.306666666667,
+        "model_tokens_per_case": 3393.36,
+        "delta_tokens_per_case": 100.05333333333328,
+        "baseline_acc_per_1k_tokens": 1.2834112017101353,
+        "model_acc_per_1k_tokens": 1.1581441403210977
+      },
+      "top5_improved": [
+        {
+          "case_id": "medqa_case_00010",
+          "accuracy_baseline": 2.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 3.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00097",
+          "accuracy_baseline": 2.0,
+          "accuracy_model": 4.0,
+          "delta_accuracy": 2.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00087",
+          "accuracy_baseline": 2.0,
+          "accuracy_model": 4.0,
+          "delta_accuracy": 2.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00081",
+          "accuracy_baseline": 3.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 2.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00300",
+          "accuracy_baseline": 3.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 2.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        }
+      ],
+      "top5_degraded": [
+        {
+          "case_id": "medqa_case_00013",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00053",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00250",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 2.0,
+          "delta_accuracy": -3.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00244",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 2.0,
+          "delta_accuracy": -3.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00274",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 2.0,
+          "delta_accuracy": -3.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        }
+      ]
+    },
+    {
+      "model": "gpt-4o",
+      "baseline_source": "original_cases_gpt-4o",
+      "cases_paired": 300,
+      "overall_accuracy": {
+        "baseline": {
+          "mean": 3.4433333333333334,
+          "median": 4.0,
+          "p25": 2.0,
+          "p75": 5.0
+        },
+        "model": {
+          "mean": 3.24,
+          "median": 4.0,
+          "p25": 2.0,
+          "p75": 5.0
+        },
+        "delta_mean": -0.20333333333333314,
+        "delta_median": 0.0
+      },
+      "paired_delta": {
+        "min": -4.0,
+        "max": 4.0,
+        "mean": -0.20333333333333334,
+        "median": 0.0,
+        "improved_cases": 75,
+        "degraded_cases": 119,
+        "unchanged_cases": 106,
+        "improved_ratio_pct": 25.0,
+        "degraded_ratio_pct": 39.666666666666664
+      },
+      "modality_usage_pct": {
+        "baseline_ct_pct": 100.0,
+        "model_ct_pct": 100.0,
+        "baseline_xray_pct": 51.666666666666664,
+        "model_xray_pct": 50.666666666666664,
+        "baseline_both_pct": 51.666666666666664,
+        "model_both_pct": 50.666666666666664
+      },
+      "stratified_delta_mean": {
+        "ct_used": {
+          "baseline_n": 300,
+          "model_n": 300,
+          "baseline_mean": 3.4433333333333334,
+          "model_mean": 3.24,
+          "delta_mean": -0.20333333333333314
+        },
+        "xray_used": {
+          "baseline_n": 155,
+          "model_n": 152,
+          "baseline_mean": 3.458064516129032,
+          "model_mean": 3.2697368421052633,
+          "delta_mean": -0.18832767402376893
+        },
+        "both_or_none": {
+          "baseline_n": 155,
+          "model_n": 152,
+          "baseline_mean": 3.458064516129032,
+          "model_mean": 3.2697368421052633,
+          "delta_mean": -0.18832767402376893
+        }
+      },
+      "cost_effect": {
+        "baseline_total_tokens": 957183.0,
+        "model_total_tokens": 986069.0,
+        "delta_total_tokens": 28886.0,
+        "baseline_tokens_per_case": 3190.61,
+        "model_tokens_per_case": 3286.8966666666665,
+        "delta_tokens_per_case": 96.2866666666664,
+        "baseline_acc_per_1k_tokens": 1.079208469017941,
+        "model_acc_per_1k_tokens": 0.9857322357766037
+      },
+      "top5_improved": [
+        {
+          "case_id": "medqa_case_00271",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 4.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00067",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00265",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00043",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00050",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 4.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        }
+      ],
+      "top5_degraded": [
+        {
+          "case_id": "medqa_case_00264",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00257",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00217",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00213",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00214",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        }
+      ]
+    },
+    {
+      "model": "gpt-4o-mini",
+      "baseline_source": "original_cases(default)",
+      "cases_paired": 300,
+      "overall_accuracy": {
+        "baseline": {
+          "mean": 3.68,
+          "median": 4.0,
+          "p25": 2.0,
+          "p75": 5.0
+        },
+        "model": {
+          "mean": 3.3466666666666667,
+          "median": 4.0,
+          "p25": 2.0,
+          "p75": 4.0
+        },
+        "delta_mean": -0.3333333333333335,
+        "delta_median": 0.0
+      },
+      "paired_delta": {
+        "min": -4.0,
+        "max": 3.0,
+        "mean": -0.3333333333333333,
+        "median": 0.0,
+        "improved_cases": 43,
+        "degraded_cases": 94,
+        "unchanged_cases": 163,
+        "improved_ratio_pct": 14.333333333333334,
+        "degraded_ratio_pct": 31.333333333333332
+      },
+      "modality_usage_pct": {
+        "baseline_ct_pct": 100.0,
+        "model_ct_pct": 100.0,
+        "baseline_xray_pct": 51.333333333333336,
+        "model_xray_pct": 50.666666666666664,
+        "baseline_both_pct": 51.333333333333336,
+        "model_both_pct": 50.666666666666664
+      },
+      "stratified_delta_mean": {
+        "ct_used": {
+          "baseline_n": 300,
+          "model_n": 300,
+          "baseline_mean": 3.68,
+          "model_mean": 3.3466666666666667,
+          "delta_mean": -0.3333333333333335
+        },
+        "xray_used": {
+          "baseline_n": 154,
+          "model_n": 152,
+          "baseline_mean": 3.7467532467532467,
+          "model_mean": 3.3947368421052633,
+          "delta_mean": -0.35201640464798345
+        },
+        "both_or_none": {
+          "baseline_n": 154,
+          "model_n": 152,
+          "baseline_mean": 3.7467532467532467,
+          "model_mean": 3.3947368421052633,
+          "delta_mean": -0.35201640464798345
+        }
+      },
+      "cost_effect": {
+        "baseline_total_tokens": 955372.0,
+        "model_total_tokens": 995246.0,
+        "delta_total_tokens": 39874.0,
+        "baseline_tokens_per_case": 3184.5733333333333,
+        "model_tokens_per_case": 3317.4866666666667,
+        "delta_tokens_per_case": 132.9133333333334,
+        "baseline_acc_per_1k_tokens": 1.1555708143006076,
+        "model_acc_per_1k_tokens": 1.0087958153059644
+      },
+      "top5_improved": [
+        {
+          "case_id": "medqa_case_00067",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 4.0,
+          "delta_accuracy": 3.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00160",
+          "accuracy_baseline": 1.0,
+          "accuracy_model": 4.0,
+          "delta_accuracy": 3.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00271",
+          "accuracy_baseline": 3.0,
+          "accuracy_model": 5.0,
+          "delta_accuracy": 2.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00065",
+          "accuracy_baseline": 2.0,
+          "accuracy_model": 4.0,
+          "delta_accuracy": 2.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00106",
+          "accuracy_baseline": 2.0,
+          "accuracy_model": 4.0,
+          "delta_accuracy": 2.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        }
+      ],
+      "top5_degraded": [
+        {
+          "case_id": "medqa_case_00030",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00060",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00057",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        },
+        {
+          "case_id": "medqa_case_00127",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": false
+        },
+        {
+          "case_id": "medqa_case_00115",
+          "accuracy_baseline": 5.0,
+          "accuracy_model": 1.0,
+          "delta_accuracy": -4.0,
+          "ct_used_model": true,
+          "xray_used_model": true
+        }
+      ]
+    }
+  ],
+  "fidelity_eval": {
+    "timestamp": "2026-04-16T23:56:57.792126",
+    "model": "gpt-4.1-mini",
+    "total_items": 328,
+    "ct_items": 192,
+    "xray_items": 136,
+    "overall": {
+      "n": 328,
+      "auto_score_100_mean": 19.653023298412762,
+      "llm_score_100_mean": 58.521341463414636,
+      "llm_score_5_mean": 3.027439024390244,
+      "high_fidelity_rate_pct": 46.646341463414636,
+      "excellent_rate_pct": 46.646341463414636,
+      "critical_finding_coverage_pct": 44.516129032258064,
+      "contradiction_per_item_mean": 0.4115853658536585,
+      "major_unsupported_per_item_mean": 0.14939024390243902
+    },
+    "by_modality": {
+      "ct": {
+        "n": 192,
+        "auto_score_100_mean": 18.80033233325393,
+        "llm_score_100_mean": 62.760416666666664,
+        "llm_score_5_mean": 3.2447916666666665,
+        "high_fidelity_rate_pct": 52.604166666666664,
+        "excellent_rate_pct": 52.604166666666664,
+        "critical_finding_coverage_pct": 49.81818181818182,
+        "contradiction_per_item_mean": 0.3385416666666667,
+        "major_unsupported_per_item_mean": 0.18229166666666666
+      },
+      "xray": {
+        "n": 136,
+        "auto_score_100_mean": 20.856822308048763,
+        "llm_score_100_mean": 52.536764705882355,
+        "llm_score_5_mean": 2.7205882352941178,
+        "high_fidelity_rate_pct": 38.23529411764706,
+        "excellent_rate_pct": 38.23529411764706,
+        "critical_finding_coverage_pct": 36.84210526315789,
+        "contradiction_per_item_mean": 0.5147058823529411,
+        "major_unsupported_per_item_mean": 0.10294117647058823
+      }
+    },
+    "rows_json": "results\\fidelity_eval\\fidelity_rows_20260416_235657.json",
+    "rows_csv": "results\\fidelity_eval\\fidelity_rows_20260416_235657.csv"
+  }
+}

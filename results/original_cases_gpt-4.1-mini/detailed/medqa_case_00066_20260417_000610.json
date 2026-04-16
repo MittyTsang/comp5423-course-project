@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00066",
+  "timestamp": "2026-04-17T00:05:35.916985",
+  "source_case_file": "cases\\original_cases\\medqa_case_00066.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Surgical intervention and antibiotic therapy",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   a) Acute Cholecystitis  \n      - Probability: 40%  \n      - Supporting Evidence: Acute abdominal pain (often right upper quadrant), nausea, vomiting, chills consistent with inflammation/infection. Diabetes increases risk of gallbladder disease.\n\n   b) Acute Pancreatitis  \n      - Probability: 30%  \n      - Supporting Evidence: Acute abdominal pain with nausea and vomiting; diabetes is a risk factor. Chills may indicate systemic inflammation or secondary infection.\n\n   c) Emphysematous Cholecystitis  \n      - Probability: 20%  \n      - Supporting Evidence: Diabetic patient with acute abdominal pain and chills; this is a gas-forming bacterial infection of gallbladder seen more commonly in diabetics and high morbidity.\n\n2. Key Information Needed for Further Evaluation:  \n   - Pain character and exact location (e.g., right upper quadrant vs. epigastric)  \n   - Vital signs and presence of fever or hemodynamic instability  \n   - Laboratory tests: CBC, liver function tests, amylase/lipase, blood glucose, inflammatory markers  \n   - Imaging: Abdominal ultrasound (to evaluate gallbladder and biliary system), possibly abdominal CT if diagnosis unclear  \n   - History of alcohol use, prior gallstones or biliary disease  \n   - Signs of peritonitis or sepsis on physical exam",
+  "test_chooser_result": "1. Abdominal Ultrasound (Right Upper Quadrant)\n\n- Rationale: Ultrasound is the most cost-effective, accessible, and sensitive initial imaging modality to evaluate gallbladder pathology such as acute cholecystitis and emphysematous cholecystitis. It can identify gallstones, gallbladder wall thickening, pericholecystic fluid, and gas (in the case of emphysematous cholecystitis). This will directly help distinguish between gallbladder-related diagnoses versus pancreatitis.\n\n2. Serum Amylase and Lipase\n\n- Rationale: These pancreatic enzymes are essential to confirm or exclude acute pancreatitis, which is a key differential. Elevated lipase (more specific) would support pancreatitis. This lab test is relatively inexpensive and can quickly guide management.\n\n3. Complete Blood Count (CBC) with Differential and Liver Function Tests (LFTs)\n\n- Rationale: CBC will assess leukocytosis signaling infection/inflammation; neutrophilia or bandemia might indicate bacterial infection, which is relevant for emphysematous cholecystitis or sepsis. LFTs (AST, ALT, ALP, bilirubin) can reveal biliary obstruction or cholestasis, supporting gallstone disease or cholangitis. These are routine, low-cost tests with high diagnostic value.\n\nPriority Ranking:\n\n1. Abdominal Ultrasound  \n2. Serum Amylase and Lipase  \n3. CBC with Differential and LFTs\n\nThis sequence balances direct visualization and laboratory evaluation to rapidly narrow the diagnosis and guide urgent management while being cost-conscious.",
+  "final_diagnosis": "1. Final Diagnosis:  \nEmphysematous pyelonephritis (EPN), left kidney\n\n2. Diagnostic Basis:  \n- History: A 65-year-old man with diabetes mellitus presents with acute abdominal pain, chills, nausea, and vomiting—symptoms suggestive of severe urinary tract infection or renal involvement. Diabetes is a major risk factor for EPN due to impaired host defense and high tissue glucose favoring gas-forming organisms.  \n- Physical Examination: Left costovertebral angle tenderness without peritoneal signs; vital signs showing fever (38.2°C) and tachycardia (HR 103), consistent with an acute infectious process likely involving the kidney. Difficulty getting comfortable is a non-specific but concerning sign.  \n- Imaging: Abdominal X-ray demonstrating gas within the renal parenchyma and collecting system confirms the presence of emphysematous pyelonephritis, a necrotizing infection of the renal parenchyma characterized by gas production.\n\nPending CBC, CMP, and urinalysis will help assess severity, renal function, and infection.\n\n3. Disease Staging/Severity:  \nEmphysematous pyelonephritis is classified radiologically by Huang and Tseng into four classes:  \n- Class 1: Gas in the collecting system only (emphysematous pyelitis)  \n- Class 2: Gas in the renal parenchyma without extension to extrarenal space  \n- Class 3A: Extension of gas or abscess to perinephric space  \n- Class 3B: Extension of gas or abscess to pararenal space  \n- Class 4: Bilateral involvement or solitary kidney with EPN\n\nFrom the imaging description, gas is present in the renal parenchyma and collecting system without mention of extension, consistent with Class 2 EPN.\n\nClinical severity is also indicated by the presence of systemic signs (fever, tachycardia), but hemodynamics are relatively stable.\n\n4. Treatment Recommendations:  \n- Prompt initiation of broad-spectrum intravenous antibiotics targeting gram-negative enteric organisms and anaerobes (e.g., third or fourth-generation cephalosporin or carbapenem combined with metronidazole if anaerobic coverage is needed), adjusted based on culture results.  \n- Strict glycemic control and correction of electrolyte/renal abnormalities.  \n- Supportive care with hydration, analgesia, and monitoring for sepsis.  \n- Percutaneous drainage of any abscess or urinary tract obstruction if present.  \n- Surgical nephrectomy is reserved for patients with extensive disease, failure to improve with conservative management, or clinical deterioration. Given Class 2 disease and stable hemodynamics, initial conservative management with antibiotics and supportive measures is appropriate.  \n- Close monitoring in a hospital setting for signs of worsening infection or renal impairment is essential.\n\n5. Prognosis Assessment:  \n- Prognosis depends on prompt diagnosis, adequacy of glycemic control, extent of disease, and timely intervention.  \n- Mortality rates range from 20-40% but may be lower with early antibiotic therapy and supportive care.  \n- Diabetes and delayed treatment worsen prognosis.  \n- In this case, because the patient presents early with Class 2 disease, stable hemodynamics, and no multiorgan involvement, prognosis is cautiously optimistic with appropriate management.\n\nSummary: This is a diabetic patient with a radiologically confirmed Class 2 emphysematous pyelonephritis of the left kidney. Early broad-spectrum antibiotics, supportive care, and close monitoring are critical. Percutaneous drainage or nephrectomy may be needed if clinical improvement is inadequate. Prognosis is guarded but can be favorable with timely intervention.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies emphysematous pyelonephritis (EPN) of the left kidney in a diabetic patient, underpinning the diagnosis with appropriate clinical, historical, and imaging findings. It applies the established Huang and Tseng classification to stage the severity of disease precisely as Class 2 based on imaging details. The treatment recommendations align perfectly with current standards—emphasizing prompt broad-spectrum antibiotic therapy, supportive care, percutaneous drainage if indicated, and reserving nephrectomy for refractory cases. Prognostic considerations are also correctly addressed. The diagnosis, management plan, and prognosis are cohesive, comprehensive, and consistent with a \"Surgical intervention and antibiotic therapy\" approach as the ground truth.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive synthesis of clinical presentation, risk factors, and imaging findings.  \n- Accurate use of disease classification with correct staging.  \n- Well-rounded treatment plan integrating both medical and potential surgical interventions.  \n- Clear explanation of prognosis based on disease severity and patient factors.  \n- Reflects current evidence and clinical guidelines for EPN management.\n\n4. Weaknesses (if any):  \nNone significant. The AI could have briefly mentioned the urgency of imaging modalities like CT scan over plain X-ray for higher sensitivity, but this omission does not detract from the correctness or completeness of the diagnosis and management.",
+  "token_usage": {
+    "hypothesis": 385,
+    "test_chooser": 710,
+    "final_diagnosis": 1081,
+    "judge": 1165,
+    "total": 3341
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Abdominal X-ray shows gas within the renal parenchyma and collecting system, consistent with emphysematous pyelonephritis"
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Acute abdominal pain (often right upper quadrant), nausea, vomiting, chills consistent with inflammation/infection.",
+          "- Supporting Evidence: Acute abdominal pain with nausea and vomiting; diabetes is a risk factor."
+        ],
+        "test_chooser_snippets": [
+          "- Rationale: Ultrasound is the most cost-effective, accessible, and sensitive initial imaging modality to evaluate gallbladder pathology such as acute cholecystitis and emphysematous cholecystitis.",
+          "This will directly help distinguish between gallbladder-related diagnoses versus pancreatitis."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:  \n- History: A 65-year-old man with diabetes mellitus presents with acute abdominal pain, chills, nausea, and vomiting—symptoms suggestive of severe urinary tract infection or renal involvement.",
+          "Diabetes is a major risk factor for EPN due to impaired host defense and high tissue glucose favoring gas-forming organisms."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Abdominal X-ray shows gas within the renal parenchyma and collecting system, consistent with emphysematous pyelonephritis"
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- Imaging: Abdominal X-ray demonstrating gas within the renal parenchyma and collecting system confirms the presence of emphysematous pyelonephritis, a necrotizing infection of the renal parenchyma characterized by gas production."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 65-year-old man with diabetes mellitus presents with acute abdominal pain, chills, nausea, and vomiting.",
+    "full_case_details": "A 65-year-old man presents with acute abdominal pain accompanied by chills, nausea, and vomiting. His past medical history is significant for benign prostatic hyperplasia and diabetes mellitus type 2. His medications are tamsulosin and metformin. His last HbA1c, 5 months ago, was 6.7. He had a screening colonoscopy 5 years ago which was normal. He denies blood in the stool or urine and has had no change in bowel habits. Throughout the encounter, the patient has difficulty getting comfortable on the exam table. His temperature is 38.2°C (100.7°F), the heart rate is 103/min, the respiratory rate is 15/min, and the blood pressure is 105/85 mm Hg. Physical exam is significant for left costovertebral angle tenderness. Peritoneal signs are absent. CBC, CMP, and urinalysis results are pending. Abdominal X-ray shows gas within the renal parenchyma and collecting system, consistent with emphysematous pyelonephritis",
+    "ground_truth": "Surgical intervention and antibiotic therapy"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00296",
+  "timestamp": "2026-04-17T00:08:20.547035",
+  "source_case_file": "cases\\original_cases\\medqa_case_00296.json",
+  "model": "gpt-4o",
+  "ground_truth": "立即評估麻醉風險，儘速安排手術進行骨折固定",
+  "hypothesis_result": "**Top 3 Differential Diagnoses**\n\n1. **Right Femur Fracture**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** The mechanism of injury (vehicle collision) and the acute, severe pain with deformity suggest a fracture. The femur is highly susceptible to fracture in high-impact trauma.\n\n2. **Hip Dislocation**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The description of the leg being externally rotated (外翻) is consistent with posterior hip dislocation. Given the high-energy impact, this is a plausible diagnosis.\n\n3. **Acetabular Fracture**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Pelvic fractures are common in motor vehicle collisions, and external rotation might suggest an associated acetabular fracture. The proximity and extent of the impact could compromise the acetabulum.\n\n**Key Information Needed for Further Evaluation**\n- **Radiographic Imaging:** Obtain X-rays or CT scans of the pelvis and right femur to identify fractures and dislocations.\n- **Neurovascular Status:** Assess the distal pulses, capillary refill, and check for sensation and motor function in the affected limb to rule out any vascular or neurological compromise.\n- **Mechanism of Injury Details:** More detailed assessment of the impact speed, position inside the vehicle, and other injuries sustained to understand the force and potential injury patterns.\n- **Pain Localization and Severity:** Clarify whether the pain is isolated or radiates to confirm the primary site of injury.",
+  "test_chooser_result": "To effectively diagnose and address the significant injuries in this case, I recommend the following diagnostic tests, prioritized based on their utility in confirming the differential diagnoses, assessing potential additional injuries, and ensuring timely and appropriate treatment:\n\n1. **X-ray of the Pelvis and Right Femur**\n   - **Rationale:** X-rays provide crucial details on fractures and dislocations, offering direct visualization to confirm or rule out a femur fracture, hip dislocation, or acetabular fracture (all top differential diagnoses). This test is the most immediate, cost-effective, and non-invasive method to assess for bony injuries following high-impact trauma.\n   - **Priority Ranking:** 1\n\n2. **CT Scan of the Pelvis and Right Femur**\n   - **Rationale:** While X-rays give an initial overview, a CT scan offers a more detailed, cross-sectional view essential for identifying complex fractures such as an acetabular fracture and subtle injuries that might be missed on plain radiography. It also helps in planning surgical interventions if necessary.\n   - **Priority Ranking:** 2\n\n3. **Neurovascular Examination**\n   - **Rationale:** This physical examination assesses the distal pulses, capillary refill, sensation, and motor function in the affected limb to ensure there is no vascular compromise or nerve injury due to the trauma or associated fracture/dislocation. Given the urgency of identifying neurovascular compromise to prevent further complications, this examination is critical.\n   - **Priority Ranking:** 3\n\nThese tests will efficiently and comprehensively address the essential diagnostic needs of this patient, ensuring both the confirmation of the suspected injuries and immediate management considerations, with a keen focus on cost-effectiveness and clinical urgency.",
+  "final_diagnosis": "### Final Diagnosis:\nDisplaced fracture of the femoral neck (right side).\n\n### Diagnostic Basis:\n\n1. **History:**\n   - The patient is a 32-year-old male involved in a head-on motor vehicle accident.\n   - Complaints of severe pain upon movement of the right lower limb.\n   - Noted external rotation deformity of the right foot.\n\n2. **Physical Examination:**\n   - Severe tenderness and pain upon attempted movement of the right lower extremity.\n   - External rotation of the right foot suggesting potential fracture or bone displacement.\n   - Lack of neurological or vascular findings suggesting intact neurovascular status.\n   - No evidence of hip joint dislocation.\n\n3. **Investigations:**\n   - Imaging studies (X-ray or CT scan) confirm a fractured neck of the right femur.\n   - Displacement observed in the fracture.\n\n### Disease Staging/Severity:\n- The fracture is displaced, making it more severe and at higher risk for complications such as avascular necrosis due to disruption of blood supply.\n\n### Treatment Recommendations:\n\n1. **Surgical Intervention:**\n   - **Open Reduction and Internal Fixation (ORIF)**: This procedure is typically recommended for young adults to allow proper alignment and healing of the femoral neck fracture.\n   - Alternatively, if the fracture is severely displaced, consideration for arthroplasty may be made depending on the fracture pattern and patient-specific factors.\n\n2. **Pain Management:**\n   - Adequate analgesia should be provided considering the severity of pain reported by the patient.\n\n3. **Physical Therapy:**\n   - Post-operative physical therapy to restore range of motion and strengthen the lower limb, aiding in recovery.\n\n4. **Monitoring:**\n   - Regular follow-up appointments are crucial to monitor fracture healing and to assess for any complications such as avascular necrosis.\n\n### Prognosis Assessment:\n- Considering the patient’s young age and assuming prompt and appropriate surgical intervention, prognosis for fracture healing is generally favorable.\n- However, displaced femoral neck fractures pose a risk for complications such as avascular necrosis, nonunion, or osteoarthritis, which may require long-term monitoring and management.\n- Early return to a normal level of function can be expected if treatment and rehabilitation are successful without complications.",
+  "judge_evaluation": "1. **Score (1-5):** 4 - Mostly correct, minor details differ\n\n2. **Justification:**\n   - The AI-generated diagnosis correctly identifies the displaced fracture of the femoral neck and outlines the appropriate staging and severity based on the displacement observed in the imagery. The AI suggestion for immediate evaluation of the anesthetic risk and arrangement for surgical intervention aligns well with the ground truth's recommendation for surgery to fix the fracture.\n   - The AI's comprehensive review of the patient's history, physical examination, and investigative findings supports the final diagnosis effectively, capturing the urgency and severity of the situation.\n   - While the AI diagnosis mentions \"ORIF\" as the primary surgical intervention, it does not explicitly endorse the immediate arrangement for surgery emphasized in the ground truth, which suggests urgency in managing anesthesia risk.\n\n3. **Strengths of AI Diagnosis:**\n   - Thorough assessment of the patient's history, physical examination findings, and imaging results to accurately conclude a displaced femoral neck fracture.\n   - Appropriate classification of disease severity and introduction of potential complications such as avascular necrosis, which reflect an understanding of orthopedic trauma.\n   - Clear delineation of treatment recommendations, including surgical intervention, pain management, physical therapy, and monitoring, which provide a comprehensive care plan.\n\n4. **Weaknesses (if any):**\n   - The AI diagnosis, while detailed, lacks an explicit emphasis on the immediate management needed to evaluate anesthetic risk and expedite surgical intervention, which is specified in the ground truth diagnosis.\n   - It does not prioritize the urgency that the ground truth implicitly suggests, potentially affecting the timing of management decisions which are crucial in trauma care scenarios. \n\nOverall, the AI diagnosis is robust and highly detailed, with minor omissions related to urgency in management emphasized in the ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 414,
+    "test_chooser": 750,
+    "final_diagnosis": 665,
+    "judge": 955,
+    "total": 2784
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Right Femur Fracture**",
+          "- **Supporting Evidence:** The mechanism of injury (vehicle collision) and the acute, severe pain with deformity suggest a fracture."
+        ],
+        "test_chooser_snippets": [
+          "To effectively diagnose and address the significant injuries in this case, I recommend the following diagnostic tests, prioritized based on their utility in confirming the differential diagnoses, assessing potential additional injuries, and ensuring timely and appropriate treatment:",
+          "- **Rationale:** X-rays provide crucial details on fractures and dislocations, offering direct visualization to confirm or rule out a femur fracture, hip dislocation, or acetabular fracture (all top differential diagnoses)."
+        ],
+        "final_diagnosis_snippets": [
+          "### Final Diagnosis:\nDisplaced fracture of the femoral neck (right side).",
+          "- External rotation of the right foot suggesting potential fracture or bone displacement."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Key Information Needed for Further Evaluation**\n- **Radiographic Imaging:** Obtain X-rays or CT scans of the pelvis and right femur to identify fractures and dislocations."
+        ],
+        "test_chooser_snippets": [
+          "**X-ray of the Pelvis and Right Femur**",
+          "- **Rationale:** X-rays provide crucial details on fractures and dislocations, offering direct visualization to confirm or rule out a femur fracture, hip dislocation, or acetabular fracture (all top differential diagnoses)."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging studies (X-ray or CT scan) confirm a fractured neck of the right femur."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "32歲男性，車禍撞擊後右下肢移動劇痛且腳部外翻。",
+    "full_case_details": "一位 32 歲男性上班途中，迎面與另一部小客車撞擊，送到醫院發現右下肢稍微移動就非常疼痛，腳部呈現外翻的姿勢，理學檢查並沒有發現有神經、血管損傷的跡象，右髖關節沒有脫臼，但是股骨頸有骨折並且移位。",
+    "ground_truth": "立即評估麻醉風險，儘速安排手術進行骨折固定"
+  }
+}

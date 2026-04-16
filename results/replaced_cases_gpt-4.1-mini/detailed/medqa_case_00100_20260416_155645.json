@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00100",
+  "timestamp": "2026-04-16T15:56:12.818254",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00100.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Pylephlebitis",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a) Acute Appendicitis  \n      - Probability: 70%  \n      - Supporting evidence: Classic presentation with periumbilical pain migrating to the right lower quadrant within hours; typical age group; acute onset.\n\n   b) Mesenteric Adenitis  \n      - Probability: 15%  \n      - Supporting evidence: Can mimic appendicitis with right lower quadrant pain; more common in younger adults; often follows a viral illness.\n\n   c) Right-sided Diverticulitis (Meckel’s Diverticulitis or Colonic Diverticulitis)  \n      - Probability: 10%  \n      - Supporting evidence: Can cause localized RLQ pain; less common at this age but possible; may have similar clinical presentation.\n\n2. Key Information Needed:\n\n   - Presence of associated symptoms: nausea, vomiting, anorexia, fever  \n   - Physical exam findings: localized tenderness, rebound, guarding, Rovsing sign  \n   - Laboratory results: white blood cell count, inflammatory markers  \n   - Imaging studies: abdominal ultrasound or CT scan to evaluate appendix and other structures  \n   - Past medical history: prior abdominal surgeries or infections  \n   - Social history: recent travel, exposures, or illnesses",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnoses, the following diagnostic tests are recommended:\n\n---\n\n### 1. Complete Blood Count (CBC) with Differential  \n**Rationale:**  \n- To assess for leukocytosis, which supports inflammation/infection such as appendicitis or diverticulitis.  \n- Elevated white blood cell count (especially neutrophilia) is common in acute appendicitis and diverticulitis, less so in mesenteric adenitis but still possible.  \n- Relatively low cost, rapid turnaround, and guides clinical suspicion.\n\n---\n\n### 2. Abdominal Ultrasound (Right Lower Quadrant Focus)  \n**Rationale:**  \n- Non-invasive, no radiation, and relatively cost-effective imaging to evaluate for an inflamed appendix or other causes of RLQ pain (e.g., mesenteric adenitis, Meckel’s diverticulitis).  \n- Good initial imaging modality especially in young adults.  \n- Can identify appendiceal diameter, wall edema, periappendiceal fluid, or mesenteric lymphadenopathy.  \n- Can aid in ruling in or ruling out appendicitis vs. other pathologies in a radiation-sensitive population.\n\n---\n\n### 3. C-reactive Protein (CRP) / Inflammatory Markers (Optional, based on initial results)  \n**Rationale:**  \n- Can complement WBC count to increase diagnostic accuracy.  \n- Higher CRP levels are associated with more severe inflammation/appendicitis; helps in borderline cases.  \n- If clinical and ultrasound findings are equivocal, this test can guide decision-making.  \n- Low cost and widely available.\n\n---\n\n### Priority Ranking (Cost-effectiveness and diagnostic yield):\n1. **CBC with Differential** – first, essential screening test for inflammation.  \n2. **Abdominal Ultrasound** – next step imaging, high diagnostic value, avoids radiation.  \n3. **CRP / Inflammatory Markers** – adjunct to improve diagnostic certainty if needed.\n\n---\n\n### Summary  \n- Start with CBC to confirm inflammatory process.  \n- Follow with abdominal ultrasound to visualize appendix and other RLQ structures.  \n- Add CRP if inflammation is unclear or to stratify severity.  \n- Avoid CT scan initially due to radiation and cost unless ultrasound is inconclusive or patient becomes unstable/worsens.\n\nThis approach balances diagnostic accuracy, cost, safety, and clinical utility for a 26-year-old man with suspected acute appendicitis vs. mimics.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute appendicitis complicated by liver abscesses.\n\n2. Diagnostic Basis:\n- History: The patient presents with a 5-hour history of periumbilical pain shifting to the right lower quadrant, consistent with classic early appendicitis.\n- Physical Examination: Right lower quadrant tenderness, positive Rovsing's sign (pain in the right lower quadrant upon deep palpation of the left lower quadrant), rebound tenderness, and low-grade fever (38.0°C) support inflammation of the appendix.\n- Vital Signs: Mild tachycardia and fever consistent with systemic inflammatory response.\n- Laboratory Results: Leukocytosis (WBC 15,000/mm³) with neutrophilia and bandemia indicate acute bacterial infection.\n- Imaging: The abdominal CT scan reveals multiple well-defined hypodense liver lesions (~5 cm) suggesting abscess formation. No free fluid or air suggests no free perforation or peritonitis.\n- Clinical Course: Worsening pain despite antibiotics implies progression or emergence of complications such as liver abscess secondary to appendiceal infection with possible hematogenous spread.\n\n3. Disease Staging/Severity:\n- Complicated appendicitis with hepatic abscess formation indicating advanced infectious complication beyond localized appendiceal inflammation.\n- No sepsis or hemodynamic instability currently, but systemic spread is evident.\n- Presence of multiple liver abscesses, largest 5 cm, places disease in complicated intra-abdominal infection stage.\n\n4. Treatment Recommendations:\n- Surgical consultation for urgent appendectomy to remove primary source of infection.\n- Image-guided percutaneous drainage of liver abscesses to control infectious foci.\n- Broad-spectrum intravenous antibiotics targeting enteric gram-negative and anaerobic organisms (e.g., piperacillin-tazobactam or ceftriaxone plus metronidazole).\n- Supportive care including fluids and monitoring for sepsis.\n- Serial imaging to monitor abscess resolution.\n- Possible escalation to surgical drainage if percutaneous drainage fails or if abscesses are inaccessible.\n\n5. Prognosis Assessment:\n- Prognosis depends on prompt control of infection sources.\n- Early appendectomy combined with appropriate antimicrobial and abscess drainage typically results in favorable outcomes.\n- Delay in source control increases risk of sepsis, multi-organ failure, or chronic liver damage.\n- With timely multidisciplinary management, full recovery is expected given the patient's young age and absence of significant comorbidities.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe AI-generated diagnosis identifies acute appendicitis complicated by liver abscesses, which partly explains the intra-abdominal infectious process. However, it fails to recognize the hallmark condition of Pylephlebitis—septic thrombophlebitis of the portal vein—an essential diagnosis associated with portal vein thrombosis and hepatic abscesses secondary to intra-abdominal infections such as appendicitis or diverticulitis. Pylephlebitis requires specific diagnostic consideration and treatment (including anticoagulation), which is not addressed in the AI's assessment. The focus solely on appendicitis with liver abscess overlooks the pathognomonic vascular complication, leading to a wrong diagnostic direction despite some accurate clinical and imaging findings.\n\n3. Strengths of AI diagnosis:\n- Correctly identifies primary infection source (appendicitis) consistent with history and physical exam.\n- Recognizes liver abscesses as a complication of intra-abdominal infection.\n- Provides a detailed clinical and diagnostic rationale.\n- Offers appropriate treatment recommendations for appendicitis and liver abscesses, including surgery and antimicrobial therapy.\n- Comprehensive assessment of clinical severity and prognosis.\n\n4. Weaknesses:\n- Misses the definitive diagnosis of pylephlebitis (portal vein thrombosis secondary to infection), which is critical for management and prognosis.\n- No mention of imaging findings suggestive of portal vein thrombosis or its implications.\n- Omits indication for anticoagulation therapy, which is often part of pylephlebitis management.\n- Fails to integrate systemic vascular complication into disease staging.\n- Treatment plan is incomplete due to omission of pylephlebitis-specific interventions.\n\nSummary: While the AI accurately describes appendicitis complicated by liver abscesses, it overlooks the key diagnosis of pylephlebitis and its vascular complications, which warrants a score of 2 for wrong diagnostic direction despite partially correct elements.",
+  "token_usage": {
+    "hypothesis": 356,
+    "test_chooser": 849,
+    "final_diagnosis": 968,
+    "judge": 1008,
+    "total": 3181
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the abdomen."
+        ],
+        "hypothesis_snippets": [
+          "- Imaging studies: abdominal ultrasound or CT scan to evaluate appendix and other structures",
+          "- Past medical history: prior abdominal surgeries or infections"
+        ],
+        "test_chooser_snippets": [
+          "Complete Blood Count (CBC) with Differential  \n**Rationale:**  \n- To assess for leukocytosis, which supports inflammation/infection such as appendicitis or diverticulitis.",
+          "Abdominal Ultrasound (Right Lower Quadrant Focus)  \n**Rationale:**  \n- Non-invasive, no radiation, and relatively cost-effective imaging to evaluate for an inflamed appendix or other causes of RLQ pain (e.g., mesenteric adenitis, Meckel’s diverticulitis)."
+        ],
+        "final_diagnosis_snippets": [
+          "- Laboratory Results: Leukocytosis (WBC 15,000/mm³) with neutrophilia and bandemia indicate acute bacterial infection.",
+          "- Imaging: The abdominal CT scan reveals multiple well-defined hypodense liver lesions (~5 cm) suggesting abscess formation."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 26-year-old man with a 5-hour history of periumbilical pain shifting to the right lower quadrant.",
+    "full_case_details": "A 26-year-old man presents to the emergency room with a complaint of lower abdominal pain that started about 5 hours ago. The pain was initially located around the umbilicus but later shifted to the right lower abdomen. It is a continuous dull, aching pain that does not radiate. He rates the severity of his pain as 7/10. He denies any previous history of similar symptoms. The vital signs include heart rate 100/min, respiratory rate 20/min, temperature 38.0°C (100.4°F), and blood pressure 114/77 mm Hg. On physical examination, there is severe right lower quadrant tenderness on palpation. Deep palpation of the left lower quadrant produces pain in the right lower quadrant. Rebound tenderness is present. The decision is made to place the patient on antibiotics and defer surgery. Two days later, his abdominal pain has worsened. The image is a CT scan of the abdomen. The liver shows multiple hypodense lesions, which are round and well-defined, suggesting possible metastatic disease or abscesses. The largest lesion measures approximately 5 cm in diameter. The spleen appears normal with no visible abnormalities. The kidneys show normal corticomedullary differentiation without any masses or cysts. The abdominal aorta and inferior vena cava are patent with no signs of aneurysm or thrombosis. There is no evidence of free fluid or air in the peritoneal cavity.. The complete blood count result is given below:\nHemoglobin 16.2 mg/dL\nHematocrit 48%\nLeukocyte count 15,000/mm³\nNeutrophils 69%\nBands 3%\nEosinophils 1%\nBasophils 0%\nLymphocytes 24%\nMonocytes 3%\nPlatelet count 380,000/mm³",
+    "ground_truth": "Pylephlebitis"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00189",
+  "timestamp": "2026-04-17T00:08:38.292799",
+  "source_case_file": "cases\\original_cases\\medqa_case_00189.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Posterior cerebral artery stroke",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   a) Diagnosis: Giant Cell Arteritis (Temporal Arteritis)  \n      Probability: 50%  \n      Supporting Evidence: Age >50, sudden vision loss, severe posterior headache; classic presentation due to ischemic optic neuropathy.\n\n   b) Diagnosis: Ischemic Stroke (Posterior circulation, involving visual pathways)  \n      Probability: 30%  \n      Supporting Evidence: Sudden vision loss with headache; possible vascular event affecting occipital lobes or optic tracts; age and vascular risk factors increase likelihood.\n\n   c) Diagnosis: Acute Angle-Closure Glaucoma  \n      Probability: 15%  \n      Supporting Evidence: Sudden vision loss with severe headache (may radiate posteriorly); though pain typically ocular and accompanied by red eye and nausea, still important to consider.\n\n2. Key Information Needed:\n\n   - Detailed description of vision loss (unilateral/bilateral, field defect)  \n   - Presence of scalp tenderness or jaw claudication (support giant cell arteritis)  \n   - Associated systemic symptoms (fever, malaise)  \n   - Past medical history (vascular risk factors, migraine, glaucoma)  \n   - Neurological exam results (focal deficits)  \n   - Ophthalmologic exam (visual acuity, intraocular pressure, fundoscopic findings)  \n   - Temporal artery pulse and tenderness assessment  \n   - Labs: ESR, CRP, CBC for inflammation markers  \n   - Neuroimaging (MRI brain) to evaluate for stroke or other intracranial pathology",
+  "test_chooser_result": "Given the patient's presentation and differential diagnoses, the top priorities are to quickly identify Giant Cell Arteritis (GCA) and rule out ischemic stroke, as both require urgent treatment to prevent irreversible vision loss or neurologic damage. Acute angle-closure glaucoma, while important, can often be assessed clinically with direct ophthalmologic exam, and is less likely without ocular pain/red eye reported here.\n\n### Recommended Diagnostic Tests:\n\n1. **ESR and CRP (Inflammatory Markers)**\n   - **Rationale:** Elevated erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP) are highly sensitive markers for GCA. Normal levels make GCA unlikely. These tests are inexpensive, rapid, and guide urgent steroid therapy decisions.\n   - **Priority:** 1 (Highest priority)\n\n2. **MRI Brain with Diffusion-Weighted Imaging (DWI)**\n   - **Rationale:** MRI with DWI is the gold standard to detect acute ischemic stroke, including posterior circulation strokes that can affect vision pathways. It allows early detection and guides management.\n   - **Priority:** 2\n\n3. **Ophthalmologic Exam including Visual Acuity, Fundoscopy, and Intraocular Pressure (IOP) Measurement**\n   - **Rationale:** Direct examination assesses for optic disc swelling or pallor (optic neuropathy in GCA), retinal ischemia, signs of angle-closure glaucoma (corneal edema, increased IOP), and helps localize cause of vision loss.\n   - **Priority:** 3\n\n---\n\n### Summary of Priority Ranking:\n| Priority | Test                   | Reasoning                                  |\n|----------|------------------------|--------------------------------------------|\n| 1        | ESR and CRP            | Rapid, inexpensive screening for GCA       |\n| 2        | MRI Brain with DWI     | Confirm/rule out ischemic stroke            |\n| 3        | Ophthalmologic Exam    | Identify ocular causes including glaucoma   |\n\n**Additional Considerations:**  \nIf ESR/CRP suggest GCA, urgent temporal artery biopsy should be arranged but doesn’t delay treatment. If ophthalmologic exam suggests angle-closure glaucoma (raised IOP, red eye), urgent ophthalmology intervention follows.\n\nThis approach balances cost-effectiveness, urgency, and diagnostic yield.",
+  "final_diagnosis": "1. Final Diagnosis:\n   Acute ischemic stroke involving the right occipital lobe causing left homonymous hemianopia and cortical blindness, accompanied by a severe headache.\n\n2. Diagnostic Basis:\n   - History: Sudden onset loss of vision affecting half of the visual field (left homonymous hemianopia suggested by inability to see print on half of the page), associated with severe posterior headache. The suddenness and progression over hours is typical for ischemic stroke. The inability to recognize her niece suggests possible visual agnosia or cortical blindness.\n   - Physical examination: Visual field defect consistent with right occipital lobe involvement; neurological examination likely revealing corresponding visual deficits without motor or sensory deficits as per the information provided.\n   - Investigations: Noncontrast CT head showing no hemorrhage excludes hemorrhagic stroke, supporting ischemic stroke diagnosis. No signs of bleeding. Additional imaging such as MRI with DWI or CT angiography would be indicated to confirm ischemic infarct and vascular occlusion.\n\n3. Disease staging/severity:\n   - Acute ischemic stroke, presenting within the early time window (<6 hours) for potential reperfusion therapy.\n   - Severity assessed clinically and with NIH Stroke Scale (not provided here) – visual deficits and cortical blindness are significant impairments.\n   - No evidence of hemorrhagic transformation at this point.\n\n4. Treatment recommendations:\n   - Immediate stroke protocol initiation: \n     • Confirm time of symptom onset (4 hours ago within thrombolysis window).\n     • Consider IV thrombolysis with alteplase if no contraindications.\n     • Consider mechanical thrombectomy if a large vessel occlusion is identified on vascular imaging.\n   - Supportive care: monitor vitals, oxygenation, glucose, and neurological status.\n   - Secondary prevention: after acute management, start antiplatelet therapy (aspirin) if thrombolysis was not performed, or according to protocol post-thrombolysis.\n   - Evaluate and manage risk factors (hypertension, atrial fibrillation, diabetes, hyperlipidemia).\n   - Ophthalmology and neurology consults for ongoing management.\n\n5. Prognosis assessment:\n   - Prognosis depends on the extent of brain injury, timeliness and success of reperfusion therapy.\n   - Visual deficits from occipital stroke may be permanent but rehabilitation can yield partial recovery.\n   - Early treatment improves functional outcomes and reduces mortality.\n   - Risk of recurrent stroke must be addressed to prevent future events.\n\nSummary:\nThis patient's presentation is consistent with an acute ischemic stroke involving the right occipital cortex, leading to sudden left visual field loss and cortical visual impairment. The absence of hemorrhage on CT and timing make her a candidate for acute reperfusion therapy. Prompt diagnosis and treatment are essential to optimize neurological recovery and reduce complications.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies an acute ischemic stroke localized to the right occipital lobe, matching the clinical features of left homonymous hemianopia and cortical blindness, which is consistent with a posterior cerebral artery (PCA) territory stroke. It appropriately rules out hemorrhagic stroke based on CT findings and emphasizes timely reperfusion therapy. However, it does not explicitly state PCA stroke as the vascular territory, which is the ground truth diagnosis, and the inclusion of severe headache is unusual as a prominent presenting symptom in ischemic PCA stroke without further clarification on differential diagnoses. There is also some extrapolation regarding visual agnosia which is not clearly established. Nonetheless, the core diagnosis and management approach align closely with the ground truth.\n\n3. Strengths of AI diagnosis:  \n- Accurate localization of ischemic stroke to the right occipital lobe explaining the visual field deficit.  \n- Correct identification of ischemic stroke versus hemorrhagic stroke.  \n- Appropriate recommendations for acute management including thrombolysis and mechanical thrombectomy.  \n- Detailed discussion of diagnostic rationale including history, clinical exam, and imaging.  \n- Inclusion of prognosis and secondary prevention considerations.\n\n4. Weaknesses:  \n- Does not explicitly name the posterior cerebral artery as the affected vascular territory.  \n- The mention of severe headache as a symptom is unusual for ischemic PCA stroke and not well justified.  \n- Suggestion of visual agnosia might be speculative given the provided information; detailed neuropsychological assessment would be required.  \n- Lacks description of imaging confirmation of vascular occlusion which is important to definitively identify PCA stroke.  \n- No clear differentiation between cortical blindness and hemianopia in terms of clinical presentation details.\n\nOverall, the AI diagnosis is mostly correct with minor details and terminology differences but would be improved by explicitly naming the posterior cerebral artery stroke and refining symptom interpretation.",
+  "token_usage": {
+    "hypothesis": 414,
+    "test_chooser": 876,
+    "final_diagnosis": 783,
+    "judge": 1076,
+    "total": 3149
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A noncontrast CT of the head shows no evidence of hemorrhagic stroke."
+        ],
+        "hypothesis_snippets": [
+          "Supporting Evidence: Sudden vision loss with headache; possible vascular event affecting occipital lobes or optic tracts; age and vascular risk factors increase likelihood.",
+          "- Detailed description of vision loss (unilateral/bilateral, field defect)"
+        ],
+        "test_chooser_snippets": [
+          "Acute angle-closure glaucoma, while important, can often be assessed clinically with direct ophthalmologic exam, and is less likely without ocular pain/red eye reported here.",
+          "- **Rationale:** Elevated erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP) are highly sensitive markers for GCA."
+        ],
+        "final_diagnosis_snippets": [
+          "- History: Sudden onset loss of vision affecting half of the visual field (left homonymous hemianopia suggested by inability to see print on half of the page), associated with severe posterior headache.",
+          "- Physical examination: Visual field defect consistent with right occipital lobe involvement; neurological examination likely revealing corresponding visual deficits without motor or sensory deficits as per the information provided."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 75-year-old woman presents with sudden loss of vision and severe posterior headache starting 4 hours ago.",
+    "full_case_details": "A 75-year-old woman presents with sudden loss of vision. She says that she was reading when suddenly she was not able to see the print on half of the page. Her symptoms started 4 hours ago and are accompanied by a severe posterior headache. Vital signs reveal the following: blood pressure 119/76 mm Hg, pulse 89/min, SpO2 98% on room air. The patient was unable to recognize her niece when she arrived to see her. A noncontrast CT of the head shows no evidence of hemorrhagic stroke.",
+    "ground_truth": "Posterior cerebral artery stroke"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "case_id": "medqa_case_00254",
+  "timestamp": "2026-04-17T00:10:40.110533",
+  "source_case_file": "cases\\original_cases\\medqa_case_00254.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous fluids and electrolyte replacement",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Postoperative Ileus  \n- Probability: 50%  \n- Supporting evidence: Common after abdominal surgery including cesarean section; painless abdominal distention and nausea typical; usually occurs within 24-72 hours post-op.\n\nb) Ovarian Hyperstimulation Syndrome (OHSS) or Ovarian Cyst-related Distention  \n- Probability: 20%  \n- Supporting evidence: Though less common post-cesarean, ovarian cysts or fluid accumulation can cause painless distention; nausea may occur; history of ovulation induction or ovarian cyst noted?\n\nc) Intra-abdominal Hematoma or Seroma  \n- Probability: 15%  \n- Supporting evidence: Can cause abdominal distention postoperatively; often painless if not infected; may cause nausea from mass effect.\n\n2. Key Information Needed for Further Evaluation:  \n- Vital signs (fever, tachycardia suggest infection or hemorrhage)  \n- Abdominal exam details (tenderness, bowel sounds, presence of peritoneal signs)  \n- Bowel movement and flatus history since surgery  \n- Complete blood count and electrolytes (look for leukocytosis, anemia)  \n- Imaging studies (abdominal ultrasound or X-ray to assess bowel gas pattern, free fluid, ovarian pathology)  \n- Surgical details (any intraoperative complications)  \n- Past gynecological history (ovarian cysts, fertility treatments)",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnoses, the following diagnostic tests are recommended:\n\n---\n\n**1. Abdominal X-ray (Supine and/or Upright)**  \n- **Rationale:**  \n  - Effective, low-cost initial imaging to evaluate bowel gas pattern for signs of postoperative ileus (e.g., dilated bowel loops, air-fluid levels) or bowel obstruction.  \n  - May detect free air if perforation is a concern (though less likely given painless distention).  \n  - Quick and widely available, useful in early postoperative abdominal distention assessment.  \n- **Priority:** #1 (highest priority due to ability to quickly assess the most likely cause—postoperative ileus)\n\n---\n\n**2. Complete Blood Count (CBC) with Differential**  \n- **Rationale:**  \n  - To assess for leukocytosis (infection or inflammation), anemia (bleeding/hematoma), or other hematological abnormalities.  \n  - Can help identify if intra-abdominal hematoma is associated with ongoing bleeding.  \n  - Low cost and routinely informative.  \n- **Priority:** #2\n\n---\n\n**3. Abdominal and Pelvic Ultrasound**  \n- **Rationale:**  \n  - Non-invasive, no radiation, moderately priced.  \n  - Key to evaluate for ovarian abnormalities such as cysts or fluid collections indicating OHSS or seroma/hematoma.  \n  - Can also detect free fluid in the abdomen, locate a hematoma, or identify other fluid collections.  \n- **Priority:** #3\n\n---\n\n### Summary Priority List:\n\n| Priority | Test                  | Purpose                                      |\n|----------|-----------------------|----------------------------------------------|\n| 1        | Abdominal X-ray       | Assess for postoperative ileus or obstruction|\n| 2        | Complete Blood Count  | Evaluate for infection or bleeding            |\n| 3        | Abdominal Ultrasound  | Assess ovarian pathology or fluid collections |\n\n---\n\n**Additional Notes:**  \n- Vital signs and physical exam findings should guide urgency.  \n- If vital signs are unstable or exam suggests peritonitis, consider CT abdomen/pelvis with contrast.  \n- If ovarian hyperstimulation syndrome is suspected due to history (e.g., recent fertility treatment), ultrasound gains higher priority.\n\n---\n\nPlease let me know if further elaboration on management or additional tests is needed.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Postoperative ileus (most likely adynamic ileus) following elective repeat cesarean section.\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - Recent surgery: Elective repeat cesarean section (risk factor for postoperative ileus).\n     - Symptoms onset: 30 hours postoperatively.\n     - Presenting symptoms: Painless abdominal distention and nausea; no vomiting; passed stool once (suggests some distal bowel function preserved).\n   \n   - **Physical Examination:**\n     - Vital signs: Slightly tachycardic (pulse 95/min), normotensive, afebrile (36.7℃).\n     - Abdominal exam: Symmetrical distention, normal scar, absent bowel sounds (key finding in ileus), tympanic percussion suggesting gas-filled distended bowel loops.\n     - No tenderness or peritoneal signs (helps exclude peritonitis or obstruction with ischemia).\n   \n   - **Investigations:**\n     - Abdominal X-ray: Diffuse bowel distention consistent with generalized ileus; no evidence of mechanical obstruction such as localized air-fluid levels or transition point.\n     - Labs: Mild leukocytosis (11,500/mm3) with normal differentials; no electrolyte abnormalities significant enough to cause ileus but mild hypokalemia (K+ 3.2 mEq/L) may contribute.\n     - Other labs within normal limits, excluding systemic infection or severe metabolic derangements.\n\n3. **Disease Staging/Severity:**\n   - This is an uncomplicated, early postoperative ileus.\n   - No signs of bowel ischemia, perforation, or mechanical obstruction.\n   - Patient is hemodynamically stable and afebrile, which suggests mild severity.\n\n4. **Treatment Recommendations:**\n   - Supportive care:\n     - NPO or limited oral intake until bowel function improves.\n     - Correction of electrolyte abnormalities (specifically potassium replacement).\n     - Ambulation encouraged to stimulate bowel motility.\n     - Avoid narcotic analgesics if possible or minimize dose.\n     - Nasogastric decompression generally not needed unless vomiting or significant distention with risk of aspiration.\n     - Monitor vital signs, abdominal examination, and passage of flatus/stool.\n   - If symptoms persist beyond expected time (usually 3-5 days), or if signs of complication develop, further evaluation is warranted.\n\n5. **Prognosis Assessment:**\n   - Prognosis for postoperative ileus after cesarean section is excellent with appropriate supportive care.\n   - Most cases resolve spontaneously within 2-3 days.\n   - Risk of complications is low if no obstruction or infection develops.\n   - Early mobilization and correction of contributing factors enhance recovery.",
+  "judge_evaluation": "1. Score: 3\n\n2. Justification:  \nThe AI-generated diagnosis identifies postoperative ileus following cesarean section, which is a plausible clinical diagnosis based on the history, examination, and investigations provided. However, the Ground Truth diagnosis is \"Intravenous fluids and electrolyte replacement,\" which is a treatment approach, not a diagnosis per se. The AI focuses primarily on a diagnostic label (postoperative ileus), providing a detailed rationale and appropriate treatment recommendations including electrolyte correction. The AI’s clinical assessment is generally sound and aligns well with the clinical picture of early postoperative ileus.\n\nNonetheless, judging strictly by the provided Ground Truth diagnosis, the AI misses the emphasis on the immediate management plan that is evidently the key output expected—particularly the importance of intravenous fluids and electrolytes as the primary intervention rather than framing it as a diagnosis. The AI diagnosis is more a clinical diagnosis than a treatment plan, so it only partially corresponds to the Ground Truth.\n\n3. Strengths of AI diagnosis:  \n- Detailed and comprehensive clinical reasoning integrating history, examination, and investigations.  \n- Correct identification of postoperative ileus as the likely cause of abdominal distension.  \n- Appropriate description of severity and prognosis.  \n- Well-articulated treatment recommendations including electrolyte correction.  \n- Exclusion of other serious complications such as mechanical obstruction or ischemia.\n\n4. Weaknesses:  \n- Does not explicitly highlight intravenous fluids and electrolyte replacement as the primary management focus, which is the Ground Truth given.  \n- Focuses on diagnosis over management, somewhat missing the \"diagnosis\" as potentially understood in context (the need for fluid/electrolyte therapy).  \n- Possible slight under-recognition of the therapeutic priority indicated by the Ground Truth.\n\nOverall, the AI’s output is clinically sound as a diagnosis and plan for postoperative ileus but partially corresponds to the Ground Truth which prioritizes the treatment component as the main diagnosis. Hence, a score indicating partial correctness is appropriate.",
+  "token_usage": {
+    "hypothesis": 400,
+    "test_chooser": 866,
+    "final_diagnosis": 895,
+    "judge": 1075,
+    "total": 3236
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 32-year-old woman presents with painless abdominal distention and nausea 30 hours after an elective repeat cesarean section.",
+          "A 32-year-old woman has painless abdominal distention 30 hours after an elective repeat cesarean section."
+        ],
+        "hypothesis_snippets": [
+          "a) Postoperative Ileus  \n- Probability: 50%  \n- Supporting evidence: Common after abdominal surgery including cesarean section; painless abdominal distention and nausea typical; usually occurs within 24-72 hours post-op.",
+          "b) Ovarian Hyperstimulation Syndrome (OHSS) or Ovarian Cyst-related Distention  \n- Probability: 20%  \n- Supporting evidence: Though less common post-cesarean, ovarian cysts or fluid accumulation can cause painless distention; nausea may occur; history of ovulation induction or ovarian cyst noted?"
+        ],
+        "test_chooser_snippets": [
+          "- Effective, low-cost initial imaging to evaluate bowel gas pattern for signs of postoperative ileus (e.g., dilated bowel loops, air-fluid levels) or bowel obstruction.",
+          "- May detect free air if perforation is a concern (though less likely given painless distention)."
+        ],
+        "final_diagnosis_snippets": [
+          "Postoperative ileus (most likely adynamic ileus) following elective repeat cesarean section.",
+          "- Recent surgery: Elective repeat cesarean section (risk factor for postoperative ileus)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "An abdominal X-ray reveals diffuse bowel distention."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Vital signs (fever, tachycardia suggest infection or hemorrhage)  \n- Abdominal exam details (tenderness, bowel sounds, presence of peritoneal signs)  \n- Bowel movement and flatus history since surgery  \n- Complete blood count and electrolytes (look for leukocytosis, anemia)  \n- Imaging studies (abdominal ultrasound or X-ray to assess bowel gas pattern, free fluid, ovarian pathology)  \n- Surgical details (any intraoperative complications)  \n- Past gynecological history (ovarian cysts, fertility treatments)"
+        ],
+        "test_chooser_snippets": [
+          "Abdominal X-ray (Supine and/or Upright)**  \n- **Rationale:**",
+          "| Priority | Test                  | Purpose                                      |\n|----------|-----------------------|----------------------------------------------|\n| 1        | Abdominal X-ray       | Assess for postoperative ileus or obstruction|\n| 2        | Complete Blood Count  | Evaluate for infection or bleeding            |\n| 3        | Abdominal Ultrasound  | Assess ovarian pathology or fluid collections |"
+        ],
+        "final_diagnosis_snippets": [
+          "- Abdominal X-ray: Diffuse bowel distention consistent with generalized ileus; no evidence of mechanical obstruction such as localized air-fluid levels or transition point."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old woman presents with painless abdominal distention and nausea 30 hours after an elective repeat cesarean section.",
+    "full_case_details": "A 32-year-old woman has painless abdominal distention 30 hours after an elective repeat cesarean section. She has passed stool once. She has nausea, but no vomiting. Antibiotic prophylaxis was given prior to delivery. She is ambulating without difficulty. Her temperature is 36.7℃ (98.1℉), pulse is 95/min, respiratory rate is 17/min, and blood pressure is 100/70 mm Hg. The lungs are clear to auscultation. The abdominal examination shows symmetric distention, a normal surgical scar, absent bowel sounds, and tympanic percussion without tenderness. An abdominal X-ray reveals diffuse bowel distention. The laboratory studies show the following: Hemoglobin 13 g/dL, Leukocyte count 11500/mm3, Neutrophils 70%, Lymphocytes 24%, Serum Na+ 137 mEq/L, K+ 3.2 mEq/L, Cl− 104 mEq/L, HCO3− 23 mEq/L, Urea nitrogen 22 mg/dL, Creatinine 0.8 mg/dL.",
+    "ground_truth": "Intravenous fluids and electrolyte replacement"
+  }
+}

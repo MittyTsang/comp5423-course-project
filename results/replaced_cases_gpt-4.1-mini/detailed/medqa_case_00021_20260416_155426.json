@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00021",
+  "timestamp": "2026-04-16T15:53:52.581523",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00021.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Paralytic ileus",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a) **Ileus (Adynamic bowel)**\n   - Probability: 50%\n   - Supporting evidence: Recent acute pancreatitis can cause paralytic ileus due to local inflammation or peritonitis; presents with painless abdominal distension and constipation without mechanical obstruction.\n\n   b) **Large bowel obstruction (e.g., colonic pseudo-obstruction/Ogilvie’s syndrome)**\n   - Probability: 30%\n   - Supporting evidence: Post-acute illness and hospital admission are risk factors; presents as painless abdominal distension and constipation; mimics mechanical obstruction but no lesion found on imaging.\n\n   c) **Ascites due to pancreatic ascites or fluid accumulation**\n   - Probability: 20%\n   - Supporting evidence: Acute pancreatitis can cause pancreatic fluid collections leading to abdominal distension; ascites can cause constipation by mass effect; typically painless.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Physical exam details: bowel sounds, presence of peritoneal signs\n   - Abdominal imaging (X-ray, ultrasound, or CT scan) to assess for bowel obstruction, free fluid, or dilated loops\n   - Laboratory studies: electrolytes (to assess causes of ileus), inflammatory markers\n   - History of bowel movements and flatus since admission\n   - Any recent medications (e.g., opioids) that may contribute to constipation or ileus",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, I recommend the following diagnostic tests:\n\n1. **Abdominal X-ray (erect and supine)**\n   - **Rationale:** This is a cost-effective initial imaging modality to differentiate between ileus and mechanical large bowel obstruction. It can reveal dilated bowel loops, air-fluid levels, or absence thereof, suggestive of ileus versus obstruction. It may also show signs of ascites (e.g., ground-glass appearance, bowel displacement) but is less sensitive than ultrasound or CT for fluid detection.\n   - **Priority:** 1 (Highest priority for initial evaluation)\n\n2. **Abdominal ultrasound**\n   - **Rationale:** Non-invasive, no radiation, and useful to detect free intraperitoneal fluid/ascites, pancreatic fluid collections, or pseudocysts that could explain the distension. It is also useful in assessing bowel wall thickness and peristalsis indirectly.\n   - **Priority:** 2 (Second priority after X-ray to evaluate for ascites/fluid collections)\n\n3. **Serum electrolytes (including potassium, calcium, magnesium) and inflammatory markers (e.g., CRP)**\n   - **Rationale:** Electrolyte abnormalities are a common reversible cause of ileus and constipation; inflammatory markers can indicate ongoing inflammation or infection contributing to ileus. This also guides management.\n   - **Priority:** 3 (Additional supportive information; relatively cheap and quick)\n\nSummary Priority Ranking:\n1. Abdominal X-ray\n2. Abdominal ultrasound\n3. Serum electrolytes and inflammatory markers\n\nIf X-ray and ultrasound findings are inconclusive or raise suspicion for obstruction or complicated fluid collections, a CT abdomen with contrast may be considered next. However, initial tests should be selected for cost-effectiveness and clinical yield.",
+  "final_diagnosis": "1. Final Diagnosis:  \nAcute colonic pseudo-obstruction (Ogilvie syndrome) secondary to recent acute pancreatitis.\n\n2. Diagnostic Basis:  \n- History: A 45-year-old woman recently admitted for acute pancreatitis now presenting with painless abdominal distension and constipation, without passage of stool since admission. Nausea present but no vomiting.  \n- Physical examination: Symmetric abdominal distension, absent bowel sounds indicating ileus, tympanic percussion suggesting gaseous bowel distension, no tenderness, and stable vital signs without fever or signs of systemic infection.  \n- Laboratory findings: Mild hypokalemia (K+ 3.2 mEq/L) which may exacerbate bowel motility impairment; otherwise normal electrolytes and renal function, no metabolic derangement.  \n- Imaging: Plain abdominal radiograph showing multiple dilated loops of small bowel with air-fluid levels consistent with bowel obstruction, but importantly the colon is collapsed. No free air to suggest perforation. The clinical picture includes distended small bowel with collapsed colon in the setting of pancreatitis and absent bowel sounds.  \n- Differential diagnosis includes mechanical small bowel obstruction, but absence of abdominal pain and tenderness, along with no prior abdominal surgery or hernia, makes mechanical obstruction less likely. Ogilvie syndrome is characterized by acute colonic pseudo-obstruction but in this early stage may show small bowel dilation due to upstream effects. The typical presentation includes abdominal distension, positive imaging signs of bowel dilation without mechanical cause, and underlying severe illness or recent hospitalization, here acute pancreatitis.  \n- Conclusion: Clinical presentation and imaging consistent with acute colonic pseudo-obstruction (Ogilvie syndrome), a functional obstruction secondary to autonomic imbalance often triggered by severe illness or electrolyte abnormalities such as hypokalemia.\n\n3. Disease Staging/Severity:  \n- Currently stable, no signs of peritonitis or perforation. Vital signs stable, no fever or leukocytosis indicating infection or ischemia.  \n- Mild hypokalemia that needs correction.  \n- No evidence of complications such as ischemia, perforation, or sepsis. This is an early to moderate stage of Ogilvie syndrome.\n\n4. Treatment Recommendations:  \n- Supportive care:  \n  - Correction of electrolyte imbalances, especially potassium.  \n  - Cessation or minimization of medications that may impair bowel motility (e.g., opioids, anticholinergics).  \n  - Bowel rest with nasogastric decompression if there is nausea or vomiting.  \n  - Close monitoring for signs of colonic ischemia or perforation.  \n- Pharmacologic treatment:  \n  - Consider administration of neostigmine (an acetylcholinesterase inhibitor) if no improvement with conservative measures within 24-48 hours and if no contraindications (e.g., asthma, bradycardia).  \n- Other interventions:  \n  - If pharmacologic therapy fails or if there are signs of ischemia or perforation, decompressive colonoscopy or surgical intervention may be required.  \n- Continue treating the underlying acute pancreatitis and provide nutritional support as tolerated.\n\n5. Prognosis Assessment:  \n- With timely diagnosis and management, prognosis for Ogilvie syndrome is generally good.  \n- Risk of complications like colonic ischemia and perforation increases with prolonged colonic distension >10-12 cm and duration >6 days; early intervention reduces morbidity and mortality.  \n- Correcting underlying causes (pancreatitis, hypokalemia) improves bowel motility.  \n- Close monitoring is essential to detect early deterioration.  \n- Overall, prognosis is favorable with appropriate supportive and medical treatment.",
+  "judge_evaluation": "1. Score: 3\n\n2. Justification:  \nThe ground truth diagnosis is paralytic ileus, a functional obstruction of the bowel characterized by failure of peristalsis without mechanical obstruction. The AI diagnosis identifies acute colonic pseudo-obstruction (Ogilvie syndrome), which is a type of functional colonic obstruction involving massive colonic dilation without mechanical cause, usually affecting the colon rather than the entire bowel. Both conditions share some clinical features such as bowel dilation, absent bowel sounds, and an underlying precipitating factor (here acute pancreatitis). However, the AI diagnosis specifically emphasizes colonic involvement and suggests colonic pseudo-obstruction as opposed to generalized paralytic ileus. The imaging findings described by AI reveal dilated small bowel loops with collapsed colon, which is actually more consistent with a small bowel ileus rather than Ogilvie syndrome, which typically manifests as massive colonic dilation. Thus, the AI diagnosis is related but does not precisely correspond to the ground truth; it somewhat misinterprets the radiologic findings and overdiagnoses colonic pseudo-obstruction when paralytic ileus is more accurate.\n\n3. Strengths of AI diagnosis:  \n- Thorough and detailed clinical reasoning incorporating history, physical exam, labs, and imaging.  \n- Consideration of differential diagnoses and the importance of excluding mechanical obstruction.  \n- Identification of electrolyte abnormalities contributing to motility impairment.  \n- Appropriate discussion of staging, complications, and treatment strategies relevant to a functional bowel obstruction.  \n- Understanding of underlying triggers such as acute pancreatitis and hypokalemia.\n\n4. Weaknesses:  \n- Misinterpretation of imaging findings: small bowel dilatation with collapsed colon is not typical for Ogilvie syndrome, which involves colonic dilatation with possible small bowel dilatation secondary to colonic obstruction.  \n- Overemphasis on colonic pseudo-obstruction diagnosis despite imaging inconsistent with this (collapsed colon).  \n- Failure to align diagnosis precisely with the ground truth diagnosis of paralytic ileus, which better fits the described clinical and imaging picture.  \n- Some clinical features (e.g., absence of pain and tenderness, stable vitals) support ileus but were not acknowledged as such.  \n- Treatment recommendations largely appropriate but emphasized neostigmine more relevant to Ogilvie syndrome, which may not be indicated in typical paralytic ileus.\n\nOverall, the AI diagnosis provided a reasonable functional bowel obstruction diagnosis related to acute illness and electrolyte disturbances but inaccurately identified the subtype, leading to a partially correct conclusion.",
+  "token_usage": {
+    "hypothesis": 390,
+    "test_chooser": 751,
+    "final_diagnosis": 1071,
+    "judge": 1365,
+    "total": 3577
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There are multiple dilated loops of small bowel with air-fluid levels, consistent with small bowel obstruction."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Recent acute pancreatitis can cause paralytic ileus due to local inflammation or peritonitis; presents with painless abdominal distension and constipation without mechanical obstruction.",
+          "b) **Large bowel obstruction (e.g., colonic pseudo-obstruction/Ogilvie’s syndrome)**"
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray (erect and supine)**",
+          "- **Rationale:** This is a cost-effective initial imaging modality to differentiate between ileus and mechanical large bowel obstruction."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:  \nAcute colonic pseudo-obstruction (Ogilvie syndrome) secondary to recent acute pancreatitis.",
+          "- Physical examination: Symmetric abdominal distension, absent bowel sounds indicating ileus, tympanic percussion suggesting gaseous bowel distension, no tenderness, and stable vital signs without fever or signs of systemic infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a plain abdominal radiograph."
+        ],
+        "hypothesis_snippets": [
+          "- Abdominal imaging (X-ray, ultrasound, or CT scan) to assess for bowel obstruction, free fluid, or dilated loops"
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray (erect and supine)**",
+          "- **Priority:** 2 (Second priority after X-ray to evaluate for ascites/fluid collections)"
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: Plain abdominal radiograph showing multiple dilated loops of small bowel with air-fluid levels consistent with bowel obstruction, but importantly the colon is collapsed."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 45-year-old woman presents with painless abdominal distension and constipation 2 days after admission for acute pancreatitis.",
+    "full_case_details": "A 45-year-old woman has painless abdominal distension 2 days after admission for acute pancreatitis. Her initial abdominal pain has resolved. Enteral nutrition has been initiated. She has not passed any stool since being admitted to the hospital. She has nausea but no vomiting. Her temperature is 36.7°C (98.1°F), pulse is 95/min, respiratory rate is 17/min, and blood pressure is 100/70 mm Hg. The lungs are clear to auscultation. Abdominal examination shows symmetric distention, absent bowel sounds, and tympanic percussion without tenderness. Laboratory studies show: Serum Na+ 137 mEq/L, K+ 3.2 mEq/L, Cl− 104 mEq/L, HCO3− 23 mEq/L, Urea nitrogen 22 mg/dL, Creatinine 0.8 mg/dL. The image is a plain abdominal radiograph. There are multiple dilated loops of small bowel with air-fluid levels, consistent with small bowel obstruction. The colon appears to be collapsed. No free intraperitoneal air is seen..",
+    "ground_truth": "Paralytic ileus"
+  }
+}

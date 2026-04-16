@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00049",
+  "timestamp": "2026-04-17T00:04:57.458788",
+  "source_case_file": "cases\\original_cases\\medqa_case_00049.json",
+  "model": "gpt-4o",
+  "ground_truth": "Nimodipine",
+  "hypothesis_result": "Differential Diagnoses:\n\n1. **Subarachnoid Hemorrhage**  \n   - **Probability Estimate:** 60%  \n   - **Supporting Evidence:** Sudden-onset, severe headache, often described as \"thunderclap headache,\" which is characteristic of subarachnoid hemorrhage. The patient's history of hypertension is a risk factor for aneurysm rupture leading to hemorrhage. Vomiting is commonly associated with increased intracranial pressure following hemorrhage.\n\n2. **Intracerebral Hemorrhage**  \n   - **Probability Estimate:** 25%  \n   - **Supporting Evidence:** Hypertension is a significant risk factor for intracerebral hemorrhage. The sudden occurrence of symptoms, including headache and vomiting, aligns with the presentation of acute hemorrhage. Intracerebral hemorrhage can cause a rapid increase in intracranial pressure leading to these symptoms.\n\n3. **Acute Migraine Attack**  \n   - **Probability Estimate:** 10%  \n   - **Supporting Evidence:** While less common at the patient's age and with the absence of prior migraine history indicated, a severe headache accompanied by vomiting can still occur in acute migraine attacks, especially considering unexpected triggers. However, the sudden onset is atypical for a migraine.\n\nKey Information Needed for Further Evaluation:\n1. **Neurological Examination:** Evaluate for focal neurological deficits which could suggest intracerebral hemorrhage.\n2. **Imaging Tests:** Obtain a non-contrast CT scan of the head to rule out hemorrhagic events.\n3. **Previous History:** Clarify any history of headaches or migraines, including patterns and triggers.\n4. **Recent Activities or Events:** Determine exposure to stress, injury, or medication changes.\n5. **Family History:** Investigate any family history of vascular abnormalities or aneurysms.",
+  "test_chooser_result": "Based on the clinical scenario and the probability estimates for the differential diagnoses, here are the recommended diagnostic tests:\n\n1. **Non-Contrast CT Scan of the Head**\n   - **Rationale:** A non-contrast CT scan is the most immediate and effective method to evaluate for both subarachnoid hemorrhage and intracerebral hemorrhage. It can quickly rule in or rule out bleeding in the brain, particularly subarachnoid hemorrhage, which is the most likely diagnosis given the sudden onset of the \"thunderclap headache.\" The CT scan provides a clear image to determine the presence and extent of hemorrhage, making it critical for appropriate management of the patient.\n   - **Priority Ranking:** 1 (Highest Priority)\n   - **Reason:** Given the high probability of subarachnoid hemorrhage, the rapid diagnostic capability of the CT scan is essential for timely intervention, which may include measures to prevent complications like rebleeding or vasospasm.\n\n2. **Neurological Examination**\n   - **Rationale:** A thorough neurological examination can help in identifying focal neurological deficits that suggest intracerebral hemorrhage or other intracranial pathologies. The findings can provide critical information regarding the involvement of specific brain areas, assisting in clinical decision-making and interpretation of imaging results.\n   - **Priority Ranking:** 2\n   - **Reason:** The neurological examination is non-invasive, immediately accessible, and cost-effective. It complements the imaging findings and helps in evaluating the urgency and directing further management.\n\n3. **Lumbar Puncture (if CT is inconclusive)**\n   - **Rationale:** If the initial CT scan is negative or inconclusive for subarachnoid hemorrhage but clinical suspicion remains high, a lumbar puncture can be performed to assess for xanthochromia or red blood cells in the cerebrospinal fluid, indicating subarachnoid bleeding. This test is particularly useful when CT findings are equivocal.\n   - **Priority Ranking:** 3 (Conditional, if needed after CT)\n   - **Reason:** While more invasive, it provides definitive evidence for subarachnoid hemorrhage, especially if CT results are not definitive. Considering cost and invasiveness, it is prioritized after ruling out other causes through non-invasive measures.\n\nThese tests are aligned with the clinical presentation and have been prioritized to ensure a cost-effective approach that provides rapid and relevant diagnostic information to guide treatment decisions.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Subarachnoid hemorrhage (SAH).\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Sudden-onset severe headache (often described as \"thunderclap headache\" is classic for SAH).\n     - Associated vomiting.\n     - Poorly controlled hypertension is a risk factor for cerebrovascular events.\n   \n   - **Physical Examination:**\n     - Elevated blood pressure (188/87 mm Hg) may indicate sympathetic response to intracranial pathology.\n     - Tachycardia (pulse 110/min) could be a response to pain or stress of SAH.\n\n   - **Investigations:**\n     - Non-contrast CT of the head is unremarkable, which is possible in early or small bleeds.\n     - Cerebrospinal fluid (CSF) analysis reveals an elevated RBC count (5.58 x 10^6/mm3), strongly suggestive of SAH, especially with a history of typical headache and the normal CSF cell count otherwise supporting absence of infection or other inflammatory etiologies.\n\n3. **Disease Staging/Severity:**\n   - The Hunt and Hess scale can be used to assess severity:\n     - Grade I: Asymptomatic or mild headache and slight nuchal rigidity.\n     - This patient may range from Grade I to Grade II given the severe headache and vomiting without neurological deficit.\n   - Despite an unremarkable CT, the presence of RBCs in CSF indicates a bleed, likely small or early enough to not be visible on initial imaging.\n\n4. **Treatment Recommendations:**\n   - **Immediate Management:**\n     - Blood pressure management: IV labetalol was appropriately administered to control hypertension.\n     - Monitoring and supportive care: Admission to a high-acuity setting (ICU) for monitoring.\n   \n   - **Further Intervention:**\n     - Consideration for cerebral angiography to identify the source of bleeding (e.g., aneurysm) and to determine intervention like clipping or coiling if aneurysm is detected.\n     - Initiate measures to prevent rebleeding and manage complications, such as nimodipine to prevent vasospasm.\n\n5. **Prognosis Assessment:**\n   - Prognosis largely depends on rapid diagnosis, management, and whether complications such as rebleeding or vasospasm occur.\n   - Early intervention improves outcomes, but given the presentation and immediate management, the prognosis can be cautiously optimistic if the underlying cause is addressed promptly.\n   - Long-term hypertension management is crucial to prevent recurrence or other cerebrovascular events.\n\nIn summary, the patient presents with a classic scenario consistent with subarachnoid hemorrhage. Though initial CT was unremarkable, CSF findings are diagnostic, and appropriate management of hypertension and potential interventions are critical to ensuring the best prognosis.",
+  "judge_evaluation": "1. Score: 4 - Mostly correct, minor details differ\n\n2. Justification: The AI-generated diagnosis is mostly accurate in identifying subarachnoid hemorrhage (SAH) as the underlying condition based on the provided symptoms, history, physical examination, and investigation findings. The diagnostic basis, disease staging, and treatment recommendations are appropriate for SAH. However, the ground truth diagnosis mentions \"Nimodipine,\" likely indicating the primary aim is to highlight the therapeutic management of vasospasm post-SAH, which the AI does address but does not highlight nimodipine as the central aspect.\n\n3. Strengths of AI diagnosis:\n   - Correctly identifies SAH based on the described \"thunderclap headache,\" vomiting, and CSF findings.\n   - Appropriately considers potential diagnostic methods such as cerebral angiography.\n   - Provides sound immediate and further management recommendations, including blood pressure control and the prevention of cerebral vasospasm.\n   - Suggests appropriate patient monitoring and intervention strategies to improve prognosis.\n\n4. Weaknesses:\n   - While nimodipine is mentioned under treatment recommendations as preventive for vasospasm, the diagnosis could have emphasized nimodipine's critical role more explicitly given the ground truth focus.\n   - Initially unremarkable CT interpretation could include a brief note on the possibility of false negatives in early-stage SAH cases, making CSF analysis pivotal.\n   - The AI's emphasis on \"Hunt and Hess scale\" while helpful, might be secondary to the immediate relevancy of nimodipine management in this context.",
+  "token_usage": {
+    "hypothesis": 466,
+    "test_chooser": 949,
+    "final_diagnosis": 782,
+    "judge": 1013,
+    "total": 3210
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A non-contrast CT of the head is unremarkable and cerebrospinal fluid analysis is within normal limits, except for an RBC count of 5.58 x 106/mm3."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Sudden-onset, severe headache, often described as \"thunderclap headache,\" which is characteristic of subarachnoid hemorrhage.",
+          "The patient's history of hypertension is a risk factor for aneurysm rupture leading to hemorrhage."
+        ],
+        "test_chooser_snippets": [
+          "**Non-Contrast CT Scan of the Head**",
+          "- **Rationale:** A non-contrast CT scan is the most immediate and effective method to evaluate for both subarachnoid hemorrhage and intracerebral hemorrhage."
+        ],
+        "final_diagnosis_snippets": [
+          "- Poorly controlled hypertension is a risk factor for cerebrovascular events.",
+          "- Non-contrast CT of the head is unremarkable, which is possible in early or small bleeds."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 58-year-old man with a history of hypertension presents with sudden-onset severe headache and vomiting for 2 hours.",
+    "full_case_details": "A 58-year-old man presents with a sudden-onset severe headache and vomiting for the past 2 hours. Past medical history is significant for poorly controlled hypertension, managed with multiple medications. His blood pressure is 188/87 mm Hg and pulse is 110/min. A non-contrast CT of the head is unremarkable and cerebrospinal fluid analysis is within normal limits, except for an RBC count of 5.58 x 106/mm3. Labetalol IV is administered.",
+    "ground_truth": "Nimodipine"
+  }
+}

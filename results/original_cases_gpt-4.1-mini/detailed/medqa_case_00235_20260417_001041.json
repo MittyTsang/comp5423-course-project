@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00235",
+  "timestamp": "2026-04-17T00:09:57.220447",
+  "source_case_file": "cases\\original_cases\\medqa_case_00235.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Incision and drainage",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Acute Tonsillitis (likely bacterial, e.g., Group A Streptococcus)\n   - Probability: 50%\n   - Supporting evidence: Sore throat and dysphagia of 3 weeks with acute worsening; common in adolescents; bacterial tonsillitis can cause marked inflammation and discomfort.\n\n2) Peritonsillar Abscess (Quinsy)\n   - Probability: 30%\n   - Supporting evidence: Acute worsening after prolonged sore throat; severe throat pain and difficulty swallowing suggest possible abscess formation adjacent to tonsil; often complication of tonsillitis.\n\n3) Infectious Mononucleosis\n   - Probability: 15%\n   - Supporting evidence: Prolonged sore throat; adolescent age group; difficulty swallowing; often associated with tonsillar enlargement and exudate; systemic symptoms may be present.\n\n2. Key Information Needed:\n\n- Presence of fever, trismus, or muffled voice\n- Examination of oropharynx for tonsillar swelling, erythema, exudate, uvular deviation\n- Palpation for cervical lymphadenopathy\n- Systemic symptoms: fatigue, malaise, hepatosplenomegaly\n- Duration and progression pattern of symptoms\n- Past medical history and recent exposures\n- Results of rapid antigen detection test or throat culture\n- Complete blood count with differential and Monospot test if indicated\n- Imaging (CT neck) if abscess suspected to confirm diagnosis and extent",
+  "test_chooser_result": "Given the clinical scenario and differential diagnoses, here are the recommendations:\n\n### 1. Recommended Diagnostic Tests\n\n**a) Rapid Antigen Detection Test (RADT) for Group A Streptococcus (GAS)**\n- **Rationale:** Quick, cost-effective point-of-care test with good specificity to confirm or exclude bacterial tonsillitis due to GAS, which is the most common bacterial cause. Helps avoid unnecessary antibiotic use if negative.\n- **Priority:** 1 (highest priority)\n\n**b) Complete Blood Count (CBC) with Differential**\n- **Rationale:** Evaluates for leukocytosis or lymphocytosis. A high lymphocyte count with atypical lymphocytes suggests infectious mononucleosis; neutrophilia suggests bacterial infection.\n- **Priority:** 2\n\n**c) If clinical suspicion of Peritonsillar Abscess is high (e.g., trismus, muffled voice, unilateral tonsillar bulge, uvular deviation), perform a Contrast-Enhanced CT Scan of the Neck**\n- **Rationale:** Imaging confirms presence, size, and extent of abscess needing drainage, differentiates cellulitis from abscess.\n- **Priority:** 3 (only if abscess suspected clinically)\n\n### 2. Additional Considerations\n\n- **Monospot test or EBV serology**: Consider if CBC with lymphocytosis and clinical suspicion of infectious mononucleosis is present.\n- **Throat culture**: If RADT negative but bacterial tonsillitis strongly suspected.\n\n---\n\n### Summary Priority Order (Cost-Effective Approach)\n\n| Priority | Test                              | Purpose                                          |\n|----------|----------------------------------|-------------------------------------------------|\n| 1        | RADT for GAS                     | Confirm bacterial tonsillitis                    |\n| 2        | CBC with differential            | Differentiate bacterial vs. viral/mononucleosis |\n| 3        | CT neck with contrast (if needed)| Confirm/exclude peritonsillar abscess            |\n\nPerform RADT and CBC initially. Proceed to imaging only if abscess clinically suspected.",
+  "final_diagnosis": "1. Final Diagnosis:\nPeritonsillar abscess (quinsy) on the right side.\n\n2. Diagnostic Basis:\n- History: A 15-year-old boy with a 3-week history of sore throat and dysphagia, acutely worsened in the last 2 days.\n- Physical Examination: Trismus (inability to fully open mouth), drooling, muffled \"hot potato\" voice, and signs of oropharyngeal airway narrowing.\n- Vital Signs: Fever (38.2°C), tachycardia (pulse 101), tachypnea (RR 26), indicating systemic infection.\n- Imaging: CT scan of the head reveals a localized fluid collection with peripheral enhancement in the peritonsillar space causing medial displacement of the tonsil and narrowing of the oropharyngeal airway, characteristic of a peritonsillar abscess.\n\n3. Disease Staging/Severity:\n- This is an acute, well-formed peritonsillar abscess with airway compromise evidenced by oropharyngeal narrowing and risk of obstruction.\n- Presence of systemic inflammatory response (fever, tachycardia, tachypnea).\n- The clinical picture is moderate to severe with potential risk for airway obstruction if untreated.\n\n4. Treatment Recommendations:\n- Immediate airway assessment and monitoring; prepare for airway intervention if airway obstruction worsens.\n- Urgent drainage of the abscess via needle aspiration or incision and drainage.\n- Empiric intravenous antibiotic therapy targeting likely pathogens (Group A Streptococcus, Staphylococcus aureus including MRSA, anaerobes). Recommended regimens include ampicillin-sulbactam or clindamycin.\n- Analgesia and hydration support.\n- Consider hospitalization for monitoring depending on airway status and response to therapy.\n\n5. Prognosis Assessment:\n- With prompt drainage and appropriate antibiotic treatment, prognosis is excellent.\n- Potential complications without treatment include airway obstruction, spread of infection to deep neck spaces, and sepsis.\n- Recurrence is uncommon but possible, especially if underlying tonsillar disease persists.\n\nSummary:\nThis teenage patient presents with a classic peritonsillar abscess characterized by trismus, fever, dysphagia, and airway compromise. Imaging confirms the diagnosis. Urgent interventional drainage, intravenous antibiotics, and supportive care are required to prevent complications and ensure full recovery.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the correct clinical condition—peritonsillar abscess—as well as the appropriate diagnostic criteria, including history, physical exam findings, vital signs, and confirmatory imaging. The staging and severity assessment correctly reflects the clinical severity with airway compromise. Treatment recommendations align with standard care, emphasizing urgent drainage, antibiotics, airway monitoring, and supportive therapy. The prognosis discussion is appropriate and balanced.\n\n3. Strengths of AI diagnosis:  \n- Precise identification of the diagnosis consistent with the ground truth (incision and drainage as the definitive treatment).  \n- Comprehensive and logical diagnostic basis supported by clinical and imaging evidence.  \n- Correct staging and severity assessment highlighting risks and clinical implications.  \n- Clear and evidence-based treatment plan including drainage, antibiotics, and supportive care.  \n- Well-articulated prognosis with potential complications and expected outcomes.\n\n4. Weaknesses (if any):  \n- No significant weaknesses noted. The AI-generated diagnosis is thorough, accurate, and clinically appropriate. Minor expansion could have included consideration for differential diagnoses or a brief mention of alternative drainage techniques (e.g., transoral ultrasound-guided aspiration), but these do not detract from the overall quality.",
+  "token_usage": {
+    "hypothesis": 410,
+    "test_chooser": 821,
+    "final_diagnosis": 758,
+    "judge": 847,
+    "total": 2836
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT of the head shows a localized fluid collection with peripheral enhancement in the peritonsillar space, consistent with an abscess causing medial displacement of the tonsil and narrowing of the oropharyngeal airway"
+        ],
+        "hypothesis_snippets": [
+          "1) Acute Tonsillitis (likely bacterial, e.g., Group A Streptococcus)",
+          "- Supporting evidence: Sore throat and dysphagia of 3 weeks with acute worsening; common in adolescents; bacterial tonsillitis can cause marked inflammation and discomfort."
+        ],
+        "test_chooser_snippets": [
+          "**a) Rapid Antigen Detection Test (RADT) for Group A Streptococcus (GAS)**\n- **Rationale:** Quick, cost-effective point-of-care test with good specificity to confirm or exclude bacterial tonsillitis due to GAS, which is the most common bacterial cause.",
+          "A high lymphocyte count with atypical lymphocytes suggests infectious mononucleosis; neutrophilia suggests bacterial infection."
+        ],
+        "final_diagnosis_snippets": [
+          "- Vital Signs: Fever (38.2°C), tachycardia (pulse 101), tachypnea (RR 26), indicating systemic infection.",
+          "- Imaging: CT scan of the head reveals a localized fluid collection with peripheral enhancement in the peritonsillar space causing medial displacement of the tonsil and narrowing of the oropharyngeal airway, characteristic of a peritonsillar abscess."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 15-year-old boy presents with a 3-week history of sore throat and difficulty swallowing, which acutely worsened 2 days ago.",
+    "full_case_details": "A 15-year-old boy presents with a sore throat and difficulty swallowing. The patient says he has had a sore throat over the last 3 weeks. Two days ago it became acutely more painful. There is no significant past medical history nor current medications. The vital signs include: temperature 38.2°C (100.8°F), blood pressure 100/70 mm Hg, pulse 101/min, respiratory rate 26/min, and oxygen saturation 99% on room air. Physical examination reveals an inability to fully open his mouth (trismus) and drooling. The patient’s voice has a muffled quality. CT of the head shows a localized fluid collection with peripheral enhancement in the peritonsillar space, consistent with an abscess causing medial displacement of the tonsil and narrowing of the oropharyngeal airway",
+    "ground_truth": "Incision and drainage"
+  }
+}

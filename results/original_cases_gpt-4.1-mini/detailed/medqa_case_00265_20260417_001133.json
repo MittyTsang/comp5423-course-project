@@ -1,0 +1,75 @@
+{
+  "case_id": "medqa_case_00265",
+  "timestamp": "2026-04-17T00:11:03.889112",
+  "source_case_file": "cases\\original_cases\\medqa_case_00265.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Initiate intravenous fluid resuscitation",
+  "hypothesis_result": "1. Differential Diagnoses:\n\na) Rhabdomyolysis\n- Probability estimate: 60%\n- Supporting evidence: Prolonged crush injury (30 hours trapped), bilateral leg pain consistent with muscle injury, high risk of muscle breakdown.\n\nb) Crush syndrome with acute kidney injury (AKI)\n- Probability estimate: 25%\n- Supporting evidence: Prolonged compression, systemic symptoms including mild confusion likely secondary to electrolyte abnormalities or uremia, potential renal impairment from muscle breakdown products.\n\nc) Hypoxic brain injury / metabolic encephalopathy\n- Probability estimate: 15%\n- Supporting evidence: Mild confusion suggests CNS involvement possibly due to hypoxia or metabolic derangements from prolonged immobilization, trauma, or renal failure.\n\n2. Key information needed for further evaluation:\n- Vital signs and physical exam focusing on neurological status and limb perfusion.\n- Laboratory studies: Creatine kinase, renal function tests (BUN, creatinine), electrolytes (especially potassium), arterial blood gases.\n- Urinalysis for myoglobinuria.\n- Imaging: limb X-rays/ultrasound to assess for fractures, compartment syndrome.\n- History of fluid intake and urine output since entrapment.\n- ECG to evaluate for hyperkalemia-induced arrhythmias.",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnoses, the 3 most valuable diagnostic tests are:\n\n1. **Serum creatine kinase (CK) level**  \n   - **Rationale:** CK is the most sensitive and specific marker for muscle injury and rhabdomyolysis. Elevated CK supports diagnosis of rhabdomyolysis, which is the leading diagnosis here. It also helps gauge severity and risk of complications.  \n   - **Priority:** 1 (highest priority)\n\n2. **Serum electrolytes including potassium, BUN, and creatinine**  \n   - **Rationale:** Electrolyte abnormalities (hyperkalemia, hyperphosphatemia, hypocalcemia) and renal function impairment indicate crush syndrome and AKI secondary to rhabdomyolysis. Potassium especially must be checked urgently to prevent fatal arrhythmias. BUN/creatinine confirm kidney injury.  \n   - **Priority:** 2 (high priority)\n\n3. **Urinalysis for myoglobinuria**  \n   - **Rationale:** Detects presence of myoglobin in urine, a hallmark of rhabdomyolysis. Although less specific than CK, it supports diagnosis cost-effectively and adds information about ongoing renal tubular insult.  \n   - **Priority:** 3\n\n---\n\n### Summary Table\n\n| Rank | Test                          | Purpose                                            | Cost-Effectiveness     |\n|-------|------------------------------|---------------------------------------------------|-----------------------|\n| 1     | Serum creatine kinase (CK)   | Confirm and quantify muscle injury (rhabdomyolysis) | High (cost justified by clinical impact)  |\n| 2     | Serum electrolytes, BUN, creatinine | Assess renal function and life-threatening electrolyte disturbances (hyperkalemia) | High (critical for management)            |\n| 3     | Urinalysis for myoglobinuria | Detect myoglobinuria as additional evidence for muscle breakdown | Moderate (low cost, supportive data)      |\n\n---\n\nAdditional tests such as ABG and ECG are important but can be done based on initial labs and clinical findings if abnormalities are detected or clinical deterioration occurs. Imaging can be prioritized after stabilization and lab results return.",
+  "final_diagnosis": "1. Final Diagnosis:\n- Crush syndrome with rhabdomyolysis complicated by acute kidney injury (AKI).\n\n2. Diagnostic Basis:\n- History: The patient was trapped under a collapsed wall for approximately 30 hours, causing prolonged compression of both legs.\n- Physical Exam: Bilateral leg tenderness and abrasions consistent with crush injury; mild confusion likely due to metabolic encephalopathy or electrolyte disturbances.\n- Investigations:\n  - Dark urine and oliguria (200 mL/24h) indicating possible myoglobinuria.\n  - Elevated serum creatinine (2.7 mg/dL) consistent with AKI.\n  - Markedly elevated CK (29,700 IU/L) diagnostic of severe rhabdomyolysis.\n  - Small tibial fractures on CT scan, without large hematomas confirming crush trauma without major bleeding.\n\n3. Disease Staging/Severity:\n- Severe rhabdomyolysis (CK > 5000 IU/L is significant; patient’s CK is >29,000).\n- AKI is moderate to severe (creatinine 2.7 mg/dL from presumed baseline ~1 mg/dL or lower in a young patient).\n- Oliguria (<0.5 mL/kg/hr).\n- Mild neurologic impairment (confusion), likely secondary to metabolic disturbance.\n- No compartment syndrome currently described but high risk.\n\n4. Treatment Recommendations:\n- Aggressive intravenous fluid resuscitation to maintain renal perfusion and promote myoglobin clearance (target urine output > 200-300 mL/hr initially).\n- Correction of electrolyte abnormalities (monitor and treat hyperkalemia, hypocalcemia, hyperphosphatemia).\n- Monitor for and treat complications such as compartment syndrome (serial leg examinations and compartment pressure measurement if necessary).\n- Avoid nephrotoxic agents.\n- Consider urinary alkalinization if indicated (controversial, but can reduce myoglobin precipitation).\n- If volume resuscitation fails to improve urine output or severe electrolyte disturbances persist, initiate renal replacement therapy (dialysis) promptly.\n- Pain control, wound care for abrasions, and supportive measures.\n- Monitor mental status closely.\n\n5. Prognosis Assessment:\n- Prognosis depends on the severity and duration of muscle ischemia, degree of renal injury, and promptness of treatment.\n- With aggressive fluid resuscitation and supportive care, many patients recover renal function fully.\n- Persistent renal failure or complications (e.g., sepsis, multi-organ failure) worsen prognosis.\n- Early intervention improves outcomes; delayed treatment increases risk of permanent kidney damage and other systemic complications.\n- Given the patient’s young age and absence of other systemic injuries, prognosis is cautiously optimistic if managed appropriately.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the clinical picture of crush syndrome with severe rhabdomyolysis and associated acute kidney injury based on a consistent history, examination findings, laboratory values, and radiological data. The diagnostic reasoning is sound and well-explained. Furthermore, the treatment plan robustly addresses the critical management steps recommended in current clinical guidelines, including prompt aggressive intravenous fluid resuscitation, electrolyte management, monitoring for complications such as compartment syndrome, and consideration of renal replacement therapy if indicated. The prognosis discussion appropriately reflects the factors influencing patient outcome. Overall, this diagnosis and management plan aligns precisely with the ground truth emphasis on initiating intravenous fluid resuscitation as the cornerstone of therapy.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and detailed diagnostic reasoning incorporating clinical, laboratory, and imaging data.  \n- Accurate identification of disease severity and staging.  \n- Thorough treatment recommendations aligning with evidence-based standards.  \n- Inclusion of complication monitoring and rationale for supportive care measures.  \n- Clear explanation of prognosis and factors affecting outcomes.\n\n4. Weaknesses (if any):  \n- Minimal to none; the AI diagnosis is highly precise and fully consistent with standard care principles.  \n- One minor point is that the AI mentions urinary alkalinization as \"controversial,\" which is appropriate, but clinical practice may vary; however, this does not detract from correctness.\n\nIn summary, the AI diagnosis is complete, precise, and medically rigorous, fully matching the ground truth clinical imperative to initiate intravenous fluid resuscitation promptly.",
+  "token_usage": {
+    "hypothesis": 358,
+    "test_chooser": 800,
+    "final_diagnosis": 849,
+    "judge": 986,
+    "total": 2993
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The physical examination is notable for dry mucous membranes and tenderness to palpation throughout both legs with many superficial abrasions, but no active hemorrhage.",
+          "The full-body computed tomography (CT) scan shows small fractures in both tibias, but no hematomas."
+        ],
+        "hypothesis_snippets": [
+          "b) Crush syndrome with acute kidney injury (AKI)\n- Probability estimate: 25%\n- Supporting evidence: Prolonged compression, systemic symptoms including mild confusion likely secondary to electrolyte abnormalities or uremia, potential renal impairment from muscle breakdown products.",
+          "- Laboratory studies: Creatine kinase, renal function tests (BUN, creatinine), electrolytes (especially potassium), arterial blood gases."
+        ],
+        "test_chooser_snippets": [
+          "**Serum electrolytes including potassium, BUN, and creatinine**",
+          "- **Rationale:** Electrolyte abnormalities (hyperkalemia, hyperphosphatemia, hypocalcemia) and renal function impairment indicate crush syndrome and AKI secondary to rhabdomyolysis."
+        ],
+        "final_diagnosis_snippets": [
+          "- Physical Exam: Bilateral leg tenderness and abrasions consistent with crush injury; mild confusion likely due to metabolic encephalopathy or electrolyte disturbances.",
+          "- Small tibial fractures on CT scan, without large hematomas confirming crush trauma without major bleeding."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Imaging: limb X-rays/ultrasound to assess for fractures, compartment syndrome."
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 28-year-old man presents with bilateral leg pain and mild confusion after being trapped under a collapsed wall for 30 hours.",
+    "full_case_details": "A 28-year-old man presents to the emergency department after being rescued from his home. He was working at home alone on some renovations when 1 of his house's walls collapsed on him. His legs were trapped under the debris for about 30 hours before a neighbor came by, found him, and called an ambulance. He is very mildly confused and reports pain throughout both legs. The physical examination is notable for dry mucous membranes and tenderness to palpation throughout both legs with many superficial abrasions, but no active hemorrhage. The full-body computed tomography (CT) scan shows small fractures in both tibias, but no hematomas. He is admitted to the trauma service for observation. On hospital day 1, his urine appears very dark. Urine output over the preceding 24 hours is 200 mL. The laboratory studies show a creatinine of 2.7 mg/dL and serum creatine kinase (CK) of 29,700 IU/L.",
+    "ground_truth": "Initiate intravenous fluid resuscitation"
+  }
+}

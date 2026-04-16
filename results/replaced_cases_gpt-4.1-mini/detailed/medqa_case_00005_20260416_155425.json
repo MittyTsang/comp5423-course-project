@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00005",
+  "timestamp": "2026-04-16T15:53:52.577957",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00005.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intramuscular ceftriaxone and oral azithromycin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Septic arthritis  \n- Probability estimate: 60%  \n- Supporting evidence: Acute onset of fever combined with severe monoarticular knee pain suggests joint infection; knee is a common site; young adult at risk for bacterial joint infections.\n\n2) Reactive arthritis  \n- Probability estimate: 20%  \n- Supporting evidence: Fever can accompany arthritis; often follows an infection (e.g., gastrointestinal or genitourinary); typically affects large joints including knees.\n\n3) Rheumatoid arthritis (seronegative or early presentation)  \n- Probability estimate: 10%  \n- Supporting evidence: Fever and joint pain can present early; usually polyarticular but monoarticular onset possible; age fits typical onset range.\n\n2. Key Information Needed for Further Evaluation  \n- History: Any recent infections (e.g., STI, diarrhea), trauma, intravenous drug use, systemic symptoms (rash, weight loss), autoimmune disease history  \n- Physical exam: Joint swelling, warmth, range of motion, other joint involvement, lymphadenopathy  \n- Laboratory tests: CBC with differential, ESR, CRP, blood cultures, joint aspiration with fluid analysis (cell count, Gram stain, culture), serologic tests for autoimmune markers (RF, anti-CCP)  \n- Imaging: X-ray or ultrasound of the knee to assess effusion or joint damage",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Joint aspiration with synovial fluid analysis (cell count, Gram stain, culture)  \nb) CBC with differential and inflammatory markers (ESR, CRP)  \nc) Blood cultures  \n\n2. Rationale:\n\na) Joint aspiration and synovial fluid analysis is the most critical test because it can rapidly differentiate septic arthritis (characterized by high WBC count in fluid, positive Gram stain/culture) from other causes such as reactive arthritis or early rheumatoid arthritis. Definitive diagnosis of infection guides urgent management and antibiotic treatment.\n\nb) CBC with differential and inflammatory markers (ESR, CRP) help assess systemic inflammation, support the diagnosis of infection, and provide baseline data for disease monitoring. Elevated WBC and inflammatory markers reinforce suspicion of septic arthritis but are not definitive alone.\n\nc) Blood cultures may detect bacteremia associated with septic arthritis and help identify causative organisms if synovial fluid cultures are negative. They are important in systemic infection assessment and guiding antibiotic choice.\n\n3. Priority Ranking:\n\n1) Joint aspiration with synovial fluid analysis (highest priority—diagnostic and guides urgent treatment)  \n2) CBC with differential and inflammatory markers (supports diagnosis, helps monitor response)  \n3) Blood cultures (important for systemic infection, adjunctive test)\n\nThis focused approach balances high-yield, cost-effective tests to confirm or exclude septic arthritis and appropriately direct therapy. Other tests (autoimmune serologies, imaging) can be reserved based on initial results and clinical evolution.",
+  "final_diagnosis": "1. Final Diagnosis:\nDisseminated Gonococcal Infection (DGI) presenting as septic arthritis of the left knee.\n\n2. Diagnostic Basis:\n- History: A young sexually active woman with fever and severe monoarticular joint pain (left knee) for one week, no trauma, inconsistent condom use (risk factor for sexually transmitted infections).\n- Physical examination: Fever, multiple painless pustular skin lesions on the ankles and feet, swollen and tender left knee, mild wrist arthritis.\n- Synovial fluid analysis: Purulent fluid with high leukocyte count (58,000/mm3, predominantly neutrophils), negative Gram stain (gonococcus is often not seen on Gram stain of synovial fluid).\n- Imaging: Normal knee radiograph ruling out osteomyelitis, fractures, or chronic joint disease.\n- Clinical pattern of dermatitis, tenosynovitis (wrist pain), and migratory polyarthritis (mild wrist involvement aside from the knee) aligns with DGI.\n\n3. Disease Staging/Severity:\n- This is an active disseminated infection with purulent septic arthritis requiring urgent intervention.\n- Systemic involvement is present (fever, skin lesions).\n- No signs of septic shock or hemodynamic instability (patient is hemodynamically stable).\n\n4. Treatment Recommendations:\n- Hospital admission for intravenous antibiotic therapy.\n- Empiric treatment with third-generation cephalosporin: ceftriaxone 1g IV daily (or as per local resistance patterns).\n- Consider adding doxycycline or azithromycin to cover possible co-infection with Chlamydia trachomatis.\n- Joint drainage: repeated arthrocentesis or surgical drainage of the knee to remove purulent fluid and reduce inflammation.\n- Supportive care: analgesia and antipyretics.\n- Counsel on safe sexual practices and ensure partner evaluation and treatment.\n- HIV and other STI screening during hospitalization.\n\n5. Prognosis Assessment:\n- Generally good if promptly diagnosed and appropriately treated.\n- Delay in treatment may lead to joint destruction, chronic arthritis, or systemic complications.\n- Early antibiotic therapy and adequate joint drainage often result in full recovery without sequelae.\n- Close follow-up is essential to monitor clinical response and prevent recurrence.\n\nIn summary, this patient's presentation is classic for disseminated gonococcal infection with septic arthritis and characteristic skin lesions. Immediate intravenous antibiotics and joint drainage are crucial for a favorable outcome.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies Disseminated Gonococcal Infection (DGI) as the underlying etiology of septic arthritis in this young, sexually active woman presenting with fever, monoarticular arthritis, typical skin pustules, and migratory polyarthritis. The diagnostic reasoning aligns well with clinical presentation, laboratory, and imaging findings. Treatment recommendations conform strictly to current guidelines by emphasizing intravenous ceftriaxone and the addition of azithromycin (or doxycycline) to cover possible chlamydial co-infection, joint drainage, and supportive care. The prognosis and disease severity are appropriately assessed. Overall, the AI's synthesis is thorough, precise, and clinically sound.\n\n3. Strengths of AI Diagnosis:\n- Correct final diagnosis consistent with clinical presentation and synovial fluid findings.\n- Comprehensive diagnostic rationale including history, physical exam, labs, and imaging.\n- Accurate identification of key clinical features typical of DGI.\n- Appropriate disease severity and staging assessment.\n- Evidence-based treatment approach including antibiotic choice, joint drainage, and supportive care.\n- Recognition of adjunctive measures such as partner evaluation and STI screening.\n- Holistic assessment including prognosis and follow-up.\n\n4. Weaknesses (if any):\n- Minor ambiguity in the statement “Consider adding doxycycline or azithromycin”; current CDC guidelines recommend azithromycin or doxycycline typically as dual therapy with ceftriaxone to cover chlamydia, but azithromycin is often preferred now; a single clear recommendation could enhance clarity.\n- The mention of “hospital admission for intravenous therapy” is appropriate but could also specify that outpatient therapy may be possible in selected stable cases per evolving guidelines.\n- No critical weaknesses; these are minor nuances that do not detract from the correctness.\n\nOverall, the AI-generated diagnosis and treatment plan are fully aligned with standard medical practice for DGI and its optimal management.",
+  "token_usage": {
+    "hypothesis": 375,
+    "test_chooser": 678,
+    "final_diagnosis": 902,
+    "judge": 1002,
+    "total": 2957
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "She has not sustained any trauma or injury to the area, nor has she traveled or taken part in outdoor activities in the recent past.",
+          "She is sexually active with one male partner, and they use condoms inconsistently.",
+          "The bones, including the femur, tibia, and patella, are clearly visible with normal alignment and no signs of fractures or dislocations."
+        ],
+        "hypothesis_snippets": [
+          "1) Septic arthritis  \n- Probability estimate: 60%  \n- Supporting evidence: Acute onset of fever combined with severe monoarticular knee pain suggests joint infection; knee is a common site; young adult at risk for bacterial joint infections.",
+          "2) Reactive arthritis  \n- Probability estimate: 20%  \n- Supporting evidence: Fever can accompany arthritis; often follows an infection (e.g., gastrointestinal or genitourinary); typically affects large joints including knees."
+        ],
+        "test_chooser_snippets": [
+          "a) Joint aspiration and synovial fluid analysis is the most critical test because it can rapidly differentiate septic arthritis (characterized by high WBC count in fluid, positive Gram stain/culture) from other causes such as reactive arthritis or early rheumatoid arthritis.",
+          "Definitive diagnosis of infection guides urgent management and antibiotic treatment."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nDisseminated Gonococcal Infection (DGI) presenting as septic arthritis of the left knee.",
+          "Diagnostic Basis:\n- History: A young sexually active woman with fever and severe monoarticular joint pain (left knee) for one week, no trauma, inconsistent condom use (risk factor for sexually transmitted infections)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a plain radiograph of the knee joints.",
+          "Overall, the radiographic appearance of the knee joints is within normal limits.."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation  \n- History: Any recent infections (e.g., STI, diarrhea), trauma, intravenous drug use, systemic symptoms (rash, weight loss), autoimmune disease history  \n- Physical exam: Joint swelling, warmth, range of motion, other joint involvement, lymphadenopathy  \n- Laboratory tests: CBC with differential, ESR, CRP, blood cultures, joint aspiration with fluid analysis (cell count, Gram stain, culture), serologic tests for autoimmune markers (RF, anti-CCP)  \n- Imaging: X-ray or ultrasound of the knee to assess effusion or joint damage"
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- Imaging: Normal knee radiograph ruling out osteomyelitis, fractures, or chronic joint disease."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 27-year-old woman presents with a one-week history of fever and severe left knee pain.",
+    "full_case_details": "A 27-year-old woman comes to the emergency room because of fever and severe left knee pain for the past week. She has not sustained any trauma or injury to the area, nor has she traveled or taken part in outdoor activities in the recent past. She is sexually active with one male partner, and they use condoms inconsistently. She appears ill. Her temperature is 38°C (100.4°F), pulse is 98/min, respirations are 17/min, and blood pressure is 106/72 mm Hg. Physical examination shows multiple painless pustular lesions on her ankles and the dorsum and soles of her feet bilaterally, as well as a swollen, erythematous, exquisitely tender left knee. Her wrists are also mildly edematous and tender, with pain on extension. The image is a plain radiograph of the knee joints. The bones, including the femur, tibia, and patella, are clearly visible with normal alignment and no signs of fractures or dislocations. The joint spaces appear well-preserved without any significant narrowing that might suggest osteoarthritis. There are no visible signs of bone lesions, calcifications, or other abnormalities in the soft tissues surrounding the knee joints. Overall, the radiographic appearance of the knee joints is within normal limits.. Arthrocentesis of the knee shows yellow purulent fluid. Gram stain is negative. Analysis of the synovial fluid shows a leukocyte count of 58,000/mm3 with 93% neutrophils and no crystals.",
+    "ground_truth": "Intramuscular ceftriaxone and oral azithromycin"
+  }
+}

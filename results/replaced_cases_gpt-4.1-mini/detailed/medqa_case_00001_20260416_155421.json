@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00001",
+  "timestamp": "2026-04-16T15:53:52.576942",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00001.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Clopidogrel",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Ischemic Stroke  \n- Probability: 70%  \n- Supporting Evidence: Acute onset of unilateral right-sided weakness suggests a focal neurological deficit consistent with a cerebrovascular event; age is a significant risk factor.\n\n2) Intracerebral Hemorrhage  \n- Probability: 15%  \n- Supporting Evidence: Acute focal neurological deficit could be caused by hemorrhagic stroke; hemorrhage often presents similarly and must be excluded.\n\n3) Todd’s Paralysis (Post-ictal Paralysis)  \n- Probability: 10%  \n- Supporting Evidence: Transient unilateral weakness following a focal seizure can mimic stroke; absence of prior seizure history lowers probability but remains a consideration.\n\n2. Key Information Needed for Further Evaluation  \n- Detailed time and progression of symptom onset  \n- History of hypertension, atrial fibrillation, diabetes, or prior stroke  \n- Associated symptoms (e.g., headache, seizures, altered level of consciousness)  \n- Vital signs and neurological examination findings  \n- Imaging (non-contrast head CT or MRI) to distinguish ischemic vs hemorrhagic stroke  \n- Laboratory studies including coagulation profile, glucose, electrolytes  \n- Cardiac evaluation (ECG, echocardiogram) to assess embolic sources",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Non-contrast Head CT Scan  \nb) Electrocardiogram (ECG)  \nc) Basic Laboratory Tests (Glucose, Coagulation profile, Electrolytes)\n\n2. Rationale for Each Test:\n\na) Non-contrast Head CT Scan:  \n- Priority test to differentiate ischemic stroke from intracerebral hemorrhage rapidly.  \n- Important for guiding acute management (e.g., thrombolysis eligibility) since hemorrhage is a contraindication for thrombolytics.  \n- Cost-effective and widely available with rapid turnaround.\n\nb) Electrocardiogram (ECG):  \n- To detect atrial fibrillation or other cardiac arrhythmias that increase embolic stroke risk.  \n- Non-invasive, inexpensive, and informative for stroke etiology and secondary prevention.  \n- Helps decide further cardiac monitoring or anticoagulation needs.\n\nc) Basic Laboratory Tests (Glucose, Coagulation Profile, Electrolytes):  \n- Hypoglycemia can mimic stroke and needs correction.  \n- Coagulation status is essential before thrombolytic therapy.  \n- Electrolytes may reveal metabolic disturbances contributing to symptoms or affecting treatment.\n\n3. Priority Ranking:\n\n1) Non-contrast Head CT Scan — highest priority for diagnosis and treatment decision.  \n2) Electrocardiogram (ECG) — next priority to define etiology and secondary prevention risk.  \n3) Basic Laboratory Tests — supports safe management and excludes mimics.\n\nThis testing approach balances diagnostic yield, safety, and cost-effectiveness in the acute setting.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute ischemic stroke involving the right middle cerebral artery (MCA) territory.\n\n2. Diagnostic Basis:\n- History:\n  - Acute onset right-sided weakness involving both arm and leg, developing four hours ago.\n  - The episode began suddenly while the patient was having tea; dropping a teacup indicates acute motor deficit.\n  - Patient has known vascular risk factors: hypertension and dyslipidemia.\n  - Aspirin allergy limits some secondary prevention options.\n- Physical Examination:\n  - Right hemiparesis affecting both upper and lower extremities.\n  - Possible preservation of alertness and cognition as patient insists he is fine, suggestive of possible anosognosia.\n- Investigations:\n  - Non-contrast CT brain scan showing a 2-3 cm hypodense area in the right MCA territory consistent with acute ischemic infarct.\n  - No evidence of hemorrhage, mass effect, or significant midline shift.\n  - Normal ventricular morphology and cortical sulci indicate no significant edema at this time.\n\n3. Disease Staging/Severity:\n- Based on clinical presentation and imaging:\n  - Size: 2-3 cm infarct size in the MCA territory, considered a moderate-sized cortical infarct.\n  - Clinical severity: Moderate right-sided hemiparesis; given that patient can still respond verbally and no decreased level of consciousness, likely NIH Stroke Scale (NIHSS) score could range from moderate (typically 6-15).\n  - Time from symptom onset to presentation: approximately 4 hours, which is within the therapeutic window for some acute treatments.\n  \n4. Treatment Recommendations:\n- Immediate management:\n  - Since the patient has an aspirin allergy, intravenous thrombolysis with tPA would need to be carefully considered after full allergy evaluation and discussion with neurology.\n  - Given that the onset was 4 hours ago (within the window of 4.5 hours for intravenous thrombolysis), assess for contraindications to alteplase.\n  - If thrombolysis contraindicated or unavailable, or beyond time window, initiate antiplatelet therapy with an alternate agent such as clopidogrel.\n  - Control blood pressure carefully; avoid aggressive lowering as it may worsen ischemia.\n  - Supportive care: hydration, blood glucose control, and prevention of complications.\n  - Admission to stroke unit for close neurological monitoring.\n- Secondary prevention and rehabilitation:\n  - Optimize control of hypertension and dyslipidemia.\n  - Statin therapy continuation.\n  - Antiplatelet therapy initiation with an agent other than aspirin.\n  - Physical and occupational therapy to address motor deficits.\n  \n5. Prognosis Assessment:\n- Prognosis depends on infarct size, severity of initial deficits, and timely treatment.\n- Moderate-sized MCA infarcts have risk of persistent motor deficits, but early intervention improves outcomes.\n- The absence of hemorrhage and mass effect is favorable.\n- Patient’s age and vascular risk factors increase risk of recurrent stroke.\n- With appropriate acute management and rehabilitation, partial to substantial recovery of motor function is possible, although some residual weakness may persist.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis correctly identifies the acute ischemic stroke involving the right MCA territory, which fits the clinical history and imaging findings. The diagnostic basis is thorough, including history, examination, and imaging data consistent with the ground truth condition. The disease staging, clinical severity assessment, and time window considerations are appropriate and evidence-based. Treatment recommendations align well with current standards, particularly the acknowledgment of aspirin allergy necessitating alternative antiplatelet therapy such as clopidogrel, which matches the ground truth diagnosis. Prognostic considerations are sensible and reflect the clinical scenario accurately.\n\n3. Strengths of AI diagnosis:\n- Comprehensive integration of clinical presentation, imaging, and risk factors.\n- Appropriate assessment of clinical severity and therapeutic window.\n- Thoughtful consideration of aspirin allergy influencing treatment planning.\n- Clear and evidence-based treatment recommendations, including acute management, secondary prevention, and rehabilitation.\n- Balanced prognosis discussion incorporating infarct size, patient's comorbidities, and potential recovery.\n\n4. Weaknesses:\n- None significant. The diagnosis and management plan are precise, consistent, and clinically sound.",
+  "token_usage": {
+    "hypothesis": 360,
+    "test_chooser": 673,
+    "final_diagnosis": 935,
+    "judge": 976,
+    "total": 2944
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He has a history of hypertension and dyslipidemia, for which he currently takes lisinopril and atorvastatin, respectively.",
+          "The image is a CT scan of the brain.",
+          "The affected region appears to be approximately 2-3 cm in diameter."
+        ],
+        "hypothesis_snippets": [
+          "1) Ischemic Stroke  \n- Probability: 70%  \n- Supporting Evidence: Acute onset of unilateral right-sided weakness suggests a focal neurological deficit consistent with a cerebrovascular event; age is a significant risk factor.",
+          "3) Todd’s Paralysis (Post-ictal Paralysis)  \n- Probability: 10%  \n- Supporting Evidence: Transient unilateral weakness following a focal seizure can mimic stroke; absence of prior seizure history lowers probability but remains a consideration."
+        ],
+        "test_chooser_snippets": [
+          "a) Non-contrast Head CT Scan  \nb) Electrocardiogram (ECG)  \nc) Basic Laboratory Tests (Glucose, Coagulation profile, Electrolytes)",
+          "a) Non-contrast Head CT Scan:  \n- Priority test to differentiate ischemic stroke from intracerebral hemorrhage rapidly."
+        ],
+        "final_diagnosis_snippets": [
+          "- Patient has known vascular risk factors: hypertension and dyslipidemia.",
+          "- Right hemiparesis affecting both upper and lower extremities."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 69-year-old man presents with acute onset of right-sided weakness in the arm and leg occurring four hours ago.",
+    "full_case_details": "A 69-year-old man is brought by his son to the emergency department with weakness in his right arm and leg. The man insists that he is fine and blames his son for \"creating panic\". Four hours ago the patient was having tea with his wife when he suddenly dropped his teacup. He has had difficulty moving his right arm since then and cannot walk because his right leg feels stuck. He has a history of hypertension and dyslipidemia, for which he currently takes lisinopril and atorvastatin, respectively. He is allergic to aspirin and peanuts. The image is a CT scan of the brain. The scan shows a hypodense area in the right middle cerebral artery territory, which is consistent with an acute ischemic stroke. The affected region appears to be approximately 2-3 cm in diameter. There is no evidence of hemorrhage or mass effect. The ventricles and sulci appear normal, indicating no significant midline shift or hydrocephalus.",
+    "ground_truth": "Clopidogrel"
+  }
+}

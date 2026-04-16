@@ -1,0 +1,84 @@
+{
+  "case_id": "medqa_case_00182",
+  "timestamp": "2026-04-17T00:08:31.310182",
+  "source_case_file": "cases\\original_cases\\medqa_case_00182.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Inferior vena cava filter (Greenfield filter)",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Acute Pulmonary Embolism (PE)\n   - Probability: 50%\n   - Supporting Evidence: Acute onset shortness of breath and pleuritic chest pain are classic for PE; presentation within 30 minutes suggests abrupt vascular event; age is a risk factor; pleuritic chest pain suggests pleural irritation typical of PE.\n\n2) Acute Coronary Syndrome (ACS), specifically Non-ST Elevation Myocardial Infarction (NSTEMI) or Unstable Angina\n   - Probability: 30%\n   - Supporting Evidence: Chest pain can be pleuritic or atypical in elderly; acute shortness of breath suggests cardiac ischemia; common in this age group.\n\n3) Pneumothorax (Spontaneous or Secondary)\n   - Probability: 15%\n   - Supporting Evidence: Sudden onset pleuritic chest pain and dyspnea; chest pain typically sharp and pleuritic; may have risk factors such as COPD or underlying lung disease common in elderly.\n\n2. Key Information Needed for Further Evaluation\n\n- Vital signs (including oxygen saturation, blood pressure, heart rate)\n- Physical examination findings (lung exam for breath sounds, signs of DVT, signs of heart failure)\n- ECG to evaluate ischemic changes or right heart strain\n- Chest X-ray for pneumothorax, pneumonia, or other lung pathology\n- D-dimer level (if low probability PE ruled out)\n- Cardiac biomarkers (troponin) to assess for myocardial injury\n- Past medical history (cardiac disease, thrombophilia, lung disease)\n- Medication history and recent immobilization or surgery\n- Arterial blood gases if hypoxia suspected",
+  "test_chooser_result": "Recommended Diagnostic Tests:\n\n1) Electrocardiogram (ECG)  \nRationale: Rapid, low-cost, non-invasive test to identify ischemic changes suggestive of ACS and/or signs of right heart strain (e.g., S1Q3T3 pattern) that support pulmonary embolism diagnosis. Helps prioritize urgent management.  \nPriority: 1 (immediate assessment)\n\n2) Chest X-ray (CXR)  \nRationale: Essential to exclude pneumothorax and other lung pathology (e.g., pneumonia) that mimic symptoms; also useful baseline imaging in acute chest complaints. Relatively inexpensive and widely available.  \nPriority: 2 (immediate)\n\n3) Cardiac troponin assay  \nRationale: Sensitive biomarker for myocardial injury, helping to confirm or exclude ACS as the cause of symptoms; also elevated in PE with right heart strain. Important to guide treatment and prognosis.  \nPriority: 3 (early but can be delayed slightly pending initial test results)\n\nOptional/conditional test depending on initial findings and clinical probability:  \n- D-dimer test (if suspicion for PE remains and pre-test probability is low to moderate) — cost-effective screening to decide on further advanced imaging like CT pulmonary angiography.  \n\nSummary Priority Order:  \n1) ECG  \n2) Chest X-ray  \n3) Cardiac troponin  \n\nThis sequence balances rapid identification of life-threatening conditions while using cost-effective and readily available diagnostics in initial evaluation.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute pulmonary embolism (PE) in a 74-year-old man with multiple risk factors including recent hemorrhagic stroke, chronic obstructive pulmonary disease (COPD), and significant smoking history.\n\n2. Diagnostic Basis:\n- History:\n  - Acute onset of shortness of breath (duration ~30 minutes)\n  - Pleuritic chest pain on deep inspiration\n  - Significant medical history includes COPD, hypertension, dyslipidemia, and recent hemorrhagic stroke (2 weeks ago)\n  - Recent immobilization or hospitalization secondary to stroke likely increased risk for venous thromboembolism\n  - Heavy smoking history (3 packs/day until 1 year ago)\n\n- Physical Examination:\n  - Respiratory rate: 20/min (mild tachypnea)\n  - Pulse: 105/min (tachycardia)\n  - Blood pressure: 110/80 mm Hg (normotensive)\n  - Oxygen saturation: 87% on room air (hypoxemia)\n  - Positive Homan's sign (suggestive but not diagnostic of deep vein thrombosis)\n\n- Investigations:\n  - Chest X-ray: no acute lung infiltrates or pneumothorax (normal, helping to exclude other causes of symptoms)\n  - ECG: typically nonspecific but may show tachycardia or signs of right heart strain (not detailed here)\n  - Positive D-dimer assay (supports presence of thrombosis)\n  - CT pulmonary angiography: definitive identification of filling defect in the pulmonary artery confirming pulmonary embolism\n\n3. Disease Staging/Severity:\n- Clinical presentation with hypoxemia and tachycardia but normotension\n- No signs of hemodynamic instability (no hypotension or shock)\n- According to current ESC (European Society of Cardiology) guidelines, this is an intermediate-risk (submassive) pulmonary embolism:\n  - Evidence of right ventricular strain would refine this further (not stated)\n  - Absence of shock or sustained hypotension excludes high-risk (massive) PE\n\n4. Treatment Recommendations:\n- Initial supportive care:\n  - Oxygen supplementation to maintain saturations >90%\n- Anticoagulation:\n  - Treatment of choice is anticoagulation unless contraindicated\n  - Given recent hemorrhagic stroke (within 2 weeks), caution is mandatory because of high bleeding risk\n  - Evaluate risk-benefit carefully; consultation with neurology and hematology recommended\n  - Consider use of inferior vena cava (IVC) filter if anticoagulation contraindicated or must be delayed\n  - If anticoagulation started, typically low molecular weight heparin (LMWH) or unfractionated heparin (UFH) initially, with transition to oral anticoagulant once safe\n- Thrombolysis:\n  - Generally contraindicated in recent hemorrhagic stroke due to high bleeding risk; thus, not recommended here\n- Monitor closely for signs of decompensation, right heart strain, and bleeding\n\n5. Prognosis Assessment:\n- PE in elderly patients carries significant mortality risk (up to 15-30% in untreated cases)\n- Early diagnosis and treatment improve outcomes substantially\n- Presence of hypoxemia and tachycardia indicates moderate severity but stable hemodynamics are favorable\n- Recent hemorrhagic stroke complicates management and increases the risk of bleeding during treatment, potentially worsening prognosis\n- Overall, prognosis depends on balance between progression of PE and risks associated with anticoagulant therapy in the context of recent hemorrhagic stroke\n- Close monitoring and interdisciplinary management essential to optimize outcome",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe ground truth diagnosis is \"Inferior vena cava filter (Greenfield filter),\" which refers specifically to the presence or placement of an IVC filter, typically as a preventative or therapeutic measure for venous thromboembolism. The AI-generated diagnosis instead focuses entirely on acute pulmonary embolism (PE) in a high-risk patient with contraindications for anticoagulation. While the AI includes careful discussion of anticoagulation management and consideration of IVC filter use, it neither identifies nor confirms the presence of the IVC filter itself, nor does it frame the diagnosis around the filter as the primary finding.\n\nBecause the ground truth diagnosis is an imaging or device-related identification (i.e., presence of the Greenfield filter), a proper diagnosis would acknowledge this fact, either as a finding or part of the clinical context, not just the PE diagnosis and management considerations.\n\nTherefore, although the AI diagnosis is clinically coherent in the context of PE with recent hemorrhagic stroke and does consider potential IVC filter use, it is not aligned with the ground truth diagnosis which emphasizes the presence of the IVC filter itself.\n\n3. Strengths of AI diagnosis:\n- Comprehensive clinical reasoning related to PE diagnosis and severity stratification.\n- Appropriate risk assessment considering recent hemorrhagic stroke and bleeding risk.\n- Well-outlined treatment recommendations tailored to the clinical context.\n- Incorporates relevant history, exam, and investigations leading to PE diagnosis.\n- Demonstrates understanding of criteria for IVC filter placement indications.\n\n4. Weaknesses:\n- Fails to identify or confirm the presence of the IVC (Greenfield) filter as the primary diagnosis or imaging finding.\n- Diagnosis is focused on acute PE clinical syndrome rather than the device-related diagnosis.\n- Misses the opportunity to describe the significance or implications of the IVC filter in this patient.\n- Does not address the ground truth diagnosis directly, causing a mismatch.\n- The answer conflates management considerations with diagnosis, lacking specificity about the actual diagnosis requested.\n\nIn summary, the AI diagnosis is an accurate PE diagnosis with appropriate management discussion but does not meet the ground truth diagnosis of detection/recognition of the Greenfield IVC filter, thus warrants a low score.",
+  "token_usage": {
+    "hypothesis": 453,
+    "test_chooser": 743,
+    "final_diagnosis": 1060,
+    "judge": 1304,
+    "total": 3560
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He has several significant medical conditions including obstructive pulmonary disease, hypertension, and dyslipidemia.",
+          "He is wheeled in for a CT scan.",
+          "CT pulmonary angiography reveals a filling defect in the pulmonary artery consistent with pulmonary embolism"
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Acute onset shortness of breath and pleuritic chest pain are classic for PE; presentation within 30 minutes suggests abrupt vascular event; age is a risk factor; pleuritic chest pain suggests pleural irritation typical of PE.",
+          "2) Acute Coronary Syndrome (ACS), specifically Non-ST Elevation Myocardial Infarction (NSTEMI) or Unstable Angina"
+        ],
+        "test_chooser_snippets": [
+          "1) Electrocardiogram (ECG)  \nRationale: Rapid, low-cost, non-invasive test to identify ischemic changes suggestive of ACS and/or signs of right heart strain (e.g., S1Q3T3 pattern) that support pulmonary embolism diagnosis.",
+          "Optional/conditional test depending on initial findings and clinical probability:  \n- D-dimer test (if suspicion for PE remains and pre-test probability is low to moderate) — cost-effective screening to decide on further advanced imaging like CT pulmonary angiography."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nAcute pulmonary embolism (PE) in a 74-year-old man with multiple risk factors including recent hemorrhagic stroke, chronic obstructive pulmonary disease (COPD), and significant smoking history.",
+          "- CT pulmonary angiography: definitive identification of filling defect in the pulmonary artery confirming pulmonary embolism"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "An ECG and chest X-ray are performed.",
+          "Chest X-ray shows no acute infiltrates or pneumothorax, often normal in the setting of acute pulmonary embolism His current oxygen saturation is at 87% and D-dimer results are positive."
+        ],
+        "hypothesis_snippets": [
+          "- Vital signs (including oxygen saturation, blood pressure, heart rate)\n- Physical examination findings (lung exam for breath sounds, signs of DVT, signs of heart failure)\n- ECG to evaluate ischemic changes or right heart strain\n- Chest X-ray for pneumothorax, pneumonia, or other lung pathology\n- D-dimer level (if low probability PE ruled out)\n- Cardiac biomarkers (troponin) to assess for myocardial injury\n- Past medical history (cardiac disease, thrombophilia, lung disease)\n- Medication history and recent immobilization or surgery\n- Arterial blood gases if hypoxia suspected"
+        ],
+        "test_chooser_snippets": [
+          "2) Chest X-ray (CXR)  \nRationale: Essential to exclude pneumothorax and other lung pathology (e.g., pneumonia) that mimic symptoms; also useful baseline imaging in acute chest complaints.",
+          "Summary Priority Order:  \n1) ECG  \n2) Chest X-ray  \n3) Cardiac troponin"
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray: no acute lung infiltrates or pneumothorax (normal, helping to exclude other causes of symptoms)"
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 74-year-old man presents with acute onset shortness of breath (30 mins) and pleuritic chest pain.",
+    "full_case_details": "A 74-year-old man presents to the emergency department with shortness of breath that started about 30 mins ago. He is also experiencing chest pain on deep inspiration. He has several significant medical conditions including obstructive pulmonary disease, hypertension, and dyslipidemia. He used to smoke about 3 packs of cigarettes every day until last year when he quit. He was in the emergency room 2 weeks ago for a hemorrhagic stroke which was promptly treated. He currently weighs 97.5 kg (215 lb). His respirations are 20/min, the blood pressure is 110/ 80 mm Hg, and the pulse is 105/min. On physical examination, Homan’s sign is positive. An ECG and chest X-ray are performed. Chest X-ray shows no acute infiltrates or pneumothorax, often normal in the setting of acute pulmonary embolism His current oxygen saturation is at 87% and D-dimer results are positive. He is wheeled in for a CT scan. CT pulmonary angiography reveals a filling defect in the pulmonary artery consistent with pulmonary embolism",
+    "ground_truth": "Inferior vena cava filter (Greenfield filter)"
+  }
+}

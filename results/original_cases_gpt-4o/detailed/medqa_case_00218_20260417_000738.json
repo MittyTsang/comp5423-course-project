@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00218",
+  "timestamp": "2026-04-17T00:07:17.313869",
+  "source_case_file": "cases\\original_cases\\medqa_case_00218.json",
+  "model": "gpt-4o",
+  "ground_truth": "Epinephrine",
+  "hypothesis_result": "Certainly. Here's a differential diagnosis list for the case presented:\n\n1. **Chronic Appendicitis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Chronic appendicitis can present with prolonged abdominal pain predominantly on the right side, sometimes accompanied by nausea. The patient’s symptoms might not be as acute or severe as in acute appendicitis, fitting the dull pain description.\n   \n2. **Chronic Cholecystitis**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** This condition involves inflammation of the gallbladder and can cause right-sided abdominal pain, nausea, and vomiting. It's more common if there's a history of gallstones, but the pain and nausea align with typical symptomatology.\n   \n3. **Right-Sided Colonic Neoplasm**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Although less common, neoplasms in the ascending colon can cause vague, diffuse right-sided abdominal pain and might lead to bowel obstruction, contributing to nausea and vomiting.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed medical history and physical examination findings, particularly any abdominal mass or tenderness.\n- Any past medical history of gallstones or episodes of acute abdominal pain.\n- Recent weight loss, changes in bowel habits, or any presence of blood in stool.\n- Relevant laboratory tests, including complete blood count, liver function tests, and markers such as carcinoembryonic antigen (CEA).\n- Imaging studies such as an abdominal ultrasound or CT scan to assess for appendiceal pathology, gallbladder condition, or masses in the colon.",
+  "test_chooser_result": "Based on the case information and the initial differential diagnosis, the following tests are recommended for further evaluation:\n\n1. **Abdominal Ultrasound**\n   - **Rationale:** This non-invasive imaging test is cost-effective and can quickly assess gallbladder pathology like chronic cholecystitis or gallstones. It can provide information on bile duct dilation and liver abnormalities, which might relate to referred pain or complications.\n   - **Priority Ranking:** 1. Since chronic cholecystitis is a strong possibility and an ultrasound can immediately clarify gallbladder status, it is the top priority.\n\n2. **Abdominal CT Scan**\n   - **Rationale:** A CT scan provides detailed images that can help detect appendiceal changes suggestive of chronic appendicitis, potential neoplasms, and other intra-abdominal pathology. It's especially valuable if the ultrasound does not confirm a gallbladder issue and the diagnosis remains uncertain.\n   - **Priority Ranking:** 2. A CT scan comes second as it can address multiple concerns from the differential, especially if the ultrasound findings do not align with typical gallbladder problems.\n\n3. **Complete Blood Count (CBC) and Basic Metabolic Panel (BMP)**\n   - **Rationale:** A CBC can help detect signs of infection or anemia, which might suggest chronic inflammation (e.g., chronic appendicitis) or potential neoplasm. A BMP provides baseline electrolyte and renal function status, especially given the symptoms of nausea and vomiting, which can cause metabolic disturbances.\n   - **Priority Ranking:** 3. Although less expensive than the imaging tests, it's ranked third as it will mainly provide supportive information but may not directly clarify structural abdominal issues.\n\nThis sequence focuses on common, cost-effective procedures that can provide crucial diagnostic clarification, helping guide further management and investigation if needed.",
+  "final_diagnosis": "**1. Final Diagnosis:**\nEchinococcal liver cyst (Hydatid cyst) complicated by anaphylactic shock during percutaneous drainage.\n\n**2. Diagnostic Basis:**\n\n- **History:**\n  - 4-month history of dull right-sided abdominal pain\n  - Episodic nausea and vomiting\n  - History of having a pet dog, which suggests possible exposure to Echinococcus granulosus.\n\n- **Physical Examination:**\n  - Presence of a nontender mass 3 cm below the right costal margin that moves with respiration, consistent with a liver cyst.\n\n- **Investigations:**\n  - Laboratory studies showing elevated eosinophils (8%), which can indicate a parasitic infection.\n  - Abdominal ultrasound revealing a focal hypoechoic cyst within the liver measuring 7 cm, suggesting a large liver cyst.\n  - Confirmatory ELISA test positive for Echinococcus, confirming Echinococcal (Hydatid) disease.\n\n- **During Procedure:**\n  - Sudden drop in oxygen saturation, hypotension, tachycardia, and absence of breath sounds bilaterally suggest an anaphylactic reaction likely due to rupture or leakage of the hydatid cyst causing release of cystic fluid (containing antigens) into circulation.\n\n**3. Disease Staging/Severity:**\nThe presence of a large, symptomatic cyst (7 cm) in the liver indicates an advanced stage of the disease requiring intervention. Complication by anaphylactic shock during intervention indicates severe disease at this moment.\n\n**4. Treatment Recommendations:**\n\n- **Immediate Action:**\n  - Management of anaphylactic shock: Administer epinephrine immediately, provide supplemental oxygen, and ensure adequate intravenous access for fluid resuscitation.\n  - Continuously monitor vital signs and support respiratory function, possibly with mechanical ventilation.\n\n- **Long-term Management:**\n  - Administration of anti-parasitic medication post-stabilization (e.g., Albendazole or Mebendazole) to reduce the size of residual cysts and decrease recurrence.\n  - Consideration of alternative interventions if the cyst needs drainage or surgical intervention post-stabilization.\n\n**5. Prognosis Assessment:**\n- The immediate prognosis is guarded due to the acute anaphylactic reaction, but with prompt and effective management of anaphylaxis, recovery is possible.\n- Long-term prognosis is generally good with appropriate medical and surgical intervention and follow-up to prevent recurrence and manage any residual cysts effectively. Regular monitoring with imaging and serological tests is recommended to ensure no recurrence or complications.",
+  "judge_evaluation": "1. **Score:** 4 - Mostly correct, minor details differ\n\n2. **Justification:** The AI-generated diagnosis accurately identifies the presence of a hydatid liver cyst and anaphylactic shock during percutaneous drainage as the primary medical scenario, which aligns with the given ground truth diagnosis of epinephrine administration for anaphylactic shock. The details regarding the hydatid cyst, including the exposure risk, physical examination findings, and confirmatory tests, are consistent indications of echinococcal infection. The AI diagnosis correctly recommends immediate treatment with epinephrine, which is essential for anaphylactic shock management. However, this diagnosis does not directly correlate with the main label \"Epinephrine,\" perhaps indicating a slight divergence in interpretation.\n\n3. **Strengths of AI Diagnosis:**\n   - Comprehensive correlation of symptoms, history, and examination findings leading to a well-founded suspicion of a hydatid cyst.\n   - Effective delineation of the acute complication, namely the anaphylactic shock during cyst drainage, supported by clinical signs such as tachycardia, hypotension, and respiratory distress.\n   - Appropriate immediate response recommendations, including epinephrine administration, fluid resuscitation, and respiratory support.\n   - Long-term management plan to address parasitic infection utilizing anti-parasitic agents ensuring comprehensive treatment strategy.\n\n4. **Weaknesses:**\n   - Minor deviation from the focus on epinephrine as the \"Ground Truth Diagnosis\" since the AI-generated diagnosis centers on the hydatid cyst and resultant anaphylactic shock instead of prioritizing the intervention of epinephrine directly.\n   - The justifications and diagnostic direction are extensive surrounding hydatid disease without an initial emphasis or equal stress on epinephrine's role, which is pivotal for successful treatment of the acute phase of anaphylactic shock.\n\nOverall, the AI-generated diagnosis is thorough and clinically sound but could benefit from a slightly stronger attribution of emphasis to the immediate and primary life-saving intervention of epinephrine in the context of managing the sudden anaphylactic shock scenario.",
+  "token_usage": {
+    "hypothesis": 432,
+    "test_chooser": 794,
+    "final_diagnosis": 883,
+    "judge": 1050,
+    "total": 3159
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He is scheduled for CT-guided percutaneous drainage under general anesthesia with orotracheal intubation."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Although less common, neoplasms in the ascending colon can cause vague, diffuse right-sided abdominal pain and might lead to bowel obstruction, contributing to nausea and vomiting.",
+          "- Relevant laboratory tests, including complete blood count, liver function tests, and markers such as carcinoembryonic antigen (CEA)."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** This non-invasive imaging test is cost-effective and can quickly assess gallbladder pathology like chronic cholecystitis or gallstones.",
+          "It can provide information on bile duct dilation and liver abnormalities, which might relate to referred pain or complications."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:**\nEchinococcal liver cyst (Hydatid cyst) complicated by anaphylactic shock during percutaneous drainage.",
+          "- Laboratory studies showing elevated eosinophils (8%), which can indicate a parasitic infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 35-year-old man with a 4-month history of dull right-sided abdominal pain, episodic nausea, and vomiting.",
+    "full_case_details": "A 35-year-old man comes to the physician because of dull abdominal pain on his right side for 4 months. He also reports episodic nausea and vomiting during this period. He does not have fever, altered bowel habits, or weight loss. He has had a pet dog for 8 years. He appears healthy. Vital signs are within normal limits. Abdominal examination shows a nontender mass 3 cm below the right costal margin that moves with respiration. Laboratory studies show: Hemoglobin 14.6 g/dL, Leukocyte count 7200/mm3, Segmented neutrophils 58%, Eosinophils 8%, Lymphocytes 30%, Monocytes 4%. Ultrasound of the abdomen shows a focal hypoechoic cyst within the liver measuring 7 cm. An ELISA confirms the diagnosis. He is scheduled for CT-guided percutaneous drainage under general anesthesia with orotracheal intubation. Seven minutes into the procedure, the patient's oxygen saturation suddenly decreases from 95% to 64%. His heart rate is 136/min, and blood pressure is 86/58 mm Hg. Capnography cannot record an end tidal CO2 waveform. Breath sounds are absent bilaterally.",
+    "ground_truth": "Epinephrine"
+  }
+}

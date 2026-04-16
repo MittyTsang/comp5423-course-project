@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00181",
+  "timestamp": "2026-04-17T00:06:46.684651",
+  "source_case_file": "cases\\original_cases\\medqa_case_00181.json",
+  "model": "gpt-4o",
+  "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)",
+  "hypothesis_result": "**Differential Diagnoses:**\n\n1. **Acute Myocardial Infarction (AMI)**\n   - **Probability:** 50%\n   - **Supporting Evidence:** The sudden onset of severe chest pain radiating to the left arm is classic for AMI. The patient's age and gender are risk factors, and the associated shortness of breath further supports this diagnosis.\n   \n2. **Acute Aortic Dissection**\n   - **Probability:** 30%\n   - **Supporting Evidence:** Severe chest pain radiating to the back fits the profile for acute aortic dissection. The migratory nature of the pain and sudden onset are consistent with this condition, often seen in middle-aged men.\n   \n3. **Pulmonary Embolism**\n   - **Probability:** 20%\n   - **Supporting Evidence:** The sudden onset of chest pain and shortness of breath are indicative of a pulmonary embolism. This diagnosis should be considered, especially if there are risk factors such as recent travel, immobilization, or history of deep vein thrombosis.\n\n**Key Information Needed for Further Evaluation:**\n\n- **Detailed Medical History:** Information on cardiovascular risk factors, such as smoking, hypertension, hyperlipidemia, and diabetes.\n- **Physical Examination Findings:** Specifically, auscultation for heart murmurs or lung sounds, and checking distal pulses.\n- **Electrocardiogram (ECG):** To identify ischemic changes or signs of infarction.\n- **Chest X-ray/CT Scan:** To assess for mediastinal widening (aortic dissection) or other relevant findings.\n- **Cardiac Biomarkers:** To confirm myocardial infarction.\n- **D-Dimer Test:** To help rule in/out pulmonary embolism.\n- **Pain Characteristics:** Further details regarding onset, duration, intensity, and any relieving or exacerbating factors.",
+  "test_chooser_result": "Given the urgency and potential life-threatening nature of the presented symptoms, the following diagnostic tests are recommended:\n\n1. **Electrocardiogram (ECG)**\n   - **Rationale:** The ECG is a crucial, fast, and cost-effective initial test to identify ischemic changes, arrhythmias, or infarct patterns that are indicative of acute myocardial infarction. Given the probability and classic presentation of AMI, ruling this in or out quickly is essential for patient management.\n   - **Priority Rank:** 1\n\n2. **Cardiac Biomarkers (Troponin I or T)**\n   - **Rationale:** Measuring troponin levels is critical to confirm myocardial injury. Elevated troponin levels are highly specific for cardiac muscle damage and play a vital role in diagnosing AMI, especially when correlated with ECG findings. Troponins provide information on the extent and timing of the infarction process.\n   - **Priority Rank:** 2\n\n3. **Chest CT with Contrast (CT Angiography)**\n   - **Rationale:** This imaging modality is highly effective in assessing for acute aortic dissection, as well as pulmonary embolism if indicated. Given the migratory nature of the pain, checking for dissection is vital. While it is more costly than an X-ray, it offers significant diagnostic accuracy for both of these serious conditions, thereby informing appropriate treatment pathways.\n   - **Priority Rank:** 3\n\nThese tests balance the need for rapid and accurate diagnosis at the onset of life-threatening symptoms. The ECG and cardiac biomarkers are prioritized due to their immediacy in diagnosing the most probable and treatable condition (AMI), while the CT angiography provides vital information on other serious differential diagnoses.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Stanford type A aortic dissection.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Sudden onset of severe chest pain migrating to the left arm and back.\n     - Associated with shortness of breath.\n     - Risk factors: Hypertension and a 30-year smoking history.\n   \n   - **Physical Exam:**\n     - Patient is in severe distress.\n     - Vital signs indicate tachycardia and hypertension.\n   \n   - **Investigations:**\n     - ECG shows sinus tachycardia and left ventricular hypertrophy.\n     - Contrast-enhanced CT scan of the chest demonstrates an intimal flap within the ascending aorta, confirming a Stanford type A aortic dissection.\n\n3. **Disease Staging/Severity:**\n   - Stanford type A dissection involves the ascending aorta and is considered a surgical emergency due to its potential for complications such as cardiac tamponade, aortic rupture, or acute aortic regurgitation.\n\n4. **Treatment Recommendations (Brief):**\n   - Immediate surgical intervention is recommended for Stanford type A aortic dissection. This typically involves surgical repair of the dissected aorta to prevent life-threatening complications.\n   - Medical management to stabilize the patient’s condition prior to surgery may include:\n     - Strict blood pressure control using intravenous beta-blockers and vasodilators to reduce shear stress on the vessel walls.\n     - Pain management with opioids.\n\n5. **Prognosis Assessment:**\n   - Without surgical treatment, the prognosis for a Stanford type A aortic dissection is poor, with high mortality within 48 hours of onset due to potential complications.\n   - Surgical intervention significantly improves survival rates, though the risk of complications remains. Long-term prognosis can be favorable with successful surgery and subsequent management of risk factors such as hypertension and smoking cessation. Continuous follow-up and imaging are necessary to monitor for recurrence or related issues.",
+  "judge_evaluation": "1. **Score (1-5):** 4\n\n2. **Justification:**\n   - The AI-generated diagnosis of Stanford type A aortic dissection is consistent with the clinical presentation described, which includes sudden onset of severe chest pain, risk factors such as hypertension and a smoking history, and compatible imaging findings. The correlation of symptoms and imaging findings are appropriate for the diagnosis. However, the ground truth diagnosis is focused on the intravenous beta-blocker therapy, which is a part of the acute management for this condition, rather than a diagnosis of itself. Thus, it reflects a minor discrepancy in focus rather than incorrect diagnosis.\n\n3. **Strengths of AI diagnosis:**\n   - The AI correctly identifies the clinical and diagnostic markers of a Stanford type A aortic dissection, such as sudden chest pain, hypertension, the presence of an intimal flap in the CT imaging, and the requirement for immediate surgical intervention. It provides a thorough review of the patient's history, risk factors, and proposes a sensible management plan emphasizing urgent treatment.\n\n4. **Weaknesses (if any):**\n   - While the AI-generated diagnosis accurately captures the disease, it somewhat shifts focus from providing a definitive diagnosis towards the proposed management plan (intravenous beta-blocker therapy). This subtle misalignment in focus might suggest ambiguity between the acute intervention versus the structural diagnosis itself. Nonetheless, the underlying medical advice concerning dissection largely harmonizes with recommended practices, indicating a minor divergence in emphasis rather than error in interpretation.",
+  "token_usage": {
+    "hypothesis": 480,
+    "test_chooser": 824,
+    "final_diagnosis": 653,
+    "judge": 824,
+    "total": 2781
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Contrast-enhanced CT scan of the chest demonstrates an intimal flap within the ascending aorta, consistent with a Stanford type A aortic dissection."
+        ],
+        "hypothesis_snippets": [
+          "**Acute Myocardial Infarction (AMI)**",
+          "The patient's age and gender are risk factors, and the associated shortness of breath further supports this diagnosis."
+        ],
+        "test_chooser_snippets": [
+          "**Electrocardiogram (ECG)**",
+          "- **Rationale:** The ECG is a crucial, fast, and cost-effective initial test to identify ischemic changes, arrhythmias, or infarct patterns that are indicative of acute myocardial infarction."
+        ],
+        "final_diagnosis_snippets": [
+          "- Stanford type A aortic dissection.",
+          "- Risk factors: Hypertension and a 30-year smoking history."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Chest X-ray/CT Scan:** To assess for mediastinal widening (aortic dissection) or other relevant findings."
+        ],
+        "test_chooser_snippets": [
+          "While it is more costly than an X-ray, it offers significant diagnostic accuracy for both of these serious conditions, thereby informing appropriate treatment pathways."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 48-year-old man presents with sudden-onset severe chest pain migrating to the left arm and back, associated with shortness of breath.",
+    "full_case_details": "A 48-year-old man is brought to the emergency department 1 hour after the sudden onset of chest pain and shortness of breath. He describes the pain as severe and occasionally migrating to his left arm and back. He has hypertension treated with hydrochlorothiazide and lisinopril. He has smoked one pack of cigarettes daily for 30 years. On exam, he is in severe distress. His pulse is 105/min, respirations are 22/min, and blood pressure is 170/90 mm Hg. An ECG shows sinus tachycardia and left ventricular hypertrophy. Contrast-enhanced CT scan of the chest demonstrates an intimal flap within the ascending aorta, consistent with a Stanford type A aortic dissection.",
+    "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)"
+  }
+}

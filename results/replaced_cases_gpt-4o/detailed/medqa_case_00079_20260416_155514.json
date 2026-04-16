@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00079",
+  "timestamp": "2026-04-16T15:54:53.403233",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00079.json",
+  "model": "gpt-4o",
+  "ground_truth": "Consumption of undercooked meat",
+  "hypothesis_result": "1. **Congenital Cytomegalovirus (CMV) Infection**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:**\n     - The mother's history of early pregnancy symptoms like low-grade fever and lymphadenopathy aligns with a primary CMV infection.\n     - Microcephaly in the newborn is a common manifestation of congenital CMV infections.\n\n2. **Toxoplasmosis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:**\n     - The maternal history of nonspecific symptoms (fever, lymphadenopathy) could suggest a Toxoplasma gondii infection during pregnancy.\n     - Congenital toxoplasmosis is associated with microcephaly, among other central nervous system abnormalities.\n\n3. **Zika Virus Infection**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:**\n     - Zika virus can cause microcephaly when a woman is infected during pregnancy.\n     - Less likely unless there's recent travel history or residence in an area with active Zika transmission.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed maternal history specifically during pregnancy (including travel and exposure risks).\n- Serology (IgM/IgG) for CMV, Toxoplasmosis, and other TORCH infections.\n- Zika virus testing if clinically indicated by exposure history.\n- Neuroimaging (ultrasound or MRI) of the infant’s brain to assess other potential abnormalities.\n- Examination and lab studies for additional signs/symptoms in the infant (e.g., rash, ocular findings, hepatosplenomegaly).",
+  "test_chooser_result": "Based on the case information and the initial differential diagnosis, here are the recommended diagnostic tests:\n\n1. **CMV Polymerase Chain Reaction (PCR) test on Newborn's Urine or Saliva**\n   - **Rationale:** Considering the highest probability estimate and the mother's early pregnancy symptoms, a CMV PCR test can rapidly confirm a congenital CMV infection by detecting viral DNA. This test is highly sensitive and specific for diagnosing congenital CMV, particularly when obtained soon after birth.\n   - **Priority Ranking:** 1\n\n2. **Toxoplasma Serology (IgM/IgG) for the Mother and Infant**\n   - **Rationale:** Given the 30% probability estimate, ruling out congenital toxoplasmosis is important. Maternal serology can help determine the infection status and timing, while infant serology (presence of IgM and/or rising IgG levels) can suggest congenital Toxoplasma infection. This test is cost-effective and readily available.\n   - **Priority Ranking:** 2\n\n3. **Neuroimaging (Cranial Ultrasound or MRI) of the Infant’s Brain**\n   - **Rationale:** Regardless of the specific infectious etiology, understanding the extent of central nervous system involvement is crucial. Imaging can reveal structural abnormalities, calcifications, or other features typical of congenital infections like CMV and Toxoplasma. It also aids in assessing potential prognostic implications and guiding further management.\n   - **Priority Ranking:** 3\n\nAdditional testing, such as Zika virus PCR, could be considered if there’s a relevant travel or exposure history, but it's prioritized lower due to the lower probability estimate and typically regional nature of Zika transmission.",
+  "final_diagnosis": "1. Final Diagnosis:\nThe newborn is likely suffering from congenital toxoplasmosis.\n\n2. Diagnostic Basis:\n- **History:** The mother experienced a low-grade fever and lymphadenopathy during early pregnancy, which are common symptoms of acute toxoplasmosis infection, typically caused by Toxoplasma gondii. Her avoidance of vaccinations could suggest a lack of Rubella immunization, but the pattern of symptoms and newborn presentation fits better with toxoplasmosis.\n  \n- **Physical Exam:** The infant presents with microcephaly, consistent with congenital toxoplasmosis. Fundoscopic examination reveals chorioretinitis, specifically inflammation of the choroid and retina, which is a hallmark of congenital toxoplasmosis.\n\n- **Investigations:** The CT scan of the brain shows bilateral, scattered cerebral calcifications. These intracranial calcifications are a classic finding in congenital toxoplasmosis, differentiating it from other congenital infections such as cytomegalovirus, which may also cause calcifications but with different patterns.\n\n3. Disease Staging/Severity (if applicable):\nThe disease stage can be considered severe given the neurological involvement (microcephaly and intracranial calcifications) and ocular involvement (chorioretinitis). This indicates significant effects on central nervous system development.\n\n4. Treatment Recommendations:\n- **Initial Therapy:** Begin treatment with pyrimethamine and sulfadiazine, alongside folinic acid (leucovorin) to mitigate bone marrow toxicity from pyrimethamine.\n- **Duration:** The usual treatment course can last up to a year.\n- **Supportive Care:** Regular ophthalmologic evaluations to monitor and manage any progression of eye involvement.\n- **Long-term Monitoring:** Continued follow-up for developmental assessment and management of potential neurological sequelae.\n\n5. Prognosis Assessment:\nPrognosis can be guarded due to the potential for long-term neurological and ocular complications. Microcephaly and chorioretinitis may lead to developmental delays, learning disabilities, and vision problems as the child grows. However, early, aggressive treatment can help improve outcomes by reducing the parasite load and potentially limiting the progression of complications. \n\nRegular follow-ups, supportive therapies, and interdisciplinary care will be essential in managing the child's development and quality of life.",
+  "judge_evaluation": "1. **Score:** 4 - Mostly correct, minor details differ\n\n2. **Justification:**\nThe AI-generated diagnosis of congenital toxoplasmosis is largely consistent with the presented case details, including maternal symptoms indicative of acute Toxoplasma gondii infection during pregnancy and the newborn's clinical presentation. However, while the AI accurately identifies the typical signs of congenital toxoplasmosis, it should more clearly differentiate why other congenital infections, aside from cytomegalovirus, are unlikely. This justification would strengthen the diagnosis against similar congenital conditions such as syphilis or Zika virus infection, which can also present with neurological and ocular complications.\n\n3. **Strengths of AI diagnosis:**\n- The AI correctly identifies key clinical findings consistent with congenital toxoplasmosis, such as microcephaly, chorioretinitis, and intracranial calcifications.\n- Treatment recommendations are appropriate and follow established protocols for managing congenital toxoplasmosis, including the use of pyrimethamine and sulfadiazine with folinic acid.\n- The AI evaluates the severity of the disease and provides a comprehensive approach to ongoing monitoring and care for potential long-term complications, showing awareness of the multifaceted nature of managing congenital infections.\n\n4. **Weaknesses:**\n- While the AI mentions ruling out cytomegalovirus due to different patterns of calcifications, it could have expanded on other differential diagnoses and strengthened its reasoning for ruling them out based on the infant's clinical and maternal history.\n- The AI might improve by considering additional serological tests to confirm the diagnosis of toxoplasmosis directly, such as IgM and IgG levels for Toxoplasma gondii in both the mother and newborn, as this would solidify the basis for the diagnosis beyond the clinical presentation.\n\nOverall, the AI's analysis is robust and aligns well with the diagnosis of congenital toxoplasmosis, though it could benefit from deeper exploration of diagnostic differentiations.",
+  "token_usage": {
+    "hypothesis": 438,
+    "test_chooser": 778,
+    "final_diagnosis": 791,
+    "judge": 960,
+    "total": 2967
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "There is no evidence of acute hemorrhage or mass effect."
+        ],
+        "hypothesis_snippets": [
+          "**Congenital Cytomegalovirus (CMV) Infection**",
+          "- The mother's history of early pregnancy symptoms like low-grade fever and lymphadenopathy aligns with a primary CMV infection."
+        ],
+        "test_chooser_snippets": [
+          "**CMV Polymerase Chain Reaction (PCR) test on Newborn's Urine or Saliva**",
+          "- **Rationale:** Considering the highest probability estimate and the mother's early pregnancy symptoms, a CMV PCR test can rapidly confirm a congenital CMV infection by detecting viral DNA."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- **History:** The mother experienced a low-grade fever and lymphadenopathy during early pregnancy, which are common symptoms of acute toxoplasmosis infection, typically caused by Toxoplasma gondii.",
+          "- **Investigations:** The CT scan of the brain shows bilateral, scattered cerebral calcifications."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A term male newborn born to a primigravid woman with a history of early pregnancy low-grade fever and lymphadenopathy, presenting with microcephaly.",
+    "full_case_details": "A 2900-g (6.4-lb) male newborn is delivered at term to a 29-year-old primigravid woman. His mother had no routine prenatal care. She reports that the pregnancy was uncomplicated apart from a 2-week episode of a low-grade fever and swollen lymph nodes during her early pregnancy. She has avoided all routine vaccinations because she believes that “natural immunity is better.” The newborn is at the 35th percentile for height, 15th percentile for weight, and 3rd percentile for head circumference. Fundoscopic examination shows inflammation of the choroid and the retina in both eyes. The image is a CT scan of the brain. The scan shows multiple hyperdense foci scattered throughout the cerebral parenchyma, which are consistent with calcifications. These calcifications vary in size and are distributed bilaterally across both hemispheres. There is no evidence of acute hemorrhage or mass effect. The ventricles appear normal in size and shape, without any signs of hydrocephalus. The cortical sulci and gyri are well-defined, indicating no significant atrophy.",
+    "ground_truth": "Consumption of undercooked meat"
+  }
+}

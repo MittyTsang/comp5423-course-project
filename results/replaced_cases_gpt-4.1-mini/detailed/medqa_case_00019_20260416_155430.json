@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00019",
+  "timestamp": "2026-04-16T15:53:52.581176",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00019.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Capecitabine",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n   1. Cancer recurrence or progression (Metastatic breast cancer relapse)  \n      - Probability: 50%  \n      - Supporting Evidence: History of metastatic breast cancer, recent treatment with mastectomy and chemotherapy, common occurrence of recurrence within months post-treatment.  \n\n   2. Treatment-related complications (e.g., chemotherapy side effects, lymphedema, radiation fibrosis)  \n      - Probability: 30%  \n      - Supporting Evidence: Completed chemotherapy and mastectomy, known sequelae such as neuropathy, fatigue, lymphedema, or radiation changes may present during follow-up.  \n\n   3. Secondary malignancy or other non-cancer-related pathology (e.g., infection, cardiovascular disease)  \n      - Probability: 20%  \n      - Supporting Evidence: Patients with cancer history remain at risk for other pathologies; immunosuppression from chemo increases risk of infections; age-related comorbidities possible.  \n\n2. Key Information Needed for Further Evaluation  \n   - Current symptoms (e.g., pain, new lumps, weight loss, fatigue, respiratory or neurological symptoms)  \n   - Physical examination findings (local recurrence signs, lymphadenopathy, lymphedema)  \n   - Imaging studies (e.g., PET-CT, MRI, or CT scan to assess disease status)  \n   - Laboratory results (tumor markers, CBC, metabolic panel)  \n   - Details of prior chemotherapy and radiation therapy regimens  \n   - Functional status and performance scales  \n   - Any new medications or changes in clinical status since last visit",
+  "test_chooser_result": "1. Recommended Diagnostic Tests\n\n1. Imaging: PET-CT scan (or contrast-enhanced CT if PET-CT not available)  \n   - Rationale: PET-CT is highly sensitive for detecting metabolically active cancer lesions, identifying recurrence or progression, and evaluating metastatic sites. It can also detect secondary pathologies such as infections or inflammation. This imaging modality provides whole-body evaluation, critical for metastatic breast cancer follow-up.  \n   - Priority: 1 (Highest)\n\n2. Laboratory: Serum tumor markers (e.g., CA 15-3, CEA) and basic labs (CBC, comprehensive metabolic panel)  \n   - Rationale: Tumor markers like CA 15-3 and CEA can support evidence of cancer recurrence or progression, though not definitive alone. CBC can assess for treatment-related cytopenias or anemia; metabolic panel monitors organ function critical for treatment decisions and detects paraneoplastic changes or other systemic illnesses.  \n   - Priority: 2\n\n3. Physical examination focused evaluation plus targeted imaging (e.g., ultrasound of axilla or local site if new lump or swelling detected)  \n   - Rationale: Physical exam can identify local recurrence signs or lymphedema. Targeted ultrasound is cost-effective for localized assessment without systemic imaging in case of new localized symptoms. This is secondary to PET-CT in absence of new focal complaints.  \n   - Priority: 3\n\nSummary:  \n- First, order whole-body imaging (PET-CT) to comprehensively assess for recurrence/progression and other pathologies.  \n- Concurrently, obtain tumor markers and routine labs to support clinical assessment and monitor systemic effects.  \n- Use targeted physical exam and focused ultrasound selectively based on symptoms or findings.  \n\nThis approach balances high diagnostic yield and cost-effectiveness by focusing first on the test that provides the broadest and most actionable information.",
+  "final_diagnosis": "1. **Final Diagnosis**:  \nMetastatic breast cancer with multiple pulmonary metastases.\n\n2. **Diagnostic Basis**:  \n- **History**: Known diagnosis of breast cancer, status post mastectomy and chemotherapy (doxorubicin and paclitaxel) 6 months prior.  \n- **Physical Examination**: Follow-up examination (details not provided but presumably unremarkable for new primary lesions or complications).  \n- **Investigations**:  \n  - Chest CT scan shows multiple well-defined round nodules of varying sizes (0.5 to 2.5 cm) throughout both lungs, consistent with metastatic deposits from breast cancer.  \n  - No pleural effusion or lymphadenopathy, which suggests no new significant thoracic complications.  \n  - Heart and major vessels normal.  \n- Initiation of adjuvant therapy with a drug that inhibits deoxythymidine monophosphate formation and causes accumulation of deoxyuridine triphosphate, consistent with the mechanism of action of **methotrexate** or **fluorouracil**. The instruction to avoid folic acid supplementation points to **methotrexate**, which blocks dihydrofolate reductase and causes toxic effects potentiated by folic acid. This further supports treatment for metastatic breast cancer.\n\n3. **Disease Staging/Severity**:  \n- This patient is classified as having Stage IV breast cancer (Metastatic disease), given the presence of extrapulmonary metastases to the lungs confirmed on imaging.  \n- The presence of multiple bilateral lung nodules implies widespread metastatic spread within the lungs.\n\n4. **Treatment Recommendations**:  \n- Continue systemic therapy tailored to metastatic breast cancer, considering prior exposure to doxorubicin and paclitaxel. Possible addition of agents such as:  \n  - Methotrexate-based adjuvant therapy (as indicated) with careful monitoring for toxicity; avoid folic acid supplementation to maintain efficacy and reduce risk of toxicity interference.  \n  - Hormonal therapy if the tumor is hormone receptor positive.  \n  - Targeted therapy if HER2-positive (e.g., trastuzumab).  \n  - Palliative care measures to maintain quality of life.  \n- Routine monitoring of disease progression via imaging and clinical evaluation.  \n- Supportive care addressing symptoms and side effects.\n\n5. **Prognosis Assessment**:  \n- Metastatic breast cancer, especially with lung metastases, indicates advanced disease with a guarded prognosis.  \n- Median survival varies widely depending on tumor biology, response to therapy, and overall patient health.  \n- With modern therapies, median survival is often measured in months to a few years, with ongoing therapy and supportive care.  \n- The goal is disease control, symptom palliation, and quality-of-life maintenance rather than cure.  \n\n**Summary**: This 54-year-old woman with metastatic breast cancer has pulmonary metastases confirmed on CT scan and is undergoing methotrexate-based adjuvant therapy. Her disease is advanced (stage IV). Treatment is systemic, tailored to tumor type and prior treatments. Prognosis remains guarded, emphasizing ongoing monitoring and supportive care.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI correctly identifies metastatic breast cancer with pulmonary metastases based on history and imaging, which aligns with the clinical context. However, the critical error lies in the attribution of adjuvant therapy to methotrexate based on the described mechanism and the instruction to avoid folic acid supplementation. The ground truth diagnosis is \"Capecitabine,\" an oral prodrug of 5-fluorouracil (5-FU), widely used in metastatic breast cancer treatment. The AI confuses methotrexate with 5-FU mechanisms; methotrexate does inhibit dihydrofolate reductase and is associated with folic acid metabolism, but 5-FU inhibits thymidylate synthase and does not require folic acid avoidance in the same manner. Additionally, the AI asserts methotrexate-based adjuvant therapy, which is not standard for metastatic breast cancer. Capecitabine is generally preferred as a fluoropyrimidine agent with a different toxicity profile and administration route. This misinterpretation leads to a fundamentally incorrect therapeutic recommendation and misunderstanding of pharmacologic nuances.\n\n3. Strengths of AI diagnosis:  \n- Correct identification of metastatic breast cancer with lung involvement (stage IV).  \n- Appropriate staging and description of pulmonary metastatic pattern based on imaging.  \n- Reasonable prognostic discussion and emphasis on systemic tailored therapy and supportive care.  \n- Recognition of prior chemotherapy exposure that informed treatment considerations.\n\n4. Weaknesses:  \n- Incorrect assignment of chemotherapy agent: confuses capecitabine/5-FU with methotrexate.  \n- Misinterpretation of mechanism of action and folic acid supplementation relevance.  \n- Failure to accurately name capecitabine as the ground truth agent in treatment regimen.  \n- Therapeutic recommendations, while general, are partially misleading due to incorrect drug attribution.  \n- Lacks mention or recognition of capecitabine's oral administration and typical clinical use in metastatic breast cancer.\n\nIn summary, while the diagnosis and staging are correct, the AI's critical pharmacologic and therapeutic interpretation errors significantly undermine the clinical accuracy, warranting a low score of 2.",
+  "token_usage": {
+    "hypothesis": 432,
+    "test_chooser": 806,
+    "final_diagnosis": 944,
+    "judge": 1204,
+    "total": 3386
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 54-year-old woman with metastatic breast cancer presents for follow-up 6 months after mastectomy and chemotherapy.",
+          "She had a mastectomy 6 months ago and received chemotherapy with doxorubicin and paclitaxel.",
+          "The image is a CT scan of the chest."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: History of metastatic breast cancer, recent treatment with mastectomy and chemotherapy, common occurrence of recurrence within months post-treatment.",
+          "Treatment-related complications (e.g., chemotherapy side effects, lymphedema, radiation fibrosis)"
+        ],
+        "test_chooser_snippets": [
+          "Imaging: PET-CT scan (or contrast-enhanced CT if PET-CT not available)",
+          "- Rationale: PET-CT is highly sensitive for detecting metabolically active cancer lesions, identifying recurrence or progression, and evaluating metastatic sites."
+        ],
+        "final_diagnosis_snippets": [
+          "**Diagnostic Basis**:  \n- **History**: Known diagnosis of breast cancer, status post mastectomy and chemotherapy (doxorubicin and paclitaxel) 6 months prior.",
+          "- Chest CT scan shows multiple well-defined round nodules of varying sizes (0.5 to 2.5 cm) throughout both lungs, consistent with metastatic deposits from breast cancer."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 54-year-old woman with metastatic breast cancer presents for follow-up 6 months after mastectomy and chemotherapy.",
+    "full_case_details": "A 54-year-old woman with metastatic breast cancer comes to the physician for a follow-up examination. She had a mastectomy 6 months ago and received chemotherapy with doxorubicin and paclitaxel. The image is a CT scan of the chest. There are multiple round, well-defined nodules scattered throughout both lungs. The largest nodule measures approximately 2.5 cm in diameter and is located in the right lower lobe. Other nodules range from 0.5 to 1.5 cm in diameter. The heart and major blood vessels appear normal without any visible abnormalities. No pleural effusion or significant lymphadenopathy is observed.. Adjuvant therapy is initiated with a drug that inhibits the formation of deoxythymidine monophosphate and results in the accumulation of deoxyuridine triphosphate. The patient is advised to avoid folic acid supplementation while receiving this drug in order to prevent the toxic effects of this drug.",
+    "ground_truth": "Capecitabine"
+  }
+}

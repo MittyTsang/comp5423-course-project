@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00247",
+  "timestamp": "2026-04-17T00:09:19.516723",
+  "source_case_file": "cases\\original_cases\\medqa_case_00247.json",
+  "model": "gpt-4.1",
+  "ground_truth": "Alteplase",
+  "hypothesis_result": "**Top 3 Differential Diagnoses**\n\n1. **Acute Ischemic Stroke**\n   - **Probability:** 80%\n   - **Supporting evidence:** Sudden onset of focal neurological deficits (speech difficulty, right-sided weakness), duration > 24 hours unlikely given classic presentation; common in elderly; timing (<1 hour) consistent with acute presentation.\n\n2. **Transient Ischemic Attack (TIA)**\n   - **Probability:** 15%\n   - **Supporting evidence:** Sudden onset, symptoms lasting less than 1 hour (30 minutes); focal neurological deficits without evidence of permanent injury; high-risk age group.\n\n3. **Seizure with Postictal Paralysis (Todd’s paresis)**\n   - **Probability:** 5%\n   - **Supporting evidence:** Sudden onset weakness, transient duration possible; could present with speech difficulties if seizure focus in temporal/parietal lobe; less likely absent reported seizure activity.\n\n---\n\n**Key Information Needed for Further Evaluation**\n- Exact duration and resolution of symptoms (persisting or resolved)\n- Presence of associated symptoms (headache, visual changes, dizziness, loss of consciousness)\n- History of atrial fibrillation or other cardiac risk factors\n- Physical exam findings (persistent deficits, evidence of seizure activity, abnormal vital signs)\n- Imaging studies (CT/MRI brain to rule out hemorrhage or infarct)\n- Laboratory results (blood glucose, electrolytes)\n- Medication history (anticoagulant use, antihypertensives)\n\n*Prompt evaluation and neuroimaging recommended.*",
+  "test_chooser_result": "Certainly, Dr. Test-Chooser recommends the following approach:\n\n**1. Non-Contrast Head CT Scan**\n   - **Rationale:** Immediate brain imaging is critical to distinguish ischemic stroke from intracerebral hemorrhage in any acute focal neurological deficit. A non-contrast CT is the fastest and most widely available modality, sensitive for hemorrhage; essential for guiding acute therapy (e.g., thrombolysis eligibility).\n   - **Priority:** **1 (Highest priority)**\n\n**2. Blood Glucose (Point-of-care or STAT Laboratory)**\n   - **Rationale:** Hypoglycemia can mimic stroke/TIA presentation. Rapid, inexpensive, and crucial to rule out reversible causes of acute neurologic dysfunction.\n   - **Priority:** **2**\n\n**3. Electrocardiogram (ECG)**\n   - **Rationale:** Identifies cardiac arrhythmias (especially atrial fibrillation), a key risk factor for embolic stroke and TIA. Quick, cost-effective, and provides data that influences secondary prevention.\n   - **Priority:** **3**\n\n---\n\n**Summary Table**\n\n| Test                          | Rationale                                                        | Priority           |\n|------------------------------|------------------------------------------------------------------|--------------------|\n| Non-contrast Head CT         | Rule out hemorrhage, infarct, guides acute treatment             | 1 (highest)        |\n| Blood Glucose                | Exclude hypoglycemia, reversible cause of symptoms               | 2                  |\n| ECG                          | Detect atrial fibrillation/arrhythmia, stroke risk               | 3                  |\n\n---\n\n**Notes on Cost-effectiveness:**  \n- These tests are essential, rapid, and guide immediate management in acute stroke/TIA settings.\n- Imaging is prioritized due to its pivotal role in distinguishing stroke types.\n- Blood glucose and ECG are low-cost and high-yield adjuncts.\n\n**Additional tests** (such as MRI, coagulation profile, electrolytes) may be ordered subsequently based on initial results and clinical course.",
+  "final_diagnosis": "Certainly, here is a systematic assessment:\n\n---\n\n**1. Final Diagnosis**  \n**Acute ischemic stroke (left middle cerebral artery territory) with transient symptoms (Transient Ischemic Attack, TIA, vs. minor stroke).**\n\n---\n\n**2. Diagnostic Basis (History + Physical Exam + Investigations)**\n\n- **History:**  \n  - 78-year-old man  \n  - Sudden onset speech difficulties, right-sided arm and leg weakness  \n  - Symptoms lasted 30 minutes prior to hospital arrival\n\n- **Physical Exam:**  \n  - Right-sided hemiplegia and hypoesthesia  \n  - Positive Babinski sign on right (indicating upper motor neuron lesion)  \n  - Slurred speech\n\n- **Investigations:**  \n  - **CT head:** Hyperdensity in left middle cerebral artery (indicative of acute thrombus), no evidence of intracranial bleeding  \n  - Clinical improvement after pharmacotherapy (likely thrombolysis or antiplatelets), complete resolution of weakness\n\n---\n\n**3. Disease Staging/Severity**  \n- **Stroke classification:** Acute ischemic stroke, minor stroke (NIH Stroke Scale likely low due to rapid improvement), or possible TIA if symptoms resolved within 24 hrs and no lasting deficit.\n- **No persistent neurological deficit** at discharge.\n\n---\n\n**4. Treatment Recommendations (Brief)**\n\n- **Acute phase:**  \n  - Pharmacotherapy initiated: Likely IV thrombolysis or antiplatelets (such as aspirin)  \n  - Monitor for recurrent symptoms  \n  - Supportive measures (airway, breathing, circulation)  \n  - Early mobilization, swallowing assessment\n\n- **Secondary prevention:**  \n  - Dual antiplatelet therapy (short-term) or single antiplatelet (long-term)  \n  - Risk factor modification (blood pressure, glucose, lipids, smoking cessation)  \n  - Carotid imaging and echocardiography as indicated  \n  - Physical and occupational therapy evaluation\n\n---\n\n**5. Prognosis Assessment**\n\n- **Favorable, given complete symptom resolution**\n- **High risk for future cerebrovascular events:**  \n  - With older age and vascular risk factors  \n  - Requires aggressive secondary prevention\n- **Recurrence risk greatest in first days to weeks post-event**\n- **Close neurologic follow-up indicated**\n\n---\n\n**Summary:**  \nThis patient presented with an acute ischemic event involving the left MCA territory, likely due to thrombosis, but had no evidence of hemorrhage and neurologic symptoms resolved after prompt treatment. He is at high risk for recurrent stroke and needs comprehensive secondary prevention. Prognosis is favorable for current event, but careful outpatient follow-up is essential.",
+  "judge_evaluation": "**1. Score:**  \n**3 – Partially correct**\n\n**2. Justification:**  \nThe AI diagnosis focuses on the *disease* (acute ischemic stroke/TIA) rather than the *required ground truth diagnosis* (\"Alteplase\"), which refers to the specific *medication* (tPA, tissue plasminogen activator) administered for acute ischemic stroke. While the clinical description of the stroke is accurate and the management is broadly appropriate, the ground truth expects the recognition and identification of the *definitive treatment* (alteplase) as the diagnosis or centerpiece of the case. Thus, the AI omitted the primary diagnostic label requested.\n\n**3. Strengths of AI Diagnosis:**\n- Systematic approach in assessing clinical presentation, investigations, and evolution of neurological symptoms.\n- Correct identification of acute ischemic stroke with MCA involvement.\n- Reasonable classification of disease severity and consideration of TIA vs. minor stroke.\n- Well-structured recommendations for both acute and long-term management.\n- Appropriate risk and prognosis assessment for future events.\n\n**4. Weaknesses:**  \n- The key omission is failing to recognize that \"Alteplase\" (the thrombolytic agent tPA) is the ground truth diagnosis and should be explicitly highlighted as the central intervention offered (e.g., \"Acute ischemic stroke treated with intravenous alteplase\").\n- Focuses mostly on syndrome-based (stroke/TIA) terminology, underemphasizing the pivotal therapeutic intervention.\n- Does not clarify whether the patient actually received alteplase (though it is implied by “pharmacotherapy”), with no explicit link to the drug itself.\n- Minor: Secondary prevention options are general, without specific consideration of contraindications following thrombolysis.\n\n**Summary:**  \nWhile the AI provides a thorough and clinically sound review of the presentation and management of acute ischemic stroke, it misses the specific focus on \"Alteplase\" as required by the ground truth diagnosis, resulting in only partial correctness for the purposes of this exercise.",
+  "token_usage": {
+    "hypothesis": 416,
+    "test_chooser": 811,
+    "final_diagnosis": 748,
+    "judge": 1075,
+    "total": 3050
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the head shows a hyperdensity in the left middle cerebral artery and no evidence of intracranial bleeding The patient's symptoms improve rapidly after pharmacotherapy is initiated and his weakness completely resolves."
+        ],
+        "hypothesis_snippets": [
+          "**Seizure with Postictal Paralysis (Todd’s paresis)**",
+          "- **Supporting evidence:** Sudden onset weakness, transient duration possible; could present with speech difficulties if seizure focus in temporal/parietal lobe; less likely absent reported seizure activity."
+        ],
+        "test_chooser_snippets": [
+          "Non-Contrast Head CT Scan**",
+          "A non-contrast CT is the fastest and most widely available modality, sensitive for hemorrhage; essential for guiding acute therapy (e.g., thrombolysis eligibility)."
+        ],
+        "final_diagnosis_snippets": [
+          "- **CT head:** Hyperdensity in left middle cerebral artery (indicative of acute thrombus), no evidence of intracranial bleeding",
+          "- Risk factor modification (blood pressure, glucose, lipids, smoking cessation)"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old man presents with sudden onset of speech difficulties and right-sided arm and leg weakness for 30 minutes.",
+    "full_case_details": "A 78-year-old man is brought to the emergency department by ambulance 30 minutes after the sudden onset of speech difficulties and right-sided arm and leg weakness. Examination shows paralysis and hypoesthesia on the right side, positive Babinski sign on the right, and slurred speech. A CT scan of the head shows a hyperdensity in the left middle cerebral artery and no evidence of intracranial bleeding The patient's symptoms improve rapidly after pharmacotherapy is initiated and his weakness completely resolves.",
+    "ground_truth": "Alteplase"
+  }
+}

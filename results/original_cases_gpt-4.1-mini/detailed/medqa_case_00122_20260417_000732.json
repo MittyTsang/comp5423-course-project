@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00122",
+  "timestamp": "2026-04-17T00:07:02.678857",
+  "source_case_file": "cases\\original_cases\\medqa_case_00122.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Nasal foreign body",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Foreign Body in Nasal Cavity  \n   - Probability: 60%  \n   - Supporting evidence: Unilateral foul-smelling nasal discharge in a young child is highly suggestive of a retained nasal foreign body, common in this age group and often leading to localized infection and odor.\n\n2) Unilateral Chronic Sinusitis  \n   - Probability: 25%  \n   - Supporting evidence: Prolonged unilateral nasal discharge may indicate localized sinus infection/inflammation, though less common in young children without prior history or other sinus symptoms.\n\n3) Nasal Cavity Neoplasm (e.g., Nasal Polyp, Rare Tumor)  \n   - Probability: 5%  \n   - Supporting evidence: Rare in this age group but persistent unilateral discharge warrants exclusion of mass lesion obstructing nasal drainage.\n\n2. Key Information Needed for Further Evaluation  \n- History: Presence of nasal trauma or possibility of foreign body insertion, associated symptoms (fever, cough, nasal obstruction), prior infections or allergies  \n- Physical examination: Anterior rhinoscopy or nasal endoscopy to visualize foreign body, polyps, or mass  \n- Imaging: Plain X-ray or CT of nasal sinuses if diagnosis unclear or suspicion of deeper pathology  \n- Microbiology: Culture of nasal discharge to guide antibiotic therapy if infection present",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\nA. Anterior Rhinoscopy (or Nasal Endoscopy)  \nB. Plain X-ray of Nasal Cavities / Sinuses (if visualization inconclusive)  \nC. Microbiological Culture of Nasal Discharge (if infected discharge persists)\n\n2. Rationale:\n\nA. Anterior Rhinoscopy (or Nasal Endoscopy)  \n- This is the most direct, low-cost, and non-invasive method to visualize the nasal cavity for the presence of a foreign body, polyps, or masses. Given the high likelihood (60%) of a foreign body causing unilateral foul-smelling discharge, direct visualization can allow immediate diagnosis and possible removal. It requires minimal equipment, especially simple anterior rhinoscopy, and can often be performed in outpatient settings.\n\nB. Plain X-ray of Nasal Cavities / Sinuses  \n- If anterior rhinoscopy does not reveal a foreign body or mass, imaging can help detect radiopaque objects or sinus involvement to evaluate for chronic sinusitis or anatomic anomalies. X-rays are relatively inexpensive and quicker than CT. CT is more sensitive but less cost-effective initially.\n\nC. Microbiological Culture of Nasal Discharge  \n- If clinical signs point to infection or after foreign body removal discharge persists, culture helps guide targeted antibiotic therapy. It is less valuable for initial diagnosis but important to tailor treatment if antibiotics are needed.\n\n3. Priority Ranking:\n\n1) Anterior Rhinoscopy (or Nasal Endoscopy) – highest priority, essential first step  \n2) Plain X-ray of Nasal Cavities – second line if rhinoscopy inconclusive or suspicion remains  \n3) Microbiological Culture of Nasal Discharge – third priority if infection suspected or persistence after intervention\n\nSummary:  \nStart with a thorough anterior nasal examination to identify and remove a possible foreign body. If no foreign body is seen and symptoms persist, proceed with nasal sinus X-ray to assess deeper pathology. Culture nasal discharge later if infection persists or antibiotics are considered. This approach balances cost-effectiveness and diagnostic yield.",
+  "final_diagnosis": "1. Final Diagnosis:  \nForeign body in the nasal cavity (left nostril) causing unilateral foul-smelling nasal discharge.\n\n2. Diagnostic Basis:  \n- History: A 2-week history of unilateral, foul-smelling nasal discharge from the left nostril in a young child without trauma. Unilateral purulent or foul-smelling nasal discharge persisting beyond a few days often suggests a nasal foreign body, especially in children.  \n- Physical Examination: Mucoid discharge from left nostril; child panics with attempts at nasal speculum examination, which is common due to discomfort from a retained nasal foreign body. Absence of facial tenderness and normal vital signs make acute sinusitis or cellulitis less likely.  \n- Imaging: Normal sinus X-ray helps exclude sinusitis or bony abnormalities; foreign bodies may not always be visible, but normal sinus anatomy decreases likelihood of sinus disease.\n\n3. Disease Staging/Severity:  \n- This is an uncomplicated unilateral nasal foreign body, with localized inflammation and discharge but no signs of systemic infection or complications such as nasal septal perforation or cellulitis.\n\n4. Treatment Recommendations:  \n- Prompt removal of the nasal foreign body by an experienced provider, often under sedation or with child cooperation, using specialized instruments or suction.  \n- Post-removal irrigation of the nasal cavity.  \n- If secondary bacterial infection is suspected (persistent discharge, erythema), short course of topical or systemic antibiotics may be considered.  \n- Advise parents on the importance of supervision to prevent recurrence.\n\n5. Prognosis Assessment:  \n- Excellent prognosis with timely removal of the foreign body.  \n- Resolution of symptoms usually occurs rapidly once the source of obstruction and infection is eliminated.  \n- Delay in removal may lead to complications such as septal ulceration or necrosis but is uncommon if treated promptly.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the condition as a nasal foreign body, specifically in the left nasal cavity, correlating with the provided ground truth diagnosis. The diagnostic basis is comprehensive, appropriately emphasizing clinical history and examination findings characteristic of nasal foreign bodies in children, including unilateral foul-smelling nasal discharge and examination difficulties due to discomfort. It correctly rules out differential diagnoses like sinusitis based on normal imaging and clinical signs. Disease staging is appropriate, noting the uncomplicated nature and lack of systemic infection. Treatment recommendations are aligned with standard care, focusing on prompt removal and addressing secondary infections. The prognosis assessment is precise and reflects typical clinical outcomes when treated in a timely fashion.\n\n3. Strengths of AI diagnosis:  \n- Detailed, evidence-based diagnostic reasoning connecting history, physical exam, and imaging findings.  \n- Clear staging and severity assessment, addressing potential complications.  \n- Comprehensive, practical treatment plan tailored to pediatric patients.  \n- Appropriate inclusion of prognosis and prevention advice.  \n- Language is precise, professional, and medically sound.\n\n4. Weaknesses (if any):  \n- Minor: The AI might have briefly mentioned potential sedation options (e.g., topical anesthesia versus general anesthesia), but these are not critical omissions.  \n- Imaging utility is somewhat limited; nasal foreign bodies are often diagnosed clinically without imaging, but the AI appropriately contextualizes imaging findings.\n\nOverall, the AI diagnosis is complete and precise, warranting the highest score.",
+  "token_usage": {
+    "hypothesis": 370,
+    "test_chooser": 782,
+    "final_diagnosis": 632,
+    "judge": 785,
+    "total": 2569
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Unilateral foul-smelling nasal discharge in a young child is highly suggestive of a retained nasal foreign body, common in this age group and often leading to localized infection and odor.",
+          "- Supporting evidence: Prolonged unilateral nasal discharge may indicate localized sinus infection/inflammation, though less common in young children without prior history or other sinus symptoms."
+        ],
+        "test_chooser_snippets": [
+          "Microbiological Culture of Nasal Discharge (if infected discharge persists)",
+          "Anterior Rhinoscopy (or Nasal Endoscopy)  \n- This is the most direct, low-cost, and non-invasive method to visualize the nasal cavity for the presence of a foreign body, polyps, or masses."
+        ],
+        "final_diagnosis_snippets": [
+          "Disease Staging/Severity:  \n- This is an uncomplicated unilateral nasal foreign body, with localized inflammation and discharge but no signs of systemic infection or complications such as nasal septal perforation or cellulitis.",
+          "Treatment Recommendations:  \n- Prompt removal of the nasal foreign body by an experienced provider, often under sedation or with child cooperation, using specialized instruments or suction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "An X-ray image of the paranasal sinuses shows no abnormality."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation  \n- History: Presence of nasal trauma or possibility of foreign body insertion, associated symptoms (fever, cough, nasal obstruction), prior infections or allergies  \n- Physical examination: Anterior rhinoscopy or nasal endoscopy to visualize foreign body, polyps, or mass  \n- Imaging: Plain X-ray or CT of nasal sinuses if diagnosis unclear or suspicion of deeper pathology  \n- Microbiology: Culture of nasal discharge to guide antibiotic therapy if infection present"
+        ],
+        "test_chooser_snippets": [
+          "Plain X-ray of Nasal Cavities / Sinuses (if visualization inconclusive)  \nC.",
+          "Plain X-ray of Nasal Cavities / Sinuses  \n- If anterior rhinoscopy does not reveal a foreign body or mass, imaging can help detect radiopaque objects or sinus involvement to evaluate for chronic sinusitis or anatomic anomalies."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: Normal sinus X-ray helps exclude sinusitis or bony abnormalities; foreign bodies may not always be visible, but normal sinus anatomy decreases likelihood of sinus disease."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 4-year-old girl presents with a 2-week history of unilateral foul-smelling nasal discharge.",
+    "full_case_details": "A 4-year-old girl is brought to the pediatrician's office by her parents with a complaint of foul-smelling discharge from one side of her nose for the past 2 weeks. There is no history of trauma to the nose and she was completely fine during her well-child visit last month. She was born at 39 weeks gestation via spontaneous vaginal delivery. She is up to date on all vaccines and is meeting all developmental milestones. Her vital signs are within normal limits. Examination of the nose reveals a mucoid discharge oozing out from the left nostril. The girl panics when the physician tries to use a nasal speculum. Palpation over the facial bones does not reveal any tenderness. An X-ray image of the paranasal sinuses shows no abnormality.",
+    "ground_truth": "Nasal foreign body"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00169",
+  "timestamp": "2026-04-16T15:58:01.565022",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00169.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Discontinue mechanical ventilation",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Diffuse Axonal Injury (DAI)  \n- Probability: 60%  \n- Supporting evidence: History of high-impact motor vehicle collision, delayed onset of obtundation, absence of brainstem reflexes suggests severe traumatic brain injury including widespread axonal damage.\n\nb) Elevated Intracranial Pressure with brain herniation  \n- Probability: 25%  \n- Supporting evidence: Post-traumatic cerebral edema or hematoma causing raised ICP; clinical signs of brainstem dysfunction reflect possible transtentorial or tonsillar herniation.\n\nc) Sedation/Medication-induced coma  \n- Probability: 10%  \n- Supporting evidence: Intubated patient likely on sedatives or neuromuscular blockers which can suppress neurological exam including brainstem reflexes; must exclude pharmacological causes.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed neurological exam progression and sedation regimen  \n- Brain imaging studies (CT/MRI) to assess for structural lesions, hemorrhage, edema, or DAI  \n- Intracranial pressure monitoring data if available  \n- Laboratory evaluation for metabolic or toxic causes  \n- Electroencephalography (EEG) to assess cortical activity and exclude non-convulsive status epilepticus",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnosis, the recommended diagnostic tests are:\n\n**1. Non-contrast Head CT Scan**  \n- **Rationale:** Rapid, widely available initial imaging to identify life-threatening structural lesions such as hemorrhage, cerebral edema, herniation signs, or mass effect. Although CT is less sensitive for DAI compared to MRI, it is essential to evaluate for causes of elevated ICP and exclude surgical lesions that need urgent intervention.  \n- **Priority:** 1 (highest) owing to urgency and impact on immediate management.\n\n**2. MRI Brain with Susceptibility-Weighted Imaging (SWI) or Diffusion Tensor Imaging (DTI)**  \n- **Rationale:** MRI is more sensitive in detecting diffuse axonal injury, which often presents as small hemorrhagic or non-hemorrhagic lesions in white matter tracts not seen on CT. SWI sequences are particularly good for microhemorrhages characteristic of DAI. This test helps confirm the leading diagnosis when patient is stabilized.  \n- **Priority:** 2\n\n**3. Review Sedation/Medication Records and EEG (Electroencephalography)**  \n- **Rationale:** To exclude sedation-induced coma or non-convulsive status epilepticus, which can mimic brainstem dysfunction clinically. EEG also provides cortical activity information; persistent suppression may correlate with severe encephalopathy but helps exclude reversible causes. Sedation record review informs potential drug effects.  \n- **Priority:** 3\n\n---\n\n### Summary Table of Recommended Tests\n\n| Rank | Test                         | Rationale                                                       | Notes                       |\n|-------|------------------------------|-----------------------------------------------------------------|-----------------------------|\n| 1     | Non-contrast Head CT          | Rule out mass lesions, edema, herniation (urgent impact)        | Baseline emergent imaging   |\n| 2     | MRI Brain (with SWI/DTI)      | More sensitive for diagnosing diffuse axonal injury             | Performed after stabilization|\n| 3     | EEG + Sedation review         | Exclude sedation effect and non-convulsive seizures             | Complementary diagnostic    |\n\n---\n\nThese tests balance urgency, diagnostic yield, and cost-effectiveness—CT first to rule out treatable lesions, MRI to confirm DAI, and EEG to address reversible pharmacological or seizure-related causes.",
+  "final_diagnosis": "1. Final Diagnosis:\n   - Brain death secondary to large acute left basal ganglia intracerebral hemorrhage (ICH) following traumatic brain injury.\n\n2. Diagnostic Basis:\n   - History: Motor vehicle collision resulting in severe traumatic brain injury; obtundation on arrival; intubated and mechanically ventilated.\n   - Physical Examination: Absence of brainstem reflexes including pupillary light reflex (dilated nonreactive pupils), corneal reflex, gag reflex, and oculovestibular reflexes; no cough response on tracheal suctioning; no motor response in the upper extremities; triple flexion in lower extremities indicating spinal cord reflexes preserved; vital signs stable with vasopressor support.\n   - Investigations:\n     - Brain CT: Large acute intracerebral hemorrhage (5.5 cm x 4.5 cm) in left basal ganglia with mild mass effect but no midline shift or herniation.\n     - Arterial blood gas and labs within normal limits, excluding metabolic causes.\n     - Positive apnea test confirming absence of spontaneous respirations.\n\n3. Disease Staging/Severity:\n   - Fulminant brain death due to extensive intracerebral hemorrhage causing irreversible loss of brainstem function.\n\n4. Treatment Recommendations:\n   - As clinical and confirmatory tests fulfill criteria for brain death, continue supportive care to maintain organ perfusion only if organ donation is considered.\n   - Discuss prognosis and next steps with hospital ethics committee and critical care team.\n   - If no organ donation is planned, consider withdrawal of life-sustaining therapies after appropriate legal and ethical processes.\n   - Provide psychological support to healthcare staff given patient’s grim prognosis and lack of family.\n\n5. Prognosis Assessment:\n   - Prognosis is uniformly poor; brain death is legally and medically equivalent to death.\n   - No potential for neurological recovery.\n   - Mortality is inevitable without organ donation and continued mechanical ventilation.\n\nSummary:\nThis patient meets clinical, radiologic, and ancillary test criteria for brain death following a large traumatic basal ganglia hemorrhage. The absence of all brainstem reflexes, positive apnea test, and radiologic findings confirm irreversible loss of all brain function. Treatment should focus on ethical and legal considerations of continuing or withdrawing supportive care, including discussion of organ donation if appropriate.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis comprehensively and accurately identifies brain death secondary to a large acute intracerebral hemorrhage in the left basal ganglia following traumatic brain injury. It is consistent with accepted clinical criteria for brain death, including detailed neurologic exam findings, ancillary test results (positive apnea test), and neuroimaging. The diagnostic reasoning appropriately excludes confounding factors, clearly stages severity, and provides suitable treatment recommendations aligned with ethical guidelines. The conclusion directly addresses the ground truth instruction regarding discontinuation of mechanical ventilation since brain death equates to legal death and thus justifies withdrawal of life support in the absence of organ donation.\n\n3. Strengths of AI diagnosis:  \n- Thorough integration of history, physical exam, imaging, and ancillary testing to confirm brain death diagnosis.  \n- Accurate description of clinical findings consistent with brainstem death (absence of all brainstem reflexes and apnea).  \n- Clear and nuanced treatment plan incorporating ethical considerations and organ donation discussions.  \n- Use of precise medical terminology and staging severity appropriately.  \n- Concise summary tying clinical facts to management principles.\n\n4. Weaknesses (if any):  \n- None of clinical significance. The diagnosis and management plan are complete and aligned with current medical standards for brain death determination and discontinuation of mechanical ventilation.",
+  "token_usage": {
+    "hypothesis": 365,
+    "test_chooser": 832,
+    "final_diagnosis": 929,
+    "judge": 856,
+    "total": 2982
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Four days after being hospitalized, intubated, and mechanically ventilated, a 30-year-old man has no cough response during tracheal suctioning.",
+          "The pupils are dilated and nonreactive to light.",
+          "Serum concentrations of electrolytes, urea, creatinine, and glucose are within the reference range."
+        ],
+        "hypothesis_snippets": [
+          "a) Diffuse Axonal Injury (DAI)  \n- Probability: 60%  \n- Supporting evidence: History of high-impact motor vehicle collision, delayed onset of obtundation, absence of brainstem reflexes suggests severe traumatic brain injury including widespread axonal damage.",
+          "b) Elevated Intracranial Pressure with brain herniation  \n- Probability: 25%  \n- Supporting evidence: Post-traumatic cerebral edema or hematoma causing raised ICP; clinical signs of brainstem dysfunction reflect possible transtentorial or tonsillar herniation."
+        ],
+        "test_chooser_snippets": [
+          "Non-contrast Head CT Scan**  \n- **Rationale:** Rapid, widely available initial imaging to identify life-threatening structural lesions such as hemorrhage, cerebral edema, herniation signs, or mass effect.",
+          "Although CT is less sensitive for DAI compared to MRI, it is essential to evaluate for causes of elevated ICP and exclude surgical lesions that need urgent intervention."
+        ],
+        "final_diagnosis_snippets": [
+          "- Physical Examination: Absence of brainstem reflexes including pupillary light reflex (dilated nonreactive pupils), corneal reflex, gag reflex, and oculovestibular reflexes; no cough response on tracheal suctioning; no motor response in the upper extremities; triple flexion in lower extremities indicating spinal cord reflexes preserved; vital signs stable with vasopressor support.",
+          "- Brain CT: Large acute intracerebral hemorrhage (5.5 cm x 4.5 cm) in left basal ganglia with mild mass effect but no midline shift or herniation."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 30-year-old man presents with obtundation and absence of brainstem reflexes four days after a motor vehicle collision and subsequent intubation.",
+    "full_case_details": "Four days after being hospitalized, intubated, and mechanically ventilated, a 30-year-old man has no cough response during tracheal suctioning. He was involved in a motor vehicle collision and was obtunded on arrival in the emergency department. The ventilator is at a FiO2 of 100%, tidal volume is 920 mL, and positive end-expiratory pressure is 5 cm H2O. He is currently receiving vasopressors. His vital signs are within normal limits. The pupils are dilated and nonreactive to light. Corneal, gag, and oculovestibular reflexes are absent. There is no facial or upper extremity response to painful stimuli; the lower extremities show a triple flexion response to painful stimuli. Serum concentrations of electrolytes, urea, creatinine, and glucose are within the reference range. Arterial blood gas shows: pH 7.45, pCO2 41 mm Hg, pO2 99 mm Hg, O2 saturation 99%. The image is a CT scan of the brain. There is a large hyperdense area in the left basal ganglia region, measuring approximately 5.5 cm by 4.5 cm. This finding is consistent with an acute intracerebral hemorrhage. The hemorrhage appears to be causing mild mass effect on the adjacent structures, including slight compression of the left lateral ventricle. No significant midline shift or herniation is observed. The surrounding brain parenchyma shows no signs of ischemia or infarction.. The apnea test is positive. There are no known family members, advanced directives, or individuals with power of attorney.",
+    "ground_truth": "Discontinue mechanical ventilation"
+  }
+}

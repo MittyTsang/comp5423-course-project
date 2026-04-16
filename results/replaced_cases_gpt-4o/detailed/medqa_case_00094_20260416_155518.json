@@ -1,0 +1,84 @@
+{
+  "case_id": "medqa_case_00094",
+  "timestamp": "2026-04-16T15:55:00.937087",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00094.json",
+  "model": "gpt-4o",
+  "ground_truth": "Indomethacin",
+  "hypothesis_result": "Certainly, here is a differential diagnosis list for the 4-day-old preterm newborn presenting with poor feeding and respiratory distress:\n\n1. **Respiratory Distress Syndrome (RDS)**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** RDS is common in preterm infants due to surfactant deficiency. Born at 29 weeks' gestation, this newborn is at high risk. The typical presentation includes respiratory distress within the first few days of life.\n  \n2. **Neonatal Sepsis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Poor feeding and respiratory distress can signal an early-onset neonatal infection. Preterm infants have immature immune systems, increasing their sepsis risk, especially if there was premature rupture of membranes or maternal infection.\n\n3. **Patent Ductus Arteriosus (PDA)**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** PDA is more common in preterm infants and can lead to respiratory distress due to pulmonary overcirculation and heart failure. Clinical signs may develop in the first few days of life.\n\n**Key Information Needed for Further Evaluation:**\n\n- Maternal history, including infections, medications, and complications during pregnancy.\n- Detailed birth history, including Apgar scores, amniotic fluid color (meconium-stained or not), and any resuscitation efforts.\n- Physical examination findings (e.g., heart sounds, presence of a heart murmur, respiratory rate, use of accessory muscles in breathing).\n- Laboratory tests: Complete blood count, blood cultures, and a chest X-ray to evaluate for lung pathology.\n- Arterial blood gas analysis to assess for hypoxemia and acidosis.\n- Echocardiogram to evaluate for cardiac anomalies, specifically PDA.\n- Monitoring trends in vital signs, particularly oxygen saturation and blood pressure.\n\nThese assessments will help guide further management and refine the differential diagnosis.",
+  "test_chooser_result": "Based on the differential diagnosis and given the context of a 29-week preterm newborn presenting with poor feeding and respiratory distress, the following diagnostic tests are prioritized:\n\n1. **Chest X-ray**\n   - **Rationale:** A chest X-ray is crucial to assess for respiratory distress syndrome, which is highly probable in this preterm infant due to surfactant deficiency. It provides visual information on lung aeration, atelectasis (common in RDS), and can also show signs of early-onset neonatal infection such as pneumonia. It is a rapid and relatively low-cost test.\n   - **Priority Ranking:** 1\n\n2. **Complete Blood Count (CBC) and Blood Cultures**\n   - **Rationale:** These tests are essential for evaluating neonatal sepsis, which is a significant concern in this scenario. A CBC will help identify signs of infection (e.g., elevated white blood cell count or neutropenia), while blood cultures are necessary to confirm bacteremia and guide antibiotic therapy. Given the high risk of infection in preterm neonates, these tests are critical.\n   - **Priority Ranking:** 2\n\n3. **Echocardiogram**\n   - **Rationale:** An echocardiogram is vital for assessing congenital heart anomalies such as a patent ductus arteriosus (PDA), which can manifest as respiratory distress and poor feeding in the newborn. Since PDA is more common in preterm infants, visualizing cardiac anatomy and function is beneficial.\n   - **Priority Ranking:** 3\n\nThese tests are selected based on their ability to quickly confirm or rule out the most probable and immediately life-threatening conditions in this newborn, while considering the economic aspect and availability in most neonatal intensive care settings.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Patent Ductus Arteriosus (PDA) leading to heart failure and respiratory distress.\n\n2. **Diagnostic Basis:**\n\n   - **History:** \n     - The newborn is premature, born at 29 weeks' gestation, which increases her risk for PDA due to incomplete closure of the ductus arteriosus.\n     - Poor feeding and respiratory distress noted shortly after birth are symptoms that can be associated with PDA and heart failure.\n\n   - **Physical Exam:**\n     - Tachycardia with heart rate at 160/min; common in neonates with cardiac issues.\n     - Tachypnea with respiratory rate at 60/min, nasal flaring, grunting, and cyanosis, indicating respiratory distress possibly due to fluid overload from left-sided heart failure.\n     - Mild cyanosis and edema, suggesting inadequate oxygenation and fluid overload. \n\n   - **Investigations:**\n     - Chest X-ray shows clear lungs with no signs of congestion or consolidation, but echocardiogram indicating enlargement of the left atrium and ventricle, which is indicative of volume overload and increased flow on the left side due to PDA.\n     - Normal heart size on the chest X-ray, but echocardiogram confirms structural involvement likely due to PDA.\n\n3. **Disease Staging/Severity:**\n   - The clinical presentation suggests a moderate-to-severe PDA with significant hemodynamic impact, resulting in symptoms of heart failure and respiratory distress in the premature infant.\n\n4. **Treatment Recommendations:**\n   - Medical management often begins with the use of NSAIDs such as ibuprofen or indomethacin, which can help promote the closure of the PDA.\n   - Monitoring and managing fluid intake to prevent volume overload and worsening heart failure symptoms.\n   - Supportive measures including oxygen therapy to manage hypoxemia and improve respiratory distress.\n   - If medical therapy is ineffective, surgical intervention such as PDA ligation may be necessary.\n\n5. **Prognosis Assessment:**\n   - With appropriate treatment, the prognosis can be favorable as PDAs can often be closed successfully using medical or surgical approaches.\n   - However, given the premature birth, the infant may be at increased risk for other complications associated with prematurity, which can affect overall outcomes.\n   - Continued monitoring and supportive care are essential to address any complications from prematurity and manage the transition to home care.",
+  "judge_evaluation": "1. **Score:** 4 - Mostly correct, minor details differ\n\n2. **Justification:** The AI-generated diagnosis accurately identifies Patent Ductus Arteriosus (PDA) as a likely cause for the symptoms presented in the newborn. It appropriately recognizes the increased risk of PDA in a premature infant born at 29 weeks of gestation and correlates the clinical findings of respiratory distress, tachycardia, and echocardiographic indicators with PDA and resultant heart failure. However, the \"Ground Truth Diagnosis\" is simply \"Indomethacin,\" which suggests that the focus should be on the treatment aspect rather than the condition itself. The AI diagnosis does correctly mention indomethacin as a treatment option, but it doesn't explicitly stress how indomethacin serves as the primary therapeutic intervention for PDA in this context, which seems to be a focal point based on the \"Ground Truth Diagnosis.\"\n\n3. **Strengths of AI Diagnosis:**\n   - Accurately links the clinical presentation to PDA, consistent with common neonatal complications associated with prematurity.\n   - Provides a detailed diagnostic basis, considering history, physical examination, and findings from investigations.\n   - Suggests a logical treatment plan following the standard approach to managing PDA with NSAIDs.\n   - Offers a thoughtful prognosis assessment considering both PDA treatment and potential prematurity complications.\n\n4. **Weaknesses:**\n   - The focus on \"Indomethacin\" as the ground truth suggests the primary recognition needed was the treatment rather than just the diagnosis of PDA, which wasn't highlighted sufficiently.\n   - Minor oversight in not stressing that indomethacin is directly related to and crucial for therapeutic closure of the PDA, serving potentially as the cornerstone of the diagnosis rather than merely a part of the treatment plan.",
+  "token_usage": {
+    "hypothesis": 496,
+    "test_chooser": 840,
+    "final_diagnosis": 817,
+    "judge": 963,
+    "total": 3116
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The child was born via cesarean section due to reduced movement and a non-reassuring fetal heart tracing.",
+          "APGAR scores were 6 and 8 at 1 and 5 minutes, respectively.",
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** RDS is common in preterm infants due to surfactant deficiency.",
+          "- **Supporting Evidence:** Poor feeding and respiratory distress can signal an early-onset neonatal infection."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** A chest X-ray is crucial to assess for respiratory distress syndrome, which is highly probable in this preterm infant due to surfactant deficiency.",
+          "It provides visual information on lung aeration, atelectasis (common in RDS), and can also show signs of early-onset neonatal infection such as pneumonia."
+        ],
+        "final_diagnosis_snippets": [
+          "Patent Ductus Arteriosus (PDA) leading to heart failure and respiratory distress.",
+          "- The newborn is premature, born at 29 weeks' gestation, which increases her risk for PDA due to incomplete closure of the ductus arteriosus."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- Laboratory tests: Complete blood count, blood cultures, and a chest X-ray to evaluate for lung pathology."
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "- **Rationale:** A chest X-ray is crucial to assess for respiratory distress syndrome, which is highly probable in this preterm infant due to surfactant deficiency."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray shows clear lungs with no signs of congestion or consolidation, but echocardiogram indicating enlargement of the left atrium and ventricle, which is indicative of volume overload and increased flow on the left side due to PDA.",
+          "- Normal heart size on the chest X-ray, but echocardiogram confirms structural involvement likely due to PDA."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 4-day-old newborn girl, born at 29 weeks' gestation, presents with poor feeding and respiratory distress.",
+    "full_case_details": "A newborn girl develops poor feeding and respiratory distress 4 days after delivery. She was born at a gestational age of 29 weeks. The child was born via cesarean section due to reduced movement and a non-reassuring fetal heart tracing. APGAR scores were 6 and 8 at 1 and 5 minutes, respectively. Her vitals are as follows: Blood pressure 67/39 mm Hg, Heart rate 160/min, Respiratory rate 60/min. The newborn appears uncomfortable with a rapid respiratory rate and mild cyanosis of the fingers and toes. She also has nasal flaring and grunting. Her legs appear edematous. The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size appears normal, and the mediastinum is not widened. The diaphragm is well-defined, and there is no evidence of pleural effusion. The bony structures, including the ribs and spine, show no fractures or abnormalities. An echocardiogram shows enlargement of the left atrium and ventricle.",
+    "ground_truth": "Indomethacin"
+  }
+}

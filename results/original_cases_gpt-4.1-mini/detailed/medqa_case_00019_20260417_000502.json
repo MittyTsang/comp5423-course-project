@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00019",
+  "timestamp": "2026-04-17T00:04:17.950295",
+  "source_case_file": "cases\\original_cases\\medqa_case_00019.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Capecitabine",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Disease Progression/Metastatic Recurrence  \n- Probability: 50%  \n- Supporting evidence: History of metastatic breast cancer; recent completion of mastectomy and chemotherapy; high risk of recurrence or further metastasis within months.\n\nb) Treatment-related complications (e.g., chemotherapy-induced cardiotoxicity, lymphedema, or neuropathy)  \n- Probability: 30%  \n- Supporting evidence: Recent chemotherapy known to cause cardiotoxicity or neuropathy; surgical history predisposing to lymphedema.\n\nc) Opportunistic infection or secondary malignancy  \n- Probability: 20%  \n- Supporting evidence: Immunosuppressed state post-chemotherapy; increased risk for infections or secondary cancers.\n\n2. Key Information Needed for Further Evaluation:  \n- Reason for presentation: specific symptoms or complaints  \n- Physical examination findings, including surgical site and lymphatic system  \n- Imaging and laboratory results since last follow-up  \n- Details of chemotherapy regimen and any known side effects experienced  \n- Cardiac evaluation if symptoms suggest cardiotoxicity (e.g., echocardiogram)  \n- Screening for infection or new malignancies if clinically indicated",
+  "test_chooser_result": "Recommended Diagnostic Tests for This Patient:\n\n1. **Contrast-enhanced imaging (e.g., PET-CT or CT chest/abdomen/pelvis)**  \n   - *Rationale:* The highest probability diagnosis is disease progression or metastatic recurrence. Imaging is essential to detect new or enlarging metastatic lesions. PET-CT offers functional imaging and whole-body assessment, useful in metastatic breast cancer surveillance. CT is less expensive but may miss some metabolically active lesions.  \n   - *Cost-effectiveness:* Considering the high likelihood and clinical importance of detecting recurrence, this is a cost-effective first step to guide further management.\n\n2. **Echocardiogram (Transthoracic Echocardiography)**  \n   - *Rationale:* Chemotherapy agents, especially anthracyclines or HER2-targeted therapies, pose a risk of cardiotoxicity. Even if asymptomatic, baseline or screening echocardiography helps evaluate left ventricular function. Early detection of cardiotoxicity can prompt treatment modifications to prevent irreversible damage.  \n   - *Cost-effectiveness:* Echocardiography is relatively low-cost, non-invasive, and has high clinical impact in this context.\n\n3. **Complete Blood Count (CBC) with Differential and Basic Infectious Workup (as clinically indicated)**  \n   - *Rationale:* To evaluate for opportunistic infection or bone marrow suppression post-chemotherapy. CBC abnormalities may prompt further infectious or hematologic evaluation. If patient reports symptoms such as fever, cough, or localized pain, targeted infectious screening (e.g., blood cultures, chest X-ray) can be added.  \n   - *Cost-effectiveness:* CBC is inexpensive and valuable as an initial screen for infection or treatment-related hematologic effects.\n\n---\n\n**Priority Ranking:**\n\n1. Contrast-enhanced imaging (PET-CT or CT)  \n2. Echocardiogram  \n3. CBC with differential (plus infectious workup if symptomatic)\n\n---\n\n**Summary:**  \nStart with imaging to assess recurrence given the highest probability and clinical urgency. Follow with cardiac assessment to detect treatment toxicity. Basic laboratory evaluation to rule out infection or hematologic abnormalities follows next, especially if new symptoms arise. This approach balances clinical yield and cost-effectiveness.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nMetastatic breast cancer with new pulmonary and hepatic metastases after mastectomy and adjuvant chemotherapy, currently on treatment with methotrexate.\n\n2. **Diagnostic Basis:**  \n- **History:**  \n  - 54-year-old woman with known metastatic breast cancer  \n  - Underwent mastectomy 6 months ago  \n  - Received prior chemotherapy with doxorubicin and paclitaxel  \n  - Presented for follow-up evaluation  \n- **Physical Examination:**  \n  - Findings may include signs related to metastatic disease (e.g., potential hepatomegaly, respiratory findings), but specific exam details are not provided.  \n- **Investigations:**  \n  - Chest CT demonstrating new metastases in the lungs and liver  \n  - Introduction of a drug that inhibits deoxythymidine monophosphate formation causing deoxyuridine triphosphate accumulation; the description is consistent with methotrexate (an antimetabolite, folic acid antagonist) or another antifolate agent used in adjuvant therapy.\n\n3. **Disease Staging/Severity:**  \n- Stage IV breast cancer given distant metastases in lungs and liver (new since last treatment).  \n- Progressive metastatic breast cancer despite initial locoregional treatment and chemotherapy.\n\n4. **Treatment Recommendations:**  \n- Continue systemic therapy tailored to metastatic breast cancer; current mention of an antifolate agent (likely methotrexate) that inhibits thymidylate synthase.  \n- Avoid folic acid supplementation concurrently with this drug to prevent reduction in therapeutic efficacy and increased toxicity.  \n- Consider supportive care and symptom management.  \n- Evaluate receptor status (ER, PR, HER2) for further targeted therapies if not already done or if receptor status has changed.  \n- Possible options include hormone therapy if hormone receptor positive, HER2-targeted agents if HER2 positive, or additional chemotherapy regimens.  \n- Multidisciplinary team approach involving oncology, palliative care as needed.\n\n5. **Prognosis Assessment:**  \n- Prognosis is poor given the presence of new distant metastases shortly after mastectomy and chemotherapy, indicating aggressive disease progression.  \n- Median survival in metastatic breast cancer varies widely depending on tumor biology, receptor status, and response to therapy but is generally measured in months to a few years.  \n- Close monitoring and adjustment of therapy aiming for disease control and quality of life improvement are essential.\n\n---\n\n**Summary:**  \nThis 54-year-old woman with metastatic breast cancer has disease progression with new lung and liver metastases 6 months post-mastectomy and chemotherapy. She is currently on an antifolate adjuvant therapy (likely methotrexate) which blocks thymidylate synthase, explaining the biochemical profile and recommendation to avoid folic acid. Given stage IV disease with visceral metastases, she requires ongoing systemic therapy, possibly with additional targeted strategies, and palliative management. Prognosis remains guarded.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies metastatic breast cancer with new pulmonary and hepatic metastases and notes prior treatments including mastectomy and chemotherapy. However, it incorrectly identifies the current treatment as methotrexate (an antifolate agent) and states it inhibits thymidylate synthase. Methotrexate primarily inhibits dihydrofolate reductase, not thymidylate synthase. More importantly, the ground truth diagnosis is Capecitabine, an oral prodrug converted to 5-FU which inhibits thymidylate synthase directly, distinct from methotrexate’s mechanism. The AI's diagnostic basis misunderstands the biochemical mechanism of the current treatment and mislabels the drug class. This represents a fundamental error about treatment identification and mechanism of action. While disease staging and treatment strategy discussions are broadly appropriate for metastatic breast cancer, the core diagnostic and therapeutic attribution error significantly undermines the accuracy.\n\n3. Strengths of AI diagnosis:  \n- Correct identification of metastatic breast cancer progression with new lung and liver metastases.  \n- Appropriate emphasis on disease staging (Stage IV) and prognosis considerations.  \n- Reasonable discussion about multidisciplinary care, receptor status evaluation, and systemic therapy adjustment.  \n- Inclusion of supportive care and symptom management as part of treatment approach.\n\n4. Weaknesses:  \n- Misidentification of current chemotherapy as methotrexate instead of Capecitabine.  \n- Incorrect or imprecise explanation of drug mechanism inhibiting thymidylate synthase; methotrexate is a folic acid antagonist affecting dihydrofolate reductase, not thymidylate synthase inhibition.  \n- Overlooks the specific drug (Capecitabine) that is the ground truth diagnosis, resulting in a major diagnostic error.  \n- Leads to inappropriate recommendations regarding folic acid supplementation linked to methotrexate rather than fluoropyrimidine therapy.  \n\nOverall, despite good clinical context and staging description, the critical medication and mechanism of action error render the diagnosis largely incorrect.",
+  "token_usage": {
+    "hypothesis": 345,
+    "test_chooser": 788,
+    "final_diagnosis": 826,
+    "judge": 1137,
+    "total": 3096
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 54-year-old woman with metastatic breast cancer presents for follow-up 6 months after mastectomy and chemotherapy.",
+          "She had a mastectomy 6 months ago and received chemotherapy with doxorubicin and paclitaxel.",
+          "A CT scan of the chest shows new metastases in the lungs and liver."
+        ],
+        "hypothesis_snippets": [
+          "a) Disease Progression/Metastatic Recurrence  \n- Probability: 50%  \n- Supporting evidence: History of metastatic breast cancer; recent completion of mastectomy and chemotherapy; high risk of recurrence or further metastasis within months.",
+          "c) Opportunistic infection or secondary malignancy  \n- Probability: 20%  \n- Supporting evidence: Immunosuppressed state post-chemotherapy; increased risk for infections or secondary cancers."
+        ],
+        "test_chooser_snippets": [
+          "**Contrast-enhanced imaging (e.g., PET-CT or CT chest/abdomen/pelvis)**",
+          "Imaging is essential to detect new or enlarging metastatic lesions."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:**  \nMetastatic breast cancer with new pulmonary and hepatic metastases after mastectomy and adjuvant chemotherapy, currently on treatment with methotrexate.",
+          "- Underwent mastectomy 6 months ago"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "If patient reports symptoms such as fever, cough, or localized pain, targeted infectious screening (e.g., blood cultures, chest X-ray) can be added."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 54-year-old woman with metastatic breast cancer presents for follow-up 6 months after mastectomy and chemotherapy.",
+    "full_case_details": "A 54-year-old woman with metastatic breast cancer comes to the physician for a follow-up examination. She had a mastectomy 6 months ago and received chemotherapy with doxorubicin and paclitaxel. A CT scan of the chest shows new metastases in the lungs and liver. Adjuvant therapy is initiated with a drug that inhibits the formation of deoxythymidine monophosphate and results in the accumulation of deoxyuridine triphosphate. The patient is advised to avoid folic acid supplementation while receiving this drug in order to prevent the toxic effects of this drug.",
+    "ground_truth": "Capecitabine"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00235",
+  "timestamp": "2026-04-17T00:07:31.863127",
+  "source_case_file": "cases\\original_cases\\medqa_case_00235.json",
+  "model": "gpt-4o",
+  "ground_truth": "Incision and drainage",
+  "hypothesis_result": "Certainly. Here are the top three differential diagnoses for the case presented:\n\n1. **Acute Streptococcal Pharyngitis (Strep Throat)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient is within the common age range for streptococcal pharyngitis. The sore throat and difficulty swallowing are classic symptoms, with a potential exacerbation due to secondary bacterial infection or inadequate initial treatment.\n\n2. **Infectious Mononucleosis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The prolonged sore throat and difficulty swallowing could be indicative of infectious mononucleosis caused by Epstein-Barr virus. Adolescents are frequently affected, and symptoms often worsen due to immune system activity combating the virus.\n\n3. **Peritonsillar Abscess**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** A rapid worsening of symptoms over the past 2 days raises suspicion for a complication of tonsillitis, such as a peritonsillar abscess, particularly if there is unilateral throat swelling, muffled voice (hot potato voice), or trismus.\n\n**Key Information Needed for Further Evaluation:**\n\n- **Physical Examination Findings:** Inspection of the throat for tonsillar swelling, exudates, or abscess formation.\n- **Lymph Node Assessment:** Evaluation for cervical lymphadenopathy, especially posterior cervical nodes.\n- **Full Symptom History:** Fever presence and pattern, fatigue, abdominal pain, or rash.\n- **Laboratory Tests:** Results of a rapid streptococcal antigen test or throat culture, complete blood count with differential, and monospot test (heterophile antibodies).\n- **Imaging:** If indicated, a neck ultrasound or CT scan to rule out an abscess.\n- **Time Course and Treatment History:** Previous medical interventions and their effects, if any.",
+  "test_chooser_result": "Given the differential diagnoses, here are the recommended diagnostic tests:\n\n1. **Rapid Streptococcal Antigen Test**\n   - **Rationale:** This test is quick and cost-effective, allowing for immediate identification of group A streptococcal infection. With streptococcal pharyngitis as the most probable diagnosis, this test will help confirm or rule out the condition promptly, guiding further management.\n   - **Priority Ranking:** 1\n\n2. **Monospot Test (Heterophile Antibody Test)**\n   - **Rationale:** A monospot test is valuable for diagnosing infectious mononucleosis. Given the patient's age and prolonged sore throat, ruling out or confirming Epstein-Barr virus infection is crucial. It provides rapid results, but may have false negatives in early stages of the disease.\n   - **Priority Ranking:** 2\n\n3. **Throat Examination and Neck Ultrasound**\n   - **Rationale:** Physical examination will provide insight into any visible abnormalities such as exudates or asymmetry suggestive of peritonsillar abscess. If suspicion remains high for an abscess, a neck ultrasound offers non-invasive confirmation. While a CT scan is more definitive, it is more costly and involves radiation exposure, hence prioritizing the ultrasound.\n   - **Priority Ranking:** 3\n\n**Order of Testing:**\n1. Conduct a physical examination and rapid streptococcal antigen test immediately due to the high likelihood and potential for straightforward treatment.\n2. Depending on rapid strep results, proceed with monospot testing if streptococcal infection is ruled out or if test results are inconclusive.\n3. If signs strongly indicate a peritonsillar abscess from either examination or worsening symptoms, quickly follow with a neck ultrasound to guide potential surgical intervention, especially if imaging confirms abscess formation. \n\nThese tests balance diagnostic accuracy, cost-effectiveness, and non-invasiveness, addressing the most likely causes with potential for serious complications.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Peritonsillar abscess.\n\n2. **Diagnostic Basis:**\n   - **History:** The patient has a 3-week history of a sore throat and difficulty swallowing, with acute worsening in the last 2 days. His voice has a muffled quality, which is often described as a \"hot potato\" voice, a classic symptom of peritonsillar abscess.\n   - **Physical Examination:** The inability to fully open the mouth (trismus), along with drooling and the muffled voice, are suggestive of an abscess in the peritonsillar area.\n   - **Investigations:** The CT scan of the head shows a localized fluid collection with peripheral enhancement in the peritonsillar space, indicative of an abscess causing medial displacement of the tonsil and narrowing of the oropharyngeal airway.\n\n3. **Disease Staging/Severity:**\n   - Peritonsillar abscess is an acute complication of tonsillitis and represents a severe stage of infection. The presence of trismus and airway narrowing suggests significant local inflammation and potential airway compromise, indicating a severe presentation.\n\n4. **Treatment Recommendations:**\n   - **Drainage:** Needle aspiration or incision and drainage of the abscess is necessary to relieve symptoms and prevent further complications.\n   - **Antibiotic Therapy:** Initiate broad-spectrum intravenous antibiotics to cover common pathogens, such as Group A Streptococcus and anaerobes. Options include amoxicillin-clavulanate or clindamycin.\n   - **Supportive Care:** Pain management and hydration, as the patient may have difficulty swallowing.\n\n5. **Prognosis Assessment:**\n   - With appropriate and timely drainage and antibiotic therapy, the prognosis for a peritonsillar abscess is generally excellent. Most patients recover fully without sequelae. Early intervention is critical to prevent complications such as further airway obstruction or spread of infection. Regular follow-up is advised to ensure resolution and to watch for any recurring symptoms.",
+  "judge_evaluation": "1. **Score (1-5):** 4\n\n2. **Justification:**\n   The AI-generated diagnosis of peritonsillar abscess is consistent with the provided \"Ground Truth Diagnosis\" of incision and drainage. The AI correctly identifies clinical signs such as sore throat, difficulty swallowing, muffled voice, trismus, drooling, and findings from the CT scan, which strongly suggest the presence of a peritonsillar abscess. These elements are all typical of the condition and match the necessary treatment of incision and drainage. However, the specific mention of \"incision and drainage\" as a standalone diagnosis slightly differs, as it refers to the procedural intervention rather than the underlying condition itself.\n\n3. **Strengths of AI diagnosis:**\n   - Comprehensive evaluation of the patient's history, symptoms, physical examination, and imaging studies.\n   - Accurate identification of peritonsillar abscess, supported by clear diagnostic reasoning and common clinical signs like trismus and \"hot potato\" voice.\n   - Correct recommendation for immediate surgical intervention (needle aspiration or incision and drainage) and antibiotic therapy.\n   - Clear description of the prognosis and rationale for timely management to prevent complications.\n\n4. **Weaknesses (if any):**\n   - The final AI diagnosis did not directly align with the \"Ground Truth Diagnosis\" of incision and drainage, which caused a slight deviation. It could have explicitly tied the need for incision and drainage to resolving the peritonsillar abscess.\n   - While the treatment recommendations are spot-on, the focus could have incorporated the connection between the diagnosis (peritonsillar abscess) and the procedure (incision and drainage) more explicitly.",
+  "token_usage": {
+    "hypothesis": 492,
+    "test_chooser": 892,
+    "final_diagnosis": 692,
+    "judge": 867,
+    "total": 2943
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT of the head shows a localized fluid collection with peripheral enhancement in the peritonsillar space, consistent with an abscess causing medial displacement of the tonsil and narrowing of the oropharyngeal airway"
+        ],
+        "hypothesis_snippets": [
+          "The sore throat and difficulty swallowing are classic symptoms, with a potential exacerbation due to secondary bacterial infection or inadequate initial treatment.",
+          "**Infectious Mononucleosis**"
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** This test is quick and cost-effective, allowing for immediate identification of group A streptococcal infection.",
+          "- **Rationale:** A monospot test is valuable for diagnosing infectious mononucleosis."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** The CT scan of the head shows a localized fluid collection with peripheral enhancement in the peritonsillar space, indicative of an abscess causing medial displacement of the tonsil and narrowing of the oropharyngeal airway.",
+          "- Peritonsillar abscess is an acute complication of tonsillitis and represents a severe stage of infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 15-year-old boy presents with a 3-week history of sore throat and difficulty swallowing, which acutely worsened 2 days ago.",
+    "full_case_details": "A 15-year-old boy presents with a sore throat and difficulty swallowing. The patient says he has had a sore throat over the last 3 weeks. Two days ago it became acutely more painful. There is no significant past medical history nor current medications. The vital signs include: temperature 38.2°C (100.8°F), blood pressure 100/70 mm Hg, pulse 101/min, respiratory rate 26/min, and oxygen saturation 99% on room air. Physical examination reveals an inability to fully open his mouth (trismus) and drooling. The patient’s voice has a muffled quality. CT of the head shows a localized fluid collection with peripheral enhancement in the peritonsillar space, consistent with an abscess causing medial displacement of the tonsil and narrowing of the oropharyngeal airway",
+    "ground_truth": "Incision and drainage"
+  }
+}

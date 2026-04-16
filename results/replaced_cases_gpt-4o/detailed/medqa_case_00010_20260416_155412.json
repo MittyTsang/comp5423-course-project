@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00010",
+  "timestamp": "2026-04-16T15:53:50.301366",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00010.json",
+  "model": "gpt-4o",
+  "ground_truth": "Oral azithromycin",
+  "hypothesis_result": "1. **Differential Diagnoses:**\n\n   a. **Diagnosis Name:** Infectious Mononucleosis  \n      - **Probability Estimate:** 40%  \n      - **Supporting Evidence:** Fatigue and headache are common symptoms of infectious mononucleosis, especially in young adults. The presence of a dry cough can occasionally accompany this condition. This viral infection often presents with malaise and can last for several weeks.\n\n   b. **Diagnosis Name:** Mycoplasma Pneumonia  \n      - **Probability Estimate:** 35%  \n      - **Supporting Evidence:** Mycoplasma pneumonia is known for causing respiratory symptoms like a dry cough and headache. While fatigue is not the hallmark symptom, it can accompany this atypical pneumonia, especially in young adults. The subacute onset is consistent with the 3-week history.\n\n   c. **Diagnosis Name:** Primary Hypothyroidism  \n      - **Probability Estimate:** 25%  \n      - **Supporting Evidence:** Fatigue and headache can be prominent in hypothyroidism, and while a dry cough is less typical, it might be secondary to another condition like post-nasal drip if hypothyroidism is affecting other systems. Young women are commonly affected by this condition.\n\n2. **Key Information Needed for Further Evaluation:**\n\n   - Detailed history of any associated symptoms such as fever, sore throat, lymphadenopathy, or other systemic symptoms.\n   - Recent viral or bacterial illnesses, and history of contact with sick individuals.\n   - Comprehensive review of systems, focusing on any weight changes, sleep disturbances, muscle aches, or gastrointestinal symptoms.\n   - Physical examination findings, including lymphadenopathy, skin changes, thyroid examination, and respiratory auscultation.\n   - Relevant laboratory tests, including a complete blood count, thyroid function tests (TSH, free T4), and possibly a monospot test or specific respiratory pathogen panel.\n   - Consideration of lifestyle factors, such as stress level, sleep quality, and recent travel history, which could contribute to fatigue and overall presentation.",
+  "test_chooser_result": "Based on the provided case information and differential diagnoses, here are the most valuable diagnostic tests to consider, along with their rationale and priority ranking:\n\n1. **Thyroid Function Tests (TSH and Free T4)**\n   - **Rationale:** Primary hypothyroidism is a reasonably possible diagnosis in this young woman, and thyroid function tests are the most direct method to confirm or rule out this condition. Fatigue and headache are common symptoms of hypothyroidism, which is treatable with hormone replacement therapy. These tests are cost-effective and provide quick results.\n   - **Priority Ranking:** 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** A complete blood count can reveal leukocytosis or atypical lymphocytes indicative of infectious mononucleosis. It can also hint at anemia, which might contribute to fatigue. The test is inexpensive, widely available, and provides essential information that supports subsequent decision-making for further diagnostics or treatment.\n   - **Priority Ranking:** 2\n\n3. **Monospot Test**\n   - **Rationale:** Given that infectious mononucleosis is the most probable diagnosis at 40%, a monospot test is specifically aimed at detecting heterophile antibodies typically present in this condition. While it is less definitive in patients younger than 4 years or older than 30, it is suitable for this patient's age group and provides a rapid, straightforward result.\n   - **Priority Ranking:** 3\n\nThese tests are prioritized based on their ability to either confirm or exclude the highest-probability conditions efficiently and cost-effectively. They also provide valuable insights that will guide further diagnostic or therapeutic interventions if necessary.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Mycoplasma pneumonia (caused by *Mycoplasma pneumoniae*)\n\n2. **Diagnostic Basis:**\n   - **History:** The patient presents with a 3-week history of fatigue, headache, and dry cough, all of which are common symptoms of atypical pneumonia.\n   - **Physical Exam:** Mild inspiratory crackles in both lung fields suggest respiratory involvement, despite the lack of significant findings on chest X-ray. Fever is noted with a temperature of 37.8°C.\n   - **Investigations:** \n     - Chest X-ray: Lungs appear clear with no visible signs of consolidation or masses, which aligns with atypical pneumonia often having subtle radiographic changes.\n     - Sputum Gram stain: No organisms seen, which is typical as Mycoplasma does not have a cell wall and hence cannot be seen with a Gram stain.\n     - Sputum Culture: Growth on a medium enriched with yeast extract, horse serum, cholesterol, and penicillin G, typical for Mycoplasma pneumoniae, showing colonies resembling fried eggs, a characteristic appearance of *Mycoplasma pneumoniae* colonies.\n\n3. **Disease Staging/Severity:**\n   - In this case, the severity can be considered mild to moderate given the patient's symptoms and physical findings. The absence of severe respiratory distress, significant fever, or systemic involvement suggests a less severe form.\n\n4. **Treatment Recommendations:**\n   - Antibiotic therapy is appropriate for treating Mycoplasma pneumonia. Recommended options include:\n     - Azithromycin (typically preferred due to good tolerability)\n     - Doxycycline\n     - Alternatives such as levofloxacin or moxifloxacin, particularly if there are contraindications for macrolides or tetracyclines.\n   - Supportive care including hydration and antipyretics like acetaminophen for fever and headache.\n\n5. **Prognosis Assessment:**\n   - The prognosis for Mycoplasma pneumonia is generally excellent in a young and otherwise healthy individual. Most recover completely with appropriate treatment and supportive care. Follow-up to ensure resolution of symptoms and potential repeat chest imaging may be warranted if symptoms persist beyond expected recovery.",
+  "judge_evaluation": "1. **Score:** 4 - Mostly correct, minor details differ\n\n2. **Justification:**\n   The AI-generated diagnosis is mostly correct in associating the symptoms and the diagnostic tests with Mycoplasma pneumonia. The final diagnosis of Mycoplasma pneumonia is consistent with the patient history of fatigue, headache, and dry cough, physical exam findings, and the results of laboratory investigations. The treatment recommendations align well with current medical practice for atypical pneumonia caused by Mycoplasma pneumoniae. However, the AI-generated diagnosis is not explicitly aligned with the ground truth which is \"Oral azithromycin\". While azithromycin is an appropriate treatment for Mycoplasma pneumonia, the diagnosis itself should have been related to the ground truth.\n\n3. **Strengths of AI diagnosis:**\n   - **Accurate Recognition of Symptoms and Disease Pathophysiology:** The AI correctly identified the clinical presentation of Mycoplasma pneumonia such as fatigue, headache, and dry cough.\n   - **Appropriate Diagnostic Tests:** The AI appropriately discussed the utility of investigation findings like the characteristic appearance of colonies on selective culture media.\n   - **Treatment Recommendations:** The AI provided suitable first-line antibiotic options and supportive care strategies for respiratory infections like Mycoplasma pneumonia.\n\n4. **Weaknesses:**\n   - **Interpretation Discrepancy with Ground Truth:** The AI diagnosis leaned slightly more toward clinical presentation rather than explicitly mentioning the ground truth of 'Oral azithromycin'. Although azithromycin is part of the treatment, the element of diagnosis should have been closely linked to this.\n   - **Lack of Explicit Clinical Context Alignment:** While azithromycin is mentioned as a treatment, it’s important to ensure the link between ground truth and AI diagnosis is clear with respect to the broader clinical decision making. Transitioning between identifying the condition and its treatment could have been more explicitly delineated in context to the ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 510,
+    "test_chooser": 844,
+    "final_diagnosis": 742,
+    "judge": 964,
+    "total": 3060
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities..",
+          "Inoculation of the induced sputum on a cell-free medium that is enriched with yeast extract, horse serum, cholesterol, and penicillin G grows colonies that resemble fried eggs."
+        ],
+        "hypothesis_snippets": [
+          "**Diagnosis Name:** Infectious Mononucleosis",
+          "- **Supporting Evidence:** Fatigue and headache are common symptoms of infectious mononucleosis, especially in young adults."
+        ],
+        "test_chooser_snippets": [
+          "**Thyroid Function Tests (TSH and Free T4)**",
+          "- **Rationale:** Primary hypothyroidism is a reasonably possible diagnosis in this young woman, and thyroid function tests are the most direct method to confirm or rule out this condition."
+        ],
+        "final_diagnosis_snippets": [
+          "- Sputum Culture: Growth on a medium enriched with yeast extract, horse serum, cholesterol, and penicillin G, typical for Mycoplasma pneumoniae, showing colonies resembling fried eggs, a characteristic appearance of *Mycoplasma pneumoniae* colonies.",
+          "Follow-up to ensure resolution of symptoms and potential repeat chest imaging may be warranted if symptoms persist beyond expected recovery."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- **Physical Exam:** Mild inspiratory crackles in both lung fields suggest respiratory involvement, despite the lack of significant findings on chest X-ray.",
+          "- Chest X-ray: Lungs appear clear with no visible signs of consolidation or masses, which aligns with atypical pneumonia often having subtle radiographic changes."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 27-year-old woman presents with a 3-week history of fatigue, headache, and dry cough.",
+    "full_case_details": "A typically healthy 27-year-old woman presents to the physician because of a 3-week history of fatigue, headache, and dry cough. She does not smoke or use illicit drugs. Her temperature is 37.8°C (100.0°F). Chest examination shows mild inspiratory crackles in both lung fields. The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size and shape appear normal. The diaphragm and costophrenic angles are sharp and well-defined. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no fractures or abnormalities.. A Gram stain of saline-induced sputum shows no organisms. Inoculation of the induced sputum on a cell-free medium that is enriched with yeast extract, horse serum, cholesterol, and penicillin G grows colonies that resemble fried eggs.",
+    "ground_truth": "Oral azithromycin"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00015",
+  "timestamp": "2026-04-16T15:53:50.302230",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00015.json",
+  "model": "gpt-4o",
+  "ground_truth": "13-valent pneumococcal conjugate vaccine",
+  "hypothesis_result": "1. **Post-Splenectomy Infection (Overwhelming Post-Splenectomy Infection - OPSI)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The absence of the spleen increases the risk of life-threatening infections, particularly due to encapsulated organisms. The risk is highest in the first few years post-splenectomy.\n   \n2. **Deep Vein Thrombosis (DVT)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Post-splenectomy patients are at risk for thromboembolic events due to changes in blood composition and circulation. Prolonged immobilization after a surgical event further increases this risk.\n\n3. **Subdiaphragmatic Abscess**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** The location of the splenectomy procedure increases the risk of intra-abdominal infections, which can lead to abscess formation. This is especially relevant in the early post-operative period.\n\n**Key Information Needed for Further Evaluation:**\n- Any symptoms of infection: fever, chills, or localized pain\n- Presence of any swelling, tenderness, or pain in the legs\n- Detailed surgical and post-operative course, including any complications or additional procedures\n- Current medications, especially prophylactic antibiotics and anticoagulants\n- Vaccination status, specifically against pneumococcus, Haemophilus influenzae type b, and meningococcus",
+  "test_chooser_result": "For the evaluation of this post-splenectomy patient, it's crucial to consider both the risk of infections and thromboembolic complications. Given the differential diagnosis and the estimated probabilities, I recommend prioritizing diagnostic tests that focus on the most immediate threats to the patient's health. Here's a prioritized list of tests:\n\n1. **Complete Blood Count (CBC) with Differential**\n   - **Rationale:** A CBC can provide valuable information regarding a possible infection, especially in the context of overwhelming post-splenectomy infection (OPSI). White blood cell count and differential can indicate bacterial infections and help assess the patient's overall blood health and immune response. Additionally, platelet counts are important given the risk of thromboembolic events.\n   - **Priority Ranking:** 1\n   - **Cost-effectiveness:** This test offers a broad assessment and is relatively inexpensive, making it a cost-effective initial test.\n\n2. **D-dimer Test**\n   - **Rationale:** A D-dimer test is useful for ruling out deep vein thrombosis (DVT), which is a common thromboembolic complication post-splenectomy. Elevated D-dimer levels can indicate thrombotic activity, necessitating further imaging studies if positive.\n   - **Priority Ranking:** 2\n   - **Cost-effectiveness:** While the D-dimer test is not specific for DVT, it is highly sensitive and relatively inexpensive. It can help rule out thrombosis and avoid unnecessary imaging in presumable cases.\n\n3. **Ultrasound of the Abdomen**\n   - **Rationale:** An abdominal ultrasound can detect subdiaphragmatic abscess formation, examining post-surgical complications within the abdominal cavity. It's non-invasive and can similarly provide insights into potential fluid collections or abscesses.\n   - **Priority Ranking:** 3\n   - **Cost-effectiveness:** Though more expensive than purely lab-based tests, an ultrasound is less costly and invasive compared to CT scans. It offers critical information on the abdominal area, especially indicated in the case of post-surgical abscesses.\n\nThese tests are prioritized based on their ability to quickly rule out urgent complications (infection and DVT) and assess post-surgical healing, combining sensitivity and cost-effectiveness. Follow-up based on results should guide further diagnostic and therapeutic actions. Additionally, if the patient shows signs of infection or other specific symptoms, cultures and imaging studies may be warranted.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Status post-splenectomy due to trauma from a motor vehicle collision.\n\n2. **Diagnostic Basis:**\n   - **History:** The patient was involved in a motor vehicle accident, resulting in loss of consciousness, hypotension, and tachycardia, which are indicative of potential internal bleeding and possibly splenic injury.\n   - **Physical Exam:** At the time of the accident, the patient's vitals indicated acute blood loss, leading to hypotensive shock, which was subsequently stabilized post-surgery.\n   - **Investigations:** A CT scan of the abdomen was performed, showing normal liver, kidneys, and abdominal vessels, but notably excluded the spleen due to splenectomy. The imaging ruled out other potential abdominal injuries and complications such as masses, lesions, bowel obstruction, or fractures of the vertebral column.\n\n3. **Disease Staging/Severity:**\n   - Given that the splenectomy was performed emergently due to traumatic injury, the case is acute and resolved with surgical intervention. There is no traditional staging applicable as this relates to the physical removal of the spleen rather than a progressive disease process.\n\n4. **Treatment Recommendations (Brief):**\n   - **Vaccinations:** Ensure updated vaccines, especially pneumococcal, meningococcal, and Haemophilus influenzae type B, to prevent overwhelming post-splenectomy infection (OPSI).\n   - **Prophylactic Antibiotics:** Consider providing prophylactic antibiotics for certain situations, particularly in travel or if febrile.\n   - **Education:** Inform the patient about the increased risk of infection due to the lack of splenic function and advise on seeking prompt medical attention for fevers or signs of infection.\n   - **Regular Follow-up:** Schedule regular follow-up appointments to monitor overall health and manage any potential complications from asplenia.\n\n5. **Prognosis Assessment:**\n   - Generally favorable if managed appropriately post-splenectomy. The patient should be educated about the increased lifelong risk for certain infections due to the absence of the spleen. With adherence to vaccination schedules and precautions against infection, the patient can lead a normal, healthy life. Expect recovery without complications from the splenectomy itself, provided there is no negligence in infection prevention measures.",
+  "judge_evaluation": "1. **Score:** 1 - Completely incorrect\n\n2. **Justification:** The ground truth diagnosis relates to the administration of the 13-valent pneumococcal conjugate vaccine, while the AI-generated diagnosis fails to address vaccination directly. Instead, it introduces an unrelated medical context involving a splenectomy due to trauma, which is irrelevant to the specific vaccine-focused diagnosis.\n\n3. **Strengths of AI Diagnosis:** \n   - The AI provides a thorough evaluation of a post-splenectomy scenario, which is detailed in terms of history, diagnostic basis, treatment recommendations, and prognosis. This shows a clear understanding of managing patients who underwent splenectomy, including the importance of vaccinations such as pneumococcal.\n\n4. **Weaknesses:** \n   - Completely misses the ground truth focus on the 13-valent pneumococcal conjugate vaccine. The AI diagnosis does not recognize or mention the vaccine in the context of its usage, indications, or contraindications.\n   - It provides a comprehensive narrative on post-splenectomy management, which is displaced from the intended vaccine diagnosis, demonstrating a lack of alignment with the core diagnostic question.\n   - The AI diagnosis introduces a clinical scenario that is unrelated, steering the evaluation in the wrong direction with no relevance to the intended vaccination topic.",
+  "token_usage": {
+    "hypothesis": 391,
+    "test_chooser": 872,
+    "final_diagnosis": 759,
+    "judge": 850,
+    "total": 2872
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 29-year-old man presents for post-discharge follow-up after a motor vehicle collision and emergency splenectomy.",
+          "The image is a CT scan of the abdomen.",
+          "The bowel loops show no signs of obstruction or abnormal dilation."
+        ],
+        "hypothesis_snippets": [
+          "**Post-Splenectomy Infection (Overwhelming Post-Splenectomy Infection - OPSI)**",
+          "- **Supporting Evidence:** The absence of the spleen increases the risk of life-threatening infections, particularly due to encapsulated organisms."
+        ],
+        "test_chooser_snippets": [
+          "For the evaluation of this post-splenectomy patient, it's crucial to consider both the risk of infections and thromboembolic complications.",
+          "- **Rationale:** A CBC can provide valuable information regarding a possible infection, especially in the context of overwhelming post-splenectomy infection (OPSI)."
+        ],
+        "final_diagnosis_snippets": [
+          "- Status post-splenectomy due to trauma from a motor vehicle collision.",
+          "- **Investigations:** A CT scan of the abdomen was performed, showing normal liver, kidneys, and abdominal vessels, but notably excluded the spleen due to splenectomy."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 29-year-old man presents for post-discharge follow-up after a motor vehicle collision and emergency splenectomy.",
+    "full_case_details": "A 29-year-old man presents to the primary care clinic in June for post-discharge follow-up. The patient was recently admitted to the hospital after a motor vehicle collision. At that time he arrived at the emergency department unconscious, hypotensive, and tachycardic. The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and shape. There is no evidence of any abnormal masses or lesions within these organs. The abdominal aorta and inferior vena cava are also visible and appear to be of normal caliber. The bowel loops show no signs of obstruction or abnormal dilation. There is no free air or fluid in the peritoneal cavity. The vertebral column appears intact without any fractures or deformities.; he was taken to the operating room for emergency splenectomy. Since that time he has recovered well without complications. Prior to the accident, he was up-to-date on all of his vaccinations.",
+    "ground_truth": "13-valent pneumococcal conjugate vaccine"
+  }
+}

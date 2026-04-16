@@ -1,0 +1,84 @@
+{
+  "case_id": "medqa_case_00065",
+  "timestamp": "2026-04-16T15:54:36.663057",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00065.json",
+  "model": "gpt-4o",
+  "ground_truth": "Laparotomy",
+  "hypothesis_result": "1. **Paralytic Ileus**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient has experienced abdominal fullness, bloating, and inability to pass stool or flatus following a major surgery (coronary artery bypass graft), which are classic symptoms of paralytic ileus. Postoperative ileus is a common complication, particularly after abdominal surgery or surgeries involving extensive manipulation of the bowel.\n\n2. **Mechanical Bowel Obstruction**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** Although less common than postoperative ileus in this setting, mechanical obstruction could result from adhesions or other complications related to the surgery. Symptoms align with the obstruction such as inability to pass stool or flatus; however, mechanical obstruction typically presents more acutely and might be accompanied by colicky pain, which is not mentioned.\n\n3. **Acute colonic pseudo-obstruction (Ogilvie's syndrome)**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** This condition involves significant bowel dilation without mechanical obstruction and occurs often in hospitalized or postoperative patients. The history of recent surgery and the symptoms are consistent with this diagnosis, although typically more common after orthopedic or trauma surgery.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed history of the postoperative course and any recent medications (opioids or anticholinergics can exacerbate ileus)\n- Physical examination findings including bowel sounds (absent or hypoactive suggests ileus, hyperactive suggests obstruction)\n- Abdominal imaging (X-ray or CT scan) to differentiate between paralytic ileus and mechanical obstruction\n- Laboratory tests (electrolyte imbalance can contribute to ileus)\n- History of previous abdominal surgeries or bowel issues",
+  "test_chooser_result": "To evaluate the patient effectively and differentiate between paralytic ileus, mechanical bowel obstruction, and acute colonic pseudo-obstruction, the following diagnostic tests are recommended:\n\n1. **Abdominal X-ray**\n   - **Rationale:** An abdominal X-ray is a cost-effective initial imaging test that can provide valuable information on bowel gas patterns and potential air-fluid levels. It is quick and non-invasive, offering insight into whether there is bowel dilation that could indicate an obstruction or pseudo-obstruction. It can highlight signs such as distended loops of bowel without air-fluid levels (suggestive of ileus) or transition points (suggestive of obstruction).\n   - **Priority Ranking:** 1\n\n2. **CT Scan of the Abdomen**\n   - **Rationale:** If the abdominal X-ray findings are inconclusive or suggestive of mechanical obstruction, a CT scan is necessary for more detailed visualization. CT imaging can provide information on the bowel structure, identify transition points, detect any masses, adhesions, or other obstructions, and differentiate between ileus and mechanical obstruction more definitively.\n   - **Priority Ranking:** 2\n\n3. **Electrolyte Panel**\n   - **Rationale:** Electrolyte imbalances, particularly hypokalemia and hypomagnesemia, can contribute to decreased bowel motility and should be corrected to improve ileus or pseudo-obstruction. An electrolyte panel is a cost-effective test to assess the patient's baseline metabolic status, ensuring there are no contributing factors from electrolyte disturbances.\n   - **Priority Ranking:** 3\n\nBy performing these diagnostic tests in order of priority, the clinical team can efficiently and economically proceed through the differential diagnosis, facilitating effective treatment planning tailored to the underlying cause of the patient's symptoms.",
+  "final_diagnosis": "1. **Final Diagnosis:** \n   - Small bowel obstruction secondary to a large abdominal mass, likely a neoplastic process given the CT findings of a large, irregularly shaped mass in the right lower quadrant.\n\n2. **Diagnostic Basis:**\n   - **History:** The patient developed symptoms of abdominal fullness, bloating, and inability to pass stool or flatus days after surgery, indicating a possible obstruction process postoperatively.\n   - **Physical Examination:** Distended, tympanic abdomen with guarding and rebound tenderness; hypoactive bowel sounds, all suggestive of abdominal pathology such as obstruction or infection.\n   - **Investigations:**\n     - **Abdominal X-ray:** Showed dilated loops of small bowel with air-fluid levels, consistent with small bowel obstruction.\n     - **Abdominal CT Scan:** Revealed a large, irregular right lower quadrant mass, with displacement but not obstruction of surrounding bowel loops. This helps differentiate the cause as a likely extrinsic compression or mass rather than intrinsic bowel pathology.\n\n3. **Disease Staging/Severity (if applicable):**\n   - Further investigation, such as a biopsy, would be necessary to determine the exact nature and staging of the mass, suspecting a neoplastic origin. Current imaging suggests a locally advanced and potentially malignant mass, given its size and effect on bowel positioning.\n\n4. **Treatment Recommendations (Brief):**\n   - **Initial Management:**\n     - Stabilize the patient by decompressing the bowel with nasogastric suction.\n     - Initiate intravenous fluid therapy to address dehydration and electrolyte imbalances.\n     - Maintain nil per os (NPO) status to rest the bowel.\n   - **Definitive Management:**\n     - Surgical consultation for potential resection of the mass and relief of obstruction, especially if malignancy is suspected.\n     - Multidisciplinary evaluation including oncology for further workup, potentially including biopsy, tumor markers, and further imaging to characterize the mass.\n   - **Medical Management:**\n     - Review and optimization of medications, considering potential alteration of chlorpromazine given its anticholinergic side effects on bowel motility.\n\n5. **Prognosis Assessment:**\n   - The overall prognosis is dependent on the etiology and staging of the mass. If malignant, prognosis varies widely depending on type and extent of disease at the time of diagnosis and response to treatment.\n   - If benign, surgical resection may lead to full recovery, though postoperative recovery will depend on the patient's underlying health and concurrent management of comorbid conditions.\n   - Early surgical and multidisciplinary intervention will be critical in improving outcomes.",
+  "judge_evaluation": "1. **Score (1-5):** 3 - Partially correct\n\n2. **Justification:** The AI-generated diagnosis correctly identifies the presence of a small bowel obstruction and suggests a cause (large abdominal mass), which aligns with the symptoms and imaging findings described. However, the ground truth diagnosis is \"Laparotomy,\" which refers to the surgical procedure performed to explore or treat this condition. The AI's diagnosis does not specifically mention this surgical intervention, nor does it confirm or address the decision to proceed with laparotomy as the diagnosis. Instead, it focuses on the etiology leading to the likely need for such a surgical procedure.\n\n3. **Strengths of AI diagnosis:**\n   - The AI effectively highlights the clinical presentation indicative of bowel obstruction, integrating history, physical examination, and imaging findings.\n   - It accurately suggests a suspicion of a neoplastic process given the mass characteristics on CT imaging, which is a logical differential for the symptoms observed.\n   - The proposed initial and definitive management aligns with standard protocols for small bowel obstruction due to a mass, demonstrating a good grasp of the medical management required.\n\n4. **Weaknesses:**\n   - The AI diagnosis overlooks directly addressing the expressed ground truth diagnosis of \"Laparotomy.\" It does not discuss the decision-making process or outcome related to performing the laparotomy, which is crucial to the case.\n   - It lacks a clear linkage between the identified obstruction/mass and the laparotomy performed, failing to connect the preoperative findings to the intraoperative or postoperative confirmation that would substantiate the AI's differing diagnosis.\n   - The AI suggests further investigation steps (e.g., biopsy, tumor markers), which may be relevant but are not included in the ground truth encapsulation of \"Laparotomy,\" leading to a somewhat divergent focus.",
+  "token_usage": {
+    "hypothesis": 462,
+    "test_chooser": 808,
+    "final_diagnosis": 962,
+    "judge": 1004,
+    "total": 3236
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin.",
+          "Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive.",
+          "The X-ray shows multiple dilated loops of small bowel with air-fluid levels, indicating the presence of small bowel obstruction."
+        ],
+        "hypothesis_snippets": [
+          "**Mechanical Bowel Obstruction**",
+          "- **Supporting Evidence:** Although less common than postoperative ileus in this setting, mechanical obstruction could result from adhesions or other complications related to the surgery."
+        ],
+        "test_chooser_snippets": [
+          "To evaluate the patient effectively and differentiate between paralytic ileus, mechanical bowel obstruction, and acute colonic pseudo-obstruction, the following diagnostic tests are recommended:",
+          "- **Rationale:** An abdominal X-ray is a cost-effective initial imaging test that can provide valuable information on bowel gas patterns and potential air-fluid levels."
+        ],
+        "final_diagnosis_snippets": [
+          "- Small bowel obstruction secondary to a large abdominal mass, likely a neoplastic process given the CT findings of a large, irregularly shaped mass in the right lower quadrant.",
+          "- **History:** The patient developed symptoms of abdominal fullness, bloating, and inability to pass stool or flatus days after surgery, indicating a possible obstruction process postoperatively."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a plain abdominal X-ray.",
+          "The X-ray shows multiple dilated loops of small bowel with air-fluid levels, indicating the presence of small bowel obstruction."
+        ],
+        "hypothesis_snippets": [
+          "**Key Information Needed for Further Evaluation:**\n- Detailed history of the postoperative course and any recent medications (opioids or anticholinergics can exacerbate ileus)\n- Physical examination findings including bowel sounds (absent or hypoactive suggests ileus, hyperactive suggests obstruction)\n- Abdominal imaging (X-ray or CT scan) to differentiate between paralytic ileus and mechanical obstruction\n- Laboratory tests (electrolyte imbalance can contribute to ileus)\n- History of previous abdominal surgeries or bowel issues"
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray**",
+          "- **Rationale:** An abdominal X-ray is a cost-effective initial imaging test that can provide valuable information on bowel gas patterns and potential air-fluid levels."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Abdominal X-ray:** Showed dilated loops of small bowel with air-fluid levels, consistent with small bowel obstruction."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 60-year-old man presents with abdominal fullness, bloating, and inability to pass stool or flatus for four days following a coronary artery bypass graft.",
+    "full_case_details": "Four days after undergoing a coronary artery bypass graft for coronary artery disease, a 60-year-old man complains of abdominal fullness and bloating. Since his surgery, he has not had a bowel movement and is unable to pass flatus. He has no nausea or vomiting. Prior to the operation, the patient had daily bowel movements without abnormalities. He has a history of bipolar disorder and hypertension. His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin. His temperature is 39°C (102.2°F), pulse is 110/min, and blood pressure is 120/80 mm Hg. Cardiopulmonary examination shows no abnormalities. Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive. The image is a plain abdominal X-ray. The X-ray shows multiple dilated loops of small bowel with air-fluid levels, indicating the presence of small bowel obstruction. The colon appears to be collapsed. There are no signs of free air or free fluid in the abdomen. The bony structures appear normal without any fractures or abnormalities. The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and shape. There is a large, irregularly shaped mass in the right lower quadrant of the abdomen, measuring approximately 10 cm in diameter. This mass has heterogeneous density with areas of both high and low attenuation. The surrounding bowel loops are displaced but not obstructed. No significant lymphadenopathy or free fluid is observed in the abdominal cavity.",
+    "ground_truth": "Laparotomy"
+  }
+}

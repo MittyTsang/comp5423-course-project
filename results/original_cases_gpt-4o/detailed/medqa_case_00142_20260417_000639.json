@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00142",
+  "timestamp": "2026-04-17T00:06:13.645853",
+  "source_case_file": "cases\\original_cases\\medqa_case_00142.json",
+  "model": "gpt-4o",
+  "ground_truth": "Reduce the dosage of anti-seizure medication",
+  "hypothesis_result": "Based on the case information provided, here are the top three differential diagnoses:\n\n1. **Recurrent Cerebrovascular Accident (CVA)**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** \n     - History of previous CVA, increasing the risk of recurrence.\n     - Symptoms of slurred speech and diplopia indicative of possible stroke.\n     - Dizziness can be associated with posterior circulation strokes.\n   \n2. **Brainstem Lesion (e.g., Ischemic or Hemorrhagic)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** \n     - Diplopia and dizziness suggest cranial nerve involvement, often seen in brainstem lesions.\n     - The brainstem's proximity to critical pathways for speech and balance can cause the observed symptoms.\n     - Acute onset supports a vascular or hemorrhagic etiology.\n\n3. **Vestibular Disorder (e.g., Vestibular Neuritis, Labyrinthitis)**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:**\n     - Dizziness is a primary symptom of vestibular disorders.\n     - Slurred speech and diplopia are less commonly associated but could be non-specific findings in the elderly.\n     - Often sudden onset, though typically not associated with a history of CVA.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed neurological examination to assess cranial nerve function and motor deficits.\n- History of symptom onset, progression, and any associated factors (e.g., recent falls, infections, or medication changes).\n- Imaging studies, preferably an urgent CT or MRI of the brain, to evaluate for acute stroke or other central lesions.\n- Assessment for atrial fibrillation and other cardiac risk factors (e.g., EKG, telemetry) which may predispose to embolic events.\n- Review of current medications to rule out side effects or toxicity.",
+  "test_chooser_result": "Given the clinical presentation and differential diagnoses, the following diagnostic tests are recommended:\n\n1. **MRI of the Brain (with MRA if possible)**\n   - **Rationale:** MRI is highly sensitive for detecting acute ischemic changes and can help confirm or rule out recurrent CVA. Considering the symptoms suggestive of brainstem involvement, an MRI can provide detailed images for assessing potential lesions, including brainstem ischemia or hemorrhage. An MRA can evaluate the cerebral vasculature for any occlusions or aneurysms that might lead to the symptoms.\n   - **Priority Ranking:** 1\n   - **Cost-Effectiveness:** While an MRI is more expensive than a CT scan, its superior sensitivity for detecting early ischemic changes and brainstem abnormalities makes it the most valuable initial test in this scenario. If MRA is available without significant additional cost, it should be included for comprehensive vascular assessment.\n\n2. **CT Scan of the Head**\n   - **Rationale:** A CT scan is a rapid and effective initial imaging modality to exclude acute hemorrhagic stroke, which is crucial given the high probability of cerebrovascular events. While less sensitive for early ischemia, CT can quickly provide information about possible hemorrhagic lesions.\n   - **Priority Ranking:** 2\n   - **Cost-Effectiveness:** A CT scan is less expensive than MRI and offers a quick assessment for hemorrhagic stroke, making it an important initial test despite lower sensitivity for ischemic events.\n\n3. **EKG and Cardiac Monitoring (Telemetry)**\n   - **Rationale:** Considering a recurrent CVA possibility, particularly embolic, cardiac sources should be evaluated. Atrial fibrillation and other arrhythmias significantly increase the risk of embolic stroke and need to be identified early in management.\n   - **Priority Ranking:** 3\n   - **Cost-Effectiveness:** EKG and telemetry monitoring are relatively low-cost and non-invasive modalities valuable for identifying cardiac arrhythmias that could contribute to embolic cerebrovascular events.\n\nBy prioritizing MRI followed by CT and cardiac monitoring, these tests collectively aim to ascertain cerebrovascular involvement and rule out cardiac contributions, providing a balanced approach between diagnostic yield and cost-effectiveness.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Wernicke's Encephalopathy secondary to nutritional deficiencies likely due to depression and poor nutrition.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient has a history of cerebrovascular accident (CVA), depression, and poor nutrition. The recent increase in paroxetine dosage could contribute to altered nutritional intake and compliance.\n   - **Physical Exam:**\n     - Slurred speech, diplopia, dizziness (which aligns with vestibular dysfunction), confusion, nystagmus, and an ataxic gait. These symptoms are classic for Wernicke's Encephalopathy.\n   - **Investigations:**\n     - CT scan showing an old infarct with no acute pathology helps to exclude an acute stroke. Given her nutritional status and history, the clinical picture is consistent with a diagnosis of Wernicke's Encephalopathy despite the absence of acute findings on CT.\n\n3. **Disease Staging/Severity:**\n   - The patient is presenting with advanced neurological symptoms suggestive of moderate to severe Wernicke’s Encephalopathy. This is due to her confusion, ataxia, and ocular abnormalities.\n\n4. **Treatment Recommendations:**\n   - Immediate administration of intravenous thiamine (Vitamin B1), typically starting with 200-500 mg IV thrice daily, then adjusted based on clinical response and improvement.\n   - Ensure adequate hydration and nutritional support including multi-vitamins and possibly folate supplementation.\n   - Monitor for improvement of symptoms, which can guide tapering of thiamine.\n   - Evaluate and modify her depression management plan to ensure proper nutrition intake, possibly with the assistance of a dietitian.\n   - Consider involving neurology and psychiatry for comprehensive management.\n\n5. **Prognosis Assessment:**\n   - Prognosis largely depends on the rapidity of thiamine administration and the reversibility of symptoms. Early intervention often leads to significant improvement, particularly of the ocular signs and confusion, although ataxia may take longer to improve or can be permanent.\n   - Due to her frail state and comorbidities, she may have a protracted recovery, and close monitoring will be essential.\n   - Without treatment, progression to Korsakoff syndrome, which includes severe memory deficits, could occur, further worsening the prognosis.",
+  "judge_evaluation": "1. **Score (1-5):** 2 - Wrong diagnostic direction\n\n2. **Justification:**\n   - The AI-generated diagnosis points to Wernicke's Encephalopathy, suggesting a nutritional deficiency, likely of thiamine, resulting in a neurological manifestation. However, the ground truth diagnosis indicates a need to reduce the dosage of anti-seizure medication, implying overmedication or an adverse effect as the primary issue rather than nutritional deficiency. Therefore, the AI diagnosis diverges significantly from the established diagnosis.\n\n3. **Strengths of AI diagnosis:**\n   - The AI-generated diagnosis provides a comprehensive assessment based on symptoms that are indeed aligned with Wernicke's Encephalopathy, such as confusion, ataxia, and ophthalmoplegia.\n   - It includes detailed treatment recommendations and an exploration of patient history that might suggest nutritional issues related to depression and poor intake, potentially contributing to neurological symptoms.\n   - Offers a broad approach to management, including nutritional support and potential collaboration with specialists.\n\n4. **Weaknesses (if any):**\n   - The AI diagnosis fails to address the existing ground truth diagnosis regarding adjustment of anti-seizure medication dosage, which appears to be the main concern.\n   - It may have overlooked potential medication side effects or interactions contributing to neurological symptoms, focusing instead on a metabolic/nutritional etiology.\n   - The basis of the AI diagnosis may be contingent on symptom overlap rather than guided by a distinct causative pathophysiology relevant to the patient’s medication usage and its side effects. \n\nIn reviewing the case, the AI diagnosis did not align with the ground truth intended focus on the treatment modification (specifically, altering the dosage of existing anti-seizure medication) and misidentified the primary etiology underlying the symptoms.",
+  "token_usage": {
+    "hypothesis": 487,
+    "test_chooser": 929,
+    "final_diagnosis": 723,
+    "judge": 963,
+    "total": 3102
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT scan reveals an old infarct with no acute pathology."
+        ],
+        "hypothesis_snippets": [
+          "**Key Information Needed for Further Evaluation:**\n- Detailed neurological examination to assess cranial nerve function and motor deficits.",
+          "- History of symptom onset, progression, and any associated factors (e.g., recent falls, infections, or medication changes)."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** MRI is highly sensitive for detecting acute ischemic changes and can help confirm or rule out recurrent CVA.",
+          "- **Cost-Effectiveness:** While an MRI is more expensive than a CT scan, its superior sensitivity for detecting early ischemic changes and brainstem abnormalities makes it the most valuable initial test in this scenario."
+        ],
+        "final_diagnosis_snippets": [
+          "- Slurred speech, diplopia, dizziness (which aligns with vestibular dysfunction), confusion, nystagmus, and an ataxic gait.",
+          "- CT scan showing an old infarct with no acute pathology helps to exclude an acute stroke."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old woman with a history of CVA presents with slurred speech, diplopia, and dizziness for eight hours.",
+    "full_case_details": "A 78-year-old woman with a history of cerebrovascular accident (CVA) presents to the emergency department with slurred speech, diplopia and dizziness that has persisted for eight hours. Upon further questioning you find that since her CVA one year ago, she has struggled with depression and poor nutrition. Her dose of paroxetine has been recently increased. Additionally, she is on anti-seizure prophylaxis due to sequelae from her CVA. CT scan reveals an old infarct with no acute pathology. Vital signs are within normal limits. On physical exam you find the patient appears frail. She is confused and has nystagmus and an ataxic gait.",
+    "ground_truth": "Reduce the dosage of anti-seizure medication"
+  }
+}

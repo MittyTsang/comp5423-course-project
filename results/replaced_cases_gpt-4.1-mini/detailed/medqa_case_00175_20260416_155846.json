@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00175",
+  "timestamp": "2026-04-16T15:58:17.580403",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00175.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Cefepime and vancomycin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Hospital-Acquired Pneumonia (HAP)  \n- Probability: 60%  \n- Supporting Evidence: Recent surgery (appendectomy) increases risk for HAP; cough with green sputum and dyspnea over 3 days is consistent with bacterial pneumonia; typical onset postoperatively.\n\nb) Pulmonary Embolism (PE)  \n- Probability: 25%  \n- Supporting Evidence: Postoperative state is a hypercoagulable risk factor; dyspnea is prominent; cough can occur; green sputum less typical but could represent concomitant infection or infarction.\n\nc) Atelectasis with secondary infection  \n- Probability: 10%  \n- Supporting Evidence: Common postoperative pulmonary complication leading to cough and dyspnea; green sputum may indicate superimposed infection.\n\n2. Key Information Needed for Further Evaluation:  \n- Vital signs (fever, heart rate, oxygen saturation)  \n- Physical exam findings (lung auscultation, presence of crackles, wheezes)  \n- Chest imaging (Chest X-ray or CT) to evaluate infiltrates, atelectasis, or PE signs  \n- Laboratory tests: CBC with differential, inflammatory markers, sputum culture  \n- D-dimer if PE suspected  \n- Risk factors for thromboembolism (mobility status, prior DVT/PE)  \n- Oxygenation status and arterial blood gases  \n- Any ongoing postoperative complications or wound infections",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnoses for this 69-year-old postoperative patient with cough, green sputum, and dyspnea, the most valuable diagnostic tests would be:\n\n### 1. Chest X-ray (CXR)  \n**Rationale:**  \n- Provides rapid, cost-effective visualization of lung fields.  \n- Can identify pneumonia infiltrates (supporting HAP), areas of atelectasis, and large pleural effusions.  \n- Although it cannot definitively diagnose PE, it may show alternative diagnoses or signs raising suspicion for PE (e.g., Hampton hump).  \n**Priority:** #1 – essential first imaging step.\n\n### 2. CBC with Differential and Inflammatory Markers (e.g., CRP, procalcitonin if available)  \n**Rationale:**  \n- Evaluate for infection (leukocytosis with neutrophilia supports bacterial pneumonia or secondary infection).  \n- Inflammatory markers help gauge degree of infection or inflammation.  \n- Assist in monitoring response to therapy later.  \n**Priority:** #2 – low cost, high yield for infection assessment.\n\n### 3. D-dimer and Clinical Assessment of PE Risk (Wells score or similar), plus considerations for further imaging  \n**Rationale:**  \n- Patient is postoperative with elevated PE risk. Dyspnea is prominent.  \n- A negative D-dimer in a low/intermediate risk patient can safely rule out PE, avoiding costly imaging.  \n- If D-dimer elevated or clinical suspicion high, proceed to CT pulmonary angiography (CTPA).  \n**Priority:** #3 – cost-effective screening step before advanced imaging.\n\n---\n\n### Summary and Priority Ranking:\n| Priority | Test                                  | Reason                                                                                 |\n|----------|-------------------------------------|----------------------------------------------------------------------------------------|\n| 1        | Chest X-ray                         | Quick, inexpensive, identifies pneumonia, atelectasis, or signs suggestive of PE       |\n| 2        | CBC + Inflammatory Markers          | Confirms infection and systemic inflammation                                          |\n| 3        | D-dimer + PE clinical risk stratification | Screens for PE; guides need for advanced imaging (CTPA)                               |\n\nThis approach balances diagnostic yield with cost-effectiveness and expedites management decisions for the leading differential diagnoses.",
+  "final_diagnosis": "1. Final Diagnosis:  \nPostoperative left upper lobe bacterial pneumonia complicated by hypoxemic respiratory failure and sepsis.\n\n2. Diagnostic Basis:  \n- **History:** Development of cough with green sputum and dyspnea within 3 days post-appendectomy, indicating a likely hospital-acquired lower respiratory tract infection.  \n- **Physical Examination:** Fever (39.0°C), tachycardia (107 bpm), tachypnea (31/min), hypotension (89/68 mmHg), hypoxemia (oxygen saturation 87% on room air), and diffuse crackles and rhonchi on pulmonary auscultation, consistent with pneumonia and significant respiratory compromise.  \n- **Investigations:** Chest X-ray showing left upper lobe consolidation supports infectious pneumonia diagnosis. Blood cultures are pending but are essential to identify bacteremia or sepsis. Vital signs and oxygenation status point toward systemic inflammatory response and sepsis.\n\n3. Disease Staging/Severity:  \n- Severe community/hospital-acquired pneumonia given hypoxemia, systemic signs (fever, tachycardia, hypotension), and respiratory distress.  \n- Meeting criteria for sepsis (suspected infection plus organ dysfunction, i.e., hypotension and hypoxia).  \n- Not clearly septic shock (requires persistent hypotension despite fluids), but close monitoring is warranted.\n\n4. Treatment Recommendations:  \n- Immediate initiation of empiric broad-spectrum intravenous antibiotics targeting likely pathogens, including gram-positive and gram-negative organisms commonly causing hospital-acquired pneumonia. Options may include a combination of a beta-lactam (e.g., piperacillin-tazobactam or cefepime) plus a macrolide or fluoroquinolone. Consider MRSA coverage (vancomycin or linezolid) depending on local antibiogram and risk factors.  \n- Supportive care including supplemental oxygen to maintain saturation > 92%, intravenous fluids for hypotension, and monitoring for progression to septic shock.  \n- Blood cultures guide antibiotic adjustments once results are available.  \n- Consider respiratory support escalation (high-flow nasal cannula or mechanical ventilation) if respiratory failure worsens.\n\n5. Prognosis Assessment:  \n- Prognosis depends on timely antibiotic administration and supportive care. Older age and postoperative status increase risk for complications.  \n- Close monitoring in a higher-acuity setting (step-down or ICU) is recommended due to the risk of rapid deterioration.  \n- With adequate treatment, many patients recover; delay or inadequate therapy increases morbidity and mortality risk due to sepsis and respiratory failure.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies a postoperative bacterial pneumonia complicated by hypoxemic respiratory failure and sepsis, which is consistent with the clinical picture described. The diagnostic basis is thorough, referencing pertinent clinical signs, imaging findings, and the importance of blood cultures. The severity assessment and treatment recommendations align well with current standards for hospital-acquired pneumonia management, including empiric coverage with agents such as cefepime and vancomycin as indicated. However, the AI did not explicitly state the actual antimicrobial agents used (cefepime and vancomycin), which is the specified ground truth treatment, but rather mentioned broader options without confirming these exact agents. This represents a minor discrepancy given the context.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and systematic presentation of clinical findings supporting the diagnosis.  \n- Accurate identification of disease severity and sepsis criteria.  \n- Appropriate, guideline-consistent treatment recommendations including empiric broad-spectrum coverage and MRSA consideration.  \n- Inclusion of prognosis and monitoring recommendations reflecting clinical reality.\n\n4. Weaknesses:  \n- Lack of explicit mention that cefepime and vancomycin were the chosen antibiotics, which is the documented ground truth.  \n- Slightly broader antibiotic options may detract from precision in reflecting the actual management.  \n- The staging could more clearly distinguish community- versus hospital-acquired pneumonia given postoperative context, although this is minor.\n\nOverall, the AI diagnosis is robust and clinically sound but falls short of perfectly matching the documented antibiotic regimen.",
+  "token_usage": {
+    "hypothesis": 405,
+    "test_chooser": 856,
+    "final_diagnosis": 794,
+    "judge": 951,
+    "total": 3006
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 69-year-old woman presents with a 3-day history of cough with green sputum and dyspnea following an appendectomy.",
+          "Three days after being admitted to the hospital for an appendectomy, a 69-year-old woman develops cough and dyspnea.",
+          "The cough is productive of small amounts of green sputum."
+        ],
+        "hypothesis_snippets": [
+          "a) Hospital-Acquired Pneumonia (HAP)  \n- Probability: 60%  \n- Supporting Evidence: Recent surgery (appendectomy) increases risk for HAP; cough with green sputum and dyspnea over 3 days is consistent with bacterial pneumonia; typical onset postoperatively.",
+          "b) Pulmonary Embolism (PE)  \n- Probability: 25%  \n- Supporting Evidence: Postoperative state is a hypercoagulable risk factor; dyspnea is prominent; cough can occur; green sputum less typical but could represent concomitant infection or infarction."
+        ],
+        "test_chooser_snippets": [
+          "Chest X-ray (CXR)  \n**Rationale:**  \n- Provides rapid, cost-effective visualization of lung fields.",
+          "- Can identify pneumonia infiltrates (supporting HAP), areas of atelectasis, and large pleural effusions."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:  \nPostoperative left upper lobe bacterial pneumonia complicated by hypoxemic respiratory failure and sepsis.",
+          "Diagnostic Basis:  \n- **History:** Development of cough with green sputum and dyspnea within 3 days post-appendectomy, indicating a likely hospital-acquired lower respiratory tract infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Vital signs (fever, heart rate, oxygen saturation)  \n- Physical exam findings (lung auscultation, presence of crackles, wheezes)  \n- Chest imaging (Chest X-ray or CT) to evaluate infiltrates, atelectasis, or PE signs  \n- Laboratory tests: CBC with differential, inflammatory markers, sputum culture  \n- D-dimer if PE suspected  \n- Risk factors for thromboembolism (mobility status, prior DVT/PE)  \n- Oxygenation status and arterial blood gases  \n- Any ongoing postoperative complications or wound infections"
+        ],
+        "test_chooser_snippets": [
+          "Chest X-ray (CXR)  \n**Rationale:**  \n- Provides rapid, cost-effective visualization of lung fields.",
+          "### Summary and Priority Ranking:\n| Priority | Test                                  | Reason                                                                                 |\n|----------|-------------------------------------|----------------------------------------------------------------------------------------|\n| 1        | Chest X-ray                         | Quick, inexpensive, identifies pneumonia, atelectasis, or signs suggestive of PE       |\n| 2        | CBC + Inflammatory Markers          | Confirms infection and systemic inflammation                                          |\n| 3        | D-dimer + PE clinical risk stratification | Screens for PE; guides need for advanced imaging (CTPA)                               |"
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** Chest X-ray showing left upper lobe consolidation supports infectious pneumonia diagnosis."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 69-year-old woman presents with a 3-day history of cough with green sputum and dyspnea following an appendectomy.",
+    "full_case_details": "Three days after being admitted to the hospital for an appendectomy, a 69-year-old woman develops cough and dyspnea. The cough is productive of small amounts of green sputum. Her temperature is 39.0°C (102.2°F), pulse is 107/min, respirations are 31/min, and blood pressure is 89/68 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 87%. Pulmonary examination shows diffuse crackles and rhonchi. The image is a chest X-ray. There is an area of increased opacity in the left upper lobe, which could be indicative of consolidation or infection. The right lung appears clear. The heart size and shape are normal. No pleural effusion or pneumothorax is observed.. Two sets of blood cultures are obtained.",
+    "ground_truth": "Cefepime and vancomycin"
+  }
+}

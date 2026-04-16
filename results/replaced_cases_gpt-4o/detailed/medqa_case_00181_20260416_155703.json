@@ -1,0 +1,75 @@
+{
+  "case_id": "medqa_case_00181",
+  "timestamp": "2026-04-16T15:56:43.258044",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00181.json",
+  "model": "gpt-4o",
+  "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Acute Myocardial Infarction (AMI)**\n   - **Probability Estimate**: 50%\n   - **Supporting Evidence**: Sudden onset of severe chest pain that radiates to the left arm is classic for AMI. The presence of shortness of breath further supports the diagnosis. Risk factors such as age and gender (male over 45) also increase likelihood.\n\n2. **Aortic Dissection**\n   - **Probability Estimate**: 30%\n   - **Supporting Evidence**: Severe chest pain radiating to the back is highly suggestive of aortic dissection. Sudden onset and sharp pain are characteristic, with potential pain migration due to dissection progression.\n\n3. **Pulmonary Embolism (PE)**\n   - **Probability Estimate**: 20%\n   - **Supporting Evidence**: The combination of sudden chest pain and shortness of breath could indicate a PE. While less typical for pain radiation to the arm or back, the presentation suggests consideration, particularly if risk factors such as immobilization or medical history are present.\n\n**Key Information Needed for Further Evaluation:**\n- **Electrocardiogram (ECG)**: To evaluate for signs of myocardial infarction.\n- **Chest X-ray or CT Angiography**: To check for signs of aortic dissection or pulmonary embolism.\n- **Lab Tests**: Cardiac biomarkers (e.g., troponin levels) for myocardial infarction and D-dimer for pulmonary embolism.\n- **Patient History**: Assess for cardiovascular risk factors such as hypertension, hyperlipidemia, smoking, or family history of cardiac disease.\n- **Physical Examination**: Listen for murmurs or abnormal lung sounds and palpate for pulses to identify aortic dissection. Evaluate vital signs for abnormalities or instability.",
+  "test_chooser_result": "Based on the presented case, I recommend the following diagnostic tests prioritizing both clinical significance and cost-effectiveness:\n\n1. **Electrocardiogram (ECG)**\n   - **Rationale**: An ECG is essential for evaluating myocardial infarction, which is the top differential diagnosis with a 50% probability. It provides immediate information on cardiac rhythm and electrical activity and can show characteristic changes such as ST-segment elevation or depression indicative of AMI. The test is non-invasive, quick, and cost-effective.\n   - **Priority Ranking**: 1\n\n2. **Cardiac Biomarkers (Troponin Levels)**\n   - **Rationale**: Measuring troponin levels is critical for confirming myocardial cell injury associated with AMI. Elevated troponin is a highly sensitive and specific marker for cardiac injury and complements ECG findings. It aids in the diagnosis and risk stratification of AMI, especially in cases where ECG might not show definitive changes initially.\n   - **Priority Ranking**: 2\n\n3. **CT Angiography (CTA) of the Chest**\n   - **Rationale**: CTA is valuable for identifying aortic dissection and pulmonary embolism. While more costly than other imaging modalities, it offers detailed visualization necessary to rule out dissection or embolism with a probability of aortic dissection estimated at 30%. It's particularly crucial given the severity and potential life-threatening nature of these conditions.\n   - **Priority Ranking**: 3\n\nThese tests provide a comprehensive and efficient approach to diagnosing the patient's condition based on the probability of each differential diagnosis, ensuring timely and accurate identification of the underlying issue.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Acute Coronary Syndrome (ACS), most likely Non-ST Elevation Myocardial Infarction (NSTEMI)\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Sudden-onset severe chest pain radiating to the left arm and back.\n     - Associated shortness of breath.\n     - Significant cardiac risk factors: hypertension and a long history of smoking.\n   - **Physical Exam:**\n     - Severe distress, with vital signs indicating tachycardia and hypertension (pulse: 105/min, respirations: 22/min, blood pressure: 170/90 mm Hg).\n   - **Investigations:**\n     - ECG results showing sinus tachycardia and left ventricular hypertrophy, which suggests underlying cardiac strain.\n     - While the CT scan shows no abnormalities in the chest, lungs, or bony structures, further cardiac-specific investigations such as Troponin levels, CK-MB, and cardiac catheterization might be required to confirm the diagnosis of NSTEMI specifically based on ruled-out alternatives.\n     - The absence of ST elevation on the ECG also directs toward NSTEMI versus STEMI.\n\n3. **Disease Staging/Severity:**\n   - Without specific cardiac biomarkers (such as Troponin levels) and additional investigations, a precise stage cannot be definitively assigned. Given the clinical picture, the situation seems severe, necessitating prompt management as part of ACS.\n\n4. **Treatment Recommendations:**\n   - Initiate standard ACS management:\n     - Oxygen supplementation if required to relieve hypoxia.\n     - Antiplatelet therapy: Aspirin and potentially another antiplatelet agent such as Clopidogrel.\n     - Management of pain through nitrates (such as sublingual nitroglycerin) and morphine if essential for pain control.\n     - Beta-blocker administration unless contraindicated.\n     - Consideration for anticoagulation therapy based on further investigation results.\n     - Evaluate for possible cardiac catheterization based on the stability of the patient and hospital protocols.\n     - Manage hypertension to prevent further cardiac strain, potentially adjusting current antihypertensive regimen.\n   \n5. **Prognosis Assessment:**\n   - Prognosis depends heavily on rapid intervention and management. If managed promptly and effectively, the prognosis for patients experiencing an NSTEMI can be favorable, although the risk of recurrence and complications like heart failure and arrhythmias requires ongoing attention.\n   - Long-term prognosis will benefit from lifestyle modification including cessation of smoking, strict blood pressure control, regular follow-up, and potentially statin therapy for lipid control.",
+  "judge_evaluation": "1. **Score (1-5):** 3\n\n2. **Justification:**\n   - The AI-generated diagnosis identifies Acute Coronary Syndrome (ACS), specifically focusing on Non-ST Elevation Myocardial Infarction (NSTEMI), which is a plausible diagnosis given the clinical presentation of chest pain, hypertension, tachycardia, and known cardiac risk factors like smoking and hypertension. However, it's not definitively confirmed without cardiac biomarkers such as Troponin levels.\n   - The ground truth diagnosis indicates the initiation of intravenous beta-blocker therapy, which aligns with the treatment approach for ACS management including NSTEMI unless contraindicated. This suggests there may have been a primary clinical decision to address elevated blood pressure or adrenergic response urgently.\n   - The absence of cardiac biomarkers and more precise diagnostic data weakens the definitive confirmation of NSTEMI, thus making the AI-generated diagnosis partially correct as it relies heavily on clinical presentation without complete diagnostic confirmation.\n\n3. **Strengths of AI diagnosis:**\n   - The AI diagnosis appropriately considers the symptoms and risk factors typical for ACS, such as chest pain radiating to the left arm and back, shortness of breath, and longstanding hypertension and smoking history.\n   - It recommends a comprehensive management plan consistent with standard ACS protocols, emphasizing not only immediate medical management but also long-term lifestyle interventions.\n   - It provides a thorough list of possible therapeutic interventions aimed at stabilizing the patient's condition, including antiplatelet therapy, nitrates, and anticoagulation.\n\n4. **Weaknesses (if any):**\n   - Lack of concrete confirmation through cardiac biomarkers such as serum Troponin levels or CK-MB and further imaging studies such as cardiac catheterization or echocardiogram limits the ability to definitively differentiate between types of ACS in the AI diagnosis.\n   - The AI diagnosis does not directly address the immediate use of intravenous beta-blocker therapy, which might be based on specific clinical findings like hypertensive urgency or emergency in the context of ACS.\n   - There's an assumption of no contraindications for beta-blocker usage without thoroughly confirming heart function status, which might be crucial given the history and clinical presentation.\n   - While the AI suggests invasive procedures (like cardiac catheterization evaluation), it should also adequately assess the patient's stability and possible contraindications before such recommendations based on limited immediate diagnostics.",
+  "token_usage": {
+    "hypothesis": 485,
+    "test_chooser": 814,
+    "final_diagnosis": 830,
+    "judge": 1135,
+    "total": 3264
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the chest.",
+          "The bony structures, including the ribs and vertebrae, show no signs of fractures or lesions.."
+        ],
+        "hypothesis_snippets": [
+          "**Acute Myocardial Infarction (AMI)**",
+          "Risk factors such as age and gender (male over 45) also increase likelihood."
+        ],
+        "test_chooser_snippets": [
+          "Based on the presented case, I recommend the following diagnostic tests prioritizing both clinical significance and cost-effectiveness:",
+          "**Electrocardiogram (ECG)**"
+        ],
+        "final_diagnosis_snippets": [
+          "- Acute Coronary Syndrome (ACS), most likely Non-ST Elevation Myocardial Infarction (NSTEMI)",
+          "- Significant cardiac risk factors: hypertension and a long history of smoking."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Chest X-ray or CT Angiography**: To check for signs of aortic dissection or pulmonary embolism."
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 48-year-old man presents with sudden-onset severe chest pain migrating to the left arm and back, associated with shortness of breath.",
+    "full_case_details": "A 48-year-old man is brought to the emergency department 1 hour after the sudden onset of chest pain and shortness of breath. He describes the pain as severe and occasionally migrating to his left arm and back. He has hypertension treated with hydrochlorothiazide and lisinopril. He has smoked one pack of cigarettes daily for 30 years. On exam, he is in severe distress. His pulse is 105/min, respirations are 22/min, and blood pressure is 170/90 mm Hg. An ECG shows sinus tachycardia and left ventricular hypertrophy. The image is a CT scan of the chest. The lungs are clear, with no visible masses or nodules. The heart and great vessels appear normal in size and shape. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and vertebrae, show no signs of fractures or lesions..",
+    "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)"
+  }
+}

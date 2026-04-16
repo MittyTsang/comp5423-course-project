@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00095",
+  "timestamp": "2026-04-16T15:56:01.205610",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00095.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous antibiotics and CT-guided percutaneous drainage",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1. Acute Appendicitis (Possibly Complicated)\n   - Probability: 40%\n   - Supporting Evidence: Right lower quadrant pain, fever, nausea, typical presentation age can vary but elderly patients can present atypically; increasing symptoms over one week suggest possible perforation or abscess formation.\n\n2. Diverticulitis (Right-sided)\n   - Probability: 30%\n   - Supporting Evidence: Increasing right lower quadrant pain with systemic symptoms; right-sided diverticulitis is less common but possible especially in some populations; fever and nausea fit inflammatory process.\n\n3. Colonic Malignancy with Superimposed Infection/Abscess\n   - Probability: 20%\n   - Supporting Evidence: Age over 70, chronicity over a week, right lower quadrant pain, systemic symptoms may indicate a neoplasm complicated by localized infection or obstruction.\n\n2. Key Information Needed for Further Evaluation:\n- Detailed history including bowel habit changes, weight loss, prior abdominal surgeries\n- Physical examination focusing on abdominal tenderness, rebound, guarding, palpable masses\n- Laboratory tests: CBC with differential, CRP, electrolytes, liver function tests\n- Imaging studies: Abdominal ultrasound and/or contrast-enhanced CT scan to assess appendix, colon, and intra-abdominal pathology\n- Urinalysis to exclude urinary causes mimicking abdominal pain\n- Consider stool studies if indicated (occult blood, infection)\n- Assessment of vital signs and sepsis parameters for severity evaluation",
+  "test_chooser_result": "Recommended Diagnostic Tests:\n\n1. **Contrast-enhanced abdominal CT scan**  \n   - **Rationale:** This is the single most valuable test for differentiating between acute appendicitis (including complications like perforation or abscess), right-sided diverticulitis, and colonic malignancy with secondary infection. CT offers detailed visualization of the appendix, bowel wall, surrounding fat stranding, abscesses, or masses, aiding diagnosis and guiding management. It is highly sensitive and specific for intra-abdominal pathology in this clinical context.  \n   - **Priority:** 1 (highest priority)\n\n2. **Complete blood count (CBC) with differential and inflammatory markers (e.g., CRP)**  \n   - **Rationale:** To evaluate for leukocytosis and systemic inflammation that supports infection or inflammatory process. Helps assess severity and guides urgency of treatment. CBC is low cost and readily available and provides baseline hematologic data. CRP aids assessment of inflammation but is less specific.  \n   - **Priority:** 2\n\n3. **Urinalysis**  \n   - **Rationale:** To exclude urinary tract infection or renal pathology mimicking abdominal pain. Urinalysis is inexpensive and quick to perform; relevant in elderly patients whose presentations may be atypical.  \n   - **Priority:** 3\n\nOptional / Lower priority: Stool studies or tumor markers are less urgent at this stage and best directed by CT findings or presentation evolution.\n\n---\n\n**Summary priority ranking:**  \n1. Contrast-enhanced abdominal CT scan  \n2. CBC with differential and CRP  \n3. Urinalysis\n\nThis test approach balances diagnostic yield, speed, and cost-effectiveness, providing critical information to confirm and differentiate among the top differential diagnoses.",
+  "final_diagnosis": "1. Final Diagnosis:\nRight lower quadrant abdominal abscess likely secondary to complicated acute appendicitis (e.g., appendiceal abscess or phlegmon).\n\n2. Diagnostic Basis:\n- History: Elderly male with one week of increasing fever (39.5°C) and constant right lower quadrant (RLQ) abdominal pain accompanied by nausea, suggestive of intra-abdominal infectious/inflammatory process localized to the RLQ.\n- Physical Examination: Tender palpable mass in the RLQ indicates a localized inflammatory or infectious mass such as an abscess or phlegmon.\n- Imaging: Abdominal CT demonstrates a large (approximately 10 cm), irregular, heterogeneous mass in the RLQ with mixed density areas, consistent with abscess formation. Surrounding tissues normal without signs of diffuse peritonitis, supporting a contained inflammatory process.\n\n3. Disease Staging/Severity:\n- This represents a complicated appendicitis with localized abscess formation.\n- The patient is hemodynamically stable without signs of generalized peritonitis or sepsis.\n- The abscess is large (10 cm), which typically requires drainage for source control.\n- No evidence of systemic organ dysfunction.\n\n4. Treatment Recommendations:\n- Initiate broad-spectrum intravenous antibiotics covering gram-negative rods and anaerobes (e.g., a combination of piperacillin-tazobactam or ceftriaxone plus metronidazole).\n- Supportive care with intravenous fluids, analgesia, and antipyretics.\n- Percutaneous image-guided drainage of abscess is recommended due to size >5 cm and presence of a well-defined collection.\n- Surgical consultation for interval appendectomy after initial non-operative management and resolution of inflammation (typically 6-8 weeks after drainage).\n- Monitor clinical response with serial physical exams, laboratory markers (WBC, CRP), and repeat imaging if needed.\n\n5. Prognosis Assessment:\n- Prognosis is generally favorable with prompt antibiotics and abscess drainage.\n- Complication risks include persistent infection, fistula formation, or recurrent abscess.\n- Elderly patients are at higher risk for complications, but early intervention reduces morbidity.\n- Long-term outcome expected to be good with appropriate management and follow-up.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis closely aligns with the grounded truth, which encompasses intravenous antibiotic therapy and CT-guided percutaneous drainage of an intra-abdominal abscess. It accurately identifies the condition as a right lower quadrant abdominal abscess secondary to complicated acute appendicitis, supported by appropriate clinical and imaging findings. The AI thoroughly stages the disease severity, recommending standard evidence-based management including broad-spectrum IV antibiotics and image-guided drainage, which is the standard of care for an abscess larger than 5 cm. Additionally, the AI suggests appropriate supportive care, surgical consultation, and follow-up monitoring reflecting current clinical guidelines. Prognostic considerations appropriately consider patient risk factors and outcomes.\n\n3. Strengths of AI diagnosis:\n- Comprehensive integration of clinical history, physical examination, and imaging findings.\n- Accurate identification of disease staging and severity.\n- Evidence-based treatment recommendations clearly aligned with accepted standards.\n- Inclusion of supportive care, monitoring, and surgical follow-up plans.\n- Detailed prognosis with justification for early intervention benefits.\n- Clarity and precision in clinical reasoning and terminology.\n\n4. Weaknesses (if any):\n- No significant weaknesses identified. The diagnosis and management plan are complete, well reasoned, and correctly prioritized. A minor enhancement could be to mention potential alternative diagnoses briefly, but this does not detract from the accuracy of the primary diagnosis or plan.",
+  "token_usage": {
+    "hypothesis": 405,
+    "test_chooser": 748,
+    "final_diagnosis": 764,
+    "judge": 852,
+    "total": 2769
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the abdomen."
+        ],
+        "hypothesis_snippets": [
+          "Colonic Malignancy with Superimposed Infection/Abscess",
+          "- Supporting Evidence: Age over 70, chronicity over a week, right lower quadrant pain, systemic symptoms may indicate a neoplasm complicated by localized infection or obstruction."
+        ],
+        "test_chooser_snippets": [
+          "**Contrast-enhanced abdominal CT scan**",
+          "- **Rationale:** This is the single most valuable test for differentiating between acute appendicitis (including complications like perforation or abscess), right-sided diverticulitis, and colonic malignancy with secondary infection."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- History: Elderly male with one week of increasing fever (39.5°C) and constant right lower quadrant (RLQ) abdominal pain accompanied by nausea, suggestive of intra-abdominal infectious/inflammatory process localized to the RLQ.",
+          "- Physical Examination: Tender palpable mass in the RLQ indicates a localized inflammatory or infectious mass such as an abscess or phlegmon."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 72-year-old man presents with a one-week history of increasing fever and constant right lower quadrant abdominal pain accompanied by nausea.",
+    "full_case_details": "A 72-year-old man is brought to the emergency department with increasing fever and abdominal pain over the past week. The pain is constant and limited to the lower right part of his abdomen. He has nausea but no vomiting or diarrhea. His past medical history is unremarkable for any serious illnesses. He takes acetaminophen for knee arthritis. He is fully alert and oriented. His temperature is 39.5°C (103.1°F), pulse is 89/min, respirations are 15/min, and blood pressure is 135/70 mm Hg. Abdominal examination shows a tender mass in the right lower quadrant. The image is a CT scan of the abdomen. The scan shows a large, irregularly shaped mass in the right lower quadrant of the abdomen. The mass appears to be heterogeneous, with areas of both high and low density within it. The surrounding tissues appear normal, without any obvious signs of inflammation or other abnormalities. The size of the mass is approximately 10 cm in diameter. Intravenous hydration is initiated.",
+    "ground_truth": "Intravenous antibiotics and CT-guided percutaneous drainage"
+  }
+}

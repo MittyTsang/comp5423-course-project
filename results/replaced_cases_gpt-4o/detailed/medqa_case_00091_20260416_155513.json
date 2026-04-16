@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00091",
+  "timestamp": "2026-04-16T15:54:57.360027",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00091.json",
+  "model": "gpt-4o",
+  "ground_truth": "Vitamin K and Prothrombin Complex Concentrate",
+  "hypothesis_result": "1. Orthostatic Hypotension\n   - Probability estimate: 40%\n   - Supporting evidence: The patient's age, history of cardiovascular issues (myocardial infarction and atrial fibrillation), and the recent fall suggest possible blood pressure instability upon standing, leading to orthostatic hypotension.\n\n2. Cerebrovascular Accident (Stroke)\n   - Probability estimate: 30%\n   - Supporting evidence: The presence of atrial fibrillation increases the risk of embolic events and cerebral infarction. The fall could be secondary to a sudden neurological event such as a stroke.\n\n3. Cardiac Arrhythmia\n   - Probability estimate: 30%\n   - Supporting evidence: Atrial fibrillation can lead to fast or irregular heartbeats, potentially causing dizziness or syncope that could result in a fall. Additional cardiac arrhythmias may have been exacerbated.\n\nKey information needed for further evaluation:\n- Detailed description of events preceding the fall (e.g., dizziness, loss of consciousness, palpitations).\n- Vital signs, including orthostatic blood pressure measurements.\n- Neurological examination to assess for deficits.\n- Cardiac monitoring (e.g., ECG) to identify any arrhythmias.\n- Imaging (e.g., CT scan) to rule out acute stroke causes.",
+  "test_chooser_result": "To assess the situation effectively and cost-efficiently, we should focus on diagnostic tests that address the most likely and urgent conditions first. Based on the differential diagnosis and key information needed, the following tests are recommended:\n\n1. **Orthostatic Blood Pressure Measurements**\n   - **Rationale:** This simple and cost-effective test can help determine if orthostatic hypotension is present, which is a key suspect in the patient's incident given his age and cardiovascular history. By measuring blood pressure changes from lying down to standing, we can evaluate if a drop in blood pressure is contributing to the falls.\n   - **Priority:** High. Since orthostatic hypotension is the most likely diagnosis (40% probability), confirming or ruling it out first can guide further diagnostics and management.\n\n2. **ECG (Electrocardiogram)**\n   - **Rationale:** An ECG will help detect any cardiac arrhythmias, such as atrial fibrillation or other irregularities, that could cause dizziness or syncope leading to a fall. Given the patient's history of myocardial infarction and atrial fibrillation, cardiac evaluation is crucial and directly informs management.\n   - **Priority:** Medium. Although cardiac arrhythmia shares equal probability with stroke (30%), the test is non-invasive, quick, and provides immediate information about cardiac function, making it a valuable second step.\n\n3. **CT Scan of the Head**\n   - **Rationale:** A CT scan is essential for ruling out an acute cerebrovascular accident (stroke), particularly as the patient is at elevated risk due to atrial fibrillation, which can lead to embolic strokes. This test will identify any intracranial bleeding or infarction.\n   - **Priority:** Medium. While potentially more costly, the test's ability to rapidly detect life-threatening conditions such as a stroke justifies its importance. Despite being third on the list, its execution should follow quickly after orthostatic and cardiac evaluation if initial tests are inconclusive regarding neurological status.\n\nThis strategy focuses initially on the most straightforward and less costly tests that can address the expected diagnoses, while ensuring that a serious stroke does not go undiagnosed in preference to more slowly manifesting conditions like orthostatic hypotension.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Acute intracerebral hemorrhage in the basal ganglia region with mass effect and midline shift, likely secondary to anticoagulation therapy given the elevated INR.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient is a 70-year-old male with a history of myocardial infarction and atrial fibrillation, which commonly require anticoagulation therapy. The fall might have been an incidental event, or perhaps related to neurological symptoms from the hemorrhage.\n   - **Physical Examination:**\n     - Initial presentation following a fall, potentially with altered mental status or focal neurological deficits due to the hemorrhage, although these specific signs are not detailed here.\n   - **Investigations:**\n     - CT scan of the brain shows a large hyperdense area in the left hemisphere suggesting acute intracerebral hemorrhage, with notable mass effect and midline shift.\n     - Laboratory results show a significantly elevated INR of 6, indicative of over-anticoagulation.\n\n3. **Disease Staging/Severity:**\n   - This intracerebral hemorrhage is classified as severe due to the large size, location in the basal ganglia, midline shift, and INR abnormality indicating increased bleeding risk. The absence of ventricular compression or hydrocephalus is somewhat favorable.\n\n4. **Treatment Recommendations:**\n   - **Immediate management:** \n     - Stabilize the patient’s airway, breathing, and circulation.\n     - Reverse anticoagulation: Administer Vitamin K and fresh frozen plasma or prothrombin complex concentrates to correct the elevated INR.\n     - Control intracranial pressure: Consider mannitol or hypertonic saline based on symptomatic assessment.\n     - Neurosurgical consultation for possible intervention to relieve mass effect.\n   - **Ongoing care:**\n     - Close monitoring in an intensive care setting for any changes in neurological status or signs of increased intracranial pressure.\n     - Long-term anticoagulation management after stabilization, with careful review of the indications and risk-benefit analysis.\n\n5. **Prognosis Assessment:**\n   - The prognosis is guarded due to the age of the patient and the significant size and location of the hemorrhage with midline shift. Recovery will depend on the rapid identification and management of increased intracranial pressure and potential complications. Long-term neurological outcomes may vary, with possible permanent deficits dependent on the extent of damage and response to treatment.",
+  "judge_evaluation": "1. Score (1-5): 4 - Mostly correct, minor details differ\n\n2. Justification:\n   - The AI-generated diagnosis accurately identifies the acute intracerebral hemorrhage likely secondary to anticoagulation therapy with elevated INR, given the clinical context of atrial fibrillation. The suggested treatment recommendations effectively address the immediate reversal of anticoagulation and control of intracranial pressure. However, the assessment does not directly mention the specific role or type of anticoagulation medication the patient was on, which might be crucial for understanding the bleeding risk that led to the hemorrhage. Additionally, specifics regarding the potential timing or sequence of interventions were not discussed.\n\n3. Strengths of AI diagnosis:\n   - Correctly identifies key elements: the intracerebral hemorrhage's location, symptoms associated with anticoagulation, and condition severity.\n   - Provides a comprehensive management plan that addresses stabilization, anticoagulation reversal, and intracranial pressure control, along with indications for neurosurgical intervention.\n   - Acknowledges the clinical urgency with appropriate ICU monitoring and potential neurological sequelae.\n\n4. Weaknesses (if any):\n   - Lacks specific information about the type of anticoagulation therapy used (e.g., warfarin, novel oral anticoagulants), which could further inform the management specifics.\n   - Does not explore differential diagnoses apart from anticoagulation-related hemorrhage, such as potential factors that may have contributed to the fall or other mechanisms of injury or hemorrhage.\n   - Some details regarding the sequence and prioritization of interventions are not explicit, which might be important in an acute medical setting.",
+  "token_usage": {
+    "hypothesis": 359,
+    "test_chooser": 801,
+    "final_diagnosis": 753,
+    "judge": 948,
+    "total": 2861
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 70-year-old male presents with a fall, history of myocardial infarction and atrial fibrillation.",
+          "The patient's past medical history is significant for myocardial infarction and atrial fibrillation.",
+          "The image is a CT scan of the brain."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: The patient's age, history of cardiovascular issues (myocardial infarction and atrial fibrillation), and the recent fall suggest possible blood pressure instability upon standing, leading to orthostatic hypotension.",
+          "- Supporting evidence: The presence of atrial fibrillation increases the risk of embolic events and cerebral infarction."
+        ],
+        "test_chooser_snippets": [
+          "To assess the situation effectively and cost-efficiently, we should focus on diagnostic tests that address the most likely and urgent conditions first.",
+          "- **Rationale:** This simple and cost-effective test can help determine if orthostatic hypotension is present, which is a key suspect in the patient's incident given his age and cardiovascular history."
+        ],
+        "final_diagnosis_snippets": [
+          "- Acute intracerebral hemorrhage in the basal ganglia region with mass effect and midline shift, likely secondary to anticoagulation therapy given the elevated INR.",
+          "- The patient is a 70-year-old male with a history of myocardial infarction and atrial fibrillation, which commonly require anticoagulation therapy."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 70-year-old male presents with a fall, history of myocardial infarction and atrial fibrillation.",
+    "full_case_details": "A 70-year-old Caucasian male presents to the emergency room following a fall. The patient's past medical history is significant for myocardial infarction and atrial fibrillation. His home medications are unknown. The image is a CT scan of the brain. There is a large hyperdense area in the left hemisphere, consistent with an acute intracerebral hemorrhage. The hemorrhage appears to be located within the basal ganglia region and extends into the adjacent white matter. There is also evidence of mass effect with midline shift towards the right side. No significant ventricular compression or hydrocephalus is observed. The sulci on the affected side are effaced, indicating increased intracranial pressure. Laboratory results reveal an International Normalized Ratio (INR) of 6.",
+    "ground_truth": "Vitamin K and Prothrombin Complex Concentrate"
+  }
+}

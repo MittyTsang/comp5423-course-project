@@ -1,0 +1,67 @@
+{
+  "case_id": "medqa_case_00294",
+  "timestamp": "2026-04-16T16:01:26.672908",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00294.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "肺心症",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) 急性心力衰竭（Acute Heart Failure）\n   - Probability: 50%\n   - Supporting evidence: 既往高血壓、糖尿病史為心血管疾病危險因子；呼吸急促、端坐呼吸提示左心衰竭；胸悶痛可能為心絞痛或心肌缺血。\n\n2) 急性冠狀動脈症候群（Acute Coronary Syndrome）\n   - Probability: 30%\n   - Supporting evidence: 60歲男性，有高血壓及糖尿病，易造成冠狀動脈粥樣硬化；活動性胸悶痛加劇，典型心肌缺血表現；伴隨呼吸困難可能為心肌缺氧。\n\n3) 肺栓塞（Pulmonary Embolism）\n   - Probability: 15%\n   - Supporting evidence: 突發呼吸急促及胸痛，端坐呼吸可能為呼吸困難表現；需排除肺血流阻塞可能；患者糖尿病、高血壓，但若有近期臥床、手術或其他血栓形成風險更需考慮。\n\n2. Key Information Needed for Further Evaluation:\n- 胸痛的性質（壓迫感、刺痛、持續時間、放射部位）\n- 有無咳嗽、咳痰、血痰或發燒\n- 活動耐力變化及心率、血壓狀況\n- 心電圖（ECG）及心肌酵素（CK-MB, Troponin）\n- 胸部X光檢查\n- 血氧飽和度及動脈血氣分析\n- 深部靜脈血栓風險評估（如近期手術、臥床）\n- 超音波心臟及下肢靜脈評估\n- 使用藥物及其他合併症詳情",
+  "test_chooser_result": "根據病例背景與初步鑑別診斷，以下是最具價值且具成本效益的檢查建議：\n\n---\n\n### 1. 心電圖（ECG）\n- **理由**：  \n  - ECG可快速檢測心肌缺血及心律異常，對急性冠狀動脈症候群（ACS）診斷敏感。  \n  - 亦可發現急性心衰竭可能的心臟異常（如心室肥厚、缺血表现等）。  \n  - 快速、無創且成本低，適合急診初步評估。\n\n---\n\n### 2. 心肌酵素（Troponin I/T, CK-MB）  \n- **理由**：  \n  - Troponin具有高敏感度與特異度，可證實或排除心肌壞死（ACS）。  \n  - 對於活動性胸痛及胸悶加劇者判斷急性冠心病非常關鍵。  \n  - 成本中等且臨床指導意義大。\n\n---\n\n### 3. 胸部X光檢查  \n- **理由**：  \n  - 可評估肺部狀況（如感染、肺水腫、肺塌陷），鑑別引起呼吸急促的肺部病因。  \n  - 亦可發現心臟大小與形態變化，有助判斷急性心衰。  \n  - 便宜且方便取得。\n\n---\n\n### 其他考量（非首要，但視情況決定）\n\n- **動脈血氣分析**：評估氧合狀況及呼吸代償情形，有助判斷呼吸衰竭嚴重程度。  \n- **心臟超音波**：可評估心臟收縮功能、心腔大小及瓣膜狀態，協助鑑別心衰或瓣膜病。  \n- **下肢深靜脈超音波**：若有肺栓塞高度疑慮，評估DVT有助輔助診斷。\n\n---\n\n## 優先順序（依價效比及臨床急迫性）\n\n| 順序 | 檢查項目 | 理由摘要 |\n|-------|--------------|-----------------|\n| 1 | 心電圖（ECG） | 快速診斷心肌缺血，急診標準配備 |\n| 2 | 心肌酵素（Troponin） | 確認急性冠心病，決定治療策略 |\n| 3 | 胸部X光 | 揭示肺部病變/心影大小，鑑別呼吸困難原因 |\n\n---\n\n### 總結\n\n| 測試 | 目的 | 優先性 | 成本效益 |\n|-|-|-|-|\n| ECG | 篩查心肌缺血 & 心律異常 | 高 | 高（快速且低成本） |\n| Troponin + CK-MB | 診斷心肌壞死 | 高 | 中（重要指標） |\n| 胸部X光 | 肺部/心臟結構評估 | 中 | 高（成本低且資訊豐富） |\n\n---\n\n如以上檢測結果提示急性冠心症或心衰，可立即介入治療及安排後續影像與功能評估。若仍有肺栓塞疑慮，需進一步血流灌注掃描或胸部CT血管造影。\n\n以上建議可有效幫助鑑別診斷、快速決策並兼顧成本效益。",
+  "final_diagnosis": "張先生病歷分析報告\n\n1. 最終診斷：\n    急性心衰竭 (Acute heart failure)，可能為缺血性心肌病變引起之左心功能不全。\n\n2. 診斷依據：\n\n  - 病史：\n    60 歲男性，有高血壓及糖尿病病史，兩天內出現行走即呼吸急促、端坐呼吸（orthopnea）、活動性胸悶痛加劇，休息時胸悶緩解，症狀提示心衰竭可能，且胸痛可能與心肌缺血有關。\n\n  - 身體檢查：\n    - 血壓高於正常（160/90 mmHg）\n    - 心跳過速（130 bpm），竇性心搏過速\n    - 呼吸急促（25 次/分鐘），血氧飽和度低（88% 無氧氣支持）\n    - 頸靜脈怒張，提示右心壓力增高或右心衰\n    - 心尖處第2級收縮期雜音，S3心音（奔馬音）提示左室鬆弛異常與心衰竭\n    - 雙肺有囉音，反映肺部充血\n    - 雙下肢水腫，體液滯留跡象\n\n  - 心電圖：\n    竇性心搏過速，V4-V6 ST段下垂，可能示警急性心肌缺氧、慢性缺血或心臟應激\n\n  - 胸部X光：\n    肺野清楚，無肺炎或肺部感染，心臟無明顯擴大，未見胸腔積液，提示急性肺水腫尚未形成大量積液，屬於早期心衰可能。\n\n綜合以上，患者基於病史（高危險因子）、典型心衰癥狀（呼吸困難、端坐呼吸、活動中胸悶加重）、體徵（頸靜脈怒張、S3音、肺囉音及水腫）及輔助檢查（心電圖缺血變化、血氧低下）診斷為急性心衰竭，可能由缺血性心肌病導致。\n\n3. 疾病分期/嚴重度：\n    - 根據NYHA（紐約心臟協會）分級，症狀為活動時明顯限制，屬於NYHA III期\n    - 血氧偏低，提示氧合不足，中度至重度左心功能不全\n    - 有體液滯留，屬於臨床顯著心衰竭症狀\n\n4. 治療建議（簡要）：\n\n  - 立即性：\n    - 氧氣支持以改善血氧飽和度，目標>92%\n    - 利尿劑（如呋塞米）減輕肺水腫及體液滯留\n    - 血管擴張劑（如硝酸鹽類）以降低心臟後負荷\n    - 控制心率及血壓，避免心肌耗氧增加\n    - 警惕心肌梗塞，必要時安排心肌酵素及心臟超音波檢查\n\n  - 長期管理：\n    - 控制高血壓及糖尿病，優化合併症治療\n    - 由心臟專科追蹤，考慮心臟影像進一步評估收縮功能及冠狀動脈狀況，可能需心導管評估\n    - 生活方式調整及藥物治療指導\n\n5. 預後評估：\n    - 急性心衰若及時治療，症狀可緩解，降低死亡率\n    - 患者有多重心血管危險因子，心肌缺血跡象，長期預後依賴病因控制、治療依從性及心臟功能\n    - 若病情惡化或未獲有效治療，可能發展成慢性心臟衰竭，增加死亡風險\n\n總結：\n張先生符合急性左心衰竭診斷，需緊急提供支持治療，並追蹤釐清缺血性原因，綜合多科協作改善預後。",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is 肺心症 (pulmonary heart disease, or cor pulmonale), a condition primarily caused by pulmonary hypertension secondary to lung diseases or pulmonary vascular pathology, resulting in right heart failure. However, the AI-generated diagnosis is acute left heart failure likely due to ischemic cardiomyopathy, focusing predominantly on left ventricular dysfunction. The clinical features described (orthopnea, S3, basal lung rales, elevated blood pressure, ST changes related to ischemia) align more with left-sided heart failure rather than pulmonary heart disease which is characterized primarily by right ventricular enlargement/failure signs due to pulmonary causes. Although there is mention of neck vein distension and lower limb edema (right heart failure signs), the overall interpretation and diagnostic emphasis is on left heart failure. Importantly, the chest X-ray is described as showing no cardiomegaly or pulmonary pathology, which would be unusual in advanced pulmonary heart disease. Therefore, the AI failed to correctly identify the pulmonary heart disease diagnosis and instead focused on ischemic left heart failure, representing a wrong diagnostic direction relative to the reference diagnosis.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and detailed analysis of clinical symptoms, signs, and investigation data.  \n- Correct identification of acute heart failure syndrome with associated ischemic features.  \n- Rational treatment suggestions appropriate for acute left heart failure.  \n- Appropriate disease staging and prognosis evaluation aligned with left heart failure.  \n- Provides thorough and structured clinical reasoning.\n\n4. Weaknesses:  \n- Misses the core diagnosis of pulmonary heart disease (肺心症), which implies right heart failure secondary to pulmonary pathology rather than left ventricular dysfunction.  \n- Overemphasizes left heart failure features without integrating evidence for pulmonary hypertension or chronic lung disease that commonly underlie pulmonary heart disease.  \n- The clinical picture described partially overlaps but does not sufficiently support ischemic cardiomyopathy as the primary etiology.  \n- Incomplete differential diagnosis consideration regarding right heart failure causes.  \n- Lack of commentary on pulmonary hypertension, cor pulmonale signs or relevant tests (e.g., echocardiography focusing on right heart function, pulmonary artery pressure assessment).  \n\nIn summary, while the AI provides an insightful acute left heart failure diagnosis, it fails to address the ground truth diagnosis of pulmonary heart disease, resulting in a diagnostic mismatch and an incorrect primary direction.",
+  "token_usage": {
+    "hypothesis": 576,
+    "test_chooser": 1400,
+    "final_diagnosis": 1538,
+    "judge": 1652,
+    "total": 5166
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities.。"
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "如以上檢測結果提示急性冠心症或心衰，可立即介入治療及安排後續影像與功能評估。若仍有肺栓塞疑慮，需進一步血流灌注掃描或胸部CT血管造影。"
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "60歲男性，有高血壓及糖尿病史，主訴近2天呼吸急促、端坐呼吸及活動性胸悶痛加劇。\n張先生 60 歲，因罹患高血壓、糖尿病長期規律服藥，最近 2 天，走幾步路就會呼吸急促，睡覺時無法平躺，坐著呼吸才比較舒服，另外走路時胸口悶痛，坐著休息時胸悶就比較緩解，最近胸痛的頻率也比以前增加。張先生到急診求診，血壓 160/90 毫米汞柱，心跳每分鐘 130 下，體溫攝氏 37 度，呼吸每分鐘 25 次，在無使用氧氣之下的血氧濃度 88%，身體診查呈現如下，頸靜脈怒張（jugular vein engorgement），於心尖處有第 2 度（Grade II/VI）心收縮雜音，S3 奔跑音（S3 gallop），雙側均有肺囉音（rales），雙下肢水腫，心電圖呈現竇性心搏過速（sinus tachycardia）與 V4-V6 有 ST 段下降，The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "60歲男性，有高血壓及糖尿病史，主訴近2天呼吸急促、端坐呼吸及活動性胸悶痛加劇。",
+    "full_case_details": "張先生 60 歲，因罹患高血壓、糖尿病長期規律服藥，最近 2 天，走幾步路就會呼吸急促，睡覺時無法平躺，坐著呼吸才比較舒服，另外走路時胸口悶痛，坐著休息時胸悶就比較緩解，最近胸痛的頻率也比以前增加。張先生到急診求診，血壓 160/90 毫米汞柱，心跳每分鐘 130 下，體溫攝氏 37 度，呼吸每分鐘 25 次，在無使用氧氣之下的血氧濃度 88%，身體診查呈現如下，頸靜脈怒張（jugular vein engorgement），於心尖處有第 2 度（Grade II/VI）心收縮雜音，S3 奔跑音（S3 gallop），雙側均有肺囉音（rales），雙下肢水腫，心電圖呈現竇性心搏過速（sinus tachycardia）與 V4-V6 有 ST 段下降，The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size and shape appear normal. The diaphragm and costophrenic angles are sharp and well-defined. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no fractures or abnormalities.。",
+    "ground_truth": "肺心症"
+  }
+}

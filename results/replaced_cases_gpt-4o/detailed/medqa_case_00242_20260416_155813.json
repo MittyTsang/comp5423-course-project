@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00242",
+  "timestamp": "2026-04-16T15:57:50.593189",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00242.json",
+  "model": "gpt-4o",
+  "ground_truth": "Hyaline arteriosclerosis",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Acute Ischemic Stroke**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** The sudden onset of right-sided weakness is highly suggestive of a cerebrovascular event. The patient's age and history of poorly managed hypertension and diabetes are significant risk factors for ischemic stroke.\n\n2. **Intracerebral Hemorrhage**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Another possibility given the sudden onset and focal neurological symptoms. Poorly managed hypertension increases the risk of hemorrhagic events, though less common than ischemic strokes. Imaging is necessary to differentiate from ischemic stroke.\n\n3. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Similar presentation to an ischemic stroke but symptoms typically resolve within 24 hours without infarction. The patient's risk factors align, though the persistence of symptoms for 2 hours leans towards a diagnosis more consistent with a stroke.\n\n**Key Information Needed for Further Evaluation:**\n- **Neurological Examination:** To assess the extent and nature of neurological deficits.\n- **Imaging Studies:** A CT or MRI of the brain to differentiate between ischemic and hemorrhagic stroke.\n- **Blood Glucose Level:** To check for any acute metabolic causes such as hypoglycemia.\n- **Cardiac Evaluation:** ECG and possibly Echo to rule out atrial fibrillation or cardiac embolic sources.\n- **Blood Pressure and Glycemic Control History:** Details about recent management and control levels of hypertension and diabetes.\n- **Onset and Duration of Symptoms:** Confirmation of exact timing and any fluctuation or progression of symptoms.",
+  "test_chooser_result": "For this case, prioritizing diagnostic tests that will rapidly guide treatment decisions is crucial, given the time-sensitive nature of stroke management. Below are the recommended tests, along with their rationale and priority ranking:\n\n1. **Non-contrast CT Scan of the Brain**\n   - **Rationale:** The foremost priority is to distinguish between ischemic stroke and intracerebral hemorrhage, which require different treatment approaches. A non-contrast CT scan can quickly identify hemorrhagic stroke, allowing appropriate interventions such as reversal of anticoagulation or neurosurgical consultation. In ischemic strokes, a negative CT scan will support the initiation of thrombolytic therapy if the patient is within the treatment window and there are no contraindications.\n   - **Priority Ranking:** 1 (Highest Priority) \n\n2. **Blood Glucose Level**\n   - **Rationale:** Hypoglycemia can mimic stroke-like symptoms and must be ruled out or addressed promptly. Hyperglycemia also needs to be managed to optimize outcomes in a stroke setting. This test is rapid, cost-effective, and provides critical information immediately.\n   - **Priority Ranking:** 2\n\n3. **ECG (Electrocardiogram)**\n   - **Rationale:** Since atrial fibrillation is a common source of embolic strokes, an ECG can help detect any arrhythmias that might indicate a cardioembolic source. Rapid identification and management of an underlying cardiac cause can be crucial for acute management and secondary prevention of strokes.\n   - **Priority Ranking:** 3\n\n**Additional Considerations:**\n- If immediate management does not provide complete answers, follow-up tests such as MRI with diffusion-weighted imaging could offer a more sensitive assessment for ischemic changes not visible on CT.\n- Carotid ultrasound or CT angiography could be considered if there is suspicion of carotid artery disease contributing to the stroke risk.\n\nEarly initiation of these tests will provide direction on immediate management strategies, particularly regarding thrombolysis or surgical intervention, and guide longer-term stroke prevention.",
+  "final_diagnosis": "1. **Final Diagnosis**: Acute ischemic stroke, likely secondary to thromboembolic event, with infarction primarily localized to the right frontal lobe. Contributing factors include poorly managed hypertension and diabetes.\n\n2. **Diagnostic Basis**: \n   - **History**: The patient presents with sudden onset of right-sided weakness, which is indicative of neurological compromise and potential cerebrovascular insult. He has a history of poorly managed hypertension and diabetes, both known risk factors for cerebrovascular disease.\n   - **Physical Exam**: The patient exhibits right-sided weakness with a strength of 3/5. The lack of dysarthria, sensory deficits, or balance impairments narrows the differential to a lesion involving the left frontal lobe due to contralateral motor weakness. \n   - **Investigations**: CT scan of the brain shows multiple hypodense areas consistent with ischemic infarcts, particularly in the right frontal lobe with mild surrounding edema and no evidence of hemorrhage, ruling out hemorrhagic stroke.\n\n3. **Disease Staging/Severity**: The absence of midline shift and significant mass effect suggests a more moderate infarction. However, the presence of multiple infarcts indicates underlying chronic cerebrovascular disease and repeated ischemic events. This may be categorized as a moderate acute ischemic stroke, as indicated by focal neurological deficits and imaging findings.\n\n4. **Treatment Recommendations**: \n   - **Acute Management**: \n     - Administer antiplatelet therapy (e.g., aspirin) if not contraindicated.\n     - Evaluate candidacy for thrombolytics given the 2-hour symptom onset window.\n     - Control blood pressure closely to prevent further neurological compromise.\n   - **Long-term Management**:\n     - Initiate or optimize antihypertensive and antidiabetic treatments, emphasizing adherence to prevent future events.\n     - Consider statin therapy to reduce risk of recurrent ischemic events.\n     - Implement lifestyle modifications: dietary changes, smoking cessation, regular exercise.\n     - Referral to rehabilitation services for physiotherapy to improve motor functions.\n\n5. **Prognosis Assessment**: \n   - The timely presentation and lack of midline shift or hemorrhage are favorable for recovery. \n   - Rehabilitation and risk factor management are crucial; with proper adherence, the prognosis for functional recovery can be positive.\n   - The presence of multiple infarcts raises concern for recurrent events, so aggressive secondary prevention strategies are imperative to improve long-term outcomes. \n   - Regular follow-up and monitoring for common post-stroke complications are advised to optimize quality of life and functional status.",
+  "judge_evaluation": "1. **Score**: 2 - Wrong diagnostic direction\n\n2. **Justification**: The AI-generated diagnosis focuses on an acute ischemic stroke resulting from thromboembolic events and attributed to poorly managed hypertension and diabetes. However, the ground truth diagnosis is hyaline arteriosclerosis. Hyaline arteriosclerosis is a chronic condition characteristically associated with thickening and hardening of the walls of arterioles, generally linked to chronic hypertension and diabetes. While the AI diagnosis incorporates some elements relevant to cerebrovascular disease, it primarily concentrates on an acute stroke event rather than the underlying arteriosclerosis process. \n\n3. **Strengths of AI Diagnosis**:\n   - The AI accurately recognizes the presence of underlying conditions such as hypertension and diabetes, which are risk factors for both cerebrovascular events and arteriosclerosis.\n   - The suggestion of acute management with antiplatelet therapy and evaluation for thrombolytics is appropriate for an acute ischemic stroke presentation.\n   - Recommendations for long-term management, including antihypertensives, antidiabetic measures, lifestyle modifications, and statins, align well with chronic vascular disease management and risk reduction.\n   - The prognosis assessment and emphasis on rehabilitation and risk factor management are pertinent to patient care post-stroke.\n\n4. **Weaknesses**:\n   - The AI diagnosis is centered on an acute ischemic stroke, overlooking the primary diagnosis of hyaline arteriosclerosis, suggesting a mismatch in the diagnostic direction.\n   - There is no mention of the arteriolosclerosis process itself, which could have been the potential underlying cause of small vessel disease contributing to the stroke findings.\n   - The AI did not consider the possibility of lipohyalinosis, which could explain the repeated ischemic events and is more directly related to hyaline arteriosclerosis.\n   - The AI’s focus does not address the histological or pathological basis of hyaline arteriosclerosis, which is essential for understanding the ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 454,
+    "test_chooser": 856,
+    "final_diagnosis": 989,
+    "judge": 1042,
+    "total": 3341
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The sensation is intact, and no impairments in balance or ataxias are present.",
+          "The image is a CT scan of the brain.",
+          "There are no visible signs of acute hemorrhage, infarction, or mass effect."
+        ],
+        "hypothesis_snippets": [
+          "The patient's age and history of poorly managed hypertension and diabetes are significant risk factors for ischemic stroke.",
+          "- **Supporting Evidence:** Similar presentation to an ischemic stroke but symptoms typically resolve within 24 hours without infarction."
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast CT Scan of the Brain**",
+          "A non-contrast CT scan can quickly identify hemorrhagic stroke, allowing appropriate interventions such as reversal of anticoagulation or neurosurgical consultation."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis**: Acute ischemic stroke, likely secondary to thromboembolic event, with infarction primarily localized to the right frontal lobe.",
+          "Contributing factors include poorly managed hypertension and diabetes."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 60-year-old man presents with sudden onset of right-sided weakness for 2 hours, with a history of poorly managed hypertension and diabetes.",
+    "full_case_details": "A 60-year-old man is brought to the emergency department by his wife with a sudden onset of right-sided weakness 2 hours ago. He can speak clearly without difficulty and denies any similar symptoms in the past. Past medical history is significant for hypertension and diabetes, both poorly managed due to medication non-compliance. Family history is significant for heart disease and diabetes in multiple paternal and maternal relatives. His vital signs include: blood pressure 150/88 mm Hg, pulse 86/min, and respiratory rate 15/min. On physical examination, strength is 3/5 on the right and 5/5 on the left upper and lower extremities. The sensation is intact, and no impairments in balance or ataxias are present. The image is a CT scan of the brain. The ventricles are normal in size and shape, with no evidence of hydrocephalus or midline shift. The cortical sulci and gyri are well-defined, indicating no significant atrophy. There are no visible signs of acute hemorrhage, infarction, or mass effect. The basal ganglia and thalami appear symmetrical without any abnormal densities. The skull bones are intact, showing no fractures or lesions. Overall, the brain parenchyma appears homogeneous with no focal abnormalities detected. The image is a CT scan of the brain. It shows multiple hypodense areas in both cerebral hemispheres, which are consistent with ischemic infarcts. The largest infarct appears to be located in the right frontal lobe and measures approximately 2.5 cm in diameter. There is also evidence of mild edema surrounding some of the infarcts. The ventricles appear normal in size and shape, and there is no midline shift or significant mass effect observed.",
+    "ground_truth": "Hyaline arteriosclerosis"
+  }
+}

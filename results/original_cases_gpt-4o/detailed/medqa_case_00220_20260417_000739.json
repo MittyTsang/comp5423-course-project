@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00220",
+  "timestamp": "2026-04-17T00:07:18.051537",
+  "source_case_file": "cases\\original_cases\\medqa_case_00220.json",
+  "model": "gpt-4o",
+  "ground_truth": "Verapamil",
+  "hypothesis_result": "Diagnosis Name: Cluster Headache  \nProbability Estimate: 70%  \nSupporting Evidence: Cluster headaches are characterized by severe unilateral pain, often described as stabbing, typically occurring around the eye. They are associated with autonomic symptoms such as lacrimation, nasal congestion, or conjunctival injection. The recurrent nighttime onset aligns with the circadian rhythm disruption often seen in cluster headaches.\n\nDiagnosis Name: Migraine with Ophthalmic Features  \nProbability Estimate: 15%  \nSupporting Evidence: Although less common in males and usually less frequent at night, migraines can present with severe unilateral pain and autonomic features like lacrimation. The stabbing quality is atypical but possible in some individuals.\n\nDiagnosis Name: Paroxysmal Hemicrania  \nProbability Estimate: 10%  \nSupporting Evidence: This condition is characterized by frequent, severe unilateral headaches with associated autonomic symptoms, often responsive to indomethacin. The pattern of nocturnal and recurrent pain fits, although it's less common than cluster headaches.\n\nKey Information Needed for Further Evaluation:  \n- Response to abortive treatments, such as oxygen therapy or sumatriptan  \n- Frequency and duration of headache episodes  \n- Presence of autonomic symptoms beyond lacrimation (e.g., ptosis or nasal congestion)  \n- Any previous history of similar headache episodes  \n- Family history of headache disorders  \n- Neurological examination findings to rule out other causes  \n- History of indomethacin trial response",
+  "test_chooser_result": "In evaluating this case and considering the potential diagnoses, the aim is to further clarify the likelihood of each condition based on targeted diagnostics. Here are the recommended tests, along with the rationale and priority ranking:\n\n1. **Indomethacin Trial**\n   - **Rationale:** Given that paroxysmal hemicrania is notably responsive to indomethacin, conducting a trial with this medication can be crucial. If the patient's headaches resolve with indomethacin, it provides strong support for diagnosing paroxysmal hemicrania. It's a straightforward, cost-effective, and non-invasive test.\n   - **Priority Ranking:** 1\n\n2. **Inhaled Oxygen Therapy Trial**\n   - **Rationale:** Cluster headaches often show significant relief with high-flow oxygen therapy. Administering oxygen during an attack can help distinguish between cluster headaches and conditions less responsive to this treatment. It's quick, affordable, and can offer immediate diagnostic value based on response.\n   - **Priority Ranking:** 2\n\n3. **Neurological Examination**\n   - **Rationale:** Although largely a clinical assessment, a thorough neurological examination is essential to rule out secondary causes of headaches, such as intracranial pathology or neuralgia. It can identify signs such as ptosis or Horner's syndrome which might further support a cluster headache diagnosis, or detect abnormalities that warrant imaging or other investigations.\n   - **Priority Ranking:** 3\n\nThese tests are chosen not only for their diagnostic value but also for their cost-effectiveness and efficiency in providing rapid insights into the patient's condition. Depending on the outcomes of these trials and examinations, further steps such as imaging might be considered if suspicion for other conditions arises.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Cluster Headache\n\n2. **Diagnostic Basis:**\n   - **History:** The patient experiences recurrent nocturnal headaches characterized by stabbing, electrical pain over the left eye, accompanied by tearing of the left eye. These episodes occur several nights a week, typically lasting 2-3 hours, and have been present intermittently over the past year with a recent recurrence three weeks ago. The nocturnal timing, unilateral, stabbing orbital pain, and autonomic features (lacrimation) are classic presentations of cluster headaches.\n   - **Physical Exam:** The patient is asymptomatic during the physical examination with intact extraocular movements and no signs of eye injection or tearing. These findings are consistent with the episodic nature of cluster headaches, which resolve without residual signs during quiescent periods.\n   - **Investigations:** A CT scan of the head and sinuses reveals no acute abnormalities, effectively ruling out other potential causes such as sinusitis or intracranial lesions.\n\n3. **Disease Staging/Severity:**\n   - The patient appears to be experiencing episodic cluster headaches, as he reports having headache-free periods lasting several months before the current recurrence. Severity can be further characterized by the frequency and duration of clustered episodes.\n\n4. **Treatment Recommendations:**\n   - **Acute Treatment:** High-flow oxygen therapy administered at the onset of the headache. Alternatively, subcutaneous sumatriptan can be effective.\n   - **Preventive Treatment:** Since the patient reports frequent episodes, initiate a prophylactic medication regimen. Verapamil is commonly used as a first-line prophylactic agent. Start at a low dose and titrate as needed based on clinical response and tolerance. Consider a short course of steroids (e.g., prednisone) to break the current cycle while initiating preventives.\n   - **Lifestyle Management:** Encourage regular sleep hygiene and stress management as part of lifestyle interventions.\n\n5. **Prognosis Assessment:**\n   - The prognosis for cluster headaches is generally favorable regarding the absence of long-term neurological damage, but they can significantly impact the quality of life during active periods. With appropriate treatment, the frequency and severity of attacks can be reduced, leading to improved patient outcomes. Relapses may occur, but they can often be anticipated and managed with a structured treatment plan. Regular follow-up is necessary to adjust therapy as needed and to monitor for potential side effects of long-term medication use.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification: The AI-generated diagnosis aligns closely with the symptoms and presentation of cluster headaches, which are characteristically sudden, unilateral headaches with autonomic symptoms such as eye tearing. The treatment recommendations, including the use of acute treatments like high-flow oxygen and prophylactic measures like verapamil, are appropriate and consistent with standard management for cluster headaches. However, the diagnosis of \"Verapamil\" as ground truth seems incorrect unless there’s additional context (e.g., a therapeutic challenge/test with Verapamil that led to symptom resolution) that is missing from the information provided.\n\n3. Strengths of AI diagnosis:\n   - Correctly identifies key clinical features of cluster headaches, including unilateral pain, nocturnal occurrence, and autonomic symptoms.\n   - Offers a comprehensive, evidence-based approach to treatment that includes both acute interventions and preventative measures.\n   - Provides a thoughtful prognosis assessment, recognizing the potential impact on the patient's quality of life and emphasizing the importance of follow-up to tailor ongoing treatment.\n   - Suggests lifestyle interventions to holistic patient care, which is beneficial in the overall management of headache disorders.\n\n4. Weaknesses:\n   - The labeled \"Ground Truth Diagnosis: Verapamil\" is not a diagnosis; Verapamil is a medication often used in prophylactic treatment of cluster headaches but not diagnostic in itself.\n   - Lack of exploration of other differential diagnoses which could lend more robustness and confidence to the final diagnosis, although symptoms strongly indicate cluster headaches.\n   - Minor omission in detailing side effects or considerations related to the use of medications such as Verapamil or steroids can be addressed to enhance patient safety and informed decision-making. \n\nOverall, the AI-generated diagnosis was thorough and mostly accurate in identifying and managing what appears to be a case of cluster headaches, justifying a score of 4 on the scale.",
+  "token_usage": {
+    "hypothesis": 394,
+    "test_chooser": 732,
+    "final_diagnosis": 781,
+    "judge": 980,
+    "total": 2887
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 32-year-old male presents with recurrent nocturnal stabbing pain over the left eye and associated lacrimation for three weeks.",
+          "The episodes start suddenly and feel like a stabbing, electrical pain over his left eye.",
+          "On physical exam, his extraocular muscles are intact and his eyes are not injected and without lacrimation."
+        ],
+        "hypothesis_snippets": [
+          "Diagnosis Name: Cluster Headache  \nProbability Estimate: 70%  \nSupporting Evidence: Cluster headaches are characterized by severe unilateral pain, often described as stabbing, typically occurring around the eye.",
+          "They are associated with autonomic symptoms such as lacrimation, nasal congestion, or conjunctival injection."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** Given that paroxysmal hemicrania is notably responsive to indomethacin, conducting a trial with this medication can be crucial.",
+          "It's a straightforward, cost-effective, and non-invasive test."
+        ],
+        "final_diagnosis_snippets": [
+          "- **History:** The patient experiences recurrent nocturnal headaches characterized by stabbing, electrical pain over the left eye, accompanied by tearing of the left eye.",
+          "The nocturnal timing, unilateral, stabbing orbital pain, and autonomic features (lacrimation) are classic presentations of cluster headaches."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old male presents with recurrent nocturnal stabbing pain over the left eye and associated lacrimation for three weeks.",
+    "full_case_details": "A 32-year-old male presents to his primary care provider for headache. He reports that he has headaches at night several times a week. He first developed these headaches over a year ago, but he had not had any for several months before they started up again three weeks ago. The episodes start suddenly and feel like a stabbing, electrical pain over his left eye. He also reports tearing of the left eye during these episodes. The headaches self-resolve over the course of 2-3 hours, but the patient complains that he is avoiding going to sleep for fear of waking up in pain. His past medical history includes type I diabetes mellitus and an episode of herpes zoster on his right flank one year ago. His only home medication is insulin. On physical exam, his extraocular muscles are intact and his eyes are not injected and without lacrimation. A CT of the head and sinuses shows no acute abnormalities.",
+    "ground_truth": "Verapamil"
+  }
+}

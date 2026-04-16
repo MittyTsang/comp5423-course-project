@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00094",
+  "timestamp": "2026-04-16T15:55:59.519092",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00094.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Indomethacin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a. Neonatal Respiratory Distress Syndrome (RDS)  \n      - Probability: 50%  \n      - Supporting evidence: Prematurity at 29 weeks gestation; common cause of respiratory distress in preterm neonates due to surfactant deficiency; poor feeding can be secondary to respiratory compromise.\n\n   b. Neonatal Sepsis  \n      - Probability: 30%  \n      - Supporting evidence: Presents within first week of life with poor feeding and respiratory distress; preterm infants are at higher risk; systemic infection can cause respiratory symptoms.\n\n   c. Patent Ductus Arteriosus (PDA) with respiratory compromise  \n      - Probability: 15%  \n      - Supporting evidence: Common in premature infants; can present with respiratory distress due to pulmonary overcirculation; poor feeding may be secondary to heart failure.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Vital signs including temperature, heart rate, respiratory rate, and oxygen saturation  \n   - Birth history including Apgar scores, delivery complications, and antenatal steroid administration  \n   - Physical examination focusing on respiratory effort, lung auscultation, cardiovascular exam (murmurs, pulses)  \n   - Chest X-ray findings  \n   - Blood work including complete blood count, blood cultures, inflammatory markers (CRP, procalcitonin)  \n   - Blood gas analysis  \n   - Echocardiography to assess for PDA or structural heart disease  \n   - Maternal history of infections or chorioamnionitis",
+  "test_chooser_result": "1. **Complete Blood Count (CBC) with Blood Cultures and Inflammatory Markers (CRP, Procalcitonin)**  \n   - **Rationale:** To evaluate for neonatal sepsis, which is a critical diagnosis with high morbidity and mortality risk. CBC can show leukocytosis/leukopenia or left shift. Blood cultures identify pathogens, and CRP/procalcitonin help assess systemic inflammation. Early detection guides antibiotic treatment and reduces unnecessary antimicrobial exposure.  \n   - **Priority:** 1st (high yield in excluding/confirming sepsis)\n\n2. **Chest X-ray**  \n   - **Rationale:** Provides critical information on lung parenchyma and heart size; helps distinguish Neonatal Respiratory Distress Syndrome (RDS) characterized by a ground-glass appearance and air bronchograms from pneumonia/sepsis or cardiac causes such as cardiomegaly in PDA-related heart failure. It is relatively low cost and rapidly available.  \n   - **Priority:** 2nd (essential for evaluating respiratory distress etiology)\n\n3. **Echocardiography**  \n   - **Rationale:** Definitive and non-invasive test to identify PDA and assess cardiac function, determining if heart failure is contributing to respiratory distress. Also excludes other structural heart diseases. Though more resource-intensive, it directly impacts management decisions for PDA (e.g., medical or surgical closure).  \n   - **Priority:** 3rd (critical if initial workup suggests cardiac etiology; cost justified given management implications)\n\n---\n\n### Summary of Priority Testing:\n\n| Rank | Test                                  | Reason                                  | Cost-Effectiveness                     |\n|-------|-------------------------------------|----------------------------------------|--------------------------------------|\n| 1     | CBC + Blood Cultures + CRP/Procalcitonin | Rapid exclusion/confirmation of sepsis | High yield, moderate cost             |\n| 2     | Chest X-ray                         | Differentiates RDS, pneumonia, cardiac causes | Low cost, high diagnostic value       |\n| 3     | Echocardiography                    | Confirms PDA and cardiac evaluation     | Higher cost but essential for targeted therapy |\n\n---\n\nThis sequential approach first rules out/systemic infections, identifies pulmonary pathology, then cardiac evaluation based on results and clinical status, optimizing resource use while maximizing diagnostic yield.",
+  "final_diagnosis": "1. Final Diagnosis:\nPatent ductus arteriosus (PDA) with signs of congestive heart failure in a preterm neonate.\n\n2. Diagnostic Basis:\n- History: Preterm infant (29 weeks gestation), developed poor feeding and respiratory distress by day 4 of life, which is typical timing for symptomatic PDA.\n- Physical Examination: Tachypnea (RR 60/min), mild peripheral cyanosis, nasal flaring and grunting indicating respiratory distress, presence of peripheral edema (legs), and tachycardia (HR 160/min). Hypotension (BP 67/39 mm Hg) suggests hemodynamic compromise.\n- Investigations:\n  - Chest X-ray: Clear lungs without consolidation or pleural effusion; normal heart size (early in course, cardiomegaly may not be apparent).\n  - Echocardiogram: Enlargement of left atrium and left ventricle, consistent with volume overload from left-to-right shunt through a patent ductus arteriosus.\n\n3. Disease Staging/Severity:\n- Symptomatic PDA with signs of left heart volume overload and congestive heart failure (poor feeding, respiratory distress, tachycardia, tachypnea, peripheral edema).\n- Mild to moderate severity: Early cardiomegaly on echo but not grossly enlarged heart on CXR suggests early congestive heart failure.\n- Preterm status increases risk for complications and severity.\n\n4. Treatment Recommendations:\n- Supportive care: Oxygen supplementation to reduce pulmonary vasoconstriction, optimal nutrition possibly via gavage or parenteral routes due to poor feeding.\n- Pharmacologic management: Initiate NSAID therapy (indomethacin or ibuprofen) to promote closure of the PDA, provided there are no contraindications (e.g., renal impairment, thrombocytopenia).\n- Monitor fluid balance carefully to avoid overload.\n- In refractory or severe cases, consider surgical ligation of the PDA.\n- Close monitoring in a neonatal intensive care unit (NICU) setting with serial echocardiograms.\n\n5. Prognosis Assessment:\n- Prognosis depends on prematurity and the degree of PDA-related cardiac and respiratory compromise.\n- Early diagnosis and treatment improve outcomes; many PDAs in preterm infants close either spontaneously or with medical therapy.\n- Potential for complications includes bronchopulmonary dysplasia, intraventricular hemorrhage, and chronic lung disease.\n- Overall, with timely and appropriate management, prognosis is fair but requires close follow-up.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the key clinical issue as patent ductus arteriosus (PDA) with congestive heart failure in a preterm infant, consistent with the clinical presentation and investigations. The diagnostic rationale is thorough, detailing relevant history, physical signs, and echocardiographic findings. The assessment of disease staging corresponds to the clinical severity expected in this context. Treatment recommendations align completely with current standards of care for symptomatic PDA in preterm neonates, including the use of NSAIDs like indomethacin, supportive care, fluid management, and consideration of surgical intervention when necessary. Prognostic discussion appropriately considers the impact of prematurity and complications. Overall, the diagnosis and management are precise and well supported.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical reasoning integrating history, examination, and imaging  \n- Clear identification of PDA and its hemodynamic consequences  \n- Appropriate staging and severity assessment applicable to neonatal care  \n- Treatment strategy precisely reflects established guidelines, including pharmacologic and supportive measures  \n- Insightful prognosis with awareness of potential complications and need for NICU monitoring  \n\n4. Weaknesses:  \n- None significant; the AI diagnosis is detailed, accurate, and consistent with the ground truth medication choice (indomethacin). Minor nuances such as specifying contraindications for NSAIDs were mentioned appropriately.",
+  "token_usage": {
+    "hypothesis": 414,
+    "test_chooser": 874,
+    "final_diagnosis": 833,
+    "judge": 901,
+    "total": 3022
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The child was born via cesarean section due to reduced movement and a non-reassuring fetal heart tracing.",
+          "APGAR scores were 6 and 8 at 1 and 5 minutes, respectively.",
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Prematurity at 29 weeks gestation; common cause of respiratory distress in preterm neonates due to surfactant deficiency; poor feeding can be secondary to respiratory compromise.",
+          "- Supporting evidence: Presents within first week of life with poor feeding and respiratory distress; preterm infants are at higher risk; systemic infection can cause respiratory symptoms."
+        ],
+        "test_chooser_snippets": [
+          "Early detection guides antibiotic treatment and reduces unnecessary antimicrobial exposure.",
+          "- **Rationale:** Provides critical information on lung parenchyma and heart size; helps distinguish Neonatal Respiratory Distress Syndrome (RDS) characterized by a ground-glass appearance and air bronchograms from pneumonia/sepsis or cardiac causes such as cardiomegaly in PDA-related heart failure."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nPatent ductus arteriosus (PDA) with signs of congestive heart failure in a preterm neonate.",
+          "- Echocardiogram: Enlargement of left atrium and left ventricle, consistent with volume overload from left-to-right shunt through a patent ductus arteriosus."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- Chest X-ray findings"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "| Rank | Test                                  | Reason                                  | Cost-Effectiveness                     |\n|-------|-------------------------------------|----------------------------------------|--------------------------------------|\n| 1     | CBC + Blood Cultures + CRP/Procalcitonin | Rapid exclusion/confirmation of sepsis | High yield, moderate cost             |\n| 2     | Chest X-ray                         | Differentiates RDS, pneumonia, cardiac causes | Low cost, high diagnostic value       |\n| 3     | Echocardiography                    | Confirms PDA and cardiac evaluation     | Higher cost but essential for targeted therapy |"
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray: Clear lungs without consolidation or pleural effusion; normal heart size (early in course, cardiomegaly may not be apparent)."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 4-day-old newborn girl, born at 29 weeks' gestation, presents with poor feeding and respiratory distress.",
+    "full_case_details": "A newborn girl develops poor feeding and respiratory distress 4 days after delivery. She was born at a gestational age of 29 weeks. The child was born via cesarean section due to reduced movement and a non-reassuring fetal heart tracing. APGAR scores were 6 and 8 at 1 and 5 minutes, respectively. Her vitals are as follows: Blood pressure 67/39 mm Hg, Heart rate 160/min, Respiratory rate 60/min. The newborn appears uncomfortable with a rapid respiratory rate and mild cyanosis of the fingers and toes. She also has nasal flaring and grunting. Her legs appear edematous. The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size appears normal, and the mediastinum is not widened. The diaphragm is well-defined, and there is no evidence of pleural effusion. The bony structures, including the ribs and spine, show no fractures or abnormalities. An echocardiogram shows enlargement of the left atrium and ventricle.",
+    "ground_truth": "Indomethacin"
+  }
+}

@@ -320,8 +320,9 @@ class MaiDxOrchestrator:
 
         self.cumulative_cost = 0
         self.differential_diagnosis = "Not yet formulated."
+        # Fixed: Use only supported Conversation parameters
         self.conversation = Conversation(
-            time_enabled=True, autosave=False, save_enabled=False
+            time_enabled=True, autosave=False
         )
         
         # Initialize case state for structured state management

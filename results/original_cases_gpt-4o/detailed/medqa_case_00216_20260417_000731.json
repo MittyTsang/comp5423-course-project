@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00216",
+  "timestamp": "2026-04-17T00:07:15.234344",
+  "source_case_file": "cases\\original_cases\\medqa_case_00216.json",
+  "model": "gpt-4o",
+  "ground_truth": "Azithromycin",
+  "hypothesis_result": "1. **Upper Respiratory Tract Infection (URI) - Viral Etiology**\n   - *Probability Estimate*: 40%\n   - *Supporting Evidence*: \n     - Common presentation with a prodrome of low-grade fever, rhinorrhea, and fatigue.\n     - Duration of symptoms aligns with typical viral URI patterns.\n     - Worsening of cough without significant systemic signs (such as high fever or significant respiratory distress) suggests a viral origin.\n   \n2. **Acute Bronchitis**\n   - *Probability Estimate*: 30%\n   - *Supporting Evidence*:\n     - Cough persisting—or worsening—in the context of an upper respiratory tract infection often suggests bronchial involvement.\n     - Fatigue and rhinorrhea are also consistent with bronchitic symptoms.\n     - Typically follows a viral URI and may exhibit similar symptoms without bacterial involvement.\n\n3. **Community-Acquired Pneumonia (CAP)**\n   - *Probability Estimate*: 20%\n   - *Supporting Evidence*:\n     - Worsening cough over the last 2 days may indicate progression to a more significant lower respiratory infection.\n     - Age fits within a group not uncommon for CAP, though illness severity is key for differentiation.\n     - Low-grade fever and fatigue provide some alignment, but the absence of more specific symptoms like pleuritic chest pain or significant dyspnea tempers the likelihood.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed history of any exposure to respiratory pathogens or travel history.\n- Smoking status and any history of lung disease or immunocompromise.\n- Physical examination focusing on lung auscultation to detect any abnormal respiratory sounds.\n- Documentation regarding sputum characteristics (color, presence of blood).\n- Evaluation for systemic symptoms (e.g., high fever, chills, night sweats).\n- Recent laboratory tests, including a complete blood count (CBC) and perhaps a chest X-ray to assess lung involvement and rule out pneumonia.",
+  "test_chooser_result": "To effectively evaluate the patient's condition and narrow down the differential diagnosis for his chronic cough, we can select diagnostic tests that are likely to provide the most valuable information about his respiratory health. Given the case details, here are the recommended diagnostic tests:\n\n1. **Chest X-ray**\n   - **Rationale**: A chest X-ray is crucial for evaluating possible pneumonia or other lower respiratory tract infections. It can help differentiate between community-acquired pneumonia and less severe conditions like acute bronchitis. While the probability for CAP is lower than for other diagnoses, ruling it out is important given the potential for worsening symptoms and complications if left untreated.\n   - **Priority Ranking**: 1\n\n2. **Complete Blood Count (CBC) with Differential**\n   - **Rationale**: A CBC can aid in distinguishing between viral and bacterial infections. It provides insights into white blood cell counts, offering clues about the immune system's response (e.g., leukocytosis might suggest bacterial etiology, lymphocytosis often indicates viral etiology). This information can help confirm the suspicion of a viral URI versus possible bacterial bronchitis or pneumonia.\n   - **Priority Ranking**: 2\n\n3. **Sputum Culture**\n   - **Rationale**: If the patient is producing sputum, a sputum culture can provide information on the presence and type of bacterial pathogens, which is crucial if bronchitis or pneumonia is suspected. It can support the diagnosis and guide antibiotic treatment if necessary. This test is particularly valuable if the CBC shows evidence of bacterial infection.\n   - **Priority Ranking**: 3\n\nThese tests are chosen based on their diagnostic value, ability to guide treatment decisions, and alignment with the patient's symptoms while considering cost-effectiveness in the diagnostic process. The chest X-ray and CBC are prioritized higher due to their direct implications on confirming or ruling out pneumonia and providing an overview of the body's response to infection. The sputum culture, while critical for identifying specific pathogens, is contingent upon productive cough and CBC results suggesting bacterial involvement.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Acute bronchitis\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient presents with a chronic cough persisting for 2 weeks, which has worsened over the last 2 days. The timing and characteristics of the cough, following a prodromal period of low-grade fever, rhinorrhea, and fatigue, are consistent with acute bronchitis. Other upper respiratory symptoms have resolved, leaving the cough as the primary complaint.\n   - **Physical Exam:**\n     - The patient is in no apparent distress, and the physical exam reveals clear lungs upon auscultation with no signs of wheezing, rales, or rhonchi, supporting a non-pneumonic process.\n     - The erythematous pharyngeal mucosa without exudate suggests upper airway irritation or viral etiology.\n   - **Investigations:**\n     - Chest X-ray findings are normal with no evidence of pneumonia, consolidation, or effusion, which further supports the diagnosis of acute bronchitis, commonly of viral origin.\n\n3. **Disease Staging/Severity:**\n   - As this is a case of uncomplicated acute bronchitis, staging is not typically applicable. Severity is determined by the persistence and impact of the cough on daily activities, notably sleep disturbance.\n\n4. **Treatment Recommendations:**\n   - **Symptomatic Management:**\n     - Encourage increased fluid intake and use of a humidifier to help soothe the airways.\n     - Recommend over-the-counter cough suppressants like dextromethorphan for symptomatic relief, especially at night to aid sleep.\n     - Consider the use of inhaled bronchodilators like albuterol if symptoms suggest mild bronchospasm.\n   - **Patient Education:**\n     - Inform the patient that acute bronchitis is often viral and self-limiting, with symptoms potentially persisting for 3 weeks.\n     - Advise avoiding irritants such as smoke and strong odors, and emphasize the importance of hand hygiene and avoiding unnecessary use of antibiotics.\n\n5. **Prognosis Assessment:**\n   - The prognosis for uncomplicated acute bronchitis is excellent. Most cases resolve spontaneously without complications within several weeks. Symptomatic improvement can be expected with supportive care. In the absence of bacterial infection or further respiratory complications, the patient is likely to recover fully without sequelae.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification: The AI-generated diagnosis of acute bronchitis does not align with the ground truth diagnosis of Azithromycin. Azithromycin is an antibiotic used to treat bacterial infections, while acute bronchitis is typically viral and managed with supportive care rather than antibiotics. The choice of Azithromycin suggests there may have been an indication of a bacterial infection that did not align with the AI's interpretation of the case. Furthermore, the AI fails to justify why Azithromycin was prescribed if the case was indeed uncomplicated acute bronchitis, typically not treated with antibiotics.\n\n3. Strengths of AI diagnosis:\n   - The AI diagnosis included a well-structured approach to evaluating the patient’s symptoms and physical examination findings.\n   - It noted the absence of pneumonia on chest X-ray, correctly supporting a non-pneumonic process.\n   - The AI provided appropriate symptomatic treatment guidelines and patient education consistent with acute bronchitis, emphasizing viral etiology and self-limiting nature.\n\n4. Weaknesses:\n   - The AI did not consider possible bacterial etiology or justify the use of Azithromycin, contradicting the antibiotic choice made in the ground truth diagnosis.\n   - It may have incorrectly categorized bronchitis as purely viral, not addressing potential bacterial complications or reasoning for antibiotic therapy.\n   - The AI did not address the discrepancies with the prescribed antibiotic given the patient's management with Azithromycin, which is vital for coherence between diagnosis and treatment plans.",
+  "token_usage": {
+    "hypothesis": 508,
+    "test_chooser": 912,
+    "final_diagnosis": 826,
+    "judge": 895,
+    "total": 3141
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Sclerae are not jaundiced and there are no signs of conjunctivitis."
+        ],
+        "hypothesis_snippets": [
+          "**Upper Respiratory Tract Infection (URI) - Viral Etiology**",
+          "- Cough persisting—or worsening—in the context of an upper respiratory tract infection often suggests bronchial involvement."
+        ],
+        "test_chooser_snippets": [
+          "To effectively evaluate the patient's condition and narrow down the differential diagnosis for his chronic cough, we can select diagnostic tests that are likely to provide the most valuable information about his respiratory health.",
+          "- **Rationale**: A chest X-ray is crucial for evaluating possible pneumonia or other lower respiratory tract infections."
+        ],
+        "final_diagnosis_snippets": [
+          "The timing and characteristics of the cough, following a prodromal period of low-grade fever, rhinorrhea, and fatigue, are consistent with acute bronchitis.",
+          "Severity is determined by the persistence and impact of the cough on daily activities, notably sleep disturbance."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Posteroanterior chest X-ray shows no regions of consolidation, hypervascularity or effusion."
+        ],
+        "hypothesis_snippets": [
+          "- Recent laboratory tests, including a complete blood count (CBC) and perhaps a chest X-ray to assess lung involvement and rule out pneumonia."
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "- **Rationale**: A chest X-ray is crucial for evaluating possible pneumonia or other lower respiratory tract infections."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray findings are normal with no evidence of pneumonia, consolidation, or effusion, which further supports the diagnosis of acute bronchitis, commonly of viral origin."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 37-year-old man presents with a chronic cough for 2 weeks, worsening over the last 2 days, following a prodrome of low-grade fever, rhinorrhea, and fatigue.",
+    "full_case_details": "A 37-year-old man presents to the clinic for evaluation of a chronic cough that has increased in frequency and severity for the past 2 days. His cough began 2 weeks ago but was not as bothersome as now. He states that he can hardly get to sleep because he is coughing all the time. Upon further questioning, he says that he had a low-grade fever, runny nose, and fatigue. However, everything resolved except for his cough. He has a history of hyperlipidemia and takes simvastatin. His vital signs are within normal limits. On physical examination, the patient is in no apparent distress and is alert and oriented. His head is normocephalic with non-tender sinuses. Sclerae are not jaundiced and there are no signs of conjunctivitis. Nares are clear without erythema. Examination of the pharynx shows erythematous mucosa without exudate. Lungs are clear to auscultation bilaterally. Posteroanterior chest X-ray shows no regions of consolidation, hypervascularity or effusion.",
+    "ground_truth": "Azithromycin"
+  }
+}

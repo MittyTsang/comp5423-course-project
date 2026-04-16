@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00115",
+  "timestamp": "2026-04-17T00:06:44.641019",
+  "source_case_file": "cases\\original_cases\\medqa_case_00115.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Esophageal rupture",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Acute Myocardial Infarction (AMI)  \n- Probability: 40%  \n- Supporting Evidence: Retrosternal pain radiating to the back, nausea, and vomiting are classic presentations; age >60 is a risk factor.\n\n2) Acute Pancreatitis  \n- Probability: 30%  \n- Supporting Evidence: Epigastric/retrosternal pain radiating to the back with associated nausea and vomiting; rapid onset.\n\n3) Aortic Dissection  \n- Probability: 20%  \n- Supporting Evidence: Sudden severe chest pain radiating to the back; often described as tearing or ripping pain; age and symptom location suggest possibility.\n\n2. Key Information Needed for Further Evaluation  \n- Detailed pain characteristics (quality, onset, exact location, radiation)  \n- Past medical history (cardiac risk factors, hypertension, smoking)  \n- Vital signs (BP in both arms, HR, oxygen saturation)  \n- Physical examination focusing on cardiovascular and abdominal systems  \n- ECG and cardiac enzymes  \n- Chest X-ray  \n- Serum lipase/amylase  \n- Imaging as indicated (e.g., CT aortogram if dissection suspected)",
+  "test_chooser_result": "**Recommended Diagnostic Tests**\n\n| Priority | Test                        | Rationale                                                                                         |\n|----------|-----------------------------|--------------------------------------------------------------------------------------------------|\n| 1        | 12-lead ECG + Cardiac Troponin | To confirm or exclude Acute Myocardial Infarction, the most probable and time-critical diagnosis. ECG changes and elevated troponin confirm myocardial injury. |\n| 2        | Serum Lipase (and Amylase)   | To evaluate for Acute Pancreatitis, given clinical presentation with nausea, vomiting, and back pain. Elevated lipase is sensitive and specific. |\n| 3        | Chest X-ray                  | To assess for mediastinal widening or other signs suggestive of Aortic Dissection, as well as alternative causes of chest pain (e.g., pneumonia, pneumothorax). It is rapid, inexpensive, and non-invasive. |\n\n---\n\n### Additional Notes:\n\n- **CT Aortogram** is the definitive test for aortic dissection but should be reserved if clinical suspicion remains high after initial tests (e.g., widened mediastinum on CXR, pulse/BP discrepancies).\n- Vital signs including blood pressure measurement in both arms should be performed immediately at bedside and not delayed by imaging.\n- Cost-effectiveness: ECG and troponin together are relatively low cost, fast, and provide critical diagnostic info for AMI. Lipase test is also cost-effective for pancreatitis diagnosis. Chest X-ray is inexpensive and useful for multiple potential pathologies, including suspicion of aortic dissection.\n\n---\n\n**Summary:**  \n1) ECG + troponin (rule in/out AMI)  \n2) Serum lipase (evaluate pancreatitis)  \n3) Chest X-ray (screening for aortic dissection and other causes)\n\nProceed based on these results with advanced imaging or specialist referrals as indicated.",
+  "final_diagnosis": "1. Final Diagnosis:  \nSpontaneous esophageal perforation (Boerhaave syndrome) with associated pneumomediastinum and pleural contamination.\n\n2. Diagnostic Basis:  \n- History: Acute onset of retrosternal chest pain radiating to the back, preceded by nausea and vomiting — classical for Boerhaave syndrome. The timing (2 hours) suggests a recent perforation.  \n- Physical Exam: Epigastric tenderness without other peritoneal signs; possibly signs of systemic inflammatory response may develop later.  \n- Imaging: CT scan showing extraluminal air in the mediastinum and pleural space confirms pneumomediastinum and esophageal perforation.\n\n3. Disease Staging/Severity:  \n- Early-stage (within 24 hours) esophageal rupture with localized contamination.  \n- There is evidence of pleural space involvement indicating at least moderate severity due to risk of mediastinitis and empyema.  \n- No evidence of diffuse mediastinal abscess or shock reported yet, but risk remains high.\n\n4. Treatment Recommendations:  \n- Immediate broad-spectrum intravenous antibiotics covering oral flora, anaerobes, and Gram-negative organisms (e.g., piperacillin-tazobactam).  \n- Nil per os (NPO) status with fluid resuscitation.  \n- Early surgical consultation—primary surgical repair of the esophageal perforation is the treatment of choice within 24 hours of symptom onset, often via thoracotomy or minimally invasive approaches depending on location and expertise.  \n- Drainage of contaminated pleural space if effusion or empyema develops.  \n- Intensive care monitoring for sepsis and respiratory compromise.  \n- Enteral or parenteral nutrition depending on postoperative status.\n\n5. Prognosis Assessment:  \n- Prognosis is time-sensitive; mortality significantly increases if treatment is delayed beyond 24 hours.  \n- Early diagnosis and prompt surgical intervention improve survival rates considerably (around 70-90% survival in early treatment).  \n- Potential complications include mediastinitis, sepsis, respiratory failure, and prolonged intensive care stay.  \n- Close monitoring and supportive care are crucial for recovery.\n\nIn summary, this patient has classic Boerhaave syndrome with confirmed esophageal rupture. Urgent surgical repair combined with supportive care and antibiotics is essential to optimize outcome.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the condition as spontaneous esophageal perforation (Boerhaave syndrome) with appropriate clinical context, radiological findings, staging, treatment recommendations, and prognosis. The diagnosis and details are comprehensive, precise, and consistent with the ground truth diagnosis of esophageal rupture.\n\n3. Strengths of AI diagnosis:  \n- Correctly specifies Boerhaave syndrome as the clinical diagnosis of spontaneous esophageal rupture with typical symptoms.  \n- Detailed diagnostic rationale incorporating history, physical exam, and imaging findings.  \n- Clear staging and severity assessment aligned with standard clinical understanding.  \n- Evidence-based treatment recommendations emphasizing the importance of early surgery, broad-spectrum antibiotics, supportive care, and pleural drainage if needed.  \n- Realistic prognosis assessment highlighting the critical nature of timing and potential complications.  \n- Well-structured and clinically nuanced explanation supporting the diagnosis and management plan.\n\n4. Weaknesses (if any):  \n- No significant weaknesses noted. The AI’s output includes essential clinical and management points with precision and completeness.  \n- Minor potential improvement could include referencing differential diagnoses briefly, but this does not detract from the accuracy or utility of the diagnosis provided.",
+  "token_usage": {
+    "hypothesis": 351,
+    "test_chooser": 718,
+    "final_diagnosis": 668,
+    "judge": 837,
+    "total": 2574
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT scan of the chest reveals extraluminal air in the mediastinum and pleural space, consistent with pneumomediastinum and esophageal perforation."
+        ],
+        "hypothesis_snippets": [
+          "1) Acute Myocardial Infarction (AMI)  \n- Probability: 40%  \n- Supporting Evidence: Retrosternal pain radiating to the back, nausea, and vomiting are classic presentations; age >60 is a risk factor.",
+          "3) Aortic Dissection  \n- Probability: 20%  \n- Supporting Evidence: Sudden severe chest pain radiating to the back; often described as tearing or ripping pain; age and symptom location suggest possibility."
+        ],
+        "test_chooser_snippets": [
+          "| Priority | Test                        | Rationale                                                                                         |\n|----------|-----------------------------|--------------------------------------------------------------------------------------------------|\n| 1        | 12-lead ECG + Cardiac Troponin | To confirm or exclude Acute Myocardial Infarction, the most probable and time-critical diagnosis.",
+          "|\n| 3        | Chest X-ray                  | To assess for mediastinal widening or other signs suggestive of Aortic Dissection, as well as alternative causes of chest pain (e.g., pneumonia, pneumothorax)."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: CT scan showing extraluminal air in the mediastinum and pleural space confirms pneumomediastinum and esophageal perforation.",
+          "Treatment Recommendations:  \n- Immediate broad-spectrum intravenous antibiotics covering oral flora, anaerobes, and Gram-negative organisms (e.g., piperacillin-tazobactam)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation  \n- Detailed pain characteristics (quality, onset, exact location, radiation)  \n- Past medical history (cardiac risk factors, hypertension, smoking)  \n- Vital signs (BP in both arms, HR, oxygen saturation)  \n- Physical examination focusing on cardiovascular and abdominal systems  \n- ECG and cardiac enzymes  \n- Chest X-ray  \n- Serum lipase/amylase  \n- Imaging as indicated (e.g., CT aortogram if dissection suspected)"
+        ],
+        "test_chooser_snippets": [
+          "|\n| 3        | Chest X-ray                  | To assess for mediastinal widening or other signs suggestive of Aortic Dissection, as well as alternative causes of chest pain (e.g., pneumonia, pneumothorax).",
+          "Chest X-ray is inexpensive and useful for multiple potential pathologies, including suspicion of aortic dissection."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 64-year-old man presents with a 2-hour history of nausea, vomiting, and retrosternal pain radiating to the back.",
+    "full_case_details": "A 64-year-old man is brought to the emergency department because of a 2-hour history of nausea, vomiting, and retrosternal pain that radiates to the back. Abdominal examination shows tenderness to palpation in the epigastric area. CT scan of the chest reveals extraluminal air in the mediastinum and pleural space, consistent with pneumomediastinum and esophageal perforation.",
+    "ground_truth": "Esophageal rupture"
+  }
+}

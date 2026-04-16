@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00246",
+  "timestamp": "2026-04-17T00:10:30.886286",
+  "source_case_file": "cases\\original_cases\\medqa_case_00246.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Increase the respiratory rate to induce therapeutic hyperventilation",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a) Acute Ischemic Stroke  \n      - Probability: 60%  \n      - Supporting evidence: Sudden onset of focal neurological deficits (impaired speech, right-sided weakness) in a patient with established vascular risk factors (hypertension, type 2 diabetes); progression to altered mental status may indicate expanding infarct or secondary cerebral edema.\n\n   b) Intracerebral Hemorrhage  \n      - Probability: 20%  \n      - Supporting evidence: Rapid neurological deterioration with decreased arousal can result from hemorrhagic stroke; hypertension is a major risk factor; acute focal deficits and altered consciousness fit clinical picture.\n\n   c) Infectious Encephalopathy (e.g., herpes simplex encephalitis or bacterial meningitis)  \n      - Probability: 10%  \n      - Supporting evidence: Confusion and decreased arousal progressing over 2 days could represent an infectious or inflammatory process; although initial focal deficits are less typical, could reflect evolving encephalitis or abscess; immunocompromise from diabetes may increase risk.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Onset timing and progression details of symptoms  \n   - Vital signs including fever and blood pressure  \n   - Neuroimaging (urgent non-contrast CT brain) to differentiate ischemic vs hemorrhagic stroke  \n   - Laboratory studies: CBC, electrolytes, glucose, inflammatory markers  \n   - Evaluation for infection: blood cultures, lumbar puncture if safe  \n   - Cardiac evaluation and ECG for embolic sources  \n   - Medication history and anticoagulation status",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\n   a) Urgent Non-Contrast CT Brain  \n   b) Basic Laboratory Panel: CBC, Electrolytes, Glucose, Coagulation Profile  \n   c) Vital Signs including Fever, and ECG\n\n2. Rationale for Each Test:\n\n   a) Urgent Non-Contrast CT Brain  \n      - Priority: Highest  \n      - Rationale: Differentiates ischemic stroke from intracerebral hemorrhage, critical to guide immediate management (e.g., thrombolysis contraindicated in hemorrhage). Rapid imaging is cost-effective for acute neurological deficits and essential given progression to decreased arousal.\n\n   b) Basic Laboratory Panel (CBC, Electrolytes, Glucose, Coagulation Profile)  \n      - Priority: High  \n      - Rationale: Identifies metabolic disturbances or infections contributing to neurological deterioration; glucose control influences stroke outcome; coagulation status impacts treatment decisions; cost-effective routine tests.\n\n   c) Vital Signs including Fever, and ECG  \n      - Priority: Moderate  \n      - Rationale: Fever may suggest infection (supporting or excluding infectious encephalopathy), hypertension evaluation guides stroke risk and management; ECG screens for atrial fibrillation or other arrhythmias as embolic sources, influencing secondary prevention strategies. Low cost and promptly available.\n\n3. Priority Ranking:\n\n   1. Urgent Non-Contrast CT Brain  \n   2. Basic Laboratory Panel  \n   3. Vital Signs including Fever, and ECG\n\nFurther tests (e.g., lumbar puncture, blood cultures) can be considered based on initial findings but are less cost-effective as first-line investigations.",
+  "final_diagnosis": "1. Final Diagnosis:\nLeft middle cerebral artery (MCA) territorial large ischemic stroke complicated by cerebral edema and increased intracranial pressure causing decreased level of consciousness and midline brain shift.\n\n2. Diagnostic Basis:\n- History: Acute onset impaired speech and right-sided hemiparesis consistent with a left hemispheric stroke in a patient with vascular risk factors (hypertension, type 2 diabetes).\n- Physical Examination: Initially focal neurological deficits correlating with left MCA syndrome; progression to decreased arousal and confusion indicating neurological deterioration.\n- Vital signs: Hypertension with borderline bradycardia may reflect increased intracranial pressure (Cushing’s reflex).\n- Fundoscopy: Bilateral optic disc swelling consistent with papilledema, indicating raised intracranial pressure.\n- Imaging: Non-contrast CT scan showing hypoattenuation in left MCA territory consistent with large infarction, with significant cerebral edema and 1-cm midline shift confirming mass effect and increased intracranial pressure.\n\n3. Disease Staging/Severity:\n- This represents a large malignant MCA infarction, a severe form of ischemic stroke characterized by large hemispheric involvement, significant cerebral edema, mass effect, and midline shift.\n- The patient's clinical deterioration to decreased consciousness and signs of raised ICP places him in a severe stage with high risk for herniation.\n\n4. Treatment Recommendations:\n- Supportive care: Airway protection (already intubated), mechanical ventilation, careful hemodynamic monitoring.\n- Control increased intracranial pressure: Head elevation to 30 degrees, osmotic therapy (e.g., intravenous mannitol or hypertonic saline), avoidance of hypotension and hypoxia.\n- Neurosurgical consultation urgently for consideration of decompressive hemicraniectomy to relieve mass effect and reduce mortality.\n- Optimize medical management of stroke risk factors and prevent complications (DVT prophylaxis, glycemic control).\n- Continue neurological monitoring and supportive ICU care.\n\n5. Prognosis Assessment:\n- Malignant MCA infarction with cerebral edema and midline shift carries a high risk of death or severe disability without surgical intervention.\n- Even with decompressive hemicraniectomy, the patient is at risk for significant neurological deficits.\n- Prognosis is guarded to poor, with high morbidity and mortality in the absence of timely aggressive management.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies the clinical syndrome of a large left MCA ischemic stroke with cerebral edema, raised intracranial pressure (ICP), and midline shift, which correlates well with the clinical and radiologic evidence described. The diagnostic basis is comprehensive, appropriately linking clinical presentation, examination findings, vital signs, fundoscopy, and imaging results. The staging, treatment recommendations, and prognosis assessments are consistent with best practices in managing malignant MCA infarction.\n\nHowever, the AI diagnosis focuses entirely on the underlying stroke pathology and secondary cerebral edema/ICP but does not explicitly address the therapeutic intervention indicated by the ground truth diagnosis: \"Increase the respiratory rate to induce therapeutic hyperventilation.\" Therapeutic hyperventilation is a recognized temporizing measure to lower ICP by causing cerebral vasoconstriction via reduced PaCO2. This is missing from the AI's treatment plan. The omission represents a minor but clinically relevant gap, as hyperventilation forms part of the ICP control strategies, especially in the acute setting prior to definitive surgical intervention.\n\n3. Strengths:\n- Thorough clinical reasoning linking history, exam, and imaging to arrive at a precise diagnosis.\n- Correct identification of severity (malignant MCA infarct) and associated raised ICP with corresponding clinical signs.\n- Comprehensive management plan covering supportive care, ICP control (except hyperventilation), surgical consult, and prognosis.\n- Appropriate use of medical terminology and staging.\n\n4. Weaknesses:\n- Does not mention therapeutic hyperventilation, which is a key component of acute ICP management as per the ground truth.\n- Could better integrate the acute management step of increasing respiratory rate to reduce ICP.\n- Slightly heavy emphasis on neurological deterioration and prognosis but minor omission in some acute treatment details.\n\nOverall, the AI diagnosis is mostly correct with minor omissions, thus warranting a score of 4.",
+  "token_usage": {
+    "hypothesis": 436,
+    "test_chooser": 762,
+    "final_diagnosis": 717,
+    "judge": 970,
+    "total": 2885
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the brain shows hypoattenuation in the territory of the left middle cerebral artery with surrounding edema and a 1-cm midline shift to the right."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Sudden onset of focal neurological deficits (impaired speech, right-sided weakness) in a patient with established vascular risk factors (hypertension, type 2 diabetes); progression to altered mental status may indicate expanding infarct or secondary cerebral edema.",
+          "- Supporting evidence: Rapid neurological deterioration with decreased arousal can result from hemorrhagic stroke; hypertension is a major risk factor; acute focal deficits and altered consciousness fit clinical picture."
+        ],
+        "test_chooser_snippets": [
+          "a) Urgent Non-Contrast CT Brain",
+          "b) Basic Laboratory Panel: CBC, Electrolytes, Glucose, Coagulation Profile"
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- History: Acute onset impaired speech and right-sided hemiparesis consistent with a left hemispheric stroke in a patient with vascular risk factors (hypertension, type 2 diabetes).",
+          "- Vital signs: Hypertension with borderline bradycardia may reflect increased intracranial pressure (Cushing’s reflex)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 70-year-old man with hypertension and type 2 diabetes presents with acute onset of impaired speech and right-sided weakness, progressing to confusion and decreased arousal two days later.",
+    "full_case_details": "A 70-year-old man with hypertension and type 2 diabetes mellitus is admitted to the hospital 8 hours after the onset of impaired speech and right-sided weakness. Two days after admission, he becomes confused and is difficult to arouse. His pulse is 64/min and blood pressure is 166/96 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. Fundoscopic examination shows bilateral optic disc swelling. He is intubated and mechanically ventilated. A CT scan of the brain shows hypoattenuation in the territory of the left middle cerebral artery with surrounding edema and a 1-cm midline shift to the right.",
+    "ground_truth": "Increase the respiratory rate to induce therapeutic hyperventilation"
+  }
+}

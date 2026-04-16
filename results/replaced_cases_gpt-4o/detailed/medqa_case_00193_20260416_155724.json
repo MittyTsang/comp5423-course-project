@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00193",
+  "timestamp": "2026-04-16T15:57:00.019081",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00193.json",
+  "model": "gpt-4o",
+  "ground_truth": "Cytomegalovirus infection",
+  "hypothesis_result": "**Differential Diagnoses:**\n\n1. **Congenital Cytomegalovirus (CMV) Infection**\n   - **Probability Estimate:** 45%\n   - **Supporting Evidence:** Congenital CMV is a common cause of in utero infections that can lead to jaundice, microcephaly, and hepatosplenomegaly. Other associated features include sensorineural hearing loss and retinal issues, aligning with the symptoms present in this case.\n\n2. **Congenital Toxoplasmosis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Toxoplasmosis can lead to microcephaly, hepatosplenomegaly, and jaundice in newborns. The presence of these symptoms in a 2-day-old suggests a vertically transmitted infection. Characteristic findings might include chorioretinitis and intracranial calcifications.\n\n3. **Neonatal Hemolytic Disease due to Rh Incompatibility**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Rh incompatibility could lead to hemolysis causing jaundice and hepatosplenomegaly shortly after birth. While microcephaly is not typical, the presence of jaundice and hepatosplenomegaly warrants consideration of hemolytic disease in differential diagnosis, especially with birth at term.\n\n**Key Information Needed for Further Evaluation:**\n\n- Maternal prenatal history including infections during pregnancy.\n- Results of TORCH screen tests (i.e., CMV, Toxoplasmosis).\n- Family blood group information for Rh incompatibility evaluation.\n- Imaging studies, including cranial ultrasound or head CT, for assessment of intracranial findings.\n- Detailed physical examination to identify any additional neurological or ophthalmological findings.\n- Neonatal bilirubin levels and complete blood count to evaluate the degree of hemolysis.",
+  "test_chooser_result": "In this clinical scenario, the presenting symptoms strongly suggest a need to investigate congenital infections, especially given the presence of jaundice, microcephaly, and hepatosplenomegaly in a 2-day-old infant. Prioritizing cost-effective and informative diagnostic tests is critical. Here are the recommendations:\n\n1. **CMV PCR Test on Neonatal Urine or Saliva**\n   - **Rationale:** Congenital CMV infection is the most likely diagnosis based on the probability estimate and clinical presentation. A PCR test for CMV from urine or saliva is specific, sensitive, and non-invasive. Urine or saliva PCR is a cost-effective and rapid method to confirm CMV infection in neonates.\n   - **Priority Ranking:** 1\n\n2. **Toxoplasmosis IgM and IgG Assays**\n   - **Rationale:** Given the probability estimate for congenital toxoplasmosis, serological testing for Toxoplasma-specific IgM and IgG in the infant is appropriate. A positive IgM is indicative of a recent infection, while IgG can indicate either maternal transfer or infection. This test is essential to either confirm or exclude toxoplasmosis as the cause of the infant's symptoms.\n   - **Priority Ranking:** 2\n\n3. **Complete Blood Count (CBC) and Blood Group Typing**\n   - **Rationale:** These tests are crucial to evaluate for evidence of hemolysis or anemia which would support a diagnosis of hemolytic disease due to Rh incompatibility. Blood group typing of both the infant and the mother is necessary to assess for Rh incompatibility, especially given the jaundice and hepatosplenomegaly. While this is less likely given the overall differential, it is important to rule out due to its potential severity and correctability.\n   - **Priority Ranking:** 3\n\nThese tests are prioritized based on the likelihood of the diseases in question and their ability to provide definitive diagnostic information quickly and cost-effectively. Initiating these tests will enable tailored management while reducing the unnecessary financial burden associated with broader screening without clear indications.",
+  "final_diagnosis": "1. **Final Diagnosis**:\n   The final diagnosis is Congenital Toxoplasmosis.\n\n2. **Diagnostic Basis**:\n   - **History**:\n     - The mother is an animal caretaker, which increases her risk of exposure to Toxoplasma gondii, especially through contact with cat feces or other contaminated materials.\n   - **Physical Examination**:\n     - The newborn presents with jaundice, microcephaly, and hepatosplenomegaly, which are common findings in congenital infections.\n     - The presence of hydrocephalus and intracranial calcifications are hallmark radiological signs of congenital toxoplasmosis.\n   - **Investigations**:\n     - The CT scan of the brain shows enlarged ventricles indicating hydrocephalus and multiple hyperdense areas consistent with intracranial calcifications.\n     - Further confirmation of congenital toxoplasmosis can be obtained through serological testing of IgM or IgG antibodies specific to Toxoplasma gondii in the infant.\n\n3. **Disease Staging/Severity**:\n   - Congenital toxoplasmosis can vary in severity, from asymptomatic to severe neurological impairment. In this case, the presence of hydrocephalus and intracranial calcifications signifies a more severe manifestation. It is likely categorized as moderate to severe based on neurological involvement.\n\n4. **Treatment Recommendations**:\n   - The standard treatment for congenital toxoplasmosis involves a combination of pyrimethamine and sulfadiazine, supplemented with leucovorin to prevent hematologic toxicity.\n   - Early diagnosis and treatment can help reduce long-term neurological sequelae.\n\n5. **Prognosis Assessment**:\n   - The prognosis varies depending on the timing of infection during pregnancy and the severity of symptoms at birth.\n   - Early treatment can improve outcomes, but children with significant neurological involvement may have ongoing developmental challenges.\n   - Continuous follow-up is necessary to monitor growth and developmental milestones, visual and hearing functions, and any residual neurological impairments.\n\nA systematic approach to frequent monitoring and supportive therapies, alongside pharmacological treatment, can help optimize the developmental potential for this infant.",
+  "judge_evaluation": "1. **Score: 2**\n\n2. **Justification**: The AI-generated diagnosis points towards congenital toxoplasmosis, which shares some symptomatic overlap with congenital cytomegalovirus (CMV) infection, such as jaundice, microcephaly, and hepatosplenomegaly. However, the ground truth diagnosis is cytomegalovirus infection. The presence of hydrocephalus and intracranial calcifications are discussed as hallmark signs of congenital toxoplasmosis, but such findings can also be seen in congenital CMV. The AI diagnosis fails to adequately distinguish these findings or account for the specifics leading to the established diagnosis of CMV.\n\n3. **Strengths of AI diagnosis**:\n   - The AI correctly identifies symptoms consistent with congenital infections, which require differential consideration, such as cytomegalovirus, toxoplasmosis, rubella, syphilis, and herpes simplex virus (often collectively known as TORCH infections).\n   - It offers a coherent rationale for its diagnosis based on exposure risk factors (maternal exposure) and clinical manifestations.\n   - It suggests an appropriate treatment regimen for the condition it proposes (i.e., congenital toxoplasmosis).\n\n4. **Weaknesses**:\n   - The diagnostic reasoning is directed towards toxoplasmosis without adequately ruling out cytomegalovirus, which aligns with the established diagnosis.\n   - There is a lack of discussion on specific laboratory tests that can differentiate cytomegalovirus from toxoplasmosis, such as the detection of CMV-specific IgM antibodies or CMV DNA PCR testing.\n   - There is an over-reliance on the mother's exposure risk without sufficient correlation to confirm congenital toxoplasmosis based on presented clinical or diagnostic evidence.\n  \nThe AI diagnosis does not pivot correctly towards the ground truth of cytomegalovirus based on provided evidence, resulting in a misdirection in diagnosis and interpretation.",
+  "token_usage": {
+    "hypothesis": 484,
+    "test_chooser": 902,
+    "final_diagnosis": 709,
+    "judge": 927,
+    "total": 3022
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "No midline shift or mass effect is observed."
+        ],
+        "hypothesis_snippets": [
+          "**Congenital Cytomegalovirus (CMV) Infection**",
+          "- **Supporting Evidence:** Congenital CMV is a common cause of in utero infections that can lead to jaundice, microcephaly, and hepatosplenomegaly."
+        ],
+        "test_chooser_snippets": [
+          "In this clinical scenario, the presenting symptoms strongly suggest a need to investigate congenital infections, especially given the presence of jaundice, microcephaly, and hepatosplenomegaly in a 2-day-old infant.",
+          "Prioritizing cost-effective and informative diagnostic tests is critical."
+        ],
+        "final_diagnosis_snippets": [
+          "- The mother is an animal caretaker, which increases her risk of exposure to Toxoplasma gondii, especially through contact with cat feces or other contaminated materials.",
+          "- The newborn presents with jaundice, microcephaly, and hepatosplenomegaly, which are common findings in congenital infections."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 2-day-old boy born at 38-weeks gestation presents with jaundice, microcephaly, and hepatosplenomegaly.",
+    "full_case_details": "A 2-day-old boy, born at 38-weeks gestation, presents with jaundice and microcephaly. Social history reveals his mother is an animal caretaker. The vital signs include: temperature 37.0°C (98.6°F), blood pressure 75/40 mm Hg, pulse 150/min, respiratory rate 40/min, and oxygen saturation 99% on room air. Physical examination reveals hepatosplenomegaly. The image is a CT scan of the brain. The ventricles are enlarged, indicating hydrocephalus. There are multiple hyperdense areas within the ventricles, consistent with calcifications or other high-density materials. The cortical sulci and gyri appear normal without any signs of atrophy or abnormality. No midline shift or mass effect is observed.",
+    "ground_truth": "Cytomegalovirus infection"
+  }
+}

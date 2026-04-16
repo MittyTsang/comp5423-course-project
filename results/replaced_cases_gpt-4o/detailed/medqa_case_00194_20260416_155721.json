@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00194",
+  "timestamp": "2026-04-16T15:57:00.030284",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00194.json",
+  "model": "gpt-4o",
+  "ground_truth": "Continue conservative management with antibiotics and schedule interval appendectomy in 6-8 weeks",
+  "hypothesis_result": "**Differential Diagnoses:**\n\n1. **Acute Appendicitis**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** \n     - Classic presentation in this age group with fever, anorexia, vomiting, and right-sided abdominal pain.\n     - Gradual onset that becomes sharp and localized in the right lower quadrant is typical for appendicitis progression.\n\n2. **Pelvic Inflammatory Disease (PID)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:**\n     - Abdominal pain and fever in a sexually active adolescent female may suggest PID.\n     - Additional symptoms like abnormal vaginal discharge or dyspareunia would make this more likely.\n\n3. **Ovarian Cyst or Torsion**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:**\n     - Sudden onset sharp pain can indicate torsion or rupture.\n     - Right-sided pain could be related to an ovarian pathology, particularly if associated with nausea and vomiting.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed sexual history to assess risk of PID.\n- Menstrual history to evaluate any relationship with ovarian symptoms.\n- Results of a physical examination focusing on rebound tenderness, guarding, and Rovsing's sign.\n- Imaging studies such as ultrasound or CT scan to identify appendiceal inflammation or ovarian pathology.\n- Laboratory tests including CBC, CRP, and urinalysis to assess white cell count and inflammatory markers.",
+  "test_chooser_result": "Based on the information provided and the initial differential diagnoses, the following are the most valuable diagnostic tests to guide further management:\n\n1. **Abdominal Ultrasound**\n   - **Rationale:** \n     - Non-invasive and cost-effective imaging to visualize the appendix for signs of inflammation, such as increased diameter or fluid collection, supporting a diagnosis of appendicitis.\n     - Useful in identifying ovarian cysts or torsion, which are potential causes of the symptoms.\n     - Can also evaluate for free fluid in the pelvis that might suggest a gynecological issue such as PID or an ovarian problem.\n   - **Priority:** 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:**\n     - Helps assess for leukocytosis, which can support a diagnosis of acute appendicitis or PID when correlated with clinical findings.\n     - A high white blood cell count can indicate infection or inflammation, guiding further evaluation.\n   - **Priority:** 2\n\n3. **Pelvic Examination and High Vaginal/Cervical Swabs**\n   - **Rationale:**\n     - Conducted to evaluate signs of PID, including cervical motion tenderness, discharge, or adnexal tenderness.\n     - Swabs can identify sexually transmitted infections, which are a common cause of PID, especially in sexually active adolescents.\n   - **Priority:** 3\n\n**Overall Plan:**\n- The abdominal ultrasound is prioritized first due to its ability to non-invasively assess multiple potential pathologies (appendicitis, ovarian cyst/torsion) and provide immediate guidance on surgical or medical management.\n- The CBC is valuable as a quick and inexpensive test to support the presence of infectious or inflammatory conditions.\n- The pelvic examination and swabs offer critical insights into the possibility of PID if the ultrasound is inconclusive or indicates potential gynecological issues.\n\nThis selection balances efficacy, invasiveness, and cost, offering a comprehensive assessment pathway to clarify the diagnosis and inform treatment decisions.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Appendicitis, likely complicated by an appendiceal abscess or phlegmon.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - 6-day history of abdominal pain started as dull and diffuse, evolving to sharp pain on the right side.\n     - Associated symptoms: fever, vomiting, and decreased appetite.\n     - Partial symptom relief with ibuprofen.\n     - Negative β-hCG reassures against pregnancy-related conditions.\n   - **Physical Exam:**\n     - Right lower quadrant tenderness consistent with localized peritoneal irritation, commonly seen in appendicitis.\n   - **Laboratory Investigations:**\n     - Leukocytosis with a white blood cell count of 16,500/mm3 suggests an inflammatory or infectious process.\n     - Urinalysis shows no significant signs of urinary tract infection.\n   - **Radiologic Findings:**\n     - The CT findings of a large, round, hypodense structure suggest a loculated fluid collection, likely an appendiceal abscess or phlegmon.\n\n3. **Disease Staging/Severity:**\n   - The presence of an abscess indicates complicated appendicitis, which is more severe than uncomplicated appendicitis and requires a more tailored management approach.\n\n4. **Treatment Recommendations:**\n   - Initially, manage with conservative treatment:\n     - Bowel rest.\n     - IV fluids to ensure hydration and electrolyte balance.\n     - Broad-spectrum IV antibiotics to manage infection.\n   - Surgical consultation needed to evaluate the necessity and timing of an intervention, such as drainage or potentially an interval appendectomy after resolution of the abscess.\n   \n5. **Prognosis Assessment:**\n   - With appropriate management, the prognosis is generally good. The majority of patients with an appendiceal abscess can recover fully with antibiotics and possible percutaneous drainage.\n   - Long-term follow-up may include an elective appendectomy to prevent recurrence, often performed after the acute episode has resolved.\n   - Future fertility and overall health are expected to remain unaffected if managed correctly.",
+  "judge_evaluation": "1. **Score:** 5\n\n2. **Justification:** The AI-generated diagnosis accurately identifies the condition as appendicitis complicated by an abscess or phlegmon, which is consistent with the provided ground truth diagnosis. It appropriately recommends conservative management with antibiotics, followed by an interval appendectomy, aligning with standard practices for managing complicated appendicitis.\n\n3. **Strengths of AI Diagnosis:**\n   - **Comprehensive Analysis:** The diagnosis is supported by a thorough review of history, physical examination, laboratory findings, and radiological evidence.\n   - **Correct Identification of Condition:** The AI accurately determines the presence of complicated appendicitis with an abscess, consistent with the clinical presentation and imaging findings.\n   - **Appropriate Treatment Recommendations:** The AI correctly advises conservative management with antibiotics and outlines the rationale for considering an interval appendectomy after resolution of the acute condition, matching the ground truth plan.\n   - **Prognosis and Follow-up:** It provides a reasonable prognosis and emphasizes the importance of follow-up care, including considerations for future health and prevention of recurrence.\n\n4. **Weaknesses:** \n   - There are no significant weaknesses in the AI-generated diagnosis in this case. The AI's conclusions and recommendations are well-aligned with the established clinical approach for managing an appendiceal abscess and planning subsequent care.",
+  "token_usage": {
+    "hypothesis": 409,
+    "test_chooser": 802,
+    "final_diagnosis": 845,
+    "judge": 818,
+    "total": 2874
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "She is sexually active with one male partner and uses condoms consistently.",
+          "The image is a CT scan of the abdomen.",
+          "The scan shows a large, round, hypodense structure in the center of the image, which appears to be a cyst or fluid-filled sac."
+        ],
+        "hypothesis_snippets": [
+          "- Abdominal pain and fever in a sexually active adolescent female may suggest PID.",
+          "- Imaging studies such as ultrasound or CT scan to identify appendiceal inflammation or ovarian pathology."
+        ],
+        "test_chooser_snippets": [
+          "- Non-invasive and cost-effective imaging to visualize the appendix for signs of inflammation, such as increased diameter or fluid collection, supporting a diagnosis of appendicitis.",
+          "- A high white blood cell count can indicate infection or inflammation, guiding further evaluation."
+        ],
+        "final_diagnosis_snippets": [
+          "- Leukocytosis with a white blood cell count of 16,500/mm3 suggests an inflammatory or infectious process.",
+          "- Urinalysis shows no significant signs of urinary tract infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 17-year-old girl presents with a 6-day history of gradual onset abdominal pain (progressing to sharp right-sided pain), fever, vomiting, and decreased appetite.",
+    "full_case_details": "A 17-year-old girl comes to the emergency department because of a 6-day history of gradual onset abdominal pain, fever, vomiting, and decreased appetite. Her pain started as dull and diffuse over the abdomen but has progressed to a sharp pain on her right side. She has taken ibuprofen twice daily since the onset of symptoms, which has provided moderate pain relief. She has no history of serious illness. She is sexually active with one male partner and uses condoms consistently. She appears stable. Her temperature is 38.2°C (100.8°F), pulse is 88/min, respirations are 18/min, and blood pressure is 125/75 mm Hg. The abdomen is soft. There is tenderness to palpation of the right lower quadrant. Laboratory studies show: Leukocyte count 16,500/mm3; Serum: Na+ 135, K+ 3.5, Cl- 94, HCO3- 24, Urea nitrogen 16, Creatinine 1.1, β-hCG negative; Urine: WBC 3/hpf, RBC < 3/hpf, Nitrite negative, Leukocyte esterase negative. The image is a CT scan of the abdomen. The scan shows a large, round, hypodense structure in the center of the image, which appears to be a cyst or fluid-filled sac. The surrounding tissue appears normal and there are no other abnormalities visible in the image. The patient is placed on bowel rest and started on IV fluids and antibiotics.",
+    "ground_truth": "Continue conservative management with antibiotics and schedule interval appendectomy in 6-8 weeks"
+  }
+}

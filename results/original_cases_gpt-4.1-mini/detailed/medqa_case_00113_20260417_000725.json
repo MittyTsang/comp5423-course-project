@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00113",
+  "timestamp": "2026-04-17T00:06:43.564663",
+  "source_case_file": "cases\\original_cases\\medqa_case_00113.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous esmolol",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1. Acute Aortic Dissection  \n      - Probability: 70%  \n      - Supporting Evidence: Sudden onset of severe ripping upper back pain; history of hypertension (key risk factor); pain character typical for dissection.\n\n   2. Acute Myocardial Infarction (especially posterior MI)  \n      - Probability: 15%  \n      - Supporting Evidence: Severe chest/back pain; hypertension; ischemic cardiac pain can present with back pain; potential overlap in symptomatology.\n\n   3. Spontaneous Esophageal Rupture (Boerhaave Syndrome)  \n      - Probability: 10%  \n      - Supporting Evidence: Sudden severe upper back pain; though typically associated with vomiting history, can mimic aortic pathology.\n\n2. Key information needed for further evaluation:  \n   - Vital signs (BP in both arms, pulse rate, respiratory rate, oxygen saturation)  \n   - Detailed pain characteristics, presence of radiation  \n   - Presence of neurological deficits (suggesting spinal cord ischemia)  \n   - Signs of differential blood pressure or pulse deficits  \n   - ECG and cardiac biomarkers  \n   - Chest X-ray (mediastinal widening, pleural effusion)  \n   - CTA of chest/abdomen (to evaluate aorta)  \n   - History of recent vomiting or trauma  \n   - Laboratory tests (CBC, coagulation profile, renal function)",
+  "test_chooser_result": "**Recommended Diagnostic Tests:**\n\n1. **CT Angiography (CTA) of the Chest and Abdomen**  \n   - **Rationale:** CTA is the gold standard for diagnosing or ruling out acute aortic dissection. It provides detailed imaging of the aorta and branches, confirming or excluding dissection, extent, and involvement. Given the very high pre-test probability (70%), CTA has the highest diagnostic yield and direct impact on management.  \n   - **Priority:** 1 (Highest priority)\n\n2. **Electrocardiogram (ECG) and Cardiac Biomarkers (Troponin I or T)**  \n   - **Rationale:** To evaluate for acute myocardial infarction, especially posterior MI which can mimic dissection symptoms. ECG is rapid, low-cost, and helps both rule in or out ischemic cardiac pathology. Cardiac biomarkers add sensitivity for myocardial injury. Given 15% probability, these tests are essential to confirm or exclude this common life-threatening cause of chest/back pain.  \n   - **Priority:** 2  \n\n3. **Chest X-ray (CXR)**  \n   - **Rationale:** A fast and relatively inexpensive test that may show mediastinal widening (suggestive of aortic dissection), pleural effusions, pneumomediastinum (possible in esophageal rupture), or alternate diagnoses. While less sensitive than CTA, it can provide important clues and guide urgency of further imaging.  \n   - **Priority:** 3 (should be done early but after ECG and blood draw)\n\n---\n\n### Summary Priority Ranking:\n1. **CT Angiography** – definitive diagnosis of aortic dissection and evaluation of the aorta.  \n2. **ECG + Cardiac Biomarkers** – rapid assessment of possible MI.  \n3. **Chest X-ray** – supportive imaging to detect mediastinal pathology or signs supporting alternate diagnoses (e.g. esophageal rupture).  \n\n---\n\n**Additional Notes:**  \n- Vital signs including bilateral blood pressure measurement and pulse examination should be performed immediately alongside these tests for clinical correlation and detection of pulse/blood pressure differentials.  \n- Laboratory testing (CBC, coagulation, renal function) should be drawn early but can be run in parallel and are less immediately diagnostic.  \n- History of vomiting or trauma should be obtained to assess for esophageal rupture; if suspicion persists after initial imaging, dedicated esophagography or endoscopy may be considered.  \n\nThis approach balances diagnostic yield, turnaround time, cost-effectiveness, and the need to rapidly identify or exclude life-threatening conditions.",
+  "final_diagnosis": "1. **Final diagnosis:**  \nAcute type B aortic dissection (Stanford classification) involving the descending thoracic aorta.\n\n2. **Diagnostic basis:**  \n- **History:** Sudden onset of severe, ripping upper back pain is characteristic of acute aortic dissection. The patient’s history of longstanding, uncontrolled hypertension is a major risk factor.  \n- **Physical Exam:** Tachycardia (HR 110/min), asymmetrical blood pressure between arms (182/81 mmHg on right and 155/71 mmHg on left) suggest aortic pathology causing differential blood flow.  \n- **Investigations:** CT chest with contrast demonstrating an intimal flap confined to the descending aorta confirms the diagnosis of type B aortic dissection.\n\n3. **Disease staging/severity:**  \nType B aortic dissection confined to the descending aorta without involvement of the ascending aorta or aortic arch. No evidence of malperfusion syndrome or rupture reported. Hemodynamically stable but hypertensive.\n\n4. **Treatment recommendations:**  \n- Initial management focuses on strict blood pressure and heart rate control to reduce aortic wall stress:  \n  - Intravenous beta-blockers (e.g., esmolol or labetalol) are first-line to achieve a target HR <60 bpm and systolic BP 100-120 mmHg.  \n  - If beta-blockers contraindicated, use alternative agents like calcium channel blockers or vasodilators.  \n- Pain control with opioids to reduce sympathetic stimulation.  \n- Close hemodynamic monitoring in ICU setting.  \n- Surgical intervention is generally not indicated in uncomplicated type B dissections and is reserved for complications such as rupture, malperfusion, or persistent pain/hypertension despite medical therapy.\n\n5. **Prognosis assessment:**  \n- Prognosis for uncomplicated acute type B dissection with prompt medical management is generally favorable. Early mortality is significantly lower than for type A dissections.  \n- Long-term prognosis depends on blood pressure control and surveillance imaging to monitor for aneurysmal degeneration or late complications.  \n- Noncompliance with antihypertensive therapy increases risk of progression and adverse outcomes. Patient education and close outpatient follow-up are crucial.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"Intravenous esmolol,\" which is a treatment modality rather than a diagnosis. The AI-generated response provides a detailed clinical diagnosis of acute type B aortic dissection with an extensive rationale including history, physical exam, imaging findings, staging, treatment recommendations (including the use of intravenous esmolol), and prognosis. While the AI’s diagnosis is medically appropriate and relevant for a clinical scenario involving esmolol use, it does not match the ground truth which names a treatment rather than a disease entity.\n\nIn essence, the AI correctly identifies a plausible clinical condition for which intravenous esmolol is indicated, but it does not provide the diagnosis of \"intravenous esmolol\" as the ground truth states (which is actually a therapy). Since the ground truth is a treatment and the AI provided a disease diagnosis, the responses are not directly comparable. This misalignment leads to a low score.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive, detailed clinical assessment with appropriate use of clinical and imaging data.  \n- Correct identification and staging of type B aortic dissection, which is a valid reason for intravenous esmolol use.  \n- Appropriate and evidence-based treatment recommendations including the use of intravenous beta-blockers.  \n- Clear prognostic evaluation highlighting key clinical considerations.\n\n4. Weaknesses:  \n- The AI answer does not reconcile the prompt's ground truth \"Intravenous esmolol\" which is a therapy, not a diagnosis.  \n- The AI model treats the clinical picture as a diagnosis rather than clarifying or acknowledging the difference between diagnosis and treatment.  \n- Potential failure to correctly interpret the ground truth as a treatment rather than a diagnosis reduces the relevance of its response in this evaluation context.",
+  "token_usage": {
+    "hypothesis": 400,
+    "test_chooser": 914,
+    "final_diagnosis": 707,
+    "judge": 938,
+    "total": 2959
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT scan of the chest shows an intimal flap limited to the descending aorta Intravenous opioid analgesia is started."
+        ],
+        "hypothesis_snippets": [
+          "Acute Aortic Dissection",
+          "- Supporting Evidence: Sudden onset of severe ripping upper back pain; history of hypertension (key risk factor); pain character typical for dissection."
+        ],
+        "test_chooser_snippets": [
+          "**CT Angiography (CTA) of the Chest and Abdomen**",
+          "- **Rationale:** CTA is the gold standard for diagnosing or ruling out acute aortic dissection."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final diagnosis:**  \nAcute type B aortic dissection (Stanford classification) involving the descending thoracic aorta.",
+          "**Diagnostic basis:**  \n- **History:** Sudden onset of severe, ripping upper back pain is characteristic of acute aortic dissection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Chest X-ray (mediastinal widening, pleural effusion)"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray (CXR)**",
+          "**Chest X-ray** – supportive imaging to detect mediastinal pathology or signs supporting alternate diagnoses (e.g."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 58-year-old man presents with sudden-onset severe ripping upper back pain for 1 hour, with a history of non-compliant hypertension.",
+    "full_case_details": "A 58-year-old man is brought to the emergency department by his family because of severe upper back pain, which he describes as ripping. The pain started suddenly 1 hour ago while he was watching television. He has hypertension for 13 years, but he is not compliant with his medications. He denies the use of nicotine, alcohol or illicit drugs. His temperature is 36.5°C (97.7°F), the heart rate is 110/min and the blood pressure is 182/81 mm Hg in the right arm and 155/71 mm Hg in the left arm. CT scan of the chest shows an intimal flap limited to the descending aorta Intravenous opioid analgesia is started.",
+    "ground_truth": "Intravenous esmolol"
+  }
+}

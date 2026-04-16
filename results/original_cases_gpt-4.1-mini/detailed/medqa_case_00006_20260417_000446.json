@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00006",
+  "timestamp": "2026-04-17T00:04:17.947270",
+  "source_case_file": "cases\\original_cases\\medqa_case_00006.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Rest and primary care follow-up",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n- **Post-concussion syndrome**\n  - Probability: 50%\n  - Supporting evidence: Recent head trauma; symptoms of headache, cognitive difficulties, and dizziness are typical in mild traumatic brain injury sequelae.\n\n- **Intracranial hemorrhage (e.g., subdural hematoma)**\n  - Probability: 30%\n  - Supporting evidence: Delayed neurological symptoms after head injury including headache, confusion, and vertigo; can occur within days after trauma.\n\n- **Diffuse axonal injury or traumatic brain injury with cerebral edema**\n  - Probability: 15%\n  - Supporting evidence: Head trauma with evolving neurological symptoms suggesting ongoing brain injury or swelling.\n\n2. Key Information Needed:\n\n- Detailed neurological examination findings (focal deficits, level of consciousness)\n- Any loss of consciousness or amnesia at time of injury\n- Mechanism and severity of head injury\n- Past medical history including coagulopathy or anticoagulant use\n- Imaging results (CT or MRI brain)\n- Vital signs and signs of raised intracranial pressure (vomiting, papilledema)\n- Onset and progression timeline of symptoms",
+  "test_chooser_result": "1. Non-contrast CT scan of the head  \n- **Rationale:** Rapid and highly sensitive for detecting acute intracranial hemorrhage such as subdural hematoma, which is a critical diagnosis to rule out given the delayed onset of neurological symptoms after head trauma. CT is the first-line imaging modality for brain trauma evaluation due to availability, speed, and cost-effectiveness.  \n- **Priority:** 1 (Highest priority)\n\n2. Comprehensive neurological examination including Glasgow Coma Scale and focused cranial nerve and cerebellar testing  \n- **Rationale:** This bedside assessment provides essential clinical information about the extent and location of neurological impairment, helps differentiate between diffuse versus focal brain injury, guides urgency for imaging, and helps monitor progression. Cost is negligible and critical in management decisions.  \n- **Priority:** 2\n\n3. Coagulation profile (PT, aPTT, INR)  \n- **Rationale:** To identify any bleeding diathesis or anticoagulant use that may predispose to delayed intracranial bleeding, influencing both diagnosis and treatment plan. While less urgent than imaging, this affects risk stratification and management.  \n- **Priority:** 3\n\nSummary:  \n1) Non-contrast head CT - immediate exclusion of intracranial hemorrhage.  \n2) Detailed neurological exam - clinical correlation and monitoring.  \n3) Coagulation studies - identify bleeding risks impacting diagnosis and therapeutic decisions.",
+  "final_diagnosis": "1. Final Diagnosis:\nMild Traumatic Brain Injury (Concussion) with Post-Concussive Syndrome.\n\n2. Diagnostic Basis:\n- History: The patient sustained a head trauma 3 days prior after hitting his head while biking under the influence of alcohol. Symptoms since then include persistent low-grade headache, difficulty concentrating, confusion, memory difficulties, vertigo, and symptoms consistent with depressed mood and insomnia.\n- Physical Exam: Neurological and cardiopulmonary exams are unremarkable, consistent with absence of focal deficits or acute pathology.\n- Investigations: Initial head CT scan in the emergency department was normal, effectively ruling out intracranial hemorrhage or skull fracture.\n\n3. Disease Staging/Severity:\nThis case corresponds to mild traumatic brain injury (concussion) with persistent symptoms indicative of post-concussive syndrome. There is no evidence of moderate or severe TBI given normal mental status on exam and imaging.\n\n4. Treatment Recommendations:\n- Education and reassurance about the generally favorable prognosis of concussion.\n- Symptomatic treatment for headache (e.g., acetaminophen) avoiding NSAIDs initially if risk of bleeding cannot be ruled out.\n- Cognitive and physical rest with gradual return to activity as tolerated.\n- Address sleep disturbances and mood changes; consider sleep hygiene measures and mental health support.\n- Referral to concussion specialist or neurologist if symptoms persist beyond 2-4 weeks or worsen.\n- Monitor for any new or worsening neurological symptoms which would warrant urgent reassessment.\n\n5. Prognosis Assessment:\nMost patients with mild TBI recover within days to weeks. Post-concussive symptoms typically resolve within 1 to 3 months. Persistent symptoms beyond this period may require further evaluation and management. This patient’s prognosis is favorable with appropriate rest and supportive care. Early recognition and symptom management can help reduce risk of chronic symptoms.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:\nThe AI-generated diagnosis correctly identifies the clinical scenario as a mild traumatic brain injury (concussion) with post-concussive syndrome, which aligns well with the patient’s history and symptom complex. The diagnostic basis is thorough, including history, physical examination, and imaging results, and the treatment recommendations are appropriate for mild TBI with persistent symptoms. The prognosis assessment is also accurate and consistent with current medical knowledge.\n\nHowever, the ground truth diagnosis is \"Rest and primary care follow-up,\" which implies a more conservative, less formal labeling of the condition, possibly reflecting a simpler clinical approach. The AI’s explicit diagnosis of \"post-concussive syndrome\" might be premature given symptoms only 3 days post-injury, as post-concussive syndrome is generally diagnosed after symptoms persist weeks beyond the initial injury. While the AI is clinically reasonable, it arguably over-interprets the symptom duration and severity. Moreover, the AI suggests referral and symptomatic management that may not be immediately necessary in many primary care settings.\n\n3. Strengths of AI diagnosis:\n- Comprehensive and detailed assessment incorporating history, exam, and imaging.\n- Appropriate staging and severity classification.\n- Evidence-based treatment recommendations including education, symptom management, and follow-up.\n- Addresses prognosis clearly and realistically.\n- Recognizes the need for reassessment if symptoms persist or worsen.\n\n4. Weaknesses:\n- Premature labeling of post-concussive syndrome at 3 days post-injury.\n- Slight over-medicalization of a condition that ground truth manages conservatively.\n- Recommendations could create unnecessary urgency or specialist referral for a typically benign condition managed primarily by rest and monitoring.\n- Minor discordance with the simplicity of ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 341,
+    "test_chooser": 626,
+    "final_diagnosis": 689,
+    "judge": 837,
+    "total": 2493
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "His head CT at the time was normal, and the patient was sent home with follow up instructions.",
+          "Since the event, he has experienced trouble focusing on his school work and feels confused at times while listening to lectures.",
+          "He states that he can’t remember the lectures and also says he has experienced a sensation of vertigo at times."
+        ],
+        "hypothesis_snippets": [
+          "- Detailed neurological examination findings (focal deficits, level of consciousness)\n- Any loss of consciousness or amnesia at time of injury\n- Mechanism and severity of head injury\n- Past medical history including coagulopathy or anticoagulant use\n- Imaging results (CT or MRI brain)\n- Vital signs and signs of raised intracranial pressure (vomiting, papilledema)\n- Onset and progression timeline of symptoms"
+        ],
+        "test_chooser_snippets": [
+          "Non-contrast CT scan of the head  \n- **Rationale:** Rapid and highly sensitive for detecting acute intracranial hemorrhage such as subdural hematoma, which is a critical diagnosis to rule out given the delayed onset of neurological symptoms after head trauma.",
+          "CT is the first-line imaging modality for brain trauma evaluation due to availability, speed, and cost-effectiveness."
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Initial head CT scan in the emergency department was normal, effectively ruling out intracranial hemorrhage or skull fracture.",
+          "- Cognitive and physical rest with gradual return to activity as tolerated."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 24-year-old man presents with persistent low-grade headache, trouble focusing, confusion, and vertigo 3 days after a head injury.",
+    "full_case_details": "A 24-year-old man presents to his primary care physician for a persistent and low grade headache as well as trouble focusing. The patient was seen in the emergency department 3 days ago after hitting his head on a branch while biking under the influence of alcohol. His head CT at the time was normal, and the patient was sent home with follow up instructions. Since the event, he has experienced trouble focusing on his school work and feels confused at times while listening to lectures. He states that he can’t remember the lectures and also says he has experienced a sensation of vertigo at times. On review of systems, he states that he has felt depressed lately and has had trouble sleeping, though he denies any suicidal or homicidal ideation. His temperature is 98.2°F (36.8°C), blood pressure is 122/65 mmHg, pulse is 70/min, respirations are 12/min, and oxygen saturation is 98% on room air. The patient’s neurological and cardiopulmonary exam are within normal limits.",
+    "ground_truth": "Rest and primary care follow-up"
+  }
+}

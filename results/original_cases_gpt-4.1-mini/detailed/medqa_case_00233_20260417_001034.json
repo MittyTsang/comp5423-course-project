@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00233",
+  "timestamp": "2026-04-17T00:09:52.839087",
+  "source_case_file": "cases\\original_cases\\medqa_case_00233.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "CT-guided percutaneous drainage",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Chronic Pancreatitis Exacerbation\n   - Probability: 60%\n   - Supporting evidence: History of recurrent acute pancreatitis, heavy alcohol use (major risk factor), recurrent abdominal pain worsened by eating, vomiting which may indicate pancreatic insufficiency or inflammation.\n\n2) Acute Pancreatitis (Recurrent Episode)\n   - Probability: 25%\n   - Supporting evidence: Acute worsening of abdominal pain and vomiting, known history of recurrent pancreatitis, symptoms consistent with an acute inflammatory process.\n\n3) Pancreatic Pseudocyst or Complication (e.g., abscess, obstruction)\n   - Probability: 15%\n   - Supporting evidence: History of recurrent pancreatitis increases risk for pseudocyst formation; symptoms of pain and vomiting may indicate mass effect or infection.\n\n2. Key Information Needed for Further Evaluation:\n- Detailed pain characterization (location, radiation, severity)\n- Associated symptoms (fever, jaundice, weight loss)\n- Physical examination findings (abdominal tenderness, signs of peritonitis)\n- Laboratory data (amylase, lipase, liver function tests, inflammatory markers)\n- Imaging studies (abdominal ultrasound, contrast-enhanced CT or MRI of pancreas)\n- Alcohol consumption quantification and recent use\n- Nutritional status and stool studies for malabsorption if chronic pancreatitis suspected",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnoses, here are the recommended diagnostic tests:\n\n1. **Contrast-enhanced abdominal CT scan**  \n   - **Rationale:** Provides detailed visualization of the pancreas and surrounding structures. It can identify acute inflammation (confirm acute pancreatitis), chronic changes (calcifications, atrophy), complications such as pseudocysts or abscesses, and possible obstruction. CT also helps rule out other intra-abdominal pathology. Given the risk of complications, this imaging is high-yield.  \n   - **Priority:** 1 (highest priority)\n\n2. **Serum amylase and lipase levels**  \n   - **Rationale:** Elevated lipase (more specific than amylase) supports active acute pancreatitis. Normal or mildly elevated enzymes with imaging findings suggest chronic pancreatitis or complications rather than acute inflammation. These tests are low cost and provide quick biochemical evidence.  \n   - **Priority:** 2\n\n3. **Liver function tests (LFTs) including bilirubin, alkaline phosphatase, AST, ALT**  \n   - **Rationale:** Liver enzymes help assess for biliary obstruction or coexisting hepatobiliary disease, which could mimic or worsen pancreatic pathology. Important because obstructive causes can complicate pancreatitis presentations. These tests are also low cost and assist in comprehensive evaluation.  \n   - **Priority:** 3\n\n---\n\n**Summary of Priority Ranking:**  \n1. Contrast-enhanced abdominal CT (best anatomical definition, identifies complications)  \n2. Serum amylase and lipase (diagnostic biochemical markers for acute pancreatitis)  \n3. Liver function tests (evaluate hepatobiliary involvement)\n\nThis combination balances diagnostic yield, clinical urgency, and cost-effectiveness. Further tests (e.g., MRI, nutritional/stool studies) can be considered once acute status is clarified.",
+  "final_diagnosis": "1. Final Diagnosis:\nPancreatic pseudocyst secondary to chronic pancreatitis likely related to heavy alcohol use.\n\n2. Diagnostic Basis:\n- History: Recurrent abdominal pain exacerbated by eating, vomiting, and multiple hospitalizations for acute pancreatitis in the past year; history of significant alcohol use and recent cessation.\n- Physical Exam: Epigastric tenderness without peritoneal signs.\n- Investigations: CT abdomen showing a 6-cm low attenuation, well-defined fluid collection contiguous with the pancreatic body, consistent with a pancreatic pseudocyst.\n\n3. Disease Staging/Severity:\n- The patient exhibits features consistent with chronic pancreatitis complicated by a sizable pancreatic pseudocyst (>5 cm).\n- No signs of infection or rupture (absence of fever, guarding, or rebound tenderness).\n- Vital signs stable; no evidence of hemodynamic instability.\n- The pseudocyst size (>6 cm) and symptomatic status warrant intervention rather than observation.\n\n4. Treatment Recommendations:\n- Supportive care: Pain management, nutritional support (consider pancreatic enzyme supplementation if indicated).\n- Avoid alcohol intake (already ceased, which is positive).\n- Given pseudocyst size (>5 cm) and symptoms (pain, vomiting), intervention is recommended.\n- Options include endoscopic ultrasound-guided cyst drainage or surgical drainage, depending on local expertise and pseudocyst characteristics.\n- Monitor for potential complications: infection, hemorrhage, rupture.\n- Address and manage underlying chronic pancreatitis to prevent recurrence.\n\n5. Prognosis Assessment:\n- Prognosis depends on control of underlying chronic pancreatitis and alcohol abstinence.\n- Symptomatic large pseudocysts generally respond well to drainage with good symptomatic relief.\n- Risk of recurrence exists if alcohol use persists.\n- Close follow-up is required to monitor resolution or potential complications.\n- Overall, prognosis is fair with appropriate management and lifestyle modification.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe ground truth diagnosis is \"CT-guided percutaneous drainage,\" which refers specifically to an interventional procedure used to treat a fluid collection such as a pancreatic pseudocyst. In contrast, the AI-generated diagnosis mainly focuses on the clinical diagnosis and disease description of pancreatic pseudocyst secondary to chronic pancreatitis, detailing diagnostic reasoning, staging, treatment options, and prognosis. However, the AI does not recognize or state the procedural intervention performed (i.e., CT-guided percutaneous drainage). It suggests alternative drainage techniques (endoscopic or surgical drainage) but omits the actual procedure identified as the definitive diagnosis. This represents a significant divergence in diagnostic direction: the ground truth centers on the therapeutic intervention, while the AI's output is a clinical diagnosis and management plan without specifying the performed procedure.\n\n3. Strengths of AI diagnosis:\n- Provides a detailed and well-structured clinical diagnosis of pancreatic pseudocyst secondary to chronic pancreatitis, consistent with known pathophysiology and imaging findings.\n- Includes a comprehensive diagnostic rationale based on history, physical exam, and imaging.\n- Appropriately discusses disease severity, indications for intervention, and treatment options.\n- Addresses prognosis and the importance of lifestyle modification.\n\n4. Weaknesses:\n- Does not identify or specify the interventional procedure (CT-guided percutaneous drainage) that is the ground truth diagnosis.\n- Suggests alternative treatments without acknowledging the actual procedure performed.\n- Lacks alignment with the ground truth in terms of the diagnosis modality focus (procedure versus clinical diagnosis).",
+  "token_usage": {
+    "hypothesis": 393,
+    "test_chooser": 761,
+    "final_diagnosis": 668,
+    "judge": 810,
+    "total": 2632
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the abdomen shows a 6-cm low attenuation oval collection with a well-defined wall contiguous with the body of the pancreas"
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: History of recurrent acute pancreatitis, heavy alcohol use (major risk factor), recurrent abdominal pain worsened by eating, vomiting which may indicate pancreatic insufficiency or inflammation.",
+          "3) Pancreatic Pseudocyst or Complication (e.g., abscess, obstruction)"
+        ],
+        "test_chooser_snippets": [
+          "**Contrast-enhanced abdominal CT scan**",
+          "- **Rationale:** Provides detailed visualization of the pancreas and surrounding structures."
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: CT abdomen showing a 6-cm low attenuation, well-defined fluid collection contiguous with the pancreatic body, consistent with a pancreatic pseudocyst.",
+          "- No signs of infection or rupture (absence of fever, guarding, or rebound tenderness)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 49-year-old man presents with recurrent abdominal pain for 1 week, exacerbated by eating and associated with vomiting, with a history of recurrent acute pancreatitis and heavy alcohol use.",
+    "full_case_details": "A 49-year-old man comes to the emergency department because of recurrent abdominal pain for 1 week. The pain is worse after eating and he has vomited twice during this period. He was hospitalized twice for acute pancreatitis during the past year; the latest being 2 months ago. There is no family history of serious illness. His only medication is a vitamin supplement. He has a history of drinking five beers a day for several years but quit 1 month ago. His temperature is 37.1°C (98.8°F), pulse is 98/min and blood pressure 110/70 mm Hg. He appears uncomfortable. Examination shows epigastric tenderness to palpation; there is no guarding or rebound. A CT scan of the abdomen shows a 6-cm low attenuation oval collection with a well-defined wall contiguous with the body of the pancreas",
+    "ground_truth": "CT-guided percutaneous drainage"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00160",
+  "timestamp": "2026-04-16T15:57:46.731484",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00160.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Cancel the surgery",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   a) Acute Peptic Ulcer Perforation  \n      - Probability: 40%  \n      - Supporting evidence: History of episodic epigastric pain relieved by antacids suggests peptic ulcer disease; sudden severe abdominal pain and vomiting may indicate ulcer perforation causing peritonitis.\n\n   b) Acute Pancreatitis  \n      - Probability: 30%  \n      - Supporting evidence: Severe abdominal pain and vomiting are classic; episodic pain related to digestion could reflect underlying chronic pancreatitis or gallstone disease.\n\n   c) Acute Gastritis / Gastroenteritis  \n      - Probability: 20%  \n      - Supporting evidence: Vomiting and abdominal pain are common; history of symptom relief with antacids suggests possible gastric mucosal irritation.\n\n2. Key information needed:  \n   - Exact pain location and radiation  \n   - Onset characteristics and progression of pain  \n   - Presence of fever, chills, or signs of sepsis  \n   - History of alcohol use, NSAID use, or gallstones  \n   - Physical exam findings (rigidity, rebound tenderness)  \n   - Laboratory tests (CBC, amylase, lipase, liver function tests)  \n   - Imaging studies (abdominal X-ray, ultrasound, or CT scan)  \n   - History of bowel habits and stool appearance",
+  "test_chooser_result": "1. Diagnostic Tests Recommended:\n\na) Abdominal X-ray (erect and supine)  \nRationale: To detect free intraperitoneal air indicating perforation (most likely from peptic ulcer perforation). This is a relatively low-cost, rapid, and non-invasive initial imaging that can quickly identify or exclude perforation, which requires urgent surgical intervention.  \nPriority: 1 (highest priority)\n\nb) Serum Amylase and Lipase  \nRationale: To confirm or exclude acute pancreatitis as a cause of severe abdominal pain and vomiting. Elevated levels would support pancreatitis. These blood tests are relatively inexpensive and provide critical information to distinguish pancreatitis from other possibilities.  \nPriority: 2\n\nc) Abdominal Ultrasound  \nRationale: To evaluate for gallstones (common cause of pancreatitis), assess gallbladder inflammation, and exclude other hepatobiliary causes. Also useful for assessing pancreatic morphology and for alternative diagnoses if initial imaging is inconclusive. Though more costly than X-ray and labs, it is non-invasive and widely available.  \nPriority: 3\n\n2. Summary of priorities considering cost-effectiveness and urgency:  \n1) Abdominal X-ray — detect perforation urgently, guides emergent management  \n2) Serum amylase and lipase — confirm pancreatitis diagnosis  \n3) Abdominal ultrasound — evaluate gallstones and alternative causes\n\nAdditional labs (CBC, LFTs) and possibly CT abdomen may be required based on initial findings, but these 3 tests will provide most valuable early diagnostic information in a cost-effective manner.",
+  "final_diagnosis": "1. Final Diagnosis:  \nPerforated peptic ulcer with diffuse peritonitis leading to septic shock.\n\n2. Diagnostic Basis:  \n- History: A 63-year-old woman with episodic abdominal pain resolved by antacids suggests peptic ulcer disease. The sudden onset of severe abdominal pain with vomiting indicates possible complication.  \n- Physical Exam: The abdomen is rigid with diffuse tenderness, guarding, and rebound tenderness, consistent with peritonitis. A collapsed rectum on rectal exam supports peritoneal irritation and possible ileus. Hypotension (90/70 mm Hg) and tachycardia (134/min) indicate hemodynamic instability, suggesting septic shock.  \n- Investigations: CT scan shows no masses, no evidence of obstruction, no free air or fluid, and no vascular abnormalities. However, physical findings dominate and strongly suggest perforation in the setting of peritonitis. Radiologic sensitivity for free air can be low soon after perforation or with small perforations. Clinical presentation takes precedence.\n\n3. Disease Staging/Severity:  \nThis is a surgical emergency classified as perforated peptic ulcer with generalized secondary peritonitis and septic shock. The patient is in a severe stage with systemic inflammatory response and hemodynamic compromise.\n\n4. Treatment Recommendations:  \n- Emergent exploratory laparotomy for repair of the perforation is the treatment of choice.  \n- Resuscitation with intravenous fluids and broad-spectrum antibiotics targeting gastrointestinal flora (e.g., coverage against Gram-negative and anaerobes).  \n- Monitor hemodynamic status closely with vasopressors if needed after fluid resuscitation.  \n- Pain control and supportive care in ICU postoperatively.  \n- Address underlying peptic ulcer disease with proton pump inhibitors and Helicobacter pylori testing and eradication if indicated.\n\n5. Prognosis Assessment:  \nUntreated perforated peptic ulcer with generalized peritonitis carries a high mortality rate, especially in elderly patients and those presenting with shock. Prompt surgical intervention significantly reduces morbidity and mortality. Refusal of surgery markedly worsens the prognosis, with expected progression to widespread sepsis, multi-organ failure, and death.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI diagnosis provides a detailed and plausible clinical scenario consistent with a perforated peptic ulcer with diffuse peritonitis and septic shock, which would generally warrant emergent surgery. However, the ground truth diagnosis is to *cancel the surgery*, indicating that the correct management decision was conservative or non-surgical, or that surgery was deemed inappropriate or contraindicated in this situation. The AI’s insistence on emergent exploratory laparotomy directly conflicts with the ground truth management decision. This represents a fundamental diagnostic and management discordance, suggesting a wrong diagnostic direction or clinical reasoning given the true clinical scenario. Although the physical findings and clinical presentation align with peritonitis, the lack of supporting radiologic evidence and the ground truth diagnosis indicate that the presumed diagnosis of perforation may not be definitive and that surgery would not be appropriate or beneficial at that time.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive integration of clinical history, physical exam, and investigation findings.  \n- Recognition of the clinical signs of peritonitis and hemodynamic instability suggestive of septic shock.  \n- Awareness of the limitations of imaging in detecting small or early perforations.  \n- Appropriate discussion of treatment modalities when perforation is present.  \n- Good description of disease severity, staging, and prognosis.\n\n4. Weaknesses:  \n- Failure to reconcile the absence of radiologic or other confirmatory findings to support definitive perforation diagnosis.  \n- Overemphasis on surgical intervention despite the ground truth indicating cancellation of surgery—this shows a lack of consideration for differential diagnosis or contraindications to surgery.  \n- Lack of discussion of alternative diagnoses or reasons for non-surgical management.  \n- No mention of potential risks of surgery in this patient or reasons for deciding against surgery.  \n- Potentially rigid diagnostic framework leading to premature conclusion favoring surgery without full integration of all clinical data and ground truth.",
+  "token_usage": {
+    "hypothesis": 381,
+    "test_chooser": 694,
+    "final_diagnosis": 866,
+    "judge": 941,
+    "total": 2882
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Rectal examination shows a collapsed rectum.",
+          "Infusion of 0.9% saline is begun and The image is a CT scan of the abdomen.",
+          "The abdominal aorta and inferior vena cava are clearly seen without any signs of aneurysm or dissection."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Severe abdominal pain and vomiting are classic; episodic pain related to digestion could reflect underlying chronic pancreatitis or gallstone disease.",
+          "- Exact pain location and radiation"
+        ],
+        "test_chooser_snippets": [
+          "a) Abdominal X-ray (erect and supine)  \nRationale: To detect free intraperitoneal air indicating perforation (most likely from peptic ulcer perforation).",
+          "Summary of priorities considering cost-effectiveness and urgency:  \n1) Abdominal X-ray — detect perforation urgently, guides emergent management  \n2) Serum amylase and lipase — confirm pancreatitis diagnosis  \n3) Abdominal ultrasound — evaluate gallstones and alternative causes"
+        ],
+        "final_diagnosis_snippets": [
+          "A collapsed rectum on rectal exam supports peritoneal irritation and possible ileus.",
+          "- Investigations: CT scan shows no masses, no evidence of obstruction, no free air or fluid, and no vascular abnormalities."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Imaging studies (abdominal X-ray, ultrasound, or CT scan)"
+        ],
+        "test_chooser_snippets": [
+          "a) Abdominal X-ray (erect and supine)  \nRationale: To detect free intraperitoneal air indicating perforation (most likely from peptic ulcer perforation).",
+          "Though more costly than X-ray and labs, it is non-invasive and widely available."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 63-year-old woman presents with severe abdominal pain and vomiting for 3 hours, with a history of episodic pain relieved by antacids.",
+    "full_case_details": "A 63-year-old woman is brought to the emergency department because of severe abdominal pain and vomiting for 3 hours. She had previous episodes of abdominal pain that lasted for 10–15 minutes and resolved with antacids. She lives with her daughter and grandchildren. She divorced her husband last year. She is alert and oriented. Her temperature is 37.3°C (99.1°F), pulse is 134/min, and blood pressure is 90/70 mm Hg. The abdomen is rigid and diffusely tender. Guarding and rebound tenderness are present. Rectal examination shows a collapsed rectum. Infusion of 0.9% saline is begun and The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and density. No abnormal masses or lesions are visible within these organs. The abdominal aorta and inferior vena cava are clearly seen without any signs of aneurysm or dissection. The bowel loops do not show any signs of obstruction or abnormal dilation. There is no evidence of free air or fluid in the peritoneal cavity. The vertebral column appears intact with no fractures or deformities.. The surgeon discusses the need for emergent exploratory laparotomy with the patient and she agrees to it. Written informed consent is obtained. While in the holding area awaiting emergent transport to the operating room, she calls for the surgeon and informs him that she no longer wants the surgery. He explains the risks of not performing the surgery to her and she indicates she understands but is adamant about not proceeding with surgery.",
+    "ground_truth": "Cancel the surgery"
+  }
+}

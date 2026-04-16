@@ -1,0 +1,75 @@
+{
+  "case_id": "medqa_case_00021",
+  "timestamp": "2026-04-15T16:13:28.858874",
+  "source_case_file": "cases\\original_cases\\medqa_case_00021.json",
+  "ground_truth": "Paralytic ileus",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Ileus (Post-operative or Functional)**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient is presenting with abdominal distension and constipation after acute pancreatitis, which is known to cause bowel motility issues. Painless abdominal distension is characteristic of an ileus, and recent hospitalization can contribute to this condition.\n\n2. **Bowel Obstruction (Adhesive or Other)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The presentation of abdominal distension and constipation raises concern for bowel obstruction, particularly in the context of recent abdominal surgery or inflammation associated with pancreatitis. Although typically painful, some cases of obstruction can be painless, especially in the elderly or post-operative settings.\n\n3. **Ascites**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Ascites can lead to abdominal distension without pain, especially if associated with liver dysfunction secondary to pancreatitis. The absence of pain and the timing after pancreatitis suggest this could be a contributing factor, particularly in the context of fluid shifts that can occur with pancreatitis.\n\n### Key Information Needed for Further Evaluation\n1. **Abdominal Imaging:** An abdominal ultrasound or CT scan to assess for signs of ileus, bowel obstruction, or ascites.\n2. **Laboratory Tests:** Complete blood count (CBC), electrolytes, liver function tests, and possibly serum amylase/lipase to evaluate for complications related to pancreatitis.\n3. **Patient History:** Detailed history regarding bowel habits prior to admission, any surgical interventions performed, and any history of liver disease or prior episodes of abdominal pain or distension.",
+  "test_chooser_result": "Based on the case information provided, the following diagnostic tests are recommended, prioritized for their value in establishing a diagnosis:\n\n### Recommended Diagnostic Tests\n\n1. **Abdominal CT Scan**\n   - **Rationale:** A CT scan of the abdomen is highly sensitive and specific for detecting bowel obstructions, ileus, and ascites. It can provide detailed images of the abdominal organs and help differentiate between these conditions. Given the patient's recent history of acute pancreatitis and the current symptoms of abdominal distension and constipation, a CT scan can quickly identify any complications such as fluid collections, bowel obstructions, or other abnormalities that may require intervention.\n   - **Priority Ranking:** 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC can help assess for signs of infection (e.g., leukocytosis), anemia, or thrombocytopenia that may indicate a complication related to pancreatitis, such as splenic or mesenteric vein thrombosis, which can occur post-pancreatitis. It is also useful for evaluating the patient's overall health status, especially in the context of recent surgery or illness.\n   - **Priority Ranking:** 2\n   \n3. **Electrolytes (including BUN and Creatinine)**\n   - **Rationale:** Electrolyte levels, along with BUN and creatinine, are important for evaluating the patient's hydration status and kidney function, especially in the setting of pancreatitis where fluid shifts can occur. Abnormal electrolyte levels may indicate dehydration or other metabolic disturbances that could contribute to ileus or bowel dysfunction. This test is cost-effective and provides essential information about the patient’s current physiological state.\n   - **Priority Ranking:** 3\n\n### Summary of Priorities\n1. **Abdominal CT Scan** – Essential for visualizing structural causes of symptoms.\n2. **Complete Blood Count (CBC)** – Important for assessing infection and overall health.\n3. **Electrolytes (including BUN/Creatinine)** – Critical for evaluating metabolic status and kidney function.\n\nThese tests are prioritized based on their diagnostic value, ability to guide immediate management, and overall cost-effectiveness in the context of the patient’s clinical presentation.",
+  "final_diagnosis": "### Final Diagnosis\n**Acute intestinal pseudo-obstruction (Ogilvie's syndrome)**\n\n### Diagnostic Basis\n1. **History**: The patient is a 45-year-old woman who developed painless abdominal distension and constipation after being admitted for acute pancreatitis. She has not passed stool for 2 days, and her initial abdominal pain has resolved. Enteral nutrition has been initiated, and she reports nausea without vomiting.\n\n2. **Physical Exam**: Abdominal examination reveals symmetric distention, absent bowel sounds, and tympanic percussion notes. There is no tenderness, which helps to differentiate this from a mechanical obstruction.\n\n3. **Investigations**: \n   - **Laboratory Studies**: Electrolytes show mild hypokalemia (K+ 3.2 mEq/L), which can contribute to ileus. Other values are within normal limits.\n   - **Abdominal X-ray**: Shows diffuse, uniform gaseous distension of both the small and large intestines without a transition point or signs of mechanical obstruction, consistent with intestinal pseudo-obstruction.\n\n### Disease Staging/Severity\nWhile Ogilvie's syndrome does not have formal staging, the severity can be assessed based on clinical presentation and underlying conditions. In this case, the patient’s condition is likely classified as **moderate** due to the absence of severe symptoms (e.g., significant pain, fever, or signs of peritonitis) but with notable abdominal distension and constipation.\n\n### Treatment Recommendations\n1. **Supportive Care**: \n   - Discontinue enteral feeding temporarily.\n   - Initiate bowel rest and provide IV fluids for hydration.\n   \n2. **Electrolyte Management**: \n   - Correct hypokalemia with potassium supplementation.\n\n3. **Medication**: \n   - Consider the use of prokinetic agents (e.g., metoclopramide) to promote bowel motility if there are no contraindications.\n   \n4. **Monitoring**: \n   - Close monitoring of abdominal symptoms, bowel sounds, and vital signs.\n   - If the patient does not improve, further imaging studies or interventions (e.g., decompression) may be necessary.\n\n### Prognosis Assessment\nThe prognosis for acute intestinal pseudo-obstruction is generally favorable, especially if identified early and managed appropriately. Most patients respond well to conservative treatment, with resolution of symptoms within a few days to weeks. However, the underlying cause (in this case, post-acute pancreatitis) and any contributing factors (like electrolyte imbalances) should be addressed to prevent recurrence.",
+  "judge_evaluation": "### Score: 2\n\n### Justification:\nThe AI-generated diagnosis of acute intestinal pseudo-obstruction (Ogilvie's syndrome) is not accurate given the ground truth diagnosis of paralytic ileus. While both conditions can present with similar symptoms, they are distinct entities. The key difference lies in the underlying mechanisms and the context of the patient's presentation. Paralytic ileus is characterized by a temporary cessation of bowel motility without any mechanical obstruction, often seen in post-operative or post-inflammatory states, such as the patient's acute pancreatitis. The AI's diagnosis suggests a specific syndrome (Ogilvie's syndrome) that typically occurs in elderly patients or those with significant comorbidities, which does not align with the patient's profile or history.\n\n### Strengths of AI Diagnosis:\n1. **Detailed Clinical Assessment**: The AI provides a thorough analysis of the patient's history, physical examination findings, and laboratory results, which are essential for understanding the clinical picture.\n2. **Consideration of Electrolyte Imbalance**: The identification of hypokalemia as a contributing factor is relevant, as electrolyte disturbances can indeed lead to ileus.\n3. **Supportive Treatment Recommendations**: The AI suggests appropriate management strategies, including bowel rest, fluid resuscitation, and electrolyte correction.\n\n### Weaknesses:\n1. **Incorrect Diagnosis**: The primary issue is the misidentification of the condition as Ogilvie's syndrome instead of recognizing it as paralytic ileus, which is more consistent with the patient's recent history of acute pancreatitis.\n2. **Lack of Contextual Awareness**: The AI fails to adequately consider the typical patient demographic and clinical context for Ogilvie's syndrome, leading to an inappropriate diagnostic conclusion.\n3. **Misinterpretation of Abdominal Findings**: While the absence of bowel sounds and abdominal distention are noted, they are not exclusive to Ogilvie's syndrome and can also be present in paralytic ileus, which the AI does not clarify. \n\nIn summary, while the AI provides a well-structured analysis, the fundamental misdiagnosis significantly impacts the overall accuracy and relevance of the generated diagnosis.",
+  "token_usage": {
+    "hypothesis": 446,
+    "test_chooser": 884,
+    "final_diagnosis": 837,
+    "judge": 1070,
+    "total": 3237
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Supine abdominal X-ray shows diffuse, uniform gaseous distension of both the small and large intestines without a transition point or evidence of mechanical obstruction."
+        ],
+        "hypothesis_snippets": [
+          "**Ileus (Post-operative or Functional)**",
+          "Painless abdominal distension is characteristic of an ileus, and recent hospitalization can contribute to this condition."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal CT Scan**",
+          "- **Rationale:** A CT scan of the abdomen is highly sensitive and specific for detecting bowel obstructions, ileus, and ascites."
+        ],
+        "final_diagnosis_snippets": [
+          "### Final Diagnosis\n**Acute intestinal pseudo-obstruction (Ogilvie's syndrome)**",
+          "There is no tenderness, which helps to differentiate this from a mechanical obstruction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Supine abdominal X-ray shows diffuse, uniform gaseous distension of both the small and large intestines without a transition point or evidence of mechanical obstruction."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- **Abdominal X-ray**: Shows diffuse, uniform gaseous distension of both the small and large intestines without a transition point or signs of mechanical obstruction, consistent with intestinal pseudo-obstruction."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 45-year-old woman presents with painless abdominal distension and constipation 2 days after admission for acute pancreatitis.",
+    "full_case_details": "A 45-year-old woman has painless abdominal distension 2 days after admission for acute pancreatitis. Her initial abdominal pain has resolved. Enteral nutrition has been initiated. She has not passed any stool since being admitted to the hospital. She has nausea but no vomiting. Her temperature is 36.7°C (98.1°F), pulse is 95/min, respiratory rate is 17/min, and blood pressure is 100/70 mm Hg. The lungs are clear to auscultation. Abdominal examination shows symmetric distention, absent bowel sounds, and tympanic percussion without tenderness. Laboratory studies show: Serum Na+ 137 mEq/L, K+ 3.2 mEq/L, Cl− 104 mEq/L, HCO3− 23 mEq/L, Urea nitrogen 22 mg/dL, Creatinine 0.8 mg/dL. Supine abdominal X-ray shows diffuse, uniform gaseous distension of both the small and large intestines without a transition point or evidence of mechanical obstruction.",
+    "ground_truth": "Paralytic ileus"
+  }
+}

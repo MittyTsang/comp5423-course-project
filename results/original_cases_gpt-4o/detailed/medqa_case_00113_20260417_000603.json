@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00113",
+  "timestamp": "2026-04-17T00:05:45.918470",
+  "source_case_file": "cases\\original_cases\\medqa_case_00113.json",
+  "model": "gpt-4o",
+  "ground_truth": "Intravenous esmolol",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Aortic Dissection**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** \n     - Sudden-onset severe ripping pain radiating to the back is characteristic.\n     - History of non-compliant hypertension is a significant risk factor.\n     - Common presentation in males in their late 50s.\n\n2. **Acute Myocardial Infarction (AMI)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:**\n     - Can present with severe upper back pain.\n     - Hypertension is a risk factor for coronary artery disease.\n     - Sudden onset aligns with typical presentation.\n\n3. **Pulmonary Embolism**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:**\n     - Can cause sudden upper back pain and is associated with acute distress.\n     - Risk increases with hypertension; however, primary symptom often includes respiratory involvement.\n\n**Key Information Needed for Further Evaluation:**\n\n- Detailed pain characteristics (e.g., onset, duration, intensity).\n- Blood pressure reading and control status.\n- Chest imaging results (e.g., chest X-ray, CT aorta).\n- Electrocardiogram (ECG) findings.\n- Cardiac biomarkers (e.g., troponin levels).\n- Presence of other symptoms: dyspnea, diaphoresis, syncope, neurological deficits.\n- Family history of cardiovascular diseases or connective tissue disorders.\n- Physical examination focused on vascular and cardiac systems (e.g., pulse examination, blood pressure discrepancies between limbs).",
+  "test_chooser_result": "Based on the case information provided and the differential diagnoses considered, I recommend the following diagnostic tests, prioritized by their value in clarifying the diagnosis, urgency, and cost-effectiveness:\n\n1. **CT Angiography of the Chest**\n   - **Rationale:** CT angiography is the gold standard for diagnosing aortic dissection. It can confirm the presence of dissection, delineate the dissection's type and extent, and provide crucial information on any compromise to the major branches or rupture potential. Considering the most probable diagnosis is aortic dissection, this test is prioritized highest. It’s rapid, highly sensitive, and specific for detecting the structural abnormalities of the aorta.\n   - **Priority Rank:** 1\n\n2. **Electrocardiogram (ECG)**\n   - **Rationale:** An ECG is essential to evaluate for an acute myocardial infarction. It is non-invasive, quick, and cost-effective. It provides immediate information that can either support or lower the suspicion of AMI, further guiding the need for additional cardiac-specific investigations. \n   - **Priority Rank:** 2\n\n3. **Serum Cardiac Biomarkers (Troponin Levels)**\n   - **Rationale:** Assessing troponin levels is crucial for excluding or confirming AMI, as myocardial injury will typically lead to elevated troponin levels. Together with the ECG findings, troponin levels can offer definitive insights into cardiac involvement, addressing the second most likely differential diagnosis effectively.\n   - **Priority Rank:** 3\n\n**Additional Information:** While pulmonary embolism is among the differential diagnoses, its likelihood is lower based on the current presentation. If further diagnostics are needed after evaluating the tests above, additional testing such as D-dimer levels or a chest CT could be considered based on clinical judgment and results from the prioritized tests.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Acute type B aortic dissection.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Sudden-onset severe ripping upper back pain.\n     - Long-standing hypertension with poor compliance to medication.\n   - **Physical Examination:**\n     - Blood pressure discrepancy between the right (182/81 mm Hg) and left arm (155/71 mm Hg), which is suggestive of aortic dissection.\n     - Tachycardia (heart rate 110/min), indicating sympathetic activation possibly due to pain or stress.\n   - **Investigations:**\n     - CT scan of the chest showing an intimal flap limited to the descending aorta, confirming the diagnosis of aortic dissection confined to the descending aorta (type B).\n\n3. **Disease Staging/Severity:**\n   - Classified as a type B aortic dissection since the intimal flap is limited to the descending aorta, without involvement of the ascending aorta.\n\n4. **Treatment Recommendations:**\n   - **Medical Management:**\n     - Blood pressure control is crucial. Intravenous beta-blockers (e.g., Esmolol) can be employed to reduce heart rate and lower shear stress on the aortic wall.\n     - Vasodilators such as Nitroprusside can be added as needed to achieve optimal blood pressure control.\n     - Pain management with opioid analgesia to address severe pain and reduce stress on the cardiovascular system.\n   - **Monitoring:**\n     - Close monitoring in a critical care setting for signs of expansion or complications, including regular imaging studies if necessary.\n\n5. **Prognosis Assessment:**\n   - Type B aortic dissection often has a better prognosis compared to type A, especially when managed medically and without complications.\n   - Prognosis depends on factors such as promptness of blood pressure control, patient adherence, and monitoring for complications.\n   - Lifelong control of hypertension and regular follow-up imaging studies are required to assess for progression or new complications.\n\nEnsure comprehensive follow-up which includes educating the patient on the importance of medication adherence, lifestyle modifications like dietary changes for managing hypertension, and smoking cessation if applicable, even though this patient denies nicotine use. Regular cardiology or vascular surgery evaluations may be necessary given the risk of long-term sequelae.",
+  "judge_evaluation": "1. **Score**: 5\n\n2. **Justification**: The AI-generated diagnosis accurately identifies the condition as acute type B aortic dissection and provides a comprehensive explanation of the diagnostic basis, disease staging, and treatment recommendations. The AI correctly describes the symptoms and physical examination findings typical for aortic dissection, including the characteristic blood pressure discrepancy between arms. The diagnosis is confirmed through CT imaging, which shows the intimal flap confined to the descending aorta, a hallmark of type B dissection. Additionally, the AI suggests appropriate treatment and monitoring strategies, reflecting best medical practices.\n\n3. **Strengths of AI diagnosis**:\n   - **Diagnostic Precision**: The AI accurately identifies type B aortic dissection based on both clinical presentation and imaging results.\n   - **Detail Orientation**: Comprehensive analysis of the patient's history, examination, and imaging results ensures a robust diagnostic explanation.\n   - **Treatment Recommendations**: Provides medically sound treatment options, including the use of intravenous beta-blockers and vasodilators, and highlights the need for pain management.\n   - **Monitoring and Follow-up**: Emphasizes critical care monitoring and long-term follow-up, which align with standard management protocols for aortic dissection.\n   - **Prognostic Insight**: Accurately assesses prognosis considering common outcomes and potential complications of type B dissections.\n\n4. **Weaknesses**:\n   - No significant weaknesses are apparent in this diagnosis. All critical aspects of the condition, its management, and follow-up have been adequately addressed. Minor improvements could include additional specifics on potential surgical interventions if medical management becomes ineffective or complications arise.",
+  "token_usage": {
+    "hypothesis": 429,
+    "test_chooser": 797,
+    "final_diagnosis": 727,
+    "judge": 922,
+    "total": 2875
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT scan of the chest shows an intimal flap limited to the descending aorta Intravenous opioid analgesia is started."
+        ],
+        "hypothesis_snippets": [
+          "**Aortic Dissection**",
+          "- Sudden-onset severe ripping pain radiating to the back is characteristic."
+        ],
+        "test_chooser_snippets": [
+          "Based on the case information provided and the differential diagnoses considered, I recommend the following diagnostic tests, prioritized by their value in clarifying the diagnosis, urgency, and cost-effectiveness:",
+          "**CT Angiography of the Chest**"
+        ],
+        "final_diagnosis_snippets": [
+          "- Acute type B aortic dissection.",
+          "- Blood pressure discrepancy between the right (182/81 mm Hg) and left arm (155/71 mm Hg), which is suggestive of aortic dissection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Chest imaging results (e.g., chest X-ray, CT aorta)."
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 58-year-old man presents with sudden-onset severe ripping upper back pain for 1 hour, with a history of non-compliant hypertension.",
+    "full_case_details": "A 58-year-old man is brought to the emergency department by his family because of severe upper back pain, which he describes as ripping. The pain started suddenly 1 hour ago while he was watching television. He has hypertension for 13 years, but he is not compliant with his medications. He denies the use of nicotine, alcohol or illicit drugs. His temperature is 36.5°C (97.7°F), the heart rate is 110/min and the blood pressure is 182/81 mm Hg in the right arm and 155/71 mm Hg in the left arm. CT scan of the chest shows an intimal flap limited to the descending aorta Intravenous opioid analgesia is started.",
+    "ground_truth": "Intravenous esmolol"
+  }
+}

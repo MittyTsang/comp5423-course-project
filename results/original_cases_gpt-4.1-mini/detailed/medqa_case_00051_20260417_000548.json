@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00051",
+  "timestamp": "2026-04-17T00:05:23.108738",
+  "source_case_file": "cases\\original_cases\\medqa_case_00051.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous alteplase therapy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a. Acute Ischemic Stroke  \n      - Probability: 50%  \n      - Supporting Evidence: Sudden onset neurological deficits; common cause of acute focal neurological symptoms; requires rapid evaluation.\n\n   b. Intracerebral Hemorrhage  \n      - Probability: 25%  \n      - Supporting Evidence: Acute neurological symptoms can be caused by bleeding; often presents with headache, altered consciousness; risk factors include hypertension.\n\n   c. Seizure with Postictal Deficit (Todd’s Paralysis)  \n      - Probability: 15%  \n      - Supporting Evidence: Acute neurological changes following seizure activity; may mimic stroke; history or witnesses of seizure important.\n\n2. Key Information Needed for Further Evaluation:  \n   - Detailed neurological examination to localize deficits  \n   - History of symptom onset, progression, and any preceding events (e.g., trauma, seizure)  \n   - Past medical history including vascular risk factors, bleeding disorders, seizure disorder  \n   - Medication history including anticoagulants or antiplatelets  \n   - Imaging studies: emergent non-contrast CT brain to differentiate ischemic vs hemorrhagic stroke  \n   - Vital signs including blood pressure, glucose levels to exclude hypoglycemia  \n   - Laboratory tests including coagulation profile and basic metabolic panel",
+  "test_chooser_result": "Based on the clinical scenario of a patient with acute onset neurological symptoms and the given differential diagnoses, here are the recommended diagnostic tests:\n\n---\n\n### 1. Emergent Non-Contrast CT Brain  \n- **Rationale:**  \n  - Distinguishes ischemic stroke from intracerebral hemorrhage quickly and accurately  \n  - Rules out hemorrhagic stroke, which requires different treatment and contraindicates thrombolysis  \n  - Widely available and rapid imaging modality, critical for guiding acute management decisions  \n- **Priority:** 1 (Highest priority)\n\n---\n\n### 2. Bedside Blood Glucose Measurement  \n- **Rationale:**  \n  - Hypoglycemia can mimic stroke and cause acute neurological deficits  \n  - Rapid, inexpensive, and essential to rule out a reversible metabolic cause  \n  - Immediate correction of low glucose can resolve symptoms and prevent unnecessary interventions  \n- **Priority:** 2\n\n---\n\n### 3. Coagulation Profile (e.g., PT/INR, aPTT)  \n- **Rationale:**  \n  - Important to assess bleeding risk, especially if the patient is a candidate for thrombolytic therapy or has risk factors for hemorrhage  \n  - Identifies coagulopathy or anticoagulant use that may underlie hemorrhagic stroke or contraindicate reperfusion therapy  \n  - Useful for guiding treatment decisions and safety in emergent care  \n- **Priority:** 3\n\n---\n\n### Summary Priority Ranking and Considerations:  \n\n| Rank | Test                   | Purpose                                         | Cost-effectiveness               |\n|-------|------------------------|------------------------------------------------|--------------------------------|\n| 1     | Non-contrast CT Brain  | Differentiate ischemic vs hemorrhagic stroke   | High value due to urgent management impact |\n| 2     | Bedside Blood Glucose   | Rule out hypoglycemia mimic of stroke           | Very low cost, rapid turnaround |\n| 3     | Coagulation Profile     | Assess bleeding risk and treatment eligibility | Moderate cost, essential for safety |\n\n---\n\n**In conclusion:**  \nStart immediately with blood glucose and emergent CT brain imaging to make critical decisions about stroke type and treatment eligibility. Follow with coagulation studies to evaluate bleeding risk before considering thrombolytic therapy or other interventions.\n\nIf further evaluation is needed after these initial tests, detailed neurological examination and additional labs (e.g., basic metabolic panel) can be done subsequently.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute ischemic stroke, likely within the hyperacute phase (within hours of symptom onset).\n\n2. Diagnostic Basis:\n- History: Acute onset neurological symptoms (specific symptoms not provided but presumed focal neurological deficit).\n- Physical examination: Vital signs show elevated blood pressure (174/102 mmHg) and mild tachycardia (pulse 101/min), temperature normal (37.1°C).\n- Investigations: Non-contrast head CT showing no intracranial hemorrhage or early ischemic changes. This is typical in the hyperacute phase before ischemic changes become radiographically apparent.\n\n3. Disease Staging/Severity:\n- Likely hyperacute ischemic stroke (within the first several hours).\n- Severity and extent of neurological deficits need to be assessed using standardized scales such as the NIH Stroke Scale (NIHSS), which has not been provided.\n- Blood pressure elevated and may influence management decisions.\n\n4. Treatment Recommendations:\n- Immediate management: Determine time of symptom onset and assess eligibility for intravenous thrombolysis (IV tPA) if within therapeutic window (up to 4.5 hours from symptom onset), provided no contraindications.\n- Blood pressure management: Avoid aggressive lowering if candidate for thrombolysis; generally, keep BP <185/110 mmHg before and <180/105 mmHg after thrombolysis.\n- If outside thrombolysis window: Initiate antiplatelet therapy (e.g., aspirin) once hemorrhage has been excluded on CT.\n- Supportive care: Monitor neurological status, maintain adequate oxygenation, glucose control, and hydration.\n- Consider admission to stroke unit or ICU for close monitoring.\n- Further imaging with MRI or CT angiography to assess vessel status and infarct extent.\n- Secondary prevention: Address risk factors such as hypertension post-acute phase.\n\n5. Prognosis Assessment:\n- Dependent on severity of initial neurological deficits, timely treatment, age, and comorbidities.\n- Early reperfusion treatment improves outcomes.\n- Elevated blood pressure at presentation is common and often transient, but poorly controlled hypertension is a risk factor for stroke recurrence.\n- Without rapid intervention, risk of permanent neurological deficits and disability is high.\n\nSummary:\nThe patient presents with an acute ischemic stroke in the hyperacute stage, as evidenced by sudden neurological symptoms and a CT scan negative for hemorrhage. Prompt evaluation for thrombolytic therapy and comprehensive stroke care are essential to optimize outcomes.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies the clinical scenario as an acute ischemic stroke likely in the hyperacute phase and logically follows the diagnostic process and therapeutic considerations appropriate for intravenous alteplase therapy. It correctly emphasizes the importance of symptom onset timing, CT imaging findings, blood pressure management, eligibility for thrombolysis, and supportive care measures. The treatment recommendations align well with current guidelines for intravenous alteplase administration within the therapeutic window, and the prognosis assessment appropriately considers key clinical factors influencing outcome.\n\n3. Strengths of AI diagnosis:\n- Clear identification of the disease and temporal staging (hyperacute ischemic stroke).\n- Appropriate interpretation of clinical data and imaging.\n- Comprehensive and guideline-concordant treatment recommendations, including thrombolysis eligibility criteria and blood pressure management.\n- Inclusion of secondary prevention and monitoring strategies.\n- Balanced prognosis assessment based on important variables.\n\n4. Weaknesses (if any):\n- The AI assumes focal neurological deficits without explicit reporting of symptoms; while reasonable, this could be better specified if data were available.\n- It suggests further neurological deficit assessment (e.g., NIHSS) is necessary but does not provide a provisional estimate or comment on urgency.\n- No mention of contraindications or specific exclusion criteria for alteplase, which might be relevant in a real-world scenario.\n\nOverall, these minor points do not detract from the fact that the diagnosis and management approach align precisely with best practice for intravenous alteplase therapy in acute ischemic stroke.",
+  "token_usage": {
+    "hypothesis": 359,
+    "test_chooser": 836,
+    "final_diagnosis": 656,
+    "judge": 919,
+    "total": 2770
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A plain CT scan of the patient's head is performed immediately and the result is shown: The non-contrast head CT shows no evidence of intracranial hemorrhage or early ischemic changes."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Acute neurological symptoms can be caused by bleeding; often presents with headache, altered consciousness; risk factors include hypertension.",
+          "Seizure with Postictal Deficit (Todd’s Paralysis)"
+        ],
+        "test_chooser_snippets": [
+          "Emergent Non-Contrast CT Brain  \n- **Rationale:**",
+          "- Immediate correction of low glucose can resolve symptoms and prevent unnecessary interventions  \n- **Priority:** 2"
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Non-contrast head CT showing no intracranial hemorrhage or early ischemic changes.",
+          "- If outside thrombolysis window: Initiate antiplatelet therapy (e.g., aspirin) once hemorrhage has been excluded on CT."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "This is typical in the hyperacute phase before ischemic changes become radiographically apparent."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A patient presents for emergency evaluation following the acute onset of neurological symptoms.",
+    "full_case_details": "A plain CT scan of the patient's head is performed immediately and the result is shown: The non-contrast head CT shows no evidence of intracranial hemorrhage or early ischemic changes. His temperature is 37.1°C (98.8°F), pulse is 101/min and blood pressure is 174/102 mm Hg.",
+    "ground_truth": "Intravenous alteplase therapy"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00047",
+  "timestamp": "2026-04-17T00:05:05.325049",
+  "source_case_file": "cases\\original_cases\\medqa_case_00047.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Labetalol",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Subarachnoid Hemorrhage (SAH)  \n   - Probability: 60%  \n   - Supporting evidence: Sudden-onset \"thunderclap\" headache is classic for SAH, often from ruptured cerebral aneurysm. Associated neck pain may indicate meningeal irritation. Nausea and vomiting are common accompanying symptoms.\n\n2) Reversible Cerebral Vasoconstriction Syndrome (RCVS)  \n   - Probability: 20%  \n   - Supporting evidence: Presents with recurrent thunderclap headaches. Neck pain and nausea can be present. More common in women around this age. Imaging initially may be normal.\n\n3) Meningitis (Aseptic or Early Bacterial)  \n   - Probability: 15%  \n   - Supporting evidence: Neck pain (meningismus), headache, nausea, and vomiting suggest meningeal inflammation. Onset can be acute. Lack of fever or photophobia at this early stage does not exclude diagnosis.\n\n2. Key Information Needed for Further Evaluation  \n- Detailed neurological examination (focal deficits, meningismus)  \n- Vital signs including temperature  \n- History of trauma, medication use (e.g. vasoconstrictors), or recent infections  \n- Onset pattern and previous similar headaches  \n- CT head without contrast urgently to exclude hemorrhage  \n- Lumbar puncture if CT is negative but high suspicion for SAH or meningitis remains  \n- Blood tests including CBC, coagulation profile, inflammatory markers  \n- Neuroimaging (MRI/MRA or CTA) depending on initial findings",
+  "test_chooser_result": "1. Recommended Diagnostic Tests\n\na) Non-contrast Head CT (Urgent)  \nb) Lumbar Puncture (If CT negative but suspicion remains)  \nc) Basic Blood Tests (CBC, coagulation profile, inflammatory markers)\n\n2. Rationale\n\na) Non-contrast Head CT:  \n- Most rapid, accessible, and cost-effective initial test to detect acute subarachnoid hemorrhage, which is the highest probability diagnosis in this patient.  \n- High sensitivity within first 6 hours of headache onset (~95-98%).  \n- Helps triage further testing and interventions.\n\nb) Lumbar Puncture:  \n- Indicated if CT scan is normal but clinical suspicion for SAH or meningitis remains high.  \n- Can detect xanthochromia in CSF to confirm SAH not seen on CT.  \n- Also useful to diagnose meningitis via CSF analysis (cell counts, glucose, protein, cultures).\n\nc) Blood Tests:  \n- Help evaluate for infection (CBC, CRP), coagulation status (PT/INR, aPTT) which may affect decision for invasive procedures or management.  \n- Low cost and relatively quick.\n\n3. Priority Ranking\n\n1) Non-contrast Head CT (Highest priority, immediate)  \n2) Lumbar Puncture (Conditional, based on CT results and clinical judgement)  \n3) Blood Tests (Concurrent or soon after imaging, support overall assessment)\n\nSummary: Start with emergent non-contrast head CT to confirm or exclude subarachnoid hemorrhage. If negative but symptoms strongly suggest SAH or meningitis, proceed with lumbar puncture. Blood tests are supportive and should be ordered early. This pathway balances diagnostic yield, urgency, and cost-effectiveness.",
+  "final_diagnosis": "1. Final Diagnosis:\n   - Aneurysmal subarachnoid hemorrhage (SAH), most likely due to rupture of a cerebral artery aneurysm.\n\n2. Diagnostic Basis:\n   - History: Sudden-onset \"thunderclap\" headache, severe neck pain and stiffness, nausea and vomiting, all classic symptoms of SAH.\n   - Physical Examination: Mild nuchal rigidity indicating meningeal irritation; mild papilledema consistent with raised intracranial pressure; no focal neurologic deficits at this time.\n   - Vital Signs: Hypertension, a common risk factor for aneurysm rupture.\n   - Imaging: Noncontrast CT head showing hyperattenuating material within the subarachnoid space confirms acute subarachnoid hemorrhage.\n\n3. Disease Staging/Severity:\n   - Severity of SAH is often graded using the Hunt and Hess scale or the World Federation of Neurological Surgeons (WFNS) scale based on clinical condition.\n   - This patient is neurologically intact without focal deficits (GCS 15), mild nuchal rigidity, and no altered consciousness; consistent with Hunt and Hess Grade I or II, WFNS Grade I.\n   - Early presentation (<6 hours from symptom onset) is within the critical window for diagnosis and intervention.\n\n4. Treatment Recommendations:\n   - Immediate neurosurgical or neurointerventional consultation for cerebral angiography to identify the aneurysm.\n   - Blood pressure control to maintain systolic BP <140-160 mm Hg to reduce risk of rebleeding while maintaining cerebral perfusion.\n   - Pain control and antiemetics as needed.\n   - Nimodipine 60 mg orally every 4 hours to reduce risk of delayed cerebral ischemia from vasospasm.\n   - Close monitoring in an intensive care or high-dependency unit.\n   - Early aneurysm repair by endovascular coiling or surgical clipping, based on aneurysm characteristics.\n   - Screening and management of hydrocephalus and other complications.\n\n5. Prognosis Assessment:\n   - Early diagnosis and prompt treatment improve outcomes.\n   - Prognosis depends on initial neurological status, aneurysm size and location, and presence of complications.\n   - Patients with good-grade SAH (Hunt and Hess I-II) have favorable outcomes with mortality rates <20%.\n   - Risk of rebleeding, cerebral vasospasm, and delayed cerebral ischemia remain significant early threats.\n   - Long-term outcomes may include neurocognitive and psychosocial impairments requiring rehabilitation.",
+  "judge_evaluation": "1. Score: 1\n\n2. Justification:  \nThe ground truth diagnosis is \"Labetalol,\" which is a medication (a combined alpha- and beta-adrenergic blocker) typically used to treat hypertension. The AI-generated diagnosis describes in detail a clinical scenario of aneurysmal subarachnoid hemorrhage (SAH), including history, physical exam, imaging, staging, treatment, and prognosis, but this has no relation to the ground truth of the medication labetalol. The AI provided a comprehensive, clinically accurate summary of SAH but did not address labetalol or any medication-related diagnosis or treatment. Therefore, the diagnostic direction is completely incorrect compared to the ground truth.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and detailed explanation of aneurysmal SAH, including symptomatology, diagnostic criteria, and staging.  \n- Well-structured treatment recommendations aligned with current clinical guidelines.  \n- Clear prognostic discussion including relevant scales and complications.\n\n4. Weaknesses:  \n- Entirely unrelated to the ground truth diagnosis; no mention or connection to labetalol or any pharmacological diagnosis.  \n- Indicates a fundamental misunderstanding or error in matching the diagnosis to the provided ground truth.  \n- Despite clinical validity of the content, the AI diagnosis is clinically irrelevant and thus incorrect in this context.",
+  "token_usage": {
+    "hypothesis": 434,
+    "test_chooser": 788,
+    "final_diagnosis": 822,
+    "judge": 896,
+    "total": 2940
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Noncontrast computed tomography of the head reveals hyperattenuating material within the subarachnoid space, consistent with acute subarachnoid hemorrhage."
+        ],
+        "hypothesis_snippets": [
+          "2) Reversible Cerebral Vasoconstriction Syndrome (RCVS)",
+          "3) Meningitis (Aseptic or Early Bacterial)"
+        ],
+        "test_chooser_snippets": [
+          "a) Non-contrast Head CT (Urgent)  \nb) Lumbar Puncture (If CT negative but suspicion remains)  \nc) Basic Blood Tests (CBC, coagulation profile, inflammatory markers)",
+          "a) Non-contrast Head CT:  \n- Most rapid, accessible, and cost-effective initial test to detect acute subarachnoid hemorrhage, which is the highest probability diagnosis in this patient."
+        ],
+        "final_diagnosis_snippets": [
+          "- Vital Signs: Hypertension, a common risk factor for aneurysm rupture.",
+          "- Imaging: Noncontrast CT head showing hyperattenuating material within the subarachnoid space confirms acute subarachnoid hemorrhage."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old woman presents with sudden-onset 'thunderclap' headache, neck pain, nausea, and vomiting for 60 minutes.",
+    "full_case_details": "A 32-year-old woman presents with a severe headache and neck pain for the past 60 minutes. She says the headache was severe and onset suddenly like a ‘thunderclap’. She reports associated nausea, vomiting, neck pain, and stiffness. She denies any recent head trauma, loss of consciousness, visual disturbances, or focal neurologic deficits. Her past medical history is significant for hypertension, managed with hydrochlorothiazide. She denies any history of smoking, alcohol use, or recreational drug use. The vital signs include: temperature 37.0°C (98.6°F), blood pressure 165/95 mm Hg, pulse 92/min, and respiratory rate 15/min. On physical examination, there is mild nuchal rigidity noted with limited flexion at the neck. An ophthalmic examination of the retina shows mild papilledema. Noncontrast computed tomography of the head reveals hyperattenuating material within the subarachnoid space, consistent with acute subarachnoid hemorrhage.",
+    "ground_truth": "Labetalol"
+  }
+}

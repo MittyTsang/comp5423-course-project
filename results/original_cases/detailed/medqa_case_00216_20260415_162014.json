@@ -1,0 +1,80 @@
+{
+  "case_id": "medqa_case_00216",
+  "timestamp": "2026-04-15T16:19:54.366976",
+  "source_case_file": "cases\\original_cases\\medqa_case_00216.json",
+  "ground_truth": "Azithromycin",
+  "hypothesis_result": "### Differential Diagnosis\n\n1. **Acute Viral Bronchitis**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** The patient presents with a chronic cough that has worsened over two days, following a prodrome of low-grade fever, rhinorrhea, and fatigue. This clinical presentation is consistent with viral respiratory infections, particularly given the recent upper respiratory symptoms.\n\n2. **Bacterial Pneumonia**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The acute worsening of cough, low-grade fever, and fatigue could suggest a bacterial superinfection following a viral illness. Key indicators would be the presence of localized chest pain, sputum production, or signs of consolidation on examination.\n\n3. **Allergic Rhinitis with Postnasal Drip**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The history of rhinorrhea and chronic cough could be due to postnasal drip secondary to allergic rhinitis. This is particularly plausible if the patient has a history of allergies or exposure to allergens.\n\n### Key Information Needed for Further Evaluation\n- Detailed history of cough (e.g., character, presence of sputum, timing)\n- Associated symptoms (e.g., dyspnea, wheezing, hemoptysis)\n- Past medical history (e.g., history of asthma, allergies, respiratory infections)\n- Vital signs (e.g., temperature, respiratory rate, oxygen saturation)\n- Physical examination findings (e.g., lung auscultation, signs of respiratory distress)\n- Laboratory tests (e.g., CBC, sputum culture if productive cough)\n- Imaging (e.g., chest X-ray if pneumonia is suspected)",
+  "test_chooser_result": "Based on the case information and the differential diagnosis, I recommend the following 2-3 diagnostic tests, along with their rationale and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **Chest X-ray**\n   - **Rationale:** A chest X-ray is crucial in identifying any potential pneumonia, especially given the acute worsening of symptoms. It can help to visualize lung fields for signs of consolidation, pleural effusion, or other abnormalities that might indicate bacterial infection. Additionally, it can rule out other serious conditions such as lung masses or pneumothorax. \n   - **Priority Ranking:** 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC can provide valuable information regarding the patient's immune response. An elevated white blood cell count (WBC) could suggest a bacterial infection, while normal or slightly elevated levels may support a viral etiology. This test can help differentiate between bacterial pneumonia and viral bronchitis, as well as assess for any other underlying hematological issues.\n   - **Priority Ranking:** 2\n\n3. **Sputum Culture (if productive cough is present)**\n   - **Rationale:** If the patient has a productive cough, obtaining a sputum culture can help identify any specific bacterial pathogens responsible for pneumonia or bronchitis. This test is particularly useful in guiding targeted antibiotic therapy if a bacterial cause is confirmed. It can also support the diagnosis of a superinfection following a viral illness.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Ranking\n1. **Chest X-ray**\n2. **Complete Blood Count (CBC)**\n3. **Sputum Culture (if applicable)**\n\n### Cost-Effectiveness Consideration\n- The chest X-ray is relatively low-cost compared to more advanced imaging and provides critical initial information. \n- A CBC is a standard test with low cost and quick turnaround, helping to assess the need for further intervention.\n- The sputum culture is slightly more expensive and is only warranted if the cough is productive, thus focusing resources where they are most needed.\n\nThese tests provide a balanced approach to diagnosing the underlying cause of the patient's symptoms while being mindful of cost and resource utilization.",
+  "final_diagnosis": "### 1. Final Diagnosis\nPost-viral cough (likely due to viral upper respiratory tract infection).\n\n### 2. Diagnostic Basis\n- **History**: The patient reports a chronic cough that has worsened over the last 2 days, following a prodrome of low-grade fever, rhinorrhea, and fatigue. The initial symptoms suggest a viral upper respiratory infection, which is consistent with the typical presentation of post-viral cough.\n- **Physical Examination**: The patient appears in no distress, with a clear lung examination. The presence of erythematous mucosa in the pharynx without exudate suggests inflammation rather than bacterial infection. No significant findings in the sinuses or nares support the absence of a bacterial sinus infection.\n- **Investigations**: The chest X-ray shows no consolidation, hypervascularity, or effusion, which helps rule out pneumonia or other significant pulmonary pathology.\n\n### 3. Disease Staging/Severity\nNot applicable, as the diagnosis is a post-viral cough which does not have formal staging. The severity can be considered mild to moderate based on the patient's symptoms affecting sleep but with no signs of severe respiratory distress or complications.\n\n### 4. Treatment Recommendations\n- **Symptomatic Management**: \n  - Recommend the use of over-the-counter cough suppressants (e.g., dextromethorphan) for symptomatic relief.\n  - Consider the use of a humidifier at night to ease coughing.\n  - Encourage hydration to help thin mucus secretions.\n  - Advise on the use of saline nasal sprays to alleviate any nasal irritation.\n- **Education**: Inform the patient that post-viral cough can take several weeks to resolve and to monitor for any new symptoms such as fever, productive cough, or shortness of breath.\n\n### 5. Prognosis Assessment\nThe prognosis for post-viral cough is generally good. Most patients experience resolution of cough within 3 to 8 weeks after the initial viral infection. The absence of concerning signs on examination and imaging suggests a low likelihood of complications. Patients should be reassured, and follow-up should be considered if symptoms do not improve or worsen over the next few weeks.",
+  "judge_evaluation": "### 1. Score: 2\n\n### 2. Justification:\nThe AI-generated diagnosis of post-viral cough is not aligned with the ground truth diagnosis of azithromycin. Azithromycin is an antibiotic typically used to treat bacterial infections, and the AI diagnosis does not indicate a bacterial infection, which would warrant the use of azithromycin. The AI's assessment suggests a viral etiology, which is not treated with antibiotics. Thus, the direction of the diagnosis is incorrect.\n\n### 3. Strengths of AI Diagnosis:\n- **Detailed History and Physical Examination**: The AI provides a thorough history and physical examination findings that are consistent with a post-viral cough, demonstrating an understanding of typical clinical presentations.\n- **Symptomatic Management Recommendations**: The recommendations for symptomatic management (cough suppressants, hydration, humidifiers) are appropriate for a post-viral cough and reflect good clinical judgment.\n- **Prognosis Assessment**: The AI correctly identifies that the prognosis for post-viral cough is generally good, which is reassuring for patients.\n\n### 4. Weaknesses:\n- **Misalignment with Ground Truth Diagnosis**: The AI fails to recognize the need for azithromycin in the context of a bacterial infection, which is the ground truth diagnosis. This indicates a significant misinterpretation of the clinical scenario.\n- **Lack of Consideration for Bacterial Infection**: The AI does not adequately address the possibility of a bacterial superinfection, which could necessitate antibiotic treatment. This oversight could lead to inappropriate management.\n- **Failure to Link Symptoms to Treatment**: While the AI offers a plausible diagnosis, it does not connect the symptoms and clinical findings to a rationale for prescribing azithromycin, which is essential for a correct diagnosis in this case.",
+  "token_usage": {
+    "hypothesis": 459,
+    "test_chooser": 896,
+    "final_diagnosis": 790,
+    "judge": 921,
+    "total": 3066
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Sclerae are not jaundiced and there are no signs of conjunctivitis."
+        ],
+        "hypothesis_snippets": [
+          "This clinical presentation is consistent with viral respiratory infections, particularly given the recent upper respiratory symptoms.",
+          "**Bacterial Pneumonia**"
+        ],
+        "test_chooser_snippets": [
+          "It can help to visualize lung fields for signs of consolidation, pleural effusion, or other abnormalities that might indicate bacterial infection.",
+          "An elevated white blood cell count (WBC) could suggest a bacterial infection, while normal or slightly elevated levels may support a viral etiology."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis\nPost-viral cough (likely due to viral upper respiratory tract infection).",
+          "The initial symptoms suggest a viral upper respiratory infection, which is consistent with the typical presentation of post-viral cough."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Posteroanterior chest X-ray shows no regions of consolidation, hypervascularity or effusion."
+        ],
+        "hypothesis_snippets": [
+          "### Key Information Needed for Further Evaluation\n- Detailed history of cough (e.g., character, presence of sputum, timing)\n- Associated symptoms (e.g., dyspnea, wheezing, hemoptysis)\n- Past medical history (e.g., history of asthma, allergies, respiratory infections)\n- Vital signs (e.g., temperature, respiratory rate, oxygen saturation)\n- Physical examination findings (e.g., lung auscultation, signs of respiratory distress)\n- Laboratory tests (e.g., CBC, sputum culture if productive cough)\n- Imaging (e.g., chest X-ray if pneumonia is suspected)"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "- **Rationale:** A chest X-ray is crucial in identifying any potential pneumonia, especially given the acute worsening of symptoms."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations**: The chest X-ray shows no consolidation, hypervascularity, or effusion, which helps rule out pneumonia or other significant pulmonary pathology."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 37-year-old man presents with a chronic cough for 2 weeks, worsening over the last 2 days, following a prodrome of low-grade fever, rhinorrhea, and fatigue.",
+    "full_case_details": "A 37-year-old man presents to the clinic for evaluation of a chronic cough that has increased in frequency and severity for the past 2 days. His cough began 2 weeks ago but was not as bothersome as now. He states that he can hardly get to sleep because he is coughing all the time. Upon further questioning, he says that he had a low-grade fever, runny nose, and fatigue. However, everything resolved except for his cough. He has a history of hyperlipidemia and takes simvastatin. His vital signs are within normal limits. On physical examination, the patient is in no apparent distress and is alert and oriented. His head is normocephalic with non-tender sinuses. Sclerae are not jaundiced and there are no signs of conjunctivitis. Nares are clear without erythema. Examination of the pharynx shows erythematous mucosa without exudate. Lungs are clear to auscultation bilaterally. Posteroanterior chest X-ray shows no regions of consolidation, hypervascularity or effusion.",
+    "ground_truth": "Azithromycin"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00066",
+  "timestamp": "2026-04-16T15:54:37.446450",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00066.json",
+  "model": "gpt-4o",
+  "ground_truth": "Surgical intervention and antibiotic therapy",
+  "hypothesis_result": "### Differential Diagnoses:\n\n1. **Acute Pancreatitis**\n   - **Probability Estimate:** 35%\n   - **Supporting Evidence:** Common in diabetic patients. Symptoms include acute abdominal pain and nausea/vomiting. Risk factors like gallstones or alcohol use (if present) can increase probability.\n\n2. **Acute Cholecystitis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Often presents with acute right upper quadrant pain, fever (chills), nausea, and vomiting. Diabetes is a risk factor for gallbladder issues.\n\n3. **Diverticulitis**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** Common in older adults. Symptoms include acute abdominal pain and changes in bowel habits, potentially leading to nausea and fever (chills).\n\n### Key Information Needed for Further Evaluation:\n- **Pain Characteristics:** Location, radiation, and duration of abdominal pain.\n- **Medical History:** History of gallstones, alcohol use, or previous similar episodes.\n- **Physical Examination Findings:** Especially abdominal tenderness or guarding.\n- **Laboratory Tests:** Complete blood count, liver function tests, serum lipase/amylase levels.\n- **Imaging Studies:** Abdominal ultrasound or CT scan to assess for gallstones, pancreatic inflammation, or diverticula.\n\nFurther assessment will help refine the diagnosis and guide management.",
+  "test_chooser_result": "To refine the diagnosis for this 65-year-old man presenting with acute abdominal pain, chills, nausea, and vomiting, we need to choose diagnostic tests that will effectively narrow down the differential diagnoses of acute pancreatitis, acute cholecystitis, and diverticulitis. Let's prioritize the tests based on their potential to provide the most critical information, considering their cost and diagnostic value.\n\n1. **Serum Lipase**\n   - **Rationale:** An elevated serum lipase is a specific marker for acute pancreatitis. Lipase has a higher specificity than amylase for pancreatic inflammation and remains elevated longer, making it more reliable. Given the 35% probability and high clinical suspicion of acute pancreatitis, this test can quickly confirm or rule out this condition.\n   - **Priority Ranking:** 1\n\n2. **Abdominal Ultrasound**\n   - **Rationale:** Ultrasound is a non-invasive and cost-effective imaging modality useful for evaluating gallbladder issues. It can identify gallstones (a common cause of both acute pancreatitis and cholecystitis) and assess for gallbladder wall thickening or fluid around the gallbladder, indicative of cholecystitis. It's also beneficial for excluding biliary obstruction.\n   - **Priority Ranking:** 2\n\n3. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC helps assess for leukocytosis, which can point to an inflammatory process or infection seen in acute cholecystitis or diverticulitis. It provides supportive information on systemic inflammation and the presence of infections, complementing the other tests.\n   - **Priority Ranking:** 3\n\nThese tests collectively provide a comprehensive assessment of the most probable conditions and help tailor further management. The serum lipase and abdominal ultrasound are crucial first-line tests, while the CBC offers valuable supplementary information to establish or refine the diagnosis efficiently.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Acute Pyelonephritis\n\n2. **Diagnostic Basis:**\n   - **History:** The patient presents with acute abdominal pain, chills, nausea, and vomiting. The history of Type 2 diabetes mellitus increases the risk of urinary tract infections, potentially progressing to pyelonephritis. Although he has no urinary symptoms (like dysuria or hematuria), systemic signs, such as fever and chills, are suggestive of an upper urinary tract infection.\n   - **Physical Exam:** Significant left costovertebral angle tenderness suggests involvement of the kidneys, further pointing to pyelonephritis.\n   - **Investigations:** While the CBC, CMP, and urinalysis results are pending, the initial investigations, including abdominal imaging, show no signs of bowel obstruction or gastrointestinal perforation, and the kidneys appear normal in size and shape. These findings don't rule out pyelonephritis but make other acute abdominal causes less likely. Pending urinalysis will likely show pyuria and bacteriuria which would further support this diagnosis.\n\n3. **Disease Staging/Severity:**\n   Given the patient's fever, tachycardia, and systemic symptoms, this represents moderate to severe pyelonephritis. The absence of hypotension or septic shock indicates he is not in severe septic state but is symptomatic enough to warrant close monitoring and possibly inpatient care.\n\n4. **Treatment Recommendations:**\n   - **Antibiotic Therapy:** Empirical treatment should start immediately, likely with a broad-spectrum antibiotic such as intravenous ceftriaxone or piperacillin-tazobactam, especially before urine culture results are available. Adjust antibiotics based on culture and sensitivity results once available.\n   - **Symptomatic Management:** Adequate hydration and analgesics for pain relief.\n   - Further management should be based on response to treatment and patient's overall stability.\n\n5. **Prognosis Assessment:**\n   The prognosis is generally good with appropriate treatment, particularly if the patient is responsive to initial antibiotic therapy. Monitoring for complications such as renal abscess or progression to sepsis is crucial, especially given his diabetes, which may predispose him to a more severe course. However, assuming standard clinical response, most patients with acute pyelonephritis recover without sequelae.",
+  "judge_evaluation": "1. **Score:** 3 - Partially correct\n\n2. **Justification:** The AI-generated diagnosis of acute pyelonephritis takes into account typical symptoms and risk factors, such as Type 2 diabetes mellitus, that predispose patients to urinary tract infections. However, the ground truth diagnosis specifies a need for surgical intervention in addition to antibiotic therapy, indicating another underlying condition that the AI did not identify. Pyelonephritis alone generally does not necessitate surgery unless there are complications like emphysematous pyelonephritis or obstruction requiring intervention. The AI's focus on pyelonephritis overlooks possible conditions that would require surgical management, such as renal abscess, nephrolithiasis causing obstruction, or other acute abdominal emergencies that could manifest similarly.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI correctly identifies risk factors such as diabetes increasing the likelihood of urinary tract infections.\n   - Presents a logical interpretation of the symptomatology suggesting pyelonephritis, including systemic signs like fever and chills, common in upper urinary tract infections.\n   - Provides a reasonable recommendation for empirical antibiotic therapy, which aligns with acute pyelonephritis treatment standards.\n\n4. **Weaknesses:**\n   - The AI diagnosis fails to incorporate the need for surgical intervention, which is indicated in the ground truth diagnosis. This omission suggests the AI did not fully consider differential diagnoses that might coincide with pyelonephritis symptoms.\n   - Lack of attention to other possible causes of acute abdominal pain that require surgery, which could better explain the need for surgical intervention noted in the ground truth.\n   - Over-reliance on limited available data without integrating potential implications of pending and future diagnostic results (e.g., imaging that might reveal obstructive uropathy or abscesses).",
+  "token_usage": {
+    "hypothesis": 377,
+    "test_chooser": 754,
+    "final_diagnosis": 876,
+    "judge": 953,
+    "total": 2960
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bowel gas pattern appears normal, with no evidence of obstruction or abnormal distension.",
+          "The vertebral bodies and intervertebral disc spaces are well-preserved, with no signs of compression fractures or degenerative changes.",
+          "The pelvic bones are intact, with no fractures or lytic lesions observed."
+        ],
+        "hypothesis_snippets": [
+          "Risk factors like gallstones or alcohol use (if present) can increase probability.",
+          "Diabetes is a risk factor for gallbladder issues."
+        ],
+        "test_chooser_snippets": [
+          "To refine the diagnosis for this 65-year-old man presenting with acute abdominal pain, chills, nausea, and vomiting, we need to choose diagnostic tests that will effectively narrow down the differential diagnoses of acute pancreatitis, acute cholecystitis, and diverticulitis.",
+          "- **Rationale:** Ultrasound is a non-invasive and cost-effective imaging modality useful for evaluating gallbladder issues."
+        ],
+        "final_diagnosis_snippets": [
+          "The history of Type 2 diabetes mellitus increases the risk of urinary tract infections, potentially progressing to pyelonephritis.",
+          "Although he has no urinary symptoms (like dysuria or hematuria), systemic signs, such as fever and chills, are suggestive of an upper urinary tract infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [
+          "The image is a plain radiograph of the abdomen."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 65-year-old man with diabetes mellitus presents with acute abdominal pain, chills, nausea, and vomiting.",
+    "full_case_details": "A 65-year-old man presents with acute abdominal pain accompanied by chills, nausea, and vomiting. His past medical history is significant for benign prostatic hyperplasia and diabetes mellitus type 2. His medications are tamsulosin and metformin. His last HbA1c, 5 months ago, was 6.7. He had a screening colonoscopy 5 years ago which was normal. He denies blood in the stool or urine and has had no change in bowel habits. Throughout the encounter, the patient has difficulty getting comfortable on the exam table. His temperature is 38.2°C (100.7°F), the heart rate is 103/min, the respiratory rate is 15/min, and the blood pressure is 105/85 mm Hg. Physical exam is significant for left costovertebral angle tenderness. Peritoneal signs are absent. CBC, CMP, and urinalysis results are pending. The image is a plain radiograph of the abdomen. The bowel gas pattern appears normal, with no evidence of obstruction or abnormal distension. The liver and spleen are within normal limits in size and density. No free air is seen under the diaphragm, indicating no perforation. The kidneys appear normal in size and shape, with no evidence of stones or hydronephrosis. The vertebral bodies and intervertebral disc spaces are well-preserved, with no signs of compression fractures or degenerative changes. The pelvic bones are intact, with no fractures or lytic lesions observed.",
+    "ground_truth": "Surgical intervention and antibiotic therapy"
+  }
+}

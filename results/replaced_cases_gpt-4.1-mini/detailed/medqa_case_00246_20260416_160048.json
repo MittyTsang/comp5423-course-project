@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00246",
+  "timestamp": "2026-04-16T16:00:01.258231",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00246.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Increase the respiratory rate to induce therapeutic hyperventilation",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Acute ischemic stroke (left cerebral hemisphere)  \n- Probability: 60%  \n- Supporting evidence: Acute onset of speech impairment and right-sided weakness localizes to left hemisphere; common in elderly with hypertension and diabetes; progression to decreased arousal suggests possible large territory infarction or secondary complications (e.g., edema).\n\nb) Intracerebral hemorrhage (left hemisphere)  \n- Probability: 25%  \n- Supporting evidence: Hypertension is a major risk factor; rapid neurological deterioration and decreased consciousness within 2 days suggests hemorrhagic transformation or primary bleed.\n\nc) Infective or inflammatory encephalopathy (e.g., herpes simplex encephalitis)  \n- Probability: 10%  \n- Supporting evidence: Progressive confusion and decreased arousal; less common but possible in elderly, especially if stroke workup negative; speech disturbance can mimic focal deficit.\n\n2. Key Information Needed for Further Evaluation:  \n- Neuroimaging (MRI or CT brain) to differentiate ischemic vs hemorrhagic lesion  \n- Onset timeline details and progression pattern  \n- Vital signs and blood glucose levels  \n- Laboratory data including inflammatory markers, infection workup (CSF analysis if encephalitis suspected)  \n- Electrolytes and metabolic panel  \n- Past medication history and compliance  \n- Cardiac evaluation (ECG, echocardiogram) to assess embolic source",
+  "test_chooser_result": "1. **Non-contrast CT Brain (Priority 1)**  \n   - **Rationale:** Rapid, widely available, and cost-effective initial neuroimaging to differentiate acute ischemic stroke from intracerebral hemorrhage, which significantly directs management strategy. Especially critical given the risk of hemorrhage in hypertensive patients and the clinical progression to decreased arousal.  \n   \n2. **Basic Laboratory Panel (Priority 2)**  \n   - Includes: blood glucose, electrolytes, renal function, complete blood count, coagulation profile  \n   - **Rationale:** Identifies metabolic or systemic contributors to altered mental status and stroke mimics; glucose abnormalities are common in diabetics and can worsen neurological status; coagulation status is important if hemorrhage is suspected or anticoagulants are used. Cost-effective and readily available.  \n   \n3. **Electrocardiogram (ECG) (Priority 3)**  \n   - **Rationale:** Assess for atrial fibrillation or other arrhythmias as a potential embolic source of ischemic stroke; non-invasive, quick, and low cost. Important for secondary prevention planning.  \n\n**Summary priority ranking:**  \n1. Non-contrast CT brain  \n2. Basic laboratory panel including glucose and electrolytes  \n3. ECG  \n\nIf CT excludes hemorrhage and infectious/inflammatory causes remain possible with negative initial workup, then consider MRI brain and lumbar puncture subsequently.",
+  "final_diagnosis": "1. Final Diagnosis:\nLeft middle cerebral artery (MCA) territory ischemic stroke complicated by malignant cerebral edema and increased intracranial pressure (ICP).\n\n2. Diagnostic Basis:\n\n- History: \nThe patient is a 70-year-old man with hypertension and type 2 diabetes, known risk factors for cerebrovascular disease. He presented with acute onset of impaired speech and right-sided weakness—classic signs of a left hemisphere stroke. The neurological status deteriorated over 2 days with confusion and decreased arousal, indicating a worsening cerebral process.\n\n- Physical examination: \nRight-sided hemiparesis and impaired speech indicate left hemispheric involvement. Two days later, the patient is confused and difficult to arouse, suggesting progression and cerebral edema.\n\n- Vital signs: \nPulse 64/min, BP 166/96 mmHg, oxygen saturation 95% on room air. Elevated blood pressure is common in acute stroke and may contribute to edema.\n\n- Fundoscopic examination: \nBilateral optic disc swelling is consistent with papilledema, indicating increased intracranial pressure.\n\n- Imaging (CT scan): \nHypodense area measuring approximately 3.5 x 2.5 cm in the left temporal lobe with edema and mass effect compressing adjacent structures. Ventricular shift to the right side confirms increased ICP. No midline shift or herniation noted.\n\n3. Disease Staging/Severity:\n- Stroke size and location: Moderate-large infarct in the left temporal lobe within MCA territory.\n- Neurological deterioration: Progression from focal neurological deficit to decreased consciousness indicates malignant cerebral edema formation.\n- Papilledema and ventricular shift signify raised intracranial pressure, a poor prognostic indicator.\n- No herniation yet, early stage of malignant cerebral edema.\n\n4. Treatment Recommendations:\n- Supportive care in ICU with airway protection (already intubated and mechanically ventilated).\n- Intracranial pressure management:\n  - Head elevation to 30 degrees.\n  - Maintain adequate sedation and ventilation to control PaCO2 (avoid both hypercapnia and excessive hypocapnia).\n  - Osmotherapy with intravenous mannitol or hypertonic saline to reduce cerebral edema.\n- Blood pressure management: Avoid hypertensive crises but maintain cerebral perfusion pressure; careful BP control targeting ~140-150 mmHg systolic given acute stroke.\n- Neurosurgical consultation: Early evaluation for decompressive hemicraniectomy if neurological deterioration continues or herniation develops.\n- Monitor electrolytes, glucose control optimizing diabetic parameters to avoid hyperglycemia that worsens ischemic injury.\n- Supportive measures: DVT prophylaxis, nutritional support, seizure prophylaxis if indicated.\n- Further diagnostics (MRI if feasible) after stabilization for extent and etiology confirmation.\n\n5. Prognosis Assessment:\n- The presence of a large MCA infarct, malignant cerebral edema, and increased ICP indicates a high risk of morbidity and mortality.\n- Despite aggressive management, the risk of fatal brain herniation or severe disability is significant.\n- Early identification and treatment can improve outcomes but prognosis remains guarded.\n- Advanced age, comorbidities (hypertension, diabetes), and neurological deterioration worsen prognosis.\n- Decompressive surgery may improve survival and functional outcomes in selected patients.\n\nSummary:\nThis patient suffered a large left hemispheric ischemic stroke complicated by malignant cerebral edema causing increased intracranial pressure and neurological decline. Prompt ICU supportive care and consideration of surgical intervention are critical. Prognosis is guarded due to size of infarct and neurological deterioration.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:\nThe AI-generated diagnosis correctly identifies a left middle cerebral artery (MCA) territory ischemic stroke complicated by malignant cerebral edema and increased intracranial pressure (ICP). The diagnostic reasoning is thorough, integrating history, physical examination findings including papilledema, imaging evidence of infarct and edema, and clinical worsening. Treatment recommendations and prognosis are consistent with current standards of care for malignant MCA infarction with raised ICP.\n\nHowever, the AI’s final diagnosis statement lacks an explicit mention of the therapeutic intervention emphasized in the ground truth diagnosis—increasing respiratory rate to induce therapeutic hyperventilation. Controlling PaCO2 is mentioned as part of ICP management but without highlighting the role of therapeutic hyperventilation as an active measure to reduce ICP. This represents a minor but notable omission as the ground truth focuses specifically on this intervention.\n\n3. Strengths of AI diagnosis:\n- Comprehensive clinical reasoning with detailed integration of clinical, imaging, and examination data.\n- Accurate identification of the stroke location, complication (malignant edema), and raised ICP.\n- Appropriate, evidence-based treatment recommendations covering medical and surgical interventions.\n- Clear staging and prognosis considerations based on clinical severity.\n\n4. Weaknesses:\n- Does not explicitly recommend increasing respiratory rate to induce therapeutic hyperventilation, a key point in the ground truth diagnosis.\n- The discussion on ventilation mentions maintaining PaCO2 without specifically emphasizing the therapeutic potential of controlled hyperventilation.\n- Could improve clarity by explicitly connecting respiratory manipulation to ICP control.\n\nOverall, the AI diagnosis is robust and mostly correct but misses explicitly naming therapeutic hyperventilation as an intervention, hence a score of 4.",
+  "token_usage": {
+    "hypothesis": 400,
+    "test_chooser": 682,
+    "final_diagnosis": 1009,
+    "judge": 1169,
+    "total": 3260
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "This region shows signs of edema and mass effect with slight compression of adjacent structures."
+        ],
+        "hypothesis_snippets": [
+          "a) Acute ischemic stroke (left cerebral hemisphere)  \n- Probability: 60%  \n- Supporting evidence: Acute onset of speech impairment and right-sided weakness localizes to left hemisphere; common in elderly with hypertension and diabetes; progression to decreased arousal suggests possible large territory infarction or secondary complications (e.g., edema).",
+          "b) Intracerebral hemorrhage (left hemisphere)  \n- Probability: 25%  \n- Supporting evidence: Hypertension is a major risk factor; rapid neurological deterioration and decreased consciousness within 2 days suggests hemorrhagic transformation or primary bleed."
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast CT Brain (Priority 1)**",
+          "- **Rationale:** Rapid, widely available, and cost-effective initial neuroimaging to differentiate acute ischemic stroke from intracerebral hemorrhage, which significantly directs management strategy."
+        ],
+        "final_diagnosis_snippets": [
+          "- History: \nThe patient is a 70-year-old man with hypertension and type 2 diabetes, known risk factors for cerebrovascular disease.",
+          "- Imaging (CT scan): \nHypodense area measuring approximately 3.5 x 2.5 cm in the left temporal lobe with edema and mass effect compressing adjacent structures."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 70-year-old man with hypertension and type 2 diabetes presents with acute onset of impaired speech and right-sided weakness, progressing to confusion and decreased arousal two days later.",
+    "full_case_details": "A 70-year-old man with hypertension and type 2 diabetes mellitus is admitted to the hospital 8 hours after the onset of impaired speech and right-sided weakness. Two days after admission, he becomes confused and is difficult to arouse. His pulse is 64/min and blood pressure is 166/96 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 95%. Fundoscopic examination shows bilateral optic disc swelling. He is intubated and mechanically ventilated. The image is a CT scan of the brain. There is a hypodense area in the left temporal lobe, measuring approximately 3.5 cm by 2.5 cm. This region shows signs of edema and mass effect with slight compression of adjacent structures. The ventricles are slightly shifted to the right, indicating increased intracranial pressure. No midline shift or herniation is observed..",
+    "ground_truth": "Increase the respiratory rate to induce therapeutic hyperventilation"
+  }
+}

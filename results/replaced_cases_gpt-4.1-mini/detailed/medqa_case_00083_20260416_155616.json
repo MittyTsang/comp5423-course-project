@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00083",
+  "timestamp": "2026-04-16T15:55:45.519794",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00083.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Lateral medulla",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Acute Ischemic Stroke  \n- Probability: 60%  \n- Supporting Evidence: Sudden onset of neurological symptoms including vision changes, weakness, dizziness, and a recent fall consistent with focal neurological deficit; age is a risk factor.\n\nb) Transient Ischemic Attack (TIA)  \n- Probability: 20%  \n- Supporting Evidence: Sudden, transient neurological symptoms without persistent deficits; symptoms occurred 90 minutes ago and may be resolving.\n\nc) Hypoglycemia  \n- Probability: 10%  \n- Supporting Evidence: Can cause sudden neurological symptoms including dizziness, weakness, vision changes; needs to be ruled out urgently.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed neurological examination findings (focal deficits, level of consciousness)  \n- Duration and progression of symptoms  \n- Past medical history (stroke, cardiovascular disease, diabetes, hypertension)  \n- Medication history (anticoagulants, antiplatelets, hypoglycemics)  \n- Vital signs and blood glucose level  \n- Imaging studies (urgent non-contrast CT head)  \n- Cardiac evaluation (ECG, arrhythmia assessment)",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Non-contrast Head CT scan  \nb) Blood Glucose Measurement (point-of-care test)  \nc) Electrocardiogram (ECG)\n\n2. Rationale for Each Test:\n\na) Non-contrast Head CT scan:  \n- Purpose: To rapidly differentiate ischemic stroke from hemorrhagic stroke and to exclude other acute intracranial pathologies.  \n- Rationale: Since ischemic stroke is the most probable diagnosis (60%), urgent brain imaging is critical to guide treatment decisions (e.g., eligibility for thrombolysis). Non-contrast CT is fast, widely available, and cost-effective for initial evaluation.\n\nb) Blood Glucose Measurement:  \n- Purpose: Immediate identification or exclusion of hypoglycemia, a reversible cause of neurological symptoms.  \n- Rationale: Hypoglycemia must be ruled out promptly as it mimics stroke symptoms and requires different management. It’s a low-cost, bedside test with immediate results.\n\nc) Electrocardiogram (ECG):  \n- Purpose: To identify cardiac arrhythmias such as atrial fibrillation, which is an important risk factor for embolic stroke.  \n- Rationale: Detecting arrhythmias impacts both acute management and secondary prevention strategies. ECG is rapid, non-invasive, and cost-effective.\n\n3. Priority Ranking:\n\n1) Blood Glucose Measurement (Immediate bedside test to rapidly exclude hypoglycemia)  \n2) Non-contrast Head CT scan (Urgent imaging to confirm stroke type and rule out hemorrhage)  \n3) Electrocardiogram (To assess cardiac source of emboli and guide further management)\n\nThis sequence balances urgency, cost-effectiveness, and clinical impact in the acute setting.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute ischemic stroke involving the right lateral medulla, consistent with Wallenberg syndrome (lateral medullary syndrome).\n\n2. Diagnostic Basis:\n- History: Sudden onset of vision changes, dizziness, weakness, and a fall 90 minutes prior to presentation suggests an acute neurological event.\n- Physical Exam:\n  - Neurologic findings: horizontal nystagmus, right arm weakness (3/5), ataxia of the right arm, and absent pinprick sensation on the left arm and leg.\n  - These findings demonstrate a crossed neurological deficit pattern: ipsilateral limb weakness and ataxia with contralateral loss of pain and temperature sensation, which localizes to the lateral aspect of the medulla.\n  - The sway and leaning to the right side with nystagmus supports vestibulocerebellar involvement.\n- Imaging:\n  - Non-contrast CT scan is normal, which is common within the first hours of ischemic stroke, especially in the brainstem.\n  - CT largely rules out hemorrhage.\n- Clinical syndrome aligns with infarction of the right lateral medulla, consistent with occlusion of the posterior inferior cerebellar artery (PICA).\n\n3. Disease Staging/Severity:\n- Acute ischemic stroke within the first hours of onset (90 minutes).\n- Moderate neurological impairment: significant weakness (3/5 strength), ataxia, and sensory loss.\n- No hemorrhagic transformation or mass effect on imaging.\n- NIH Stroke Scale (if calculated) would likely be moderate severity given focal neurological deficits but patient is awake and cooperative.\n\n4. Treatment Recommendations:\n- Emergent management as per ischemic stroke protocol:\n  - Urgent neurological and stroke team evaluation.\n  - Evaluate eligibility for intravenous thrombolysis (tPA), given symptom onset within 4.5 hours and no contraindications.\n  - Close monitoring of airway, breathing, and circulation.\n  - Antiplatelet therapy initiation after exclusion of hemorrhage and if thrombolysis is not performed.\n  - Secondary stroke prevention: control of vascular risk factors (hypertension, diabetes, hyperlipidemia, smoking cessation).\n  - Supportive care including physical therapy and occupational therapy for motor deficits.\n  - MRI brain with diffusion-weighted imaging to confirm acute infarct and better delineate brainstem lesion.\n  - Consider vascular imaging (MRA, CTA, or Doppler ultrasound) to identify occlusion or stenosis of vertebral/PICA arteries.\n\n5. Prognosis Assessment:\n- Prognosis depends on size and location of infarct, timeliness of intervention, and comorbid conditions.\n- Early thrombolysis improves chances of good functional recovery.\n- Lateral medullary infarcts generally have good prognosis regarding survival but may have persistent neurological deficits such as gait instability, dysphagia, and sensory abnormalities.\n- Rehabilitation improves functional outcomes.\n- Risk of recurrent stroke should be addressed with secondary prevention measures.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies the localization of the stroke to the right lateral medulla, consistent with Wallenberg syndrome. It appropriately interprets the clinical signs (ipsilateral limb weakness and ataxia with contralateral sensory loss) indicating a crossed neurological deficit characteristic of lateral medullary infarction. The diagnostic reasoning incorporates relevant history, exam findings, and imaging interpretation. Disease severity is realistically staged at acute onset with moderate neurological impairment. Treatment recommendations align with current acute ischemic stroke guidelines including thrombolysis evaluation, supportive care, and secondary prevention. Prognosis assessment aligns with accepted clinical knowledge regarding lateral medullary infarcts. Overall, the AI diagnosis is thorough, precise, and consistent with ground truth.\n\n3. Strengths of AI diagnosis:\n- Accurate anatomical localization and syndrome identification.\n- Comprehensive diagnostic reasoning incorporating history, physical exam, and imaging.\n- Clear description of pathophysiology (PICA occlusion).\n- Appropriate and detailed treatment and management plan.\n- Realistic prognosis appraisal with functional considerations.\n- Use of stroke protocol timings and standard clinical scales (NIHSS).\n\n4. Weaknesses (if any):\n- No significant weaknesses noted. The AI did not explicitly mention evaluation for dysphagia or speech/swallowing assessment, which are relevant in lateral medullary syndrome, but this detail does not detract from the overall quality and accuracy of the diagnosis.",
+  "token_usage": {
+    "hypothesis": 341,
+    "test_chooser": 684,
+    "final_diagnosis": 949,
+    "judge": 1009,
+    "total": 2983
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The brain structures appear normal, with no visible abnormalities or lesions.",
+          "There is no evidence of hemorrhage, mass effect, or midline shift."
+        ],
+        "hypothesis_snippets": [
+          "a) Acute Ischemic Stroke  \n- Probability: 60%  \n- Supporting Evidence: Sudden onset of neurological symptoms including vision changes, weakness, dizziness, and a recent fall consistent with focal neurological deficit; age is a risk factor.",
+          "Key Information Needed for Further Evaluation:  \n- Detailed neurological examination findings (focal deficits, level of consciousness)  \n- Duration and progression of symptoms  \n- Past medical history (stroke, cardiovascular disease, diabetes, hypertension)  \n- Medication history (anticoagulants, antiplatelets, hypoglycemics)  \n- Vital signs and blood glucose level  \n- Imaging studies (urgent non-contrast CT head)  \n- Cardiac evaluation (ECG, arrhythmia assessment)"
+        ],
+        "test_chooser_snippets": [
+          "a) Non-contrast Head CT scan  \nb) Blood Glucose Measurement (point-of-care test)  \nc) Electrocardiogram (ECG)",
+          "a) Non-contrast Head CT scan:  \n- Purpose: To rapidly differentiate ischemic stroke from hemorrhagic stroke and to exclude other acute intracranial pathologies."
+        ],
+        "final_diagnosis_snippets": [
+          "- These findings demonstrate a crossed neurological deficit pattern: ipsilateral limb weakness and ataxia with contralateral loss of pain and temperature sensation, which localizes to the lateral aspect of the medulla.",
+          "- Non-contrast CT scan is normal, which is common within the first hours of ischemic stroke, especially in the brainstem."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 55-year-old man presents with sudden vision changes, weakness, dizziness, and a fall 90 minutes ago.",
+    "full_case_details": "A 55-year-old man is brought to the emergency department by his wife after falling down. About 90 minutes ago, they were standing in their kitchen making lunch and chatting when he suddenly complained that he could not see as well, felt weak, and was getting dizzy. He began to lean to 1 side, and he eventually fell to the ground. He did not hit his head. In the emergency department, he is swaying while seated, generally leaning to the right. The general physical exam is unremarkable. The neurologic exam is notable for horizontal nystagmus, 3/5 strength in the right arm, ataxia of the right arm, and absent pinprick sensation in the left arm and left leg. The image is a CT scan of the brain. The brain structures appear normal, with no visible abnormalities or lesions. The ventricles and sulci are within normal limits, indicating no signs of hydrocephalus or atrophy. The gray and white matter differentiation is clear, suggesting no acute ischemic changes. There is no evidence of hemorrhage, mass effect, or midline shift. Overall, the CT scan shows a normal brain anatomy without any pathological findings..",
+    "ground_truth": "Lateral medulla"
+  }
+}

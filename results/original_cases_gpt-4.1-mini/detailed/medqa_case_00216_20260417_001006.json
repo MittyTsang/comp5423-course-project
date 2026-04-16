@@ -1,0 +1,82 @@
+{
+  "case_id": "medqa_case_00216",
+  "timestamp": "2026-04-17T00:09:24.195406",
+  "source_case_file": "cases\\original_cases\\medqa_case_00216.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Azithromycin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Acute bronchitis  \n- Probability: 50%  \n- Supporting evidence: Subacute duration (2 weeks), preceding upper respiratory prodrome with low-grade fever, rhinorrhea, fatigue; typical clinical course includes worsening cough after initial symptoms.\n\n2) Community-acquired pneumonia (atypical)  \n- Probability: 30%  \n- Supporting evidence: Persistent and worsening cough following prodrome, systemic symptoms; pneumonia can present with cough and subtle systemic signs, especially in younger adults without obvious consolidation signs.\n\n3) Post-viral cough (post-infectious cough)  \n- Probability: 15%  \n- Supporting evidence: Cough persisting >2 weeks after viral upper respiratory infection; common sequela; absence of severe systemic symptoms or focal lung findings.\n\n2. Key Information Needed for Further Evaluation:  \n- Presence of associated symptoms: sputum production, hemoptysis, dyspnea, chest pain, night sweats, weight loss  \n- Physical examination findings: lung auscultation (wheezes, crackles, signs of consolidation)  \n- Vital signs (fever, oxygen saturation)  \n- Past medical history: smoking, asthma, chronic lung disease, immunosuppression  \n- Exposure history: recent travel, occupational exposures, sick contacts, tuberculosis risk factors  \n- Diagnostic testing: chest radiograph, complete blood count, sputum studies if indicated.",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis probabilities, the following tests are recommended:\n\n1. **Chest Radiograph (CXR)**\n   - **Rationale:** Most critical to exclude or confirm pneumonia, especially atypical pneumonia which may present without classic physical exam findings. Radiograph can identify consolidation, infiltrates, effusions, or alternative diagnoses such as tuberculosis or malignancy. It is cost-effective and provides immediate diagnostic information that guides management.\n   - **Priority:** 1 (highest)\n\n2. **Complete Blood Count (CBC) with Differential**\n   - **Rationale:** Helps assess for signs of infection (leukocytosis, neutrophilia suggesting bacterial infection) or viral etiology (normal or lymphocytosis). May also reveal anemia or other hematologic conditions that can influence treatment decisions. Low cost and easy to obtain.\n   - **Priority:** 2\n\n3. **Pulse Oximetry (at rest and possibly with exertion)**\n   - **Rationale:** Non-invasive, immediate assessment of oxygenation status. Helps identify patients with hypoxia who may need more intensive evaluation or hospitalization. Important in pneumonia and severe bronchitis cases.\n   - **Priority:** 3\n\n---\n\n**Summary Priority Ranking:**\n\n1. Chest Radiograph  \n2. Complete Blood Count  \n3. Pulse Oximetry\n\nIf chest radiograph or clinical exam raise suspicion of bacterial infection, sputum studies or additional testing may be warranted, but initially these three tests balance diagnostic yield, cost-effectiveness, and patient safety.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nAcute bronchitis likely caused by a viral infection.\n\n2. **Diagnostic Basis:**\n\n- **History:**  \n  - Chronic cough for 2 weeks with recent worsening in frequency and severity.  \n  - Prodrome of low-grade fever, rhinorrhea, and fatigue preceding the cough.  \n  - No associated hemoptysis, chest pain, or dyspnea reported.  \n  - No history suggestive of asthma or chronic lung disease.  \n  - No exposure to tuberculosis or environmental irritants reported.\n\n- **Physical Examination:**  \n  - Patient is afebrile and in no acute distress.  \n  - ENT exam reveals erythematous pharynx without exudate, consistent with upper respiratory viral infection.  \n  - Lungs are clear bilaterally on auscultation, with no wheezing, crackles, or decreased breath sounds.\n\n- **Investigations:**  \n  - Chest X-ray is normal, with no consolidation, effusion, or signs of pneumonia.\n\n3. **Disease Staging/Severity:**  \n- This case constitutes uncomplicated acute bronchitis characterized by persistent cough without evidence of pneumonia or other complications.\n\n4. **Treatment Recommendations:**  \n\n- Supportive care remains the mainstay:  \n  - Symptomatic treatment including adequate hydration, rest, and possibly antitussives or inhaled bronchodilators if wheezing develops.  \n  - Avoid unnecessary antibiotics as bacterial infection is unlikely given the presentation and normal chest X-ray.  \n  - Advise the patient to avoid irritants such as smoking or exposure to pollutants if relevant.  \n  - Follow-up if symptoms worsen or persist beyond 4-6 weeks to evaluate for other causes (e.g., pertussis, asthma, GERD, or chronic bronchitis).\n\n5. **Prognosis Assessment:**  \n- The prognosis is excellent. Most cases of acute bronchitis are self-limited and resolve within 2 to 3 weeks.  \n- Persistent cough may continue up to 4-6 weeks due to airway hyperresponsiveness but will eventually improve.  \n- Complications are rare in healthy individuals without underlying lung disease.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI-generated diagnosis provides a thorough clinical assessment consistent with acute bronchitis of viral origin, which typically does not warrant antibiotic therapy such as azithromycin. However, the ground truth diagnosis is simply \"Azithromycin,\" which is not a diagnosis but rather a medication choice. This suggests that the original clinical scenario or ground truth intended a bacterial infection or atypical pathogen warranting azithromycin (e.g., atypical pneumonia or pertussis). The AI’s approach of rejecting antibiotic use and diagnosing viral acute bronchitis deviates fundamentally from the ground truth focused on antibiotic treatment.\n\n3. Strengths of AI Diagnosis:  \n- Comprehensive clinical history and examination consistent with viral acute bronchitis.  \n- Accurate identification that chest X-ray is normal and that antibiotics are usually unnecessary in uncomplicated viral bronchitis.  \n- Detailed reasoning supporting supportive care and avoidance of antibiotics.  \n- Proper prognosis and follow-up recommendations reflecting current evidence-based practice for viral bronchitis.\n\n4. Weaknesses:  \n- Failure to identify or consider alternative diagnoses warranting azithromycin (e.g., atypical bacterial infections like Mycoplasma pneumoniae or Bordetella pertussis) which might explain why azithromycin was used.  \n- Ground truth implies bacterial involvement or an indication for azithromycin, but AI’s conclusion excludes bacterial etiology.  \n- Diagnosis presented as \"acute bronchitis likely viral\" while ground truth is simply a medication name, indicating a mismatch or incomplete alignment with original reasoning or diagnosis scenario.  \n- Did not address the rationale for azithromycin treatment even to explain why it might have been chosen or ruled out.  \n\nOverall, the AI diagnosis is clinically sound for typical viral acute bronchitis but diverges substantially from the sparse ground truth that points toward azithromycin use, resulting in a wrong diagnostic direction.",
+  "token_usage": {
+    "hypothesis": 408,
+    "test_chooser": 712,
+    "final_diagnosis": 786,
+    "judge": 936,
+    "total": 2842
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Sclerae are not jaundiced and there are no signs of conjunctivitis."
+        ],
+        "hypothesis_snippets": [
+          "3) Post-viral cough (post-infectious cough)  \n- Probability: 15%  \n- Supporting evidence: Cough persisting >2 weeks after viral upper respiratory infection; common sequela; absence of severe systemic symptoms or focal lung findings.",
+          "Key Information Needed for Further Evaluation:  \n- Presence of associated symptoms: sputum production, hemoptysis, dyspnea, chest pain, night sweats, weight loss  \n- Physical examination findings: lung auscultation (wheezes, crackles, signs of consolidation)  \n- Vital signs (fever, oxygen saturation)  \n- Past medical history: smoking, asthma, chronic lung disease, immunosuppression  \n- Exposure history: recent travel, occupational exposures, sick contacts, tuberculosis risk factors  \n- Diagnostic testing: chest radiograph, complete blood count, sputum studies if indicated."
+        ],
+        "test_chooser_snippets": [
+          "It is cost-effective and provides immediate diagnostic information that guides management.",
+          "- **Rationale:** Helps assess for signs of infection (leukocytosis, neutrophilia suggesting bacterial infection) or viral etiology (normal or lymphocytosis)."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:**  \nAcute bronchitis likely caused by a viral infection.",
+          "- ENT exam reveals erythematous pharynx without exudate, consistent with upper respiratory viral infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Posteroanterior chest X-ray shows no regions of consolidation, hypervascularity or effusion."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Presence of associated symptoms: sputum production, hemoptysis, dyspnea, chest pain, night sweats, weight loss  \n- Physical examination findings: lung auscultation (wheezes, crackles, signs of consolidation)  \n- Vital signs (fever, oxygen saturation)  \n- Past medical history: smoking, asthma, chronic lung disease, immunosuppression  \n- Exposure history: recent travel, occupational exposures, sick contacts, tuberculosis risk factors  \n- Diagnostic testing: chest radiograph, complete blood count, sputum studies if indicated."
+        ],
+        "test_chooser_snippets": [
+          "**Chest Radiograph (CXR)**",
+          "Radiograph can identify consolidation, infiltrates, effusions, or alternative diagnoses such as tuberculosis or malignancy."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray is normal, with no consolidation, effusion, or signs of pneumonia.",
+          "- Avoid unnecessary antibiotics as bacterial infection is unlikely given the presentation and normal chest X-ray."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 37-year-old man presents with a chronic cough for 2 weeks, worsening over the last 2 days, following a prodrome of low-grade fever, rhinorrhea, and fatigue.",
+    "full_case_details": "A 37-year-old man presents to the clinic for evaluation of a chronic cough that has increased in frequency and severity for the past 2 days. His cough began 2 weeks ago but was not as bothersome as now. He states that he can hardly get to sleep because he is coughing all the time. Upon further questioning, he says that he had a low-grade fever, runny nose, and fatigue. However, everything resolved except for his cough. He has a history of hyperlipidemia and takes simvastatin. His vital signs are within normal limits. On physical examination, the patient is in no apparent distress and is alert and oriented. His head is normocephalic with non-tender sinuses. Sclerae are not jaundiced and there are no signs of conjunctivitis. Nares are clear without erythema. Examination of the pharynx shows erythematous mucosa without exudate. Lungs are clear to auscultation bilaterally. Posteroanterior chest X-ray shows no regions of consolidation, hypervascularity or effusion.",
+    "ground_truth": "Azithromycin"
+  }
+}

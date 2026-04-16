@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00150",
+  "timestamp": "2026-04-16T15:57:35.237185",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00150.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Aspergillus fumigatus",
+  "hypothesis_result": "1. Differential Diagnoses:\n\na) Infectious pneumonia (e.g., bacterial, fungal, or opportunistic infection)  \n- Probability: 60%  \n- Supporting evidence: Fever, chills, productive cough with bloody sputum, shortness of breath, chest pain; immunocompromised state due to metastatic cancer and chemotherapy increases susceptibility to infections.\n\nb) Pulmonary embolism with infarction  \n- Probability: 20%  \n- Supporting evidence: Acute onset chest pain, shortness of breath, hemoptysis; cancer and chemotherapy increase thromboembolic risk.\n\nc) Pulmonary hemorrhage related to tumor invasion or chemotherapy-induced lung injury  \n- Probability: 15%  \n- Supporting evidence: Bloody sputum, chest pain, dyspnea; metastatic cancer may involve lung parenchyma or vasculature; chemotherapy agents can cause lung toxicity.\n\n2. Key Information Needed:  \n- Vital signs and oxygen saturation  \n- Chest imaging (Chest X-ray and/or CT scan)  \n- Blood cultures and sputum cultures (including fungal and AFB if indicated)  \n- Coagulation profile and D-dimer  \n- Complete blood count and inflammatory markers  \n- History of anticoagulant use or recent immobilization  \n- Details on chemotherapy regimen and timing of last dose  \n- Screening for deep venous thrombosis (e.g., Doppler ultrasound)",
+  "test_chooser_result": "Given the clinical presentation and differential diagnoses, here are the recommended tests:\n\n**1) Chest CT angiography (CTA) of the chest**  \n- **Rationale:**  \n  - Best imaging modality to evaluate for pulmonary embolism (PE), which is a high-risk condition in cancer patients.  \n  - Also provides detailed information about lung parenchyma to assess for pneumonia, infarction, hemorrhage, or tumor involvement.  \n  - Helps to differentiate among infectious infiltrates, PE with infarction, or hemorrhage.  \n- **Priority:** 1 (highest priority) because it can diagnose or exclude the most immediately life-threatening possibility (PE) and guide management.\n\n**2) Blood cultures + sputum cultures (including bacterial, fungal, and if indicated, AFB cultures)**  \n- **Rationale:**  \n  - Essential to identify or rule out infectious pneumonia, particularly considering the immunocompromised state.  \n  - Guides targeted antimicrobial therapy.  \n  - Blood cultures detect bacteremia which may modify treatment and risk stratification.  \n- **Priority:** 2 (second highest priority) as infection is most likely and treatable but requires microbiological confirmation.\n\n**3) Complete blood count (CBC) with differential and inflammatory markers (e.g., CRP, procalcitonin)**  \n- **Rationale:**  \n  - Assess the presence of infection-related leukocytosis or neutropenia (which affects infection risk and antibiotic choice).  \n  - Inflammatory markers help support infectious vs. non-infectious causes.  \n  - CBC also evaluates anemia that can worsen hypoxia.  \n- **Priority:** 3 (third priority) since it is low-cost, rapid, and provides valuable supporting data.\n\n---\n\n**Lower priority but potentially useful tests depending on initial results:**  \n- Coagulation profile and D-dimer (D-dimer less specific in cancer but can help if PE is suspected but imaging is delayed)  \n- Doppler ultrasound of lower extremities if PE is confirmed or suspected and details on anticoagulation history are unavailable\n\n---\n\n### Summary and priority ranking:\n\n| Priority | Test                                      | Rationale                                                        |\n|----------|-------------------------------------------|-----------------------------------------------------------------|\n| 1        | Chest CT angiography                       | Diagnose/exclude PE; evaluate pneumonia, hemorrhage, tumor      |\n| 2        | Blood + sputum cultures (bacterial/fungal/AFB if indicated) | Identify causative infectious pathogens                          |\n| 3        | CBC with differential + inflammatory markers | Assess infection, immune status, and systemic inflammation      |\n\nThis approach balances diagnostic yield, urgency, and cost-effectiveness in this immunocompromised patient with multiple possible life-threatening diagnoses.",
+  "final_diagnosis": "1. Final diagnosis:\nPulmonary invasive aspergillosis (IPA) with multiple cavitary lung lesions in the setting of immunosuppression from chemotherapy for metastatic pancreatic cancer.\n\n2. Diagnostic basis:\n- History: The patient is immunocompromised due to polychemotherapy for metastatic pancreatic cancer, which predisposes to opportunistic infections such as invasive fungal infections.\n- Clinical presentation: Fever, chills, cough with hemoptysis (bloody sputum), shortness of breath, and pleuritic chest pain are classic for pulmonary infection.\n- Physical exam: Inspiratory crackles diffusely in both lungs indicating widespread lung involvement.\n- Imaging: CT scan shows multiple cavitary lesions and nodules, notably a large cavity with an \"air crescent\" sign (if seen), characteristic of invasive aspergillosis.\n- Histopathology: The photomicrograph (though not visually presented here) from pulmonary biopsy likely demonstrates septate hyphae with acute angle branching characteristic of Aspergillus species confirming invasive aspergillosis.\n\n3. Disease staging/severity:\n- This is an invasive and disseminated pulmonary fungal infection in an immunocompromised host.\n- Presence of multiple bilateral cavitary lesions indicates advanced pulmonary involvement.\n- The patient is systemically ill with fever and respiratory symptoms; this constitutes severe invasive aspergillosis.\n\n4. Treatment recommendations:\n- Prompt initiation of antifungal therapy with intravenous voriconazole, which is first-line treatment for invasive pulmonary aspergillosis.\n- Alternative or adjunct antifungals include liposomal amphotericin B if voriconazole is contraindicated or if the patient does not respond.\n- Management of neutropenia and optimization of immune status if feasible.\n- Supportive care including oxygen supplementation and close monitoring of respiratory status.\n- Avoid delay in antifungal treatment given high mortality.\n\n5. Prognosis assessment:\n- The prognosis of invasive pulmonary aspergillosis in severely immunocompromised patients such as this is guarded to poor.\n- Early diagnosis and treatment improve survival; however, disseminated disease and underlying advanced cancer worsen outcomes.\n- Mortality remains significant despite therapy, especially if neutropenia persists or if there is extensive lung damage.\n- Multidisciplinary care including oncology, infectious disease, and pulmonology is essential for optimal management.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately and comprehensively identifies the infection as pulmonary invasive aspergillosis due to Aspergillus fumigatus in an immunocompromised patient. The diagnostic rationale is thorough, incorporating relevant clinical, imaging, and histopathologic criteria that are pathognomonic for invasive aspergillosis. It also correctly emphasizes the classic \"air crescent\" sign and the presence of septate, acute angle-branching hyphae, which are hallmarks of Aspergillus species. The staging, severity, treatment recommendations, and prognosis assessment are consistent with best practice guidelines and current clinical standards. The AI's recommendations for first-line voriconazole therapy and alternatives, as well as consideration of immune status optimization, are appropriate and evidence-based.\n\n3. Strengths of AI diagnosis:\n- Comprehensive integration of history, clinical presentation, and imaging findings.\n- Accurate and specific pathological description supporting the diagnosis.\n- Appropriate disease severity staging and realistic prognosis.\n- Evidence-based and guideline-concordant treatment recommendations.\n- Clear explanation aiming to guide multidisciplinary care.\n\n4. Weaknesses:\n- None significant; the AI diagnosis is complete, precise, and well-supported.\n- Minor points such as specific antifungal dosing or monitoring parameters are not included but are beyond the scope of the diagnosis summary.",
+  "token_usage": {
+    "hypothesis": 392,
+    "test_chooser": 935,
+    "final_diagnosis": 768,
+    "judge": 858,
+    "total": 2953
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 64-year-old man with metastatic pancreatic cancer on chemotherapy presents with fever, chills, shortness of breath, chest pain, and productive cough with bloody sputum for several days.",
+          "A 64-year-old man is brought to the emergency department because of fever, chills, shortness of breath, chest pain, and a productive cough with bloody sputum for the past several days.",
+          "The image is a CT scan of the chest."
+        ],
+        "hypothesis_snippets": [
+          "a) Infectious pneumonia (e.g., bacterial, fungal, or opportunistic infection)  \n- Probability: 60%  \n- Supporting evidence: Fever, chills, productive cough with bloody sputum, shortness of breath, chest pain; immunocompromised state due to metastatic cancer and chemotherapy increases susceptibility to infections.",
+          "b) Pulmonary embolism with infarction  \n- Probability: 20%  \n- Supporting evidence: Acute onset chest pain, shortness of breath, hemoptysis; cancer and chemotherapy increase thromboembolic risk."
+        ],
+        "test_chooser_snippets": [
+          "**1) Chest CT angiography (CTA) of the chest**  \n- **Rationale:**",
+          "- Also provides detailed information about lung parenchyma to assess for pneumonia, infarction, hemorrhage, or tumor involvement."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic basis:\n- History: The patient is immunocompromised due to polychemotherapy for metastatic pancreatic cancer, which predisposes to opportunistic infections such as invasive fungal infections.",
+          "- Clinical presentation: Fever, chills, cough with hemoptysis (bloody sputum), shortness of breath, and pleuritic chest pain are classic for pulmonary infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed:  \n- Vital signs and oxygen saturation  \n- Chest imaging (Chest X-ray and/or CT scan)  \n- Blood cultures and sputum cultures (including fungal and AFB if indicated)  \n- Coagulation profile and D-dimer  \n- Complete blood count and inflammatory markers  \n- History of anticoagulant use or recent immobilization  \n- Details on chemotherapy regimen and timing of last dose  \n- Screening for deep venous thrombosis (e.g., Doppler ultrasound)"
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 64-year-old man with metastatic pancreatic cancer on chemotherapy presents with fever, chills, shortness of breath, chest pain, and productive cough with bloody sputum for several days.",
+    "full_case_details": "A 64-year-old man is brought to the emergency department because of fever, chills, shortness of breath, chest pain, and a productive cough with bloody sputum for the past several days. He has metastatic pancreatic cancer and is currently undergoing polychemotherapy. His temperature is 38.3°C (101°F). Pulmonary examination shows scattered inspiratory crackles in all lung fields. The image is a CT scan of the chest. It shows multiple cavitary lesions in both lungs, with the largest one located in the right upper lobe measuring approximately 3.5 cm in diameter. There are also smaller nodules scattered throughout the lung fields. The mediastinum appears normal without any significant lymphadenopathy. The heart and major blood vessels are within normal limits. No pleural effusion or pneumothorax is observed. A photomicrograph of a specimen obtained on pulmonary biopsy is shown.",
+    "ground_truth": "Aspergillus fumigatus"
+  }
+}

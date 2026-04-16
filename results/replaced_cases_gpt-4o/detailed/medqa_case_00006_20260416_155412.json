@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00006",
+  "timestamp": "2026-04-16T15:53:50.300515",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00006.json",
+  "model": "gpt-4o",
+  "ground_truth": "Rest and primary care follow-up",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   - **Post-concussion syndrome**\n     - **Probability estimate:** 60%\n     - **Supporting evidence:** The symptoms of headache, trouble focusing, and confusion occurring days after a head injury are classic for post-concussion syndrome. Vertigo can also occur as part of this syndrome, contributing to the constellation of symptoms after mild traumatic brain injury.\n\n   - **Subdural Hematoma**\n     - **Probability estimate:** 25%\n     - **Supporting evidence:** A subdural hematoma can present with persistent headaches, confusion, and vertigo, especially after a head injury. The delayed onset of symptoms is consistent with a slowly enlarging hematoma accumulating after trauma.\n\n   - **Benign Paroxysmal Positional Vertigo (BPPV) secondary to head trauma**\n     - **Probability estimate:** 15%\n     - **Supporting evidence:** Vertigo following head trauma can specifically point towards BPPV if it is positional in nature. While headache and confusion are not typical for BPPV, head trauma can cause otolith displacement, leading to this condition.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Detailed description of the head injury (e.g., mechanism, loss of consciousness)\n   - Neurological examination findings (e.g., focal deficits, cranial nerve assessment)\n   - Imaging results (e.g., CT scan of the head to assess for intracranial bleeding)\n   - Onset and nature of vertigo (e.g., positional component, associated symptoms)\n   - Patient's medical and medication history (e.g., any anticoagulant use)\n   - Additional symptoms (e.g., nausea, vomiting, visual disturbances)\n   - Audiological or vestibular testing if indicated by vertigo presentation.",
+  "test_chooser_result": "In evaluating this case, where the primary concerns are potential brain injury and vertigo following head trauma, the goal is to promptly identify any life-threatening conditions while considering the most likely scenarios. Here are the recommended diagnostic tests based on the provided differential diagnoses:\n\n### 1. **CT Scan of the Head**\n   - **Rationale:** The immediate priority is to rule out intracranial bleeding, such as a subdural hematoma, especially given the head injury and neurological symptoms including confusion. A CT scan of the head is a fast and reliable method to assess for acute hemorrhages or structural damage following trauma.\n   - **Priority Ranking:** **1st** This test is pivotal due to the risk of untreated subdural hematoma potentially leading to serious complications. It is cost-effective in emergency settings when intracranial pathology must be either confirmed or ruled out promptly.\n\n### 2. **Neurological Examination**\n   - **Rationale:** A thorough neurological examination will help determine if there are any focal deficits indicative of more serious intracranial lesions or neurological compromise. It will also assist in differentiating between central and peripheral causes of vertigo, guiding potential management and further testing.\n   - **Priority Ranking:** **2nd** Given the symptoms, a detailed physical examination is essential to direct further testing and management. It is cost-effective with high diagnostic value in narrowing down differential diagnoses.\n\n### 3. **Vestibular Function and Audiological Testing**\n   - **Rationale:** If the CT scan does not show evidence of a hematoma and neurological examination is inconclusive, specific tests like the Dix-Hallpike maneuver can be used to assess for BPPV, especially if vertigo has a positional component. Audiological tests may also be advised if vertigo symptoms persist or worsen and cannot be directly linked to concussion without otolith involvement.\n   - **Priority Ranking:** **3rd** These tests should follow the imaging and neurological assessment, providing further information for cases where a peripheral vertigo condition such as BPPV is suspected subsequent to head trauma. Though it might be less prioritized initially, it is cost-effective and highly informative for vertigo specific diagnosis.\n\nIn summary, the CT scan is the essential first step to rule out serious intracranial pathology, followed by a neurological examination to assess functional impairment and gather additional clinically relevant information. If vestibular symptoms persist beyond these initial assessments, then vestibular testing can provide further clarity, specifically for BPPV or other peripheral causes linked to the head injury.",
+  "final_diagnosis": "1. **Final Diagnosis**\n   - The patient is likely experiencing a mild traumatic brain injury (mTBI), commonly referred to as a concussion.\n\n2. **Diagnostic Basis**\n   - **History:** The patient presented after a head injury sustained while biking under the influence of alcohol. Symptoms develop persistently over three days, including headache, trouble focusing, confusion, vertigo, depression, and sleep disturbances.\n   - **Physical Exam:** Neurological and cardiopulmonary exams are within normal limits, suggesting no gross neurologic deficits.\n   - **Investigations:** A CT scan of the brain performed during the emergency visit showed no abnormalities, such as hemorrhage, skull fracture, edema, or midline shift. Consistent with the majority of concussions, CT findings are typically normal as structural damage is minimal or nonexistent.\n\n3. **Disease Staging/Severity**\n   - As per the American Congress of Rehabilitation Medicine, this case aligns with a Grade 1 or mild concussion because of the absence of loss of consciousness and the spontaneous resolution of physical symptoms, indicating mild severity.\n\n4. **Treatment Recommendations**\n   - **Rest:** Encourage both cognitive and physical rest until symptoms improve. Gradually reintegrate activities as tolerated.\n   - **Symptom Management:** Treat headaches with acetaminophen as needed; advise avoidance of NSAIDs in the acute phase to prevent any potential risk of bleeding.\n   - **Monitoring:** Regular follow-up to monitor symptom resolution and manage any complications.\n   - **Counseling:** Address mood disturbances and sleep issues with supportive care or referral to a psychologist if symptoms persist.\n\n5. **Prognosis Assessment**\n   - The prognosis for this patient is generally favorable, with most individuals recovering fully within two weeks to a month. Continued lifestyle adjustments and monitoring of symptom progression or regression are crucial, and re-evaluation should be considered if symptoms persist beyond typical recovery timelines or worsen, in which case further neurological evaluation may be warranted.",
+  "judge_evaluation": "1. **Score: 4**\n\n2. **Justification:**\n   The AI-generated diagnosis is largely in alignment with the ground truth diagnosis. It correctly identifies the symptoms and circumstances consistent with a mild traumatic brain injury (mTBI), or concussion, following a biking accident under the influence of alcohol. The AI diagnosis effectively highlights a typical presentation of mTBI, citing appropriate diagnostic basis and treatment recommendations that correlate with standard clinical practice for concussion management. The minor difference from the ground truth pertains to the emphasis on follow-up care and monitoring, which both diagnoses address. However, the AI diagnosis provides a more detailed approach to symptom management and follow-up care.\n\n3. **Strengths of AI Diagnosis:**\n   - Accurate identification of mTBI based on patient history and symptomatology.\n   - Provides a comprehensive diagnostic basis, including history, physical exam, and investigation insights.\n   - Correctly stages the severity of the concussion.\n   - Offers a thorough treatment plan that includes rest, symptom management, follow-up, and psychological support.\n   - Recognizes the typical prognosis and the importance of continued monitoring.\n\n4. **Weaknesses:**\n   - While detailed, the AI's diagnosis diverges slightly from the \"Rest and primary care follow-up\" in the ground truth by proposing additional supportive care elements, which could be perceived as an extension of the primary care follow-up already recommended.\n   - The diagnosis centers on concussion management, potentially overlooking other conditions in differential diagnosis, though the provided details strongly indicate concussion as the primary concern.",
+  "token_usage": {
+    "hypothesis": 465,
+    "test_chooser": 969,
+    "final_diagnosis": 809,
+    "judge": 825,
+    "total": 3068
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The cerebral cortex appears intact, with no signs of atrophy or lesions.",
+          "There is no midline shift or mass effect observed."
+        ],
+        "hypothesis_snippets": [
+          "- Imaging results (e.g., CT scan of the head to assess for intracranial bleeding)"
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Head**",
+          "A CT scan of the head is a fast and reliable method to assess for acute hemorrhages or structural damage following trauma."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** A CT scan of the brain performed during the emergency visit showed no abnormalities, such as hemorrhage, skull fracture, edema, or midline shift.",
+          "Consistent with the majority of concussions, CT findings are typically normal as structural damage is minimal or nonexistent."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 24-year-old man presents with persistent low-grade headache, trouble focusing, confusion, and vertigo 3 days after a head injury.",
+    "full_case_details": "A 24-year-old man presents to his primary care physician for a persistent and low grade headache as well as trouble focusing. The patient was seen in the emergency department 3 days ago after hitting his head on a branch while biking under the influence of alcohol. The image is a CT scan of the brain. The ventricles are normal in size and shape, with no evidence of hydrocephalus or other abnormalities. The cerebral cortex appears intact, with no signs of atrophy or lesions. The basal ganglia and thalamus are also visible and appear normal. There is no midline shift or mass effect observed. The sulci and gyri are well-defined, indicating no significant swelling or edema. Overall, the brain structures appear symmetrical and within normal limits., and the patient was sent home with follow up instructions. Since the event, he has experienced trouble focusing on his school work and feels confused at times while listening to lectures. He states that he can’t remember the lectures and also says he has experienced a sensation of vertigo at times. On review of systems, he states that he has felt depressed lately and has had trouble sleeping, though he denies any suicidal or homicidal ideation. His temperature is 98.2°F (36.8°C), blood pressure is 122/65 mmHg, pulse is 70/min, respirations are 12/min, and oxygen saturation is 98% on room air. The patient’s neurological and cardiopulmonary exam are within normal limits.",
+    "ground_truth": "Rest and primary care follow-up"
+  }
+}

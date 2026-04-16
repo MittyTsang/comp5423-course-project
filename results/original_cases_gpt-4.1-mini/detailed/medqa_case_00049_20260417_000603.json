@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00049",
+  "timestamp": "2026-04-17T00:05:22.776095",
+  "source_case_file": "cases\\original_cases\\medqa_case_00049.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Nimodipine",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- Subarachnoid Hemorrhage (SAH)  \n  - Probability: 60%  \n  - Supporting evidence: Sudden-onset severe headache (\"thunderclap\"), vomiting, age >50, history of hypertension (risk factor for aneurysmal rupture).\n\n- Intracerebral Hemorrhage (ICH)  \n  - Probability: 25%  \n  - Supporting evidence: Acute severe headache with vomiting, hypertension as major risk factor for hypertensive hemorrhage.\n\n- Acute Migraine Attack  \n  - Probability: 10%  \n  - Supporting evidence: Severe headache and vomiting, though sudden onset and severity in this age group make it less likely compared to hemorrhagic causes.\n\n2. Key information needed for further evaluation:\n\n- Detailed neurological examination (level of consciousness, focal deficits)  \n- Onset characteristics and any preceding symptoms (e.g., exertion, trauma)  \n- Vital signs including blood pressure  \n- History of similar headaches or neurological symptoms  \n- Imaging studies urgently: non-contrast head CT to rule out hemorrhage  \n- Lumbar puncture if CT is negative and suspicion remains high for SAH  \n- Laboratory tests including coagulation profile and CBC",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnosis, here is the recommendation:\n\n### 1. Most valuable diagnostic tests\n1. **Non-contrast Head CT scan of the head**  \n2. **Complete Blood Count (CBC) and Coagulation Profile (PT, aPTT, INR)**  \n3. **Lumbar Puncture (LP)** (conditional, only if CT is negative but clinical suspicion for SAH remains high)\n\n---\n\n### 2. Rationale for each test\n\n**1. Non-contrast Head CT scan**  \n- **Purpose:** To rapidly identify any acute intracranial hemorrhage, including subarachnoid hemorrhage (SAH) or intracerebral hemorrhage (ICH).  \n- **Rationale:** It is the gold standard initial imaging test for suspected hemorrhagic stroke; sensitivity for SAH approaches ~95% if done within 6 hours of headache onset. It is non-invasive, rapid, and cost-effective compared to advanced imaging.  \n- **Priority:** Highest priority given the need to exclude life-threatening hemorrhage urgently.\n\n**2. Complete Blood Count (CBC) and Coagulation Profile**  \n- **Purpose:** To assess for any bleeding diathesis or coagulopathy that might contribute to hemorrhage or impact management (e.g., platelet counts, INR for anticoagulation status).  \n- **Rationale:** Important baseline tests to identify modifiable risk factors before interventions (e.g., neurosurgery, lumbar puncture). Usually low cost and widely available.  \n- **Priority:** Second priority, supportive role in management and safety.\n\n**3. Lumbar Puncture (LP)**  \n- **Purpose:** To detect xanthochromia or red blood cells in cerebrospinal fluid, confirming SAH if CT is negative but clinical suspicion remains high.  \n- **Rationale:** LP is indicated only if CT fails to detect SAH and symptoms strongly suggest SAH (e.g., thunderclap headache), as CT sensitivity decreases after 6 hours. It is invasive but definitive for ruling out SAH in this context.  \n- **Priority:** Third priority, conditional to CT results and ongoing clinical suspicion.\n\n---\n\n### 3. Priority Ranking Summary\n\n| Rank | Test                     | Reason                                            |\n|-------|--------------------------|---------------------------------------------------|\n| 1     | Non-contrast Head CT     | Rapidly confirms/excludes hemorrhage              |\n| 2     | CBC + Coagulation Profile | Assesses bleeding risk & baseline for management |\n| 3     | Lumbar Puncture (conditional) | Confirmation of SAH if CT negative but suspicion high |\n\n---\n\n**Summary:** Immediate non-contrast head CT is the most critical, cost-effective test to rule in/out hemorrhagic causes of headache. Blood tests provide necessary information for safe intervention. LP is reserved for cases where CT is non-diagnostic but SAH suspicion remains high.",
+  "final_diagnosis": "1. Final Diagnosis:\nSubarachnoid hemorrhage (SAH), likely due to a ruptured cerebral aneurysm.\n\n2. Diagnostic Basis:\n- History: Sudden-onset severe headache (\"thunderclap headache\") and vomiting are classic presenting symptoms of subarachnoid hemorrhage.\n- Physical examination: Elevated blood pressure (188/87 mm Hg) and tachycardia (pulse 110/min) are supportive of increased sympathetic drive often seen in acute hemorrhagic events.\n- Investigations:\n  • Non-contrast CT head is unremarkable; however, CT sensitivity decreases after 6 hours and can sometimes miss small or early bleeds.\n  • Cerebrospinal fluid (CSF) analysis shows a markedly elevated red blood cell (RBC) count (5.58 x 10^6/mm3) consistent with blood in the subarachnoid space, confirming subarachnoid hemorrhage despite negative CT.\n  • Normal CSF chemistry and cell counts other than RBCs argue against infectious or inflammatory causes.\n  \nThis clinical constellation is diagnostic of a CT-negative, lumbar puncture-positive subarachnoid hemorrhage.\n\n3. Disease Staging/Severity:\n- Hunt and Hess grading or World Federation of Neurosurgical Societies (WFNS) scale may be used to grade severity, but insufficient clinical details are provided (e.g., neurological status).\n- Given the absence of focal neurological deficits and only headache/vomiting, this patient is likely Hunt and Hess grade I or II, indicating mild clinical severity.\n- Early status is critical before complications like vasospasm develop.\n\n4. Treatment Recommendations:\n- Blood pressure control: Continue IV antihypertensives (e.g., labetalol) to maintain systolic BP <160 mm Hg, avoiding hypotension.\n- Neurosurgical consultation urgently to evaluate and localize aneurysm via CT angiography or digital subtraction angiography.\n- Admit to intensive care unit for close neurological monitoring and management of complications (vasospasm, hydrocephalus).\n- Administer nimodipine 60 mg orally every 4 hours to reduce risk of cerebral vasospasm.\n- Maintain euvolemia and monitor intracranial pressure if indicated.\n- Prevent rebleeding by early aneurysm securing via surgical clipping or endovascular coiling once diagnosed.\n- Supportive therapy: antiemetics, analgesics, seizure prophylaxis as appropriate.\n\n5. Prognosis Assessment:\n- Early diagnosis and prompt management improve outcomes.\n- Prognosis depends on initial neurological status, bleeding severity, and timing of aneurysm repair.\n- Patients with low Hunt-Hess grade (I-II) have favorable recovery potential.\n- Risks include rebleeding, vasospasm, cerebral infarction, and chronic neurological deficits.\n- Mortality rates remain significant (approx. 10-20% in mild cases), but rehabilitation can restore functional independence in many.\n\nSummary:\nThis patient’s presentation, combined with a negative CT head but bloody CSF, confirms subarachnoid hemorrhage. Immediate blood pressure management and neurosurgical evaluation are essential for aneurysm localization and hemorrhage control. Early intervention and close monitoring are key to optimizing prognosis.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies a subarachnoid hemorrhage (SAH) as the primary pathology, which is entirely consistent with the clinical presentation and diagnostic findings provided. The explanation thoroughly integrates history, clinical signs, and investigation results, including recognition of the CT-negative but LP-positive nature of the hemorrhage. The treatment plan correctly emphasizes nimodipine use, blood pressure control, urgent neurosurgical consultation, and supportive care, which align with established guidelines. The prognosis and severity assessments are appropriate given the limited clinical details. There is excellent coherence with the ground truth diagnosis focused on nimodipine administration in the setting of SAH.\n\n3. Strengths of AI diagnosis:  \n- Clear, logical synthesis of clinical data leading to a correct diagnosis of SAH despite negative CT.  \n- Detailed explanation of diagnostic reasoning and pathophysiology.  \n- Comprehensive treatment recommendations aligned with current standards, including nimodipine dosing.  \n- Consideration of disease severity grading scales and prognostic factors.  \n- Inclusion of relevant complications to monitor and anticipated clinical course.\n\n4. Weaknesses:  \n- None of clinical significance. Minor details such as additional diagnostic imaging options (CTA, DSA) and closer elaboration on monitoring could be expanded, but these do not detract from the correctness or clinical applicability of the diagnosis and management.",
+  "token_usage": {
+    "hypothesis": 352,
+    "test_chooser": 941,
+    "final_diagnosis": 854,
+    "judge": 1048,
+    "total": 3195
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A non-contrast CT of the head is unremarkable and cerebrospinal fluid analysis is within normal limits, except for an RBC count of 5.58 x 106/mm3."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Sudden-onset severe headache (\"thunderclap\"), vomiting, age >50, history of hypertension (risk factor for aneurysmal rupture).",
+          "- Supporting evidence: Acute severe headache with vomiting, hypertension as major risk factor for hypertensive hemorrhage."
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT scan of the head**  \n2.",
+          "**Lumbar Puncture (LP)** (conditional, only if CT is negative but clinical suspicion for SAH remains high)"
+        ],
+        "final_diagnosis_snippets": [
+          "• Non-contrast CT head is unremarkable; however, CT sensitivity decreases after 6 hours and can sometimes miss small or early bleeds.",
+          "• Cerebrospinal fluid (CSF) analysis shows a markedly elevated red blood cell (RBC) count (5.58 x 10^6/mm3) consistent with blood in the subarachnoid space, confirming subarachnoid hemorrhage despite negative CT."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 58-year-old man with a history of hypertension presents with sudden-onset severe headache and vomiting for 2 hours.",
+    "full_case_details": "A 58-year-old man presents with a sudden-onset severe headache and vomiting for the past 2 hours. Past medical history is significant for poorly controlled hypertension, managed with multiple medications. His blood pressure is 188/87 mm Hg and pulse is 110/min. A non-contrast CT of the head is unremarkable and cerebrospinal fluid analysis is within normal limits, except for an RBC count of 5.58 x 106/mm3. Labetalol IV is administered.",
+    "ground_truth": "Nimodipine"
+  }
+}

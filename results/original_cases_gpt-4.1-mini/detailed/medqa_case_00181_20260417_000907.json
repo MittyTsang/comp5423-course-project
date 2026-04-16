@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00181",
+  "timestamp": "2026-04-17T00:08:29.952185",
+  "source_case_file": "cases\\original_cases\\medqa_case_00181.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Acute Myocardial Infarction (AMI)  \n- Probability: 60%  \n- Supporting evidence: Sudden-onset severe chest pain radiating to left arm and back; shortness of breath; classic presentation of ischemic cardiac event.\n\n2) Acute Aortic Dissection  \n- Probability: 25%  \n- Supporting evidence: Severe, migrating chest pain involving back; sudden onset; possibility of acute vascular catastrophe.\n\n3) Pulmonary Embolism (PE)  \n- Probability: 15%  \n- Supporting evidence: Sudden chest pain with shortness of breath; pleuritic chest pain can radiate; acute cardiopulmonary compromise possible.\n\n2. Key Information Needed:  \n- Detailed history: nature of pain (quality, radiation, associated symptoms), risk factors (smoking, HTN, hyperlipidemia, family history, trauma, recent immobilization)  \n- Vital signs: BP in both arms (to assess for aortic dissection), heart rate, O2 saturation  \n- ECG and cardiac enzymes (troponins) to evaluate for AMI  \n- Chest X-ray to look for widened mediastinum, pulmonary pathology  \n- D-dimer if suspicion for PE is significant  \n- CT angiography of chest if aortic dissection or PE suspected  \n- Physical examination looking for pulse deficits, murmurs, signs of heart failure, leg swelling or tenderness",
+  "test_chooser_result": "Given the clinical scenario and the differential diagnosis probabilities, the recommended diagnostic tests should focus on rapid, high-yield, and cost-effective assessments that help confirm or exclude the top life-threatening conditions (AMI and aortic dissection primarily, with consideration of PE).\n\n### Recommended Diagnostic Tests\n\n1. **Electrocardiogram (ECG)**\n   - **Rationale:**  \n     ECG is a rapid, non-invasive, low-cost test essential for diagnosing acute myocardial infarction (AMI). It can rapidly identify ST elevation, ischemic changes, or arrhythmias that support AMI diagnosis. Immediate diagnosis guides urgent reperfusion therapy.\n   - **Priority:** 1 (highest priority)\n\n2. **Cardiac Troponins (Serum Biomarkers)**\n   - **Rationale:**  \n     Cardiac-specific troponin levels are highly sensitive and specific for myocardial injury and help confirm or rule out AMI. It complements ECG findings and helps guide further management.\n   - **Priority:** 2\n\n3. **Chest X-ray (CXR)**\n   - **Rationale:**  \n     Chest X-ray is a quick, inexpensive imaging test that assesses the mediastinum for widening (suggestive of aortic dissection), pulmonary pathology (e.g., pneumonia, atelectasis, or pulmonary infarct that may mimic PE), and heart size. While non-specific, it assists in risk stratification.\n   - **Priority:** 3\n\n---\n\n### Additional Comments\n\n- If ECG and troponins strongly support AMI, proceed with acute management (reperfusion) without delay.\n- If AMI is not confirmed and suspicion for aortic dissection remains, and clinical exam (pulse deficits, BP differences) or CXR suggest dissection, urgent CT angiography of the chest is indicated (higher cost but time-critical).\n- D-dimer and CT angiography for PE may be deferred initially unless clinical features strongly favor PE, given lower differential probability and costs.\n- Vital signs and thorough clinical examination should be performed promptly and inform test prioritization.\n\n---\n\n### Summary Priority Ranking for Initial Testing\n\n| Rank | Test            | Purpose                                   | Cost/Speed Consideration             |\n|-------|-----------------|------------------------------------------|------------------------------------|\n| 1     | ECG             | Confirm/rule out AMI                      | Low cost, rapid                    |\n| 2     | Cardiac Troponins | Confirm myocardial injury                 | Moderate cost, rapid turnaround   |\n| 3     | Chest X-ray      | Screen for dissection signs, lung issues | Low cost, rapid                   |\n\nThis strategy maximizes rapid identification of AMI, screens for aortic dissection, and guides further selective testing based on results to optimize cost-effectiveness and clinical impact.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nStanford type A acute aortic dissection.\n\n2. **Diagnostic Basis:**  \n- **History:** Sudden onset of severe chest pain migrating to the left arm and back; associated shortness of breath; presence of hypertension (on hydrochlorothiazide and lisinopril); significant smoking history (30 pack-years).  \n- **Physical Examination:** Patient in severe distress; tachycardia (pulse 105/min); elevated blood pressure (170/90 mm Hg); respiratory rate 22/min. These vital signs reflect sympathetic response and hemodynamic stress.  \n- **Investigations:**  \n  - ECG showing sinus tachycardia and left ventricular hypertrophy, consistent with longstanding hypertension.  \n  - Contrast-enhanced CT chest demonstrating an intimal flap within the ascending aorta confirms Stanford type A aortic dissection.\n\n3. **Disease Staging/Severity:**  \n- Stanford classification: Type A (involves ascending aorta) which is a surgical emergency.  \n- Severity is high given involvement of ascending aorta, the risk of complications (cardiac tamponade, aortic regurgitation, myocardial ischemia), and hemodynamic parameters.\n\n4. **Treatment Recommendations:**  \n- Initial medical management: Aggressive blood pressure control to reduce shear stress on the aortic wall; target systolic blood pressure 100-120 mm Hg using IV beta blockers (e.g., esmolol, labetalol) is preferred, unless contraindicated. Pain control with opioids to reduce sympathetic drive.  \n- Urgent surgical intervention: Emergency open surgical repair of the ascending aorta is indicated—either replacement of the ascending aorta with or without aortic valve repair/replacement depending on valve involvement.  \n- Avoid thrombolytics or anticoagulants.  \n- Monitor for complications (cardiac tamponade, stroke, organ ischemia).\n\n5. **Prognosis Assessment:**  \n- Without surgical intervention, Stanford type A dissections have very high mortality, with approximately 1% increase per hour after symptom onset and up to 50% mortality within 48 hours.  \n- With prompt surgical repair and optimal perioperative care, survival rates improve significantly, with in-hospital mortality ranging from 15-30%.  \n- Long-term prognosis depends on surgical outcome, control of hypertension, and smoking cessation.  \n- Close follow-up is vital for surveillance of residual aortic pathology and management of risk factors.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the clinical scenario as Stanford type A acute aortic dissection, based on history, physical findings, and imaging, perfectly consistent with the ground truth diagnosis's focus on intravenous beta-blocker therapy. The diagnostic reasoning is thorough and accurate, precisely characterizing disease severity and staging. The treatment recommendations align with established guidelines, emphasizing initial IV beta-blocker therapy (such as labetalol) to reduce shear stress, urgent surgical intervention, and avoidance of anticoagulants or thrombolytics. The AI also correctly discusses prognosis and the importance of follow-up. The level of detail and clinical reasoning reflects current standards for acute aortic dissection management.\n\n3. Strengths of AI diagnosis:  \n- Accurate final diagnosis with appropriate Stanford classification.  \n- Comprehensive integration of clinical history, examination, and investigation findings.  \n- Clear explanation of treatment rationale, including first-line use of IV beta blockers.  \n- Detailed discussion of surgical urgency and prognosis consistent with clinical evidence.  \n- Avoidance of common pitfalls such as recommending thrombolytics or misclassifying the dissection.\n\n4. Weaknesses (if any):  \n- No significant weaknesses identified. The AI’s answer aligns well with the ground truth and clinical guidelines.  \n- Minor stylistic improvement could include explicitly naming labetalol in the treatment section for clarity, though it is mentioned within the IV beta blocker class.\n\nOverall, the AI-provided diagnosis and management plan are comprehensive, precise, and clinically appropriate.",
+  "token_usage": {
+    "hypothesis": 400,
+    "test_chooser": 953,
+    "final_diagnosis": 758,
+    "judge": 937,
+    "total": 3048
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Contrast-enhanced CT scan of the chest demonstrates an intimal flap within the ascending aorta, consistent with a Stanford type A aortic dissection."
+        ],
+        "hypothesis_snippets": [
+          "1) Acute Myocardial Infarction (AMI)  \n- Probability: 60%  \n- Supporting evidence: Sudden-onset severe chest pain radiating to left arm and back; shortness of breath; classic presentation of ischemic cardiac event.",
+          "2) Acute Aortic Dissection  \n- Probability: 25%  \n- Supporting evidence: Severe, migrating chest pain involving back; sudden onset; possibility of acute vascular catastrophe."
+        ],
+        "test_chooser_snippets": [
+          "Given the clinical scenario and the differential diagnosis probabilities, the recommended diagnostic tests should focus on rapid, high-yield, and cost-effective assessments that help confirm or exclude the top life-threatening conditions (AMI and aortic dissection primarily, with consideration of PE).",
+          "**Electrocardiogram (ECG)**"
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:**  \nStanford type A acute aortic dissection.",
+          "These vital signs reflect sympathetic response and hemodynamic stress."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed:  \n- Detailed history: nature of pain (quality, radiation, associated symptoms), risk factors (smoking, HTN, hyperlipidemia, family history, trauma, recent immobilization)  \n- Vital signs: BP in both arms (to assess for aortic dissection), heart rate, O2 saturation  \n- ECG and cardiac enzymes (troponins) to evaluate for AMI  \n- Chest X-ray to look for widened mediastinum, pulmonary pathology  \n- D-dimer if suspicion for PE is significant  \n- CT angiography of chest if aortic dissection or PE suspected  \n- Physical examination looking for pulse deficits, murmurs, signs of heart failure, leg swelling or tenderness"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray (CXR)**",
+          "Chest X-ray is a quick, inexpensive imaging test that assesses the mediastinum for widening (suggestive of aortic dissection), pulmonary pathology (e.g., pneumonia, atelectasis, or pulmonary infarct that may mimic PE), and heart size."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 48-year-old man presents with sudden-onset severe chest pain migrating to the left arm and back, associated with shortness of breath.",
+    "full_case_details": "A 48-year-old man is brought to the emergency department 1 hour after the sudden onset of chest pain and shortness of breath. He describes the pain as severe and occasionally migrating to his left arm and back. He has hypertension treated with hydrochlorothiazide and lisinopril. He has smoked one pack of cigarettes daily for 30 years. On exam, he is in severe distress. His pulse is 105/min, respirations are 22/min, and blood pressure is 170/90 mm Hg. An ECG shows sinus tachycardia and left ventricular hypertrophy. Contrast-enhanced CT scan of the chest demonstrates an intimal flap within the ascending aorta, consistent with a Stanford type A aortic dissection.",
+    "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)"
+  }
+}

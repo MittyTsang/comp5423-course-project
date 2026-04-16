@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00002",
+  "timestamp": "2026-04-16T15:53:52.576626",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00002.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Diffuse large B-cell lymphoma",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Hodgkin Lymphoma  \n- Probability: 50%  \n- Supporting evidence: Painless neck swelling (lymphadenopathy), constitutional \"B symptoms\" (night sweats, weight loss, fatigue), and abdominal pain possibly due to lymph node enlargement or organ infiltration.\n\nb) Non-Hodgkin Lymphoma  \n- Probability: 30%  \n- Supporting evidence: Similar systemic symptoms with lymphadenopathy; abdominal pain may be due to intra-abdominal lymphadenopathy or splenomegaly.\n\nc) Tuberculosis (Extrapulmonary)  \n- Probability: 15%  \n- Supporting evidence: Chronic symptoms including weight loss, night sweats, and lymphadenopathy; abdominal pain may relate to TB peritonitis or abdominal lymph node involvement.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed physical exam focusing on lymph node characteristics (size, consistency, tenderness), hepatosplenomegaly  \n- Laboratory tests: CBC with differential, ESR/CRP, lactate dehydrogenase (LDH), liver and renal function tests  \n- Imaging: Chest X-ray, abdominal ultrasound or CT scan to evaluate lymphadenopathy and organ involvement  \n- Lymph node biopsy for histopathology and immunophenotyping  \n- Tuberculosis testing (e.g., Mantoux test or interferon-gamma release assay) and relevant cultures  \n- HIV testing to assess immune status, as it can influence diagnosis and treatment options",
+  "test_chooser_result": "1. **Lymph Node Biopsy (Excisional preferred)**\n   - **Rationale:** Definitive diagnosis for lymphoma (Hodgkin vs Non-Hodgkin) is established by histopathology and immunophenotyping of an affected lymph node. It will identify malignant cells, lymphoma subtype, and exclude infections such as TB or other causes of lymphadenopathy.\n   - **Cost-effectiveness:** Although more invasive and higher initial cost, it prevents delay in diagnosis and guides targeted therapy, thus high value.\n   - **Priority:** 1 (highest priority)\n\n2. **Chest X-ray and Abdominal Ultrasound (or CT if available)**\n   - **Rationale:** Non-invasive imaging to evaluate for mediastinal lymphadenopathy, pulmonary involvement, hepatosplenomegaly, and intra-abdominal lymphadenopathy. Helps stage lymphoma and detect TB-related involvement.\n   - **Cost-effectiveness:** Chest X-ray and ultrasound are relatively low cost and widely available compared to CT. They provide essential staging and diagnostic clues.\n   - **Priority:** 2\n\n3. **Interferon-Gamma Release Assay (IGRA) for Tuberculosis**\n   - **Rationale:** Detects latent or active TB infection with higher specificity than Mantoux test, especially in BCG-vaccinated individuals. Helps confirm or exclude TB as cause of symptoms and lymphadenopathy.\n   - **Cost-effectiveness:** Moderate cost test, useful for targeted therapy decisions; less invasive than biopsy for TB diagnosis but less definitive for lymphoma.\n   - **Priority:** 3\n\n**Summary and Priority Ranking:**\n\n| Rank | Test                          | Purpose                                         |\n|-------|-------------------------------|------------------------------------------------|\n| 1     | Lymph Node Biopsy              | Definitive diagnosis of lymphoma vs infection   |\n| 2     | Chest X-ray + Abdominal US     | Evaluate extent of disease, organ involvement    |\n| 3     | Interferon-Gamma Release Assay | Confirm/exclude tuberculosis                      |\n\nAdditional tests like CBC, ESR/CRP, LDH, and HIV serology are important but less specific and can be done concurrently or after the above tests based on clinical judgment.",
+  "final_diagnosis": "1. Final Diagnosis:\n   Diffuse large B-cell lymphoma (DLBCL), a type of aggressive non-Hodgkin lymphoma.\n\n2. Diagnostic Basis:\n   - History: Fatigue, worsening abdominal pain over 4 weeks, night sweats, significant weight loss (5.4 kg), neck swelling.\n   - Physical Examination: Nontender, enlarged, fixed supraclavicular lymph node (a classical site for malignancy), splenomegaly.\n   - Imaging: CT chest is negative for pulmonary masses but is useful to assess mediastinal and thoracic lymphadenopathy and organ involvement; no pleural effusion or bone lesions.\n   - Pathologic Findings: Lymph node biopsy shows lymphocytes with high proliferative index and positive staining for CD20, indicating B-cell lineage.\n   Taken together, the constellation of B symptoms (fever, night sweats, weight loss), supraclavicular lymphadenopathy, splenomegaly, and histology with CD20 positivity is most consistent with an aggressive B-cell lymphoma, specifically diffuse large B-cell lymphoma.\n\n3. Disease Staging/Severity:\n   - Further evaluation with PET-CT, bone marrow biopsy, and staging CT scans of abdomen and pelvis will be necessary to accurately stage the disease.\n   - Presence of splenomegaly and supraclavicular node suggests at least stage II or III.\n   - Presence of systemic symptoms (night sweats, weight loss) indicates “B” symptoms.\n   - Performance status and LDH level should also be evaluated for prognosis (International Prognostic Index - IPI).\n   - At this point, likely advanced-stage aggressive lymphoma.\n\n4. Treatment Recommendations:\n   - Standard initial treatment for DLBCL is combination chemoimmunotherapy with R-CHOP (Rituximab, Cyclophosphamide, Doxorubicin, Vincristine, Prednisone).\n   - Treatment should be initiated after complete staging studies.\n   - CNS prophylaxis may be considered if high-risk features are present.\n   - Supportive care including management of symptoms and monitoring for complications.\n\n5. Prognosis Assessment:\n   - DLBCL is an aggressive but potentially curable lymphoma.\n   - Prognosis depends on stage at diagnosis, patient age, LDH level, performance status, and number of extranodal sites (International Prognostic Index).\n   - With appropriate treatment, 5-year overall survival can range from 50-70% or higher in low-risk patients.\n   - Prompt diagnosis and treatment initiation improve outcomes.\n\nSummary:\nThe patient’s presentation and investigations are consistent with diffuse large B-cell lymphoma. Confirmatory staging and full work-up should guide therapy with R-CHOP chemoimmunotherapy. Prognosis varies but is generally favorable with timely and appropriate management.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis precisely matches the ground truth diagnosis of diffuse large B-cell lymphoma (DLBCL), including accurate interpretation of clinical presentation (B symptoms, supraclavicular lymphadenopathy, splenomegaly), corroborative imaging findings, and histopathological evidence (CD20 positivity indicating B-cell lineage with high proliferative index). The AI further appropriately outlines necessary further staging and prognostic evaluations and provides evidence-based treatment recommendations aligned with current standards of care. The prognosis discussion is well-calibrated and acknowledges variability based on staging and prognostic indices.\n\n3. Strengths of AI diagnosis:\n- Correct identification and naming of the lymphoma subtype (DLBCL).\n- Thorough integration of clinical, imaging, and pathology data to support diagnosis.\n- Appropriate staging considerations and mention of relevant investigations (PET-CT, bone marrow biopsy).\n- Evidence-based treatment recommendations (R-CHOP regimen).\n- Clear explanation of prognostic factors using the International Prognostic Index framework.\n- Concise, logical flow and accurate medical terminology.\n\n4. Weaknesses:\n- No significant weaknesses noted. The AI diagnosis is comprehensive and clinically accurate. Minor additions could include mentioning differential diagnoses briefly or outlining CNS prophylaxis indications in more detail, but these do not detract from overall correctness and precision.",
+  "token_usage": {
+    "hypothesis": 410,
+    "test_chooser": 853,
+    "final_diagnosis": 855,
+    "judge": 957,
+    "total": 3075
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the chest.",
+          "The bones of the thoracic spine and ribs show no signs of fractures or lesions.."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Detailed physical exam focusing on lymph node characteristics (size, consistency, tenderness), hepatosplenomegaly  \n- Laboratory tests: CBC with differential, ESR/CRP, lactate dehydrogenase (LDH), liver and renal function tests  \n- Imaging: Chest X-ray, abdominal ultrasound or CT scan to evaluate lymphadenopathy and organ involvement  \n- Lymph node biopsy for histopathology and immunophenotyping  \n- Tuberculosis testing (e.g., Mantoux test or interferon-gamma release assay) and relevant cultures  \n- HIV testing to assess immune status, as it can influence diagnosis and treatment options"
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** Definitive diagnosis for lymphoma (Hodgkin vs Non-Hodgkin) is established by histopathology and immunophenotyping of an affected lymph node.",
+          "It will identify malignant cells, lymphoma subtype, and exclude infections such as TB or other causes of lymphadenopathy."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: CT chest is negative for pulmonary masses but is useful to assess mediastinal and thoracic lymphadenopathy and organ involvement; no pleural effusion or bone lesions.",
+          "- Further evaluation with PET-CT, bone marrow biopsy, and staging CT scans of abdomen and pelvis will be necessary to accurately stage the disease."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Detailed physical exam focusing on lymph node characteristics (size, consistency, tenderness), hepatosplenomegaly  \n- Laboratory tests: CBC with differential, ESR/CRP, lactate dehydrogenase (LDH), liver and renal function tests  \n- Imaging: Chest X-ray, abdominal ultrasound or CT scan to evaluate lymphadenopathy and organ involvement  \n- Lymph node biopsy for histopathology and immunophenotyping  \n- Tuberculosis testing (e.g., Mantoux test or interferon-gamma release assay) and relevant cultures  \n- HIV testing to assess immune status, as it can influence diagnosis and treatment options"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray and Abdominal Ultrasound (or CT if available)**",
+          "- **Cost-effectiveness:** Chest X-ray and ultrasound are relatively low cost and widely available compared to CT."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 55-year-old man presents with fatigue, worsening abdominal pain for 4 weeks, night sweats, weight loss, and neck swelling.",
+    "full_case_details": "A 55-year-old man comes to the physician because of fatigue and worsening abdominal pain for 4 weeks. He also reports excessive night sweats and a 5.4-kg (12-lb) weight loss during this time. He has a neck swelling for 4 days. Physical examination shows a nontender, enlarged, and fixed supraclavicular lymph node. There is splenomegaly. The image is a CT scan of the chest. The lungs are clear, with no visible masses or nodules. The heart and major blood vessels appear normal in size and shape. There is no evidence of pleural effusion or pneumothorax. The bones of the thoracic spine and ribs show no signs of fractures or lesions.. Analysis of an excised cervical lymph node shows lymphocytes with a high proliferative index that stain positive for CD20.",
+    "ground_truth": "Diffuse large B-cell lymphoma"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00222",
+  "timestamp": "2026-04-16T15:59:24.356971",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00222.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Discontinue heparin therapy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- Pulmonary Embolism (PE)  \n  - Probability: 60%  \n  - Supporting evidence: Sudden onset pleuritic chest pain and dyspnea, history of lung cancer (hypercoagulable state), acute presentation.\n\n- Malignant Pleural Effusion  \n  - Probability: 25%  \n  - Supporting evidence: Known lung cancer, could cause progressive dyspnea and pleuritic chest pain if pleura involved, often subacute but can be acute if rapid effusion.\n\n- Pneumothorax  \n  - Probability: 10%  \n  - Supporting evidence: Can cause sudden pleuritic chest pain and dyspnea, risk may be increased by tumor invasion or prior lung procedures.\n\n2. Key Information Needed for Further Evaluation:  \n- Vital signs and oxygen saturation  \n- Detailed character and timing of symptoms  \n- Physical exam focusing on breath sounds and signs of effusion or pneumothorax  \n- Chest imaging (Chest X-ray, CT pulmonary angiogram)  \n- D-dimer and coagulation profile  \n- ECG to rule out cardiac causes  \n- History of recent immobilization, surgery, or thromboembolic events  \n- History of prior thoracic interventions or radiation therapy",
+  "test_chooser_result": "1. **D-dimer test**  \n   - **Rationale:** Given the high probability (60%) of pulmonary embolism (PE) and the acute presentation with pleuritic chest pain and dyspnea, a D-dimer test is a rapid, sensitive, and cost-effective blood test to help rule in or rule out PE. In a high-risk patient, a negative D-dimer is less likely, but a positive D-dimer supports proceeding to imaging.  \n   - **Priority:** 1\n\n2. **Chest X-ray (CXR)**  \n   - **Rationale:** This is a low-cost, widely available test that helps to quickly identify or exclude pneumothorax, pleural effusion, or new masses. It also helps detect other causes of acute chest pain and dyspnea and is useful before contrast imaging. Given the risks of pneumothorax and malignant effusion, a chest X-ray is essential first-line imaging.  \n   - **Priority:** 2\n\n3. **CT Pulmonary Angiogram (CTPA)**  \n   - **Rationale:** The definitive test for pulmonary embolism, CTPA provides direct visualization of emboli in the pulmonary arteries and can also detect pleural effusions or pneumothorax. Given the high pre-test probability for PE, and if D-dimer is positive or clinical suspicion remains high, CTPA is the most valuable, albeit more costly, diagnostic imaging modality.  \n   - **Priority:** 3\n\n---\n\n### Summary Priority Ranking:\n1. D-dimer (to triage need for further imaging)  \n2. Chest X-ray (to identify pneumothorax or effusions)  \n3. CT Pulmonary Angiogram (definitive PE diagnosis)\n\nThis approach balances cost-effectiveness with diagnostic yield, rapidly ruling out alternative diagnoses and confirming or excluding PE.",
+  "final_diagnosis": "1. Final Diagnosis:\nHeparin-Induced Thrombocytopenia (HIT) in a patient with lung cancer and suspected pulmonary embolism.\n\n2. Diagnostic Basis:\n- History: A 64-year-old man with lung cancer presents with sudden onset pleuritic chest pain and dyspnea on exertion, compatible with pulmonary embolism.\n- Physical Exam and Vital Signs: Tachycardia (pulse 130/min), tachypnea (respirations 25/min), mild hypoxia (O2 sat 90% on room air), blood pressure stable.\n- Laboratory Investigations: Initial CBC shows anemia (Hb 8.2 g/dL) likely from chronic disease or prior chemotherapy, normal platelets initially (157,000/mm^3). After 6 days of heparin, severe thrombocytopenia develops (platelet count dropped to 22,000/mm^3) while WBC remains normal and Hb remains stable, indicating no active bleeding. The marked platelet drop (>50% from baseline) is highly suggestive of HIT.\n- Imaging: CT chest is negative for new lung masses or pleural pathology; no mention of confirmation of pulmonary embolism but clinical picture and empiric heparin initiation suggest suspected or confirmed thromboembolism.\n- Clinical Course: Platelet count drop after 5-10 days of heparin strongly supports diagnosis of HIT.\n- Additional confirmatory tests (not provided here but would include PF4-heparin antibody ELISA or serotonin release assay) are typically required.\n\n3. Disease Staging/Severity:\n- Severity: Severe thrombocytopenia (platelets 22,000/mm^3) with ongoing risk of thrombosis.\n- Complicated by underlying malignancy which increases baseline thromboembolic risk and complicates management.\n\n4. Treatment Recommendations:\n- Immediate discontinuation of all heparin products including low molecular weight heparin.\n- Initiate alternative non-heparin anticoagulation (e.g., argatroban, bivalirudin, or fondaparinux) to manage prothrombotic risk.\n- Avoid platelet transfusions unless bleeding is severe or invasive procedures are planned.\n- Monitor platelet counts daily until recovery.\n- Assess for thrombotic complications (e.g., Doppler ultrasound for DVT).\n- Consult hematology for management guidance.\n- Once platelet counts normalize, consider transition to oral anticoagulation (e.g., warfarin) with overlap after platelet recovery.\n\n5. Prognosis Assessment:\n- HIT is a serious and potentially life-threatening complication but can be managed successfully with prompt recognition and treatment.\n- Prognosis depends on prompt cessation of heparin and initiation of alternative anticoagulation.\n- Underlying lung cancer and chemotherapy increase overall morbidity and mortality risk.\n- Close monitoring for thrombotic events and bleeding complications is essential.\n- With appropriate treatment, platelet counts usually recover within 1-2 weeks, but vigilance is necessary to prevent fatal thrombosis.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies Heparin-Induced Thrombocytopenia (HIT) as the key clinical issue requiring discontinuation of heparin therapy. The diagnostic reasoning is thorough, well-supported by clinical and laboratory data, including the hallmark platelet count drop after several days on heparin. The AI also appropriately integrates risk factors such as underlying lung cancer and suspected pulmonary embolism, addressing the complexity of management. Treatment recommendations align with current standards of care, emphasizing immediate cessation of heparin, initiation of alternative anticoagulants, and careful monitoring. The prognosis assessment is realistic, acknowledging the seriousness of HIT and complications related to the patient's malignancy.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical assessment covering history, labs, imaging, clinical course.  \n- Correct interpretation of platelet count drop and timing consistent with HIT.  \n- Appropriate consideration of differential diagnosis and confirmatory testing necessity.  \n- Detailed, guideline-concordant treatment plan focusing on discontinuation of heparin and alternative anticoagulation.  \n- Balanced discussion of prognosis considering underlying conditions.\n\n4. Weaknesses (if any):  \n- The imaging description does not definitively confirm pulmonary embolism; AI acknowledges this, but documentation or confirmation status could be clearer.  \n- No mention of scoring systems like the 4Ts score to quantify HIT pretest probability, which would enhance diagnostic rigor.  \n- Confirmatory laboratory testing (PF4 antibody assays) is noted as absent but could be emphasized as mandatory prior to final diagnosis if clinically feasible.\n\nOverall, the AI diagnosis is precise, clinically sound, and aligns with the ground truth directive to discontinue heparin therapy.",
+  "token_usage": {
+    "hypothesis": 366,
+    "test_chooser": 743,
+    "final_diagnosis": 991,
+    "judge": 1075,
+    "total": 3175
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the chest.",
+          "The bony structures, including the ribs and vertebrae, show no signs of fractures or lesions.."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Vital signs and oxygen saturation  \n- Detailed character and timing of symptoms  \n- Physical exam focusing on breath sounds and signs of effusion or pneumothorax  \n- Chest imaging (Chest X-ray, CT pulmonary angiogram)  \n- D-dimer and coagulation profile  \n- ECG to rule out cardiac causes  \n- History of recent immobilization, surgery, or thromboembolic events  \n- History of prior thoracic interventions or radiation therapy"
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** Given the high probability (60%) of pulmonary embolism (PE) and the acute presentation with pleuritic chest pain and dyspnea, a D-dimer test is a rapid, sensitive, and cost-effective blood test to help rule in or rule out PE.",
+          "It also helps detect other causes of acute chest pain and dyspnea and is useful before contrast imaging."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nHeparin-Induced Thrombocytopenia (HIT) in a patient with lung cancer and suspected pulmonary embolism.",
+          "After 6 days of heparin, severe thrombocytopenia develops (platelet count dropped to 22,000/mm^3) while WBC remains normal and Hb remains stable, indicating no active bleeding."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Vital signs and oxygen saturation  \n- Detailed character and timing of symptoms  \n- Physical exam focusing on breath sounds and signs of effusion or pneumothorax  \n- Chest imaging (Chest X-ray, CT pulmonary angiogram)  \n- D-dimer and coagulation profile  \n- ECG to rule out cardiac causes  \n- History of recent immobilization, surgery, or thromboembolic events  \n- History of prior thoracic interventions or radiation therapy"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray (CXR)**",
+          "Given the risks of pneumothorax and malignant effusion, a chest X-ray is essential first-line imaging."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 64-year-old man with a history of lung cancer presents with sudden onset of pleuritic chest pain and dyspnea on exertion.",
+    "full_case_details": "A 64-year-old man presents to the emergency department with sudden onset of pleuritic chest pain and dyspnea on exertion. He has a history of lung cancer and is currently being treated with outpatient chemotherapy. His temperature is 98.9°F (37.2°C), blood pressure is 111/64 mmHg, pulse is 130/min, respirations are 25/min, and oxygen saturation is 90% on room air. Initial laboratory values in the emergency department show Hemoglobin 8.2 g/dL, Hematocrit 26%, Leukocyte count 7,700/mm^3, and Platelet count 157,000/mm^3. The image is a CT scan of the chest. The lungs are clear, with no visible masses or nodules. The heart and mediastinum appear normal in size and shape. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and vertebrae, show no signs of fractures or lesions.. The patient is started on heparin and he is admitted to the ICU. Laboratory values 6 days later show Hemoglobin 8.0 g/dL, Hematocrit 25%, Leukocyte count 7,500/mm^3, and Platelet count 22,000/mm^3.",
+    "ground_truth": "Discontinue heparin therapy"
+  }
+}

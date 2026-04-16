@@ -1,0 +1,69 @@
+{
+  "case_id": "medqa_case_00270",
+  "timestamp": "2026-04-17T00:11:06.753975",
+  "source_case_file": "cases\\original_cases\\medqa_case_00270.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "行腹部血管攝影及動脈栓塞術",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Hepatic Rupture / Hemoperitoneum  \n- Probability: 40%  \n- Supporting evidence: Underlying hepatocellular carcinoma (HCC) and cirrhosis increase risk of spontaneous tumor rupture causing sudden severe abdominal pain, distension, and vomiting; acute abdomen presentation common.\n\n2) Acute Portal Vein Thrombosis (PVT)  \n- Probability: 30%  \n- Supporting evidence: Cirrhosis predisposes to hypercoagulability; portal vein thrombosis can cause abrupt abdominal pain, ascites leading to abdominal distension, and nausea/vomiting.\n\n3) Spontaneous Bacterial Peritonitis (SBP) with secondary bowel ileus  \n- Probability: 20%  \n- Supporting evidence: Cirrhosis with ascites risk of infection; SBP can cause abdominal pain, distension, systemic symptoms; vomiting may result from ileus or peritonitis.\n\n2. Key Information Needed for Further Evaluation:  \n- Vital signs and hemodynamic status (signs of shock or bleeding)  \n- Physical exam findings (presence of peritonitis, abdominal tenderness localization)  \n- Laboratory tests: CBC (for anemia), liver function tests, coagulation profile, renal function, blood cultures  \n- Diagnostic imaging: Urgent abdominal ultrasound (to evaluate ascites, liver lesion rupture, PVT), CT abdomen if stable  \n- Ascitic fluid analysis if ascites present (cell count, culture, protein)  \n- History: Any recent trauma, procedures, medication changes (e.g. anticoagulants)",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnosis, here are the recommended most valuable diagnostic tests, with rationale and priority ranking:\n\n---\n\n### 1. Abdominal Ultrasound with Doppler (Priority: 1)\n- **Rationale:**  \n  - Can rapidly detect hemoperitoneum indicating rupture of HCC.  \n  - Evaluate for portal vein thrombosis via Doppler assessment.  \n  - Assess presence and amount of ascites.  \n  - Non-invasive, bedside available, cost-effective as first-line imaging in acute abdomen with liver disease.  \n- **Why top priority:**  \n  - Immediate info on life-threatening cause (tumor rupture/bleeding).  \n  - Influences urgent management (e.g. surgical intervention, ICU care).\n\n---\n\n### 2. Complete Blood Count (CBC) with differential and coagulation profile (PT/INR, aPTT) (Priority: 2)  \n- **Rationale:**  \n  - Check for evidence of acute blood loss anemia supporting hemoperitoneum.  \n  - Evaluate thrombocytopenia, infection signs (e.g. leukocytosis for SBP).  \n  - Coagulation status essential in liver disease for bleeding risk and to guide interventions.  \n- **Why second priority:**  \n  - Rapid lab tests that support diagnosis and monitor severity of bleeding or infection.\n\n---\n\n### 3. Diagnostic Paracentesis with Ascitic Fluid Analysis (if ascites present) (Priority: 3)\n- **Rationale:**  \n  - Detect spontaneous bacterial peritonitis (SBP) through cell count and culture.  \n  - Differentiate infection causes contributing to symptoms.  \n  - Ascitic fluid protein and cytology can also provide further diagnostic info.  \n- **Why third priority:**  \n  - Less emergent unless infection strongly suspected or signs of sepsis.  \n  - Should only be done after initial stabilization and ultrasound to rule out rupture with hemoperitoneum (risk of bleeding).\n\n---\n\n### Summary Table\n\n| Rank | Diagnostic Test                          | Purpose                                    | Cost-effectiveness & Urgency                     |\n|-------|-----------------------------------------|--------------------------------------------|-------------------------------------------------|\n| 1     | Abdominal ultrasound with Doppler       | Identify rupture, hemoperitoneum, PVT      | Immediate, bedside, non-invasive, low cost       |\n| 2     | CBC + coagulation profile                | Evaluate anemia, infection, bleeding risk  | Rapid, inexpensive lab tests                      |\n| 3     | Diagnostic paracentesis & ascitic fluid analysis | Diagnose SBP if ascites present             | Important but invasive, done after initial stabilization |\n\n---\n\n**Additional Notes:**  \n- If the patient is hemodynamically unstable or ultrasound reveals rupture/hemoperitoneum, prioritize resuscitation and urgent surgical consultation.  \n- CT abdomen reserved if ultrasound equivocal and patient stable.  \n- Blood cultures and liver/renal function tests are also important but slightly less urgent and can be done concurrently with above.\n\n---\n\n**In summary:**  \nStart with urgent abdominal ultrasound with Doppler to evaluate for tumor rupture and portal vein thrombosis, coupled with CBC and coagulation profile to assess anemia and bleeding risk. If ascites is confirmed and patient stable, proceed to diagnostic paracentesis next.",
+  "final_diagnosis": "1. 最終診斷：\n   - 肝細胞癌（HCC）肝癌栓塞治療後的肝腫瘤破裂出血併發大量血性腹水。\n   - 伴隨肝硬化及B型肝炎背景。\n\n2. 診斷依據：\n   - 病史：\n     * 33歲女性，已知B型肝炎帶原，既往診斷有肝硬化及肝細胞癌。\n     * 三週前接受肝癌栓塞治療，急性突發腹痛1天，腹部脹大，伴隨嘔吐，無黑便史。\n   - 身體檢查：\n     * 血壓低（91/34 mmHg）、心跳快（140 bpm）顯示休克傾向。\n     * 腹部明顯脹大並有劇痛。\n   - 實驗室數據：\n     * 白血球數增高（11,900/μL）伴有中性白血球略帶帶狀（band）細胞，顯示急性炎症或急性失血狀態。\n     * 血紅素明顯下降至7.1 g/dL，提示急性失血。\n     * 肝功能AST略偏低（21 U/L）、ALT輕度升高（58 U/L），與既有肝病及肝腫瘤相關。\n     * 血小板正常（194,000/μL）。\n   - 影像學檢查：\n     * 腹部電腦斷層（CT）顯示肝癌栓塞治療後，疑似肝癌腫瘤破裂伴隨大量腹水。\n   - 腹水檢查：\n     * 腹水為鮮紅色，證實腹腔內出血。\n\n3. 疾病分期/嚴重程度：\n   - 肝癌基礎已存在肝硬化（可能Child-Pugh B或更嚴重，具體分級需肝酶、凝血功能等更多資料）。\n   - 腫瘤已破裂出血，屬於肝癌III期或IV期（依BCLC分期，腫瘤破裂屬於晚期，預後差）。\n   - 患者目前呈休克狀態，屬於生命危急。\n\n4. 治療建議：\n   - 穩定生命徵象：\n     * 密切監測生命徵象，維持血壓及血氧。\n     * 立即輸血補充血容量。\n   - 急性止血處理：\n     * 緊急肝動脈栓塞術（TAE）控制肝腫瘤破裂出血。\n     * 考慮手術治療（肝切除）若病人能耐受且腫瘤局限，但多數破裂患者手術風險高。\n   - 支持治療：\n     * 控制疼痛及嘔吐。\n     * 監測肝功能及腎功能。\n   - 評估是否適合接受後續腫瘤標靶治療或免疫治療。\n   - 諮詢多重醫療團隊（肝膽外科、介入放射科、肝癌治療團隊）。\n\n5. 預後評估：\n   - 肝癌破裂為嚴重急症，死亡率高，急性期若能迅速止血及穩定生命徵象，短期存活率可改善。\n   - 肝硬化基本肝功能及腫瘤侵犯程度影響預後，破裂後仍有高復發及再次破裂風險。\n   - 長期預後差，多數患者於破裂後數月內存活，需密切追蹤及多模式治療。\n\n總結：\n該患者B型肝炎背景之肝硬化合併肝細胞癌，在接受過肝癌栓塞治療後發生腫瘤破裂出血急性失血休克。診斷依據為臨床症狀、血液及影像學證據確立。急性處理重點為生命徵象支持及急性止血，預後不佳需整合多科治療。",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis comprehensively addresses the clinical scenario implied by the ground truth procedure \"行腹部血管攝影及動脈栓塞術\" (performing abdominal angiography and arterial embolization). It correctly identifies the underlying pathology as liver cancer rupture bleeding following transarterial embolization, details relevant patient history (HBV, cirrhosis, previous embolization), symptoms, physical exam findings implying shock, laboratory data indicating acute blood loss and inflammation, imaging findings consistent with tumor rupture and hemoperitoneum, and ascitic fluid analysis confirming intraperitoneal bleeding. The staging, treatment recommendations (urgent stabilization, transfusion, arterial embolization, consideration of surgery), and prognosis are all appropriate and aligned with standard clinical practice.\n\n3. Strengths of AI diagnosis:  \n- Thorough integration of clinical, laboratory, and imaging data.  \n- Accurate identification of the primary diagnosis and its complications.  \n- Appropriate severity assessment and staging comments reflecting current clinical knowledge.  \n- Well-structured treatment plan including emergent management and multidisciplinary approach.  \n- Clear explanation and rationale supporting the diagnosis.\n\n4. Weaknesses (if any):  \n- The diagnosis narrative is verbose; however, this does not detract from accuracy but rather adds detail.  \n- Minor liver function test interpretation could be expanded (AST slightly low is unusual but may reflect lab variance); this does not affect primary diagnostic accuracy.  \n- No mention of imaging modality confirming angiography and embolization details, although this aligns with the ground truth procedure and implied clinical course.\n\nOverall, the AI diagnosis is complete, precise, and clinically on point, justifying a full score.",
+  "token_usage": {
+    "hypothesis": 448,
+    "test_chooser": 1107,
+    "final_diagnosis": 1439,
+    "judge": 1483,
+    "total": 4477
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "3) Spontaneous Bacterial Peritonitis (SBP) with secondary bowel ileus  \n- Probability: 20%  \n- Supporting evidence: Cirrhosis with ascites risk of infection; SBP can cause abdominal pain, distension, systemic symptoms; vomiting may result from ileus or peritonitis.",
+          "Key Information Needed for Further Evaluation:  \n- Vital signs and hemodynamic status (signs of shock or bleeding)  \n- Physical exam findings (presence of peritonitis, abdominal tenderness localization)  \n- Laboratory tests: CBC (for anemia), liver function tests, coagulation profile, renal function, blood cultures  \n- Diagnostic imaging: Urgent abdominal ultrasound (to evaluate ascites, liver lesion rupture, PVT), CT abdomen if stable  \n- Ascitic fluid analysis if ascites present (cell count, culture, protein)  \n- History: Any recent trauma, procedures, medication changes (e.g."
+        ],
+        "test_chooser_snippets": [
+          "- Can rapidly detect hemoperitoneum indicating rupture of HCC.",
+          "- Non-invasive, bedside available, cost-effective as first-line imaging in acute abdomen with liver disease."
+        ],
+        "final_diagnosis_snippets": [
+          "* 腹部電腦斷層（CT）顯示肝癌栓塞治療後，疑似肝癌腫瘤破裂伴隨大量腹水。"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "33歲女性，患有B肝、肝硬化及肝癌，主訴突發腹部劇痛1天伴隨腹部脹大及嘔吐。",
+    "full_case_details": "一位 33 歲女性病人因腹部劇痛 1 天由急診住院。她患有 B 型肝炎、肝硬化及肝癌並於住院三週前接受過一次肝癌栓塞治療。病人住院當日凌晨 3 點在家突然腹部劇痛並且腹部脹大而至急診。病人有嘔吐但沒有解黑便。急診時體溫為攝氏 36.6 度，血壓 91/34 mmHg，脈搏每分鐘 140 次。抽血檢查白血球 11,900/μL，其中中性白血球帶狀（band）3%，分節（segment）73%，血紅素為 7.1 g/dL，血小板 194,000/μL，AST 21 U/L，ALT 58 U/L。病人於急診之腹部電腦斷層檢查顯示 肝癌栓塞治療後，腹部電腦斷層顯示可能有肝腫瘤破裂出血及大量腹水。抽取腹水檢查得到鮮紅之腹水，輸血後病人血壓穩定。",
+    "ground_truth": "行腹部血管攝影及動脈栓塞術"
+  }
+}

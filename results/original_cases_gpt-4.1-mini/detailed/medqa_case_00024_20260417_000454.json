@@ -1,0 +1,80 @@
+{
+  "case_id": "medqa_case_00024",
+  "timestamp": "2026-04-17T00:04:17.952516",
+  "source_case_file": "cases\\original_cases\\medqa_case_00024.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Immediate surgical intervention/transfer to the operating room",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n- Acute STEMI re-infarction or extension (40%)\n  - Supporting evidence: Recent STEMI history (6 days), sudden chest pain, diaphoresis, syncope, known hypertension increasing risk for coronary events.\n\n- Acute left ventricular free wall rupture or mechanical complication (e.g., papillary muscle rupture) post-MI (30%)\n  - Supporting evidence: Sudden chest pain, syncope, shortness of breath within first week post-MI, can cause acute hemodynamic compromise and shock.\n\n- Acute massive pulmonary embolism (PE) (25%)\n  - Supporting evidence: Sudden onset chest pain and shortness of breath, syncope, diaphoresis; recent infarction/hospitalization increases thrombosis risk.\n\n2. Key Information Needed:\n- Vital signs including blood pressure, heart rate, oxygen saturation\n- ECG to evaluate for new ischemic changes, arrhythmias\n- Cardiac biomarkers (troponin levels)\n- Bedside echocardiogram to assess for wall motion defects, mechanical complications, pericardial effusion, RV strain\n- Chest X-ray to evaluate for pulmonary pathology\n- D-dimer and/or CT pulmonary angiography if PE suspected\n- Review of medications, especially anticoagulation status and adherence",
+  "test_chooser_result": "1. Recommended Diagnostic Tests (Top 3):\n\na) ECG (Electrocardiogram)  \nb) Bedside Echocardiogram (Transthoracic)  \nc) Cardiac Biomarkers (Troponin levels)\n\n2. Rationale:\n\na) ECG:  \n- Essential first-line test for any chest pain and syncope in a recent STEMI patient.  \n- Helps identify new ischemic changes suggestive of re-infarction or extension of MI.  \n- Detects arrhythmias that could explain syncope.  \n- Rapid, low cost, widely available, and provides immediate data for urgent decision-making.\n\nb) Bedside Echocardiogram:  \n- Crucial to evaluate for mechanical complications post-MI (e.g. left ventricular free wall rupture, papillary muscle rupture, ventricular septal defect).  \n- Can detect pericardial effusion/tamponade which may result from rupture.  \n- Assesses left and right ventricular function and size; right ventricular strain may point toward pulmonary embolism.  \n- Non-invasive and can be done at bedside for rapid assessment of hemodynamic status.\n\nc) Cardiac Biomarkers (Troponin):  \n- Helps to assess if there is extension or re-infarction by detecting new myocardial injury.  \n- Useful in combination with ECG findings to confirm ongoing ischemia.  \n- Moderately low cost and widely available.\n\n*Note:* Chest X-ray and D-dimer/CT pulmonary angiography are valuable but less immediately critical given patient’s instability and competing urgent diagnoses. Also, cost and radiation exposure of CT should be considered once initial tests guide suspicion.\n\n3. Priority Ranking:\n\n1) ECG – fastest, most critical initial diagnostic test to guide emergent therapy.  \n2) Bedside Echocardiogram – immediate structural and functional assessment for life-threatening mechanical complications and alternative diagnoses.  \n3) Cardiac Biomarkers – supports diagnosis of acute myocardial injury and guides further management.\n\n---\n\nSummary:  \nIn a 66-year-old woman post-STEMI with sudden chest pain, syncope, and dyspnea, start with ECG to detect reinfarction or arrhythmia, promptly perform bedside echocardiogram to rule out mechanical complications and evaluate for RV strain (PE), and obtain troponins to confirm ongoing myocardial injury. Further imaging for PE can be considered based on initial findings and clinical stability.",
+  "final_diagnosis": "1. Final Diagnosis:\nPost-infarction left ventricular free wall rupture with hemopericardium leading to cardiac tamponade and cardiogenic shock.\n\n2. Diagnostic Basis:\n\nHistory:\n- Recent STEMI (6 days prior) treated with PCI, a known risk factor for mechanical complications.\n- Sudden onset chest pain, shortness of breath, diaphoresis, and syncope suggest an acute catastrophic cardiac event.\n\nPhysical Examination:\n- Hypotension (BP 80/50 mm Hg), tachycardia (125/min), pallor, and unresponsiveness consistent with shock.\n- Holosystolic murmur loudest at the apex and radiating to the back — though usually murmur in free wall rupture is typically absent; the murmur may represent associated mitral regurgitation.\n- Clear lung fields indicating absence of pulmonary edema.\n  \nInvestigations:\n- ECG with persistent ST elevation in anterior leads (V2-V4), consistent with recent anterior MI.\n- Chest X-ray showing cardiomegaly without pulmonary congestion.\n- Echocardiogram revealing:\n  - Left ventricular wall motion abnormality consistent with anterior infarct.\n  - Large pericardial effusion, highly suspicious for hemopericardium secondary to free wall rupture.\n  - Signs of tamponade physiology (collapse of right atrium/ventricle, not explicitly mentioned, but inferred from clinical status).\n  - Low voltage QRS complexes, which may signify pericardial effusion.\n\n3. Disease Staging/Severity:\n- This is an acute mechanical complication of myocardial infarction (left ventricular free wall rupture), presenting as subacute or acute rupture with tamponade.\n- Staging is not typically applied, but severity is life-threatening cardiogenic shock due to tamponade.\n\n4. Treatment Recommendations:\n- Emergent pericardiocentesis to relieve tamponade and stabilize hemodynamics temporarily.\n- Urgent surgical repair of the ventricular free wall rupture is mandatory; this is the definitive therapy.\n- Hemodynamic support with fluids, inotropes, vasopressors as needed.\n- Intubation and mechanical ventilation as indicated.\n- Careful monitoring in an intensive care setting.\n- Avoid anticoagulation if possible due to risk of exacerbating hemorrhage.\n  \n5. Prognosis Assessment:\n- Prognosis is poor without emergent surgical intervention; mortality approaches 80–90%.\n- Early diagnosis and prompt surgical repair improve survival chances.\n- Postoperative recovery depends on infarct size and left ventricular function.\n- Risk of recurrent rupture or heart failure remains if significant myocardial damage.\n\nSummary:\nThis patient’s sudden hemodynamic collapse with pericardial effusion, recent anterior MI, and clinical signs consistent with tamponade indicate left ventricular free wall rupture—a mechanical complication requiring immediate life-saving surgical intervention.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis thoroughly and accurately identifies post-infarction left ventricular free wall rupture leading to hemopericardium, cardiac tamponade, and cardiogenic shock. This corresponds precisely to the ground truth diagnosis requiring immediate surgical intervention. The diagnosis is supported by coherent integration of history, physical examination, and investigations, and the severity and urgency of the condition are clearly emphasized. Treatment recommendations align perfectly with current standard of care for this catastrophic mechanical complication. Prognostic considerations are appropriate and complete.\n\n3. Strengths of AI diagnosis:\n- Comprehensive clinical reasoning that aligns well with the presentation and known pathophysiology.\n- Detailed explanation of diagnostic clues including history, physical findings, ECG, chest X-ray, and echocardiographic data.\n- Correct interpretation of subtle signs such as murmur presence and low voltage QRS as potentially relevant.\n- Appropriate emphasis on emergent management steps including temporary stabilization and definitive surgical repair.\n- Clear discussion of prognosis highlighting the life-threatening nature and benefit of timely surgery.\n\n4. Weaknesses (if any):\n- Minor: The mention of a holosystolic murmur is somewhat atypical for free wall rupture where murmur is usually absent; this, however, was acknowledged and explained as possibly related to mitral regurgitation, which is acceptable.\n- Minor: Inferred tamponade signs from echocardiogram were not explicitly stated but reasonably implied.\nOverall, these minor points do not detract from the accuracy or clinical utility of the diagnosis.\n\nIn conclusion, the AI-generated diagnosis demonstrates a high level of clinical expertise and is fully consistent with the ground truth diagnosis of this emergency condition requiring immediate surgical intervention.",
+  "token_usage": {
+    "hypothesis": 377,
+    "test_chooser": 859,
+    "final_diagnosis": 925,
+    "judge": 1035,
+    "total": 3196
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 66-year-old female with hypertension and a recent history of acute ST-elevation myocardial infarction (STEMI) 6 days previous, treated with percutaneous transluminal angioplasty (PTA), presents with sudden onset chest pain, shortness of breath, diaphoresis, and syncope."
+        ],
+        "hypothesis_snippets": [
+          "- Acute STEMI re-infarction or extension (40%)",
+          "- Supporting evidence: Sudden onset chest pain and shortness of breath, syncope, diaphoresis; recent infarction/hospitalization increases thrombosis risk."
+        ],
+        "test_chooser_snippets": [
+          "a) ECG (Electrocardiogram)  \nb) Bedside Echocardiogram (Transthoracic)  \nc) Cardiac Biomarkers (Troponin levels)",
+          "- Helps identify new ischemic changes suggestive of re-infarction or extension of MI."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nPost-infarction left ventricular free wall rupture with hemopericardium leading to cardiac tamponade and cardiogenic shock.",
+          "History:\n- Recent STEMI (6 days prior) treated with PCI, a known risk factor for mechanical complications."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Chest X-ray shows cardiomegaly with clear lung fields."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed:\n- Vital signs including blood pressure, heart rate, oxygen saturation\n- ECG to evaluate for new ischemic changes, arrhythmias\n- Cardiac biomarkers (troponin levels)\n- Bedside echocardiogram to assess for wall motion defects, mechanical complications, pericardial effusion, RV strain\n- Chest X-ray to evaluate for pulmonary pathology\n- D-dimer and/or CT pulmonary angiography if PE suspected\n- Review of medications, especially anticoagulation status and adherence"
+        ],
+        "test_chooser_snippets": [
+          "*Note:* Chest X-ray and D-dimer/CT pulmonary angiography are valuable but less immediately critical given patient’s instability and competing urgent diagnoses."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray showing cardiomegaly without pulmonary congestion."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 66-year-old female with hypertension and recent STEMI (6 days ago) presents with sudden onset chest pain, shortness of breath, diaphoresis, and syncope.",
+    "full_case_details": "A 66-year-old female with hypertension and a recent history of acute ST-elevation myocardial infarction (STEMI) 6 days previous, treated with percutaneous transluminal angioplasty (PTA), presents with sudden onset chest pain, shortness of breath, diaphoresis, and syncope. Vitals are temperature 37°C (98.6°F), blood pressure 80/50 mm Hg, pulse 125/min, respirations 12/min, and oxygen saturation 92% on room air. On physical examination, the patient is pale and unresponsive. Cardiac exam reveals tachycardia and a pronounced holosystolic murmur loudest at the apex and radiates to the back. Lungs are clear to auscultation. Chest X-ray shows cardiomegaly with clear lung fields. ECG is significant for ST elevations in the precordial leads (V2-V4) and low-voltage QRS complexes. Emergency transthoracic echocardiography shows a left ventricular wall motion abnormality along with a significant pericardial effusion. The patient is intubated, and aggressive fluid resuscitation is initiated.",
+    "ground_truth": "Immediate surgical intervention/transfer to the operating room"
+  }
+}

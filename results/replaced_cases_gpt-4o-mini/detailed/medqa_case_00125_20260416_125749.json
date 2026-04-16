@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00125",
+  "timestamp": "2026-04-16T12:57:29.401878",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00125.json",
+  "ground_truth": "Pill-induced esophagitis",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Pulmonary Embolism (PE)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** \n     - Sudden-onset chest pain, which is a typical presentation of PE.\n     - History of systemic lupus erythematosus (SLE), which may predispose her to hypercoagulability and venous thromboembolism.\n     - Possible associated symptoms of dyspnea or pleuritic pain that should be evaluated.\n   \n2. **Myocardial Infarction (MI)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** \n     - Acute chest pain can indicate cardiac ischemia.\n     - The patient's age and gender, along with known risk factors associated with autoimmune conditions, may contribute to cardiovascular risk.\n     - Characterization of pain (e.g., radiation, quality) can provide further insights.\n\n3. **Pericarditis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:**\n     - Sudden chest pain may suggest inflammation around the heart.\n     - SLE can lead to autoimmune pericarditis, particularly in young women.\n     - Symptoms typically relate to position (improved when sitting forward) and may be associated with a friction rub on auscultation.\n\n### Key Information Needed for Further Evaluation\n1. **Vital Signs:** Including blood pressure, heart rate, respiratory rate, and oxygen saturation.\n2. **History:** \n   - Characterization of the pain (sharp, dull, radiating).\n   - Associated symptoms (shortness of breath, nausea, sweating).\n3. **Physical Exam:** Cardiac and respiratory examination, including auscultation for heart sounds/pericardial rub.\n4. **Electrocardiogram (ECG):** To check for signs of ischemia or pericarditis.\n5. **Chest Imaging:** A chest X-ray or CT scan may be warranted based on initial findings. \n6. **Laboratory Tests:** Cardiac markers (troponin), D-dimer, complete blood count, and inflammatory markers may provide additional insights.",
+  "test_chooser_result": "Given the clinical scenario and the initial differential diagnosis for the 32-year-old woman with sudden-onset chest pain and a history of systemic lupus erythematosus, here are the recommended diagnostic tests:\n\n### Recommended Diagnostic Tests\n\n1. **Electrocardiogram (ECG)**\n   - **Rationale:** The ECG is a quick and cost-effective test that can provide immediate information regarding cardiac ischemia, arrhythmias, and pericarditis. It is critical in differentiating between myocardial infarction and pericarditis based on ST-segment changes. For patients with sudden chest pain, this test should be a priority to help triage management effectively.\n   - **Priority Ranking:** 1\n\n2. **D-dimer**\n   - **Rationale:** Given the high suspicion for pulmonary embolism (PE) due to the patient’s sudden onset of chest pain and underlying hypercoagulable state associated with systemic lupus erythematosus, the D-dimer test can help assess the likelihood of a thrombotic event. A normal D-dimer level would make the presence of PE less likely, while an elevated level may prompt further imaging studies (such as a CT pulmonary angiography).\n   - **Priority Ranking:** 2\n\n3. **Cardiac Troponin**\n   - **Rationale:** Measuring cardiac troponin levels is vital for diagnosing myocardial infarction. Elevated levels indicate myocardial injury and can help distinguish between myocardial infarction and other causes of chest pain. Considering the differential diagnosis includes both MI and pericarditis, troponins may help refine the diagnosis and guide management.\n   - **Priority Ranking:** 3\n\n### Summary\n- **Electrocardiogram** (Rank 1) provides immediate cardiac status.\n- **D-dimer** (Rank 2) assesses for possible pulmonary embolism.\n- **Cardiac Troponin** (Rank 3) detects myocardial injury.\n\nThese tests are prioritized based on their clinical utility and cost-effectiveness while accounting for the differential diagnoses. Additional imaging (like a chest CT or X-ray) may become necessary depending on the results of these initial tests, but should be guided by findings from the ECG, D-dimer, and troponin levels.",
+  "final_diagnosis": "### 1. Final Diagnosis\nThe final diagnosis for this patient, considering her systemic lupus erythematosus (SLE) and presenting symptoms, is **acute pericarditis**.\n\n### 2. Diagnostic Basis\n- **History**: The patient has a sudden-onset, constant chest pain that woke her up in the early morning. This type of pain is often characteristic of pericarditis, which can be exacerbated by respiratory movements or positional changes.\n- **Physical Exam**: The examination reveals no abnormalities in the chest, heart, or lungs that could explain her symptoms.\n- **Electrocardiogram (ECG)**: The ECG shows no abnormalities, which is common in cases of pericarditis during initial presentation. \n- **CT Scan of the Chest**: The imaging shows clear lungs and no masses, nodules, pleural effusions, or signs of pneumothorax. However, it does not directly visualize the pericardial space or potential inflammation.\n- Given her history of systemic lupus erythematosus, which can predispose patients to pericarditis, this diagnosis is highly probable.\n\n### 3. Disease Staging/Severity\nIn the context of pericarditis:\n- This can be considered **acute** without evidence of complications such as pericardial effusion or constrictive pericarditis.\n- Severity is typically classified based on symptoms; in this case, it appears to be moderate as the pain is constant but hasn't led to any additional complications.\n\n### 4. Treatment Recommendations\n1. **Non-steroidal anti-inflammatory drugs (NSAIDs)**: Administer ibuprofen or naproxen to manage pain and inflammation.\n2. **Colchicine**: Consider prescribing colchicine as an adjunct therapy to decrease the incidence of recurrence.\n3. **Corticosteroids**: Given her history of SLE, if there is no response to NSAIDs, a low dose of steroids may be considered.\n4. **Monitoring**: Follow up with echocardiography if needed to assess for pericardial effusion.\n\n### 5. Prognosis Assessment\nThe prognosis for acute pericarditis, particularly in the context of SLE, is generally good with appropriate treatment. Most patients experience relief of symptoms within a few days to weeks. However, there is a risk of recurrence, particularly in patients with underlying autoimmune disorders like SLE. Continuous monitoring is advised, and patient education regarding recurrent symptoms is essential. Generally, the long-term prognosis can be favorable if managed well, especially in the absence of significant effusion or complications.\n\nIn summary, this patient likely has acute pericarditis linked to her systemic lupus erythematosus, and with appropriate treatment, she can expect a favorable outcome.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-generated diagnosis cites acute pericarditis as the final diagnosis while missing the key fact of the patient's symptoms and medical history pointing to pill-induced esophagitis. Pill-induced esophagitis typically presents with symptoms such as odynophagia (pain when swallowing), retrosternal pain, and can be precipitated by specific medications. The symptoms described do not align with those typical of pericarditis, and the absence of supportive findings for pericarditis, such as pericardial rub on examination or characteristic ECG findings, significantly weakens the diagnosis of acute pericarditis. \n\n3. **Strengths of AI diagnosis**:\n   - The AI provided a comprehensible and structured diagnostic evaluation.\n   - It considered the patient's history of systemic lupus erythematosus, which is relevant, as autoimmune conditions can contribute to pericardial issues.\n   - The suggested treatment and follow-up recommendations were appropriate for pericarditis.\n\n4. **Weaknesses**:\n   - The diagnosis of acute pericarditis is inconsistent with the patient's presenting symptoms, which may indicate pill-induced esophagitis.\n   - Lack of specific diagnostic criteria and clinical signs that support the diagnosis of pericarditis was evident, such as a more detailed ECG interpretation and lack of physical exam findings.\n   - The differential diagnosis did not include potential esophageal disorders despite the clear indication of esophageal irritation or injury typically caused by pills.\n   - It failed to address the correlation between the patient's symptoms and her medical history relating to the use of medications, which could lead to the correct diagnosis of pill-induced esophagitis.",
+  "token_usage": {
+    "hypothesis": 545,
+    "test_chooser": 998,
+    "final_diagnosis": 904,
+    "judge": 1041,
+    "total": 3488
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The electrocardiogram (ECG) shows no abnormalities.",
+          "The image is a CT scan of the chest.",
+          "The bony structures, including the ribs and spine, show no signs of fractures or lesions."
+        ],
+        "hypothesis_snippets": [
+          "**Myocardial Infarction (MI)**",
+          "- The patient's age and gender, along with known risk factors associated with autoimmune conditions, may contribute to cardiovascular risk."
+        ],
+        "test_chooser_snippets": [
+          "**Electrocardiogram (ECG)**",
+          "- **Rationale:** The ECG is a quick and cost-effective test that can provide immediate information regarding cardiac ischemia, arrhythmias, and pericarditis."
+        ],
+        "final_diagnosis_snippets": [
+          "This type of pain is often characteristic of pericarditis, which can be exacerbated by respiratory movements or positional changes.",
+          "- **Electrocardiogram (ECG)**: The ECG shows no abnormalities, which is common in cases of pericarditis during initial presentation."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Chest Imaging:** A chest X-ray or CT scan may be warranted based on initial findings."
+        ],
+        "test_chooser_snippets": [
+          "Additional imaging (like a chest CT or X-ray) may become necessary depending on the results of these initial tests, but should be guided by findings from the ECG, D-dimer, and troponin levels."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old woman presents with sudden-onset constant chest pain starting at 3 AM, with a history of systemic lupus erythematosus.",
+    "full_case_details": "A 32-year-old woman is brought into the emergency department at 5 AM because of chest pain that woke her up at 3 AM. The pain is constant and has not decreased in intensity during this time. She has no history of any similar episodes. She has systemic lupus erythematosus without major organ involvement. She takes prednisone, calcium, alendronate, and hydroxychloroquine. The blood pressure is 120/75 mm Hg, pulse is 85/min, respirations are 19/min, and the temperature is 36.5°C (97.7°F). An examination of the chest including the heart and lungs shows no abnormalities. The electrocardiogram (ECG) shows no abnormalities. The image is a CT scan of the chest. The lungs are clear, with no visible masses or nodules. The heart and major blood vessels appear normal in size and shape. There is no evidence of pleural effusion or pneumothorax. The bony structures, including the ribs and spine, show no signs of fractures or lesions.",
+    "ground_truth": "Pill-induced esophagitis"
+  }
+}

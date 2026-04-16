@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00167",
+  "timestamp": "2026-04-16T15:57:58.180559",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00167.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Scheduled short-acting opioid administration",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Bilateral distal radius fractures  \n   - Probability: 50%  \n   - Supporting evidence: Fall onto outstretched arms commonly leads to distal radius fractures; severe bilateral arm pain consistent with injury at wrists.\n\n2) Bilateral olecranon fractures  \n   - Probability: 25%  \n   - Supporting evidence: Direct trauma to elbows on fall; significant pain localized to elbow region; olecranon vulnerable in falls.\n\n3) Bilateral brachial plexus injury or nerve contusions  \n   - Probability: 15%  \n   - Supporting evidence: High-impact fall may cause nerve injury; severe bilateral arm pain may indicate neuropathic component; absence of obvious fractures clinically.\n\n2. Key Information Needed:  \n- Detailed physical exam findings: swelling, deformity, range of motion, neurovascular status  \n- Exact pain location and characteristics  \n- Imaging: bilateral upper extremity X-rays (wrist, elbow, and forearm)  \n- Motor and sensory neurologic examination  \n- Presence of other injuries or systemic symptoms",
+  "test_chooser_result": "1. **Bilateral upper extremity X-rays (wrist, elbow, forearm)**\n   - **Rationale:**  \n     X-rays are the gold standard initial imaging modality to detect fractures such as distal radius and olecranon fractures. Since there is a significant probability (75% combined) of bilateral fractures, imaging both wrists and elbows promptly will confirm or exclude bony injury. Including forearm views covers potential associated fractures (radius/ulna shafts). X-rays are cost-effective and readily available.\n   - **Priority:** #1\n\n2. **Detailed neurovascular and motor-sensory examination of both upper limbs**\n   - **Rationale:**  \n     Clinical exam is critical to assess for signs of brachial plexus or peripheral nerve injury, such as sensory deficits, motor weakness, or absent reflexes. Neurological exam will guide the need for further nerve conduction studies or advanced imaging only if deficits are found. This is low-cost and essential to identify nerve involvement indicated in differential diagnosis #3.\n   - **Priority:** #2\n\n3. **Consider MRI or nerve conduction studies only if neurological exam is abnormal**\n   - **Rationale:**  \n     MRI and nerve conduction studies are more expensive and should be reserved for cases with confirmed or suspected nerve injury after clinical exam and initial imaging. They provide detailed soft tissue and nerve evaluation, important for treatment planning but not first-line in acute trauma.\n   - **Priority:** #3 (defer unless exam indicates)\n\n---\n\n**Summary:**  \nOrder bilateral wrist and elbow X-rays as the first and highest priority diagnostic step to identify fractures. Concurrently perform detailed neurovascular and motor-sensory exams to assess nerve function. Reserve advanced nerve studies for cases with abnormal neurological findings to optimize cost-effectiveness.",
+  "final_diagnosis": "1. Final Diagnosis:\n- Closed transverse midshaft fracture of the right radius with minimal displacement\n- Contusion/soft tissue injury of the right forearm\n- No other internal organ injury detected on abdominal CT scan\n- Bilateral arm pain likely secondary to trauma from fall but no bony injury identified in the left arm on provided information\n\n2. Diagnostic Basis:\n- History: 29-year-old male construction worker fell 10 feet onto outstretched arms with acute onset of severe bilateral arm pain; mechanism suggests distal upper extremity trauma.\n- Physical Exam: Hematoma and swelling localized to right forearm; tenderness corresponding to fracture site; no signs of neurovascular compromise mentioned.\n- Investigations:\n  - Forearm X-ray: Shows transverse midshaft fracture of the radius with minimal displacement; intact ulna; soft tissue swelling confirming localized injury.\n  - Abdominal CT: No intra-abdominal organ injury or free fluid, excluding internal bleeding or visceral trauma.\n- Vital signs stable with mild tachycardia and mild hypertension likely secondary to pain and stress.\n\n3. Disease Staging/Severity:\n- Isolated closed, minimally displaced midshaft radius fracture without neurovascular injury or compartment syndrome\n- No evidence of polytrauma or additional fractures\n- Classified as a stable forearm fracture\n\n4. Treatment Recommendations:\n- Pain management: Given history of opioid use disorder on methadone maintenance, multimodal analgesia recommended including NSAIDs (if no contraindications), acetaminophen, and judicious use of opioids under close monitoring.\n- Immobilization: Application of a long arm cast or splint to immobilize the forearm and allow fracture healing.\n- Orthopedic consultation: For assessment and follow-up to determine need for possible surgical intervention if displacement or functional impairment develops.\n- Monitor for compartment syndrome and neurovascular status of the affected limb regularly.\n- Physical therapy: After immobilization phase, to restore range of motion and strength.\n- Address opioid use disorder considerations in pain management planning.\n- Educate patient on fall precautions and workplace safety.\n\n5. Prognosis Assessment:\n- Good prognosis with appropriate immobilization and compliance; most midshaft radius fractures heal well without surgery.\n- Minimal displacement and lack of comminution favor uncomplicated healing.\n- Potential complications include malunion, nonunion (rare), or stiffness if immobilization not adequate.\n- Regular follow-up essential to monitor healing progress.\n- No evidence of internal organ injury supports favorable outcome overall.\n- Pain control may be challenging due to opioid history but manageable with tailored approach.\n\nSummary: This patient has a closed, minimally displaced transverse midshaft radius fracture on the right side following a fall. Immobilization combined with multimodal pain control adapted to his opioid use disorder represents the mainstay of treatment. Prognosis is excellent with proper management and follow-up.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"Scheduled short-acting opioid administration,\" which identifies a treatment modality or medication scheduling rather than a primary medical diagnosis related to injury or disease. The AI-generated diagnosis, instead, comprehensively interprets clinical data and focuses on an orthopedic diagnosis of a closed midshaft radius fracture and related trauma sequelae. While the AI’s assessment is medically sound and detailed regarding the patient’s injuries and management, it does not align with the ground truth diagnosis category or focus. The discrepancy suggests a mismatch in the diagnostic task: the AI provided a clinical diagnosis and treatment plan for physical injuries rather than addressing or verifying the appropriateness of scheduled opioid administration as a diagnosis or treatment plan. Therefore, the AI’s response is not aligned with the ground truth and diverges from the expected output.\n\n3. Strengths of AI diagnosis:  \n- Thorough and detailed clinical interpretation of history, physical exam, imaging, and lab data to reach a precise orthopedic diagnosis.  \n- Comprehensive treatment recommendations covering pain management, immobilization, monitoring, and rehabilitation.  \n- Inclusion of considerations for opioid use disorder in analgesic planning.  \n- Appropriate prognosis assessment and follow-up advice.  \n- Clear organization of diagnostic reasoning and staging of injury severity.\n\n4. Weaknesses:  \n- The AI focused on diagnosing physical injuries rather than addressing or validating the scheduled short-acting opioid administration as the primary diagnosis or treatment plan.  \n- Did not acknowledge or discuss the role or rationale of scheduled short-acting opioid administration in this clinical context.  \n- Diverged from the ground truth diagnosis focus and failed to directly answer the expected diagnostic target, leading to mismatch.  \n- Missing integration of diagnosis-related medication scheduling or pain management plan as the \"diagnosis\" itself, if that was the intention.\n\nIn summary, despite the AI’s clinical accuracy in diagnosing trauma-related injuries, it failed to align with the presented ground truth diagnosis concept, resulting in a score of 2 for wrong diagnostic direction.",
+  "token_usage": {
+    "hypothesis": 320,
+    "test_chooser": 674,
+    "final_diagnosis": 1014,
+    "judge": 1096,
+    "total": 3104
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "29-year-old male construction worker presents with severe bilateral arm pain after a 10-foot fall onto outstretched arms.",
+          "29-year-old construction worker is brought to the emergency department after falling 10 ft (3 m) from the scaffolding at a construction site.",
+          "There is a transverse fracture in the midshaft of the radius with minimal displacement."
+        ],
+        "hypothesis_snippets": [
+          "1) Bilateral distal radius fractures",
+          "- Supporting evidence: Fall onto outstretched arms commonly leads to distal radius fractures; severe bilateral arm pain consistent with injury at wrists."
+        ],
+        "test_chooser_snippets": [
+          "X-rays are the gold standard initial imaging modality to detect fractures such as distal radius and olecranon fractures.",
+          "Since there is a significant probability (75% combined) of bilateral fractures, imaging both wrists and elbows promptly will confirm or exclude bony injury."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\n- Closed transverse midshaft fracture of the right radius with minimal displacement\n- Contusion/soft tissue injury of the right forearm\n- No other internal organ injury detected on abdominal CT scan\n- Bilateral arm pain likely secondary to trauma from fall but no bony injury identified in the left arm on provided information",
+          "Diagnostic Basis:\n- History: 29-year-old male construction worker fell 10 feet onto outstretched arms with acute onset of severe bilateral arm pain; mechanism suggests distal upper extremity trauma."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is an X-ray of the forearm, specifically focusing on the radius and ulna."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed:  \n- Detailed physical exam findings: swelling, deformity, range of motion, neurovascular status  \n- Exact pain location and characteristics  \n- Imaging: bilateral upper extremity X-rays (wrist, elbow, and forearm)  \n- Motor and sensory neurologic examination  \n- Presence of other injuries or systemic symptoms"
+        ],
+        "test_chooser_snippets": [
+          "**Bilateral upper extremity X-rays (wrist, elbow, forearm)**",
+          "X-rays are the gold standard initial imaging modality to detect fractures such as distal radius and olecranon fractures."
+        ],
+        "final_diagnosis_snippets": [
+          "- Forearm X-ray: Shows transverse midshaft fracture of the radius with minimal displacement; intact ulna; soft tissue swelling confirming localized injury."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "29-year-old male construction worker presents with severe bilateral arm pain after a 10-foot fall onto outstretched arms.",
+    "full_case_details": "29-year-old construction worker is brought to the emergency department after falling 10 ft (3 m) from the scaffolding at a construction site. He reports that he landed on his outstretched arms, which are now in severe pain (10/10 on a numeric scale). He has a history of opioid use disorder and is currently on methadone maintenance treatment. His pulse is 100/min, respirations are 20/min, and blood pressure is 140/90 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. He is diaphoretic and in distress. Physical examination shows a hematoma on the patient's right forearm. The image is an X-ray of the forearm, specifically focusing on the radius and ulna. There is a transverse fracture in the midshaft of the radius with minimal displacement. The cortical bone appears intact around the fracture site, indicating no significant comminution or fragmentation. The alignment of the ulna remains normal without any visible fractures. Soft tissue swelling is present around the fracture site, which is common in such injuries. No other abnormalities are noted in the surrounding bones or joints.. The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and density. No abnormal masses or lesions are visible within these organs. The abdominal aorta and inferior vena cava are clearly seen without any signs of aneurysm or thrombosis. The bowel loops do not show any signs of obstruction or abnormal dilation. There is no evidence of free fluid or air in the peritoneal cavity. The vertebral column appears intact with no fractures or deformities.. The patient requests pain medication.",
+    "ground_truth": "Scheduled short-acting opioid administration"
+  }
+}

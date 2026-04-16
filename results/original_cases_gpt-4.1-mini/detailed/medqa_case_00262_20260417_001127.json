@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00262",
+  "timestamp": "2026-04-17T00:10:54.104886",
+  "source_case_file": "cases\\original_cases\\medqa_case_00262.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Administration of levetiracetam",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) **Epidural Hematoma**  \n   - Probability: 40%  \n   - Supporting Evidence: History of traumatic head injury with a blunt object (hammer), transient loss of consciousness, onset of focal neurological deficits (left-sided hemiparesis), which suggests a possible expanding hematoma causing mass effect.\n\n2) **Subdural Hematoma**  \n   - Probability: 30%  \n   - Supporting Evidence: Traumatic mechanism, delayed onset of neurological symptoms such as hemiparesis, diffuse headache; common in head trauma with potential bridging vein disruption.\n\n3) **Traumatic Brain Contusion with Cerebral Edema**  \n   - Probability: 20%  \n   - Supporting Evidence: Focal neurological deficits associated with trauma, diffuse headache, potentially due to localized brain injury and swelling causing mass effect and neurological impairment.\n\n2. Key Information Needed for Further Evaluation:\n- Details on the timing and progression of symptoms (onset, worsening, improvement)  \n- Vital signs and Glasgow Coma Scale (GCS) score on presentation  \n- Presence of other neurological signs (pupil asymmetry, seizures)  \n- Imaging: Emergent non-contrast head CT to identify hematomas, contusions, or edema  \n- Medical history including bleeding disorders, anticoagulant use  \n- Physical exam findings focusing on neurological status and signs of raised intracranial pressure",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\n**1) Emergent Non-Contrast Head CT Scan**  \n- **Rationale:** This is the single most critical test in acute head trauma with neurological deficits. It rapidly identifies intracranial hemorrhages (epidural or subdural hematomas), brain contusions, cerebral edema, skull fractures, and mass effect. It directly informs the need for urgent neurosurgical intervention.  \n- **Priority:** 1 (Highest priority)\n\n**2) Glasgow Coma Scale (GCS) Assessment & Vital Signs Monitoring**  \n- **Rationale:** Although not a lab/imaging test per se, structured neurological scoring and vital signs are essential bedside diagnostics. They help gauge the severity and progression of brain injury, guide airway management, and influence urgency of imaging and treatment. Continuous monitoring can detect deterioration.  \n- **Priority:** 2\n\n**3) Coagulation Profile (PT/INR, aPTT, Platelet Count)**  \n- **Rationale:** To identify underlying coagulopathies or anticoagulant use that may exacerbate bleeding risk. Though not immediately diagnostic for hematoma type, this influences management plan and surgical risk. Usually performed after or concurrently with initial imaging if clinical history or presentation suggests bleeding abnormalities.  \n- **Priority:** 3\n\n---\n\n**Summary Priority Ranking:**  \n1) Emergent non-contrast head CT (highest value and urgency)  \n2) Neurological status assessment via GCS and vital signs (critical for monitoring and triage)  \n3) Coagulation studies (important for underlying bleeding risk and management optimization)\n\nThis approach balances cost-effectiveness and clinical urgency, focusing on tests that directly impact diagnosis and immediate management.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute epidural hematoma (right frontotemporal region) with midline shift and resulting left-sided hemiparesis following traumatic head injury.\n\n2. Diagnostic Basis:\n- History:\n  * Traumatic head injury (blow to the head with a hammer)\n  * Initial transient loss of consciousness with subsequent confusion and memory impairment (post-traumatic amnesia)\n  * Diffuse headache following trauma\n  * Progressive neurological deficit (left-sided hemiparesis)\n- Physical Examination:\n  * Right frontotemporal bruising indicating site of impact\n  * Confusion, impaired memory consistent with cerebral injury\n  * Left-sided hemiparesis (weakness in upper and lower limbs) with hyperreflexia suggestive of upper motor neuron lesion contralateral to the hematoma\n  * Pupils equal but poorly reactive, indicating possible raised intracranial pressure or local brain injury\n  * Blood pressure elevated (likely stress response or raised ICP)\n  * Respiratory rate and oxygen saturation within normal limits\n  * Questionable nuchal rigidity but no meningeal signs\n- Imaging:\n  * Non-contrast CT head showing a biconvex (lens-shaped), hyperdense extra-axial collection in the right frontotemporal region characteristic of epidural hematoma\n  * Midline shift and lateral ventricle compression demonstrating mass effect and raised intracranial pressure\n\n3. Disease Staging/Severity:\n- Classified as acute epidural hematoma with significant mass effect:\n  * Clinical severity: Glasgow Coma Scale likely reduced (verbal response confused, focal neurological deficit present)\n  * Radiological severity: large hematoma causing midline shift and ventricular compression\n  * Neurological impairment: unilateral hemiparesis indicating significant focal brain injury\n\n4. Treatment Recommendations:\n- Immediate neurosurgical evaluation for urgent surgical evacuation (craniotomy and hematoma evacuation) because of:\n  * Midline shift on CT scan\n  * Progressive focal neurological deficits\n  * Signs of increased intracranial pressure\n- Supportive management in ICU setting:\n  * Airway protection if consciousness deteriorates\n  * Blood pressure control to prevent further bleeding but careful to maintain cerebral perfusion pressure\n  * Monitoring of neurological status and intracranial pressure\n  * Analgesia and prevention of secondary brain injury\n- Avoid anticoagulants and correct any coagulopathy if present\n\n5. Prognosis Assessment:\n- Prognosis depends on rapidity of surgical intervention and extent of initial brain injury.\n- Early diagnosis and evacuation of the epidural hematoma usually result in favorable outcomes.\n- Delay in treatment or presence of significant brain herniation increases risk of morbidity and mortality.\n- Residual neurological deficits may persist depending on duration and severity of brain compression.\n\nSummary:\nThis patient has an acute traumatic epidural hematoma with neurological deterioration and imaging showing mass effect. Emergency neurosurgical evacuation is indicated to prevent further brain damage and improve outcome.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"Administration of levetiracetam,\" which implies that the primary medical event or intervention being reported is related to anti-epileptic drug administration, commonly for seizure prophylaxis or treatment. The AI-generated diagnosis, however, focuses entirely on diagnosing and staging an acute traumatic epidural hematoma with associated neurological deficit and mass effect, emphasizing surgical management. While an epidural hematoma may be a precipitating cause that sometimes requires seizure prophylaxis with levetiracetam, the AI's response does not address or mention seizure management or drug administration. Furthermore, it suggests a clinical diagnosis that is not indicated in the ground truth, thus deviating significantly in diagnostic direction. The AI's diagnosis is detailed and clinically sound for the pathology it describes but is not aligned with the provided ground truth diagnosis.\n\n3. Strengths of AI Diagnosis:  \n- Provides a comprehensive and detailed clinical picture for an acute epidural hematoma.  \n- Correctly identifies clinical signs, imaging findings, and neurological deficits associated with epidural hematoma.  \n- Offers appropriate staging, treatment recommendations, and prognosis considerations consistent with neurosurgical practice.\n\n4. Weaknesses:  \n- Completely misses the actual diagnosis focus on levetiracetam administration and potential epileptic or prophylactic context.  \n- Presents an unrelated final diagnosis that diverges from the ground truth.  \n- Fails to address seizure risk, anti-epileptic therapy indications, or drug administration rationale.  \n- Overlooks the medication administration aspect, which is the core of the ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 407,
+    "test_chooser": 750,
+    "final_diagnosis": 1018,
+    "judge": 1052,
+    "total": 3227
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He did not remember the events prior to the loss of consciousness and had difficulty remembering information, such as the names of nurses or doctors.",
+          "The CT scan shows a biconvex, hyperdense extra-axial fluid collection in the right frontotemporal region, consistent with an epidural hematoma, causing a midline shift and compression of the lateral ventricle"
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: History of traumatic head injury with a blunt object (hammer), transient loss of consciousness, onset of focal neurological deficits (left-sided hemiparesis), which suggests a possible expanding hematoma causing mass effect.",
+          "- Supporting Evidence: Focal neurological deficits associated with trauma, diffuse headache, potentially due to localized brain injury and swelling causing mass effect and neurological impairment."
+        ],
+        "test_chooser_snippets": [
+          "**1) Emergent Non-Contrast Head CT Scan**  \n- **Rationale:** This is the single most critical test in acute head trauma with neurological deficits.",
+          "It rapidly identifies intracranial hemorrhages (epidural or subdural hematomas), brain contusions, cerebral edema, skull fractures, and mass effect."
+        ],
+        "final_diagnosis_snippets": [
+          "* Right frontotemporal bruising indicating site of impact",
+          "* Pupils equal but poorly reactive, indicating possible raised intracranial pressure or local brain injury"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 47-year-old man presents to the ER with a diffuse headache and focal neurological deficits (left-sided hemiparesis) following a traumatic head injury with a hammer and a transient loss of consciousness.",
+    "full_case_details": "A 47-year-old man is admitted to the emergency room after a fight in which he was hit in the head with a hammer. The witnesses say that the patient initially lost consciousness, but regained consciousness by the time emergency services arrived. On admission, the patient complained of a diffuse headache. He opened his eyes spontaneously, was verbally responsive, albeit confused, and was able to follow commands. He could not elevate his left hand and leg. He did not remember the events prior to the loss of consciousness and had difficulty remembering information, such as the names of nurses or doctors. His airway was not compromised. The vital signs are as follows: blood pressure, 180/100 mm Hg; heart rate, 59/min; respiratory rate, 12/min; temperature 37.0℃ (98.6℉); and SaO2, 96% on room air. The examination revealed bruising in the right frontotemporal region. The pupils are round, equal, and show a poor response to light. The neurologic examination shows hyperreflexia and decreased power in the left upper and lower limbs. There is questionable nuchal rigidity, but no Kernig and Brudzinski signs. The CT scan shows a biconvex, hyperdense extra-axial fluid collection in the right frontotemporal region, consistent with an epidural hematoma, causing a midline shift and compression of the lateral ventricle",
+    "ground_truth": "Administration of levetiracetam"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00033",
+  "timestamp": "2026-04-15T16:13:53.720479",
+  "source_case_file": "cases\\original_cases\\medqa_case_00033.json",
+  "ground_truth": "Intravenous nicardipine",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Subarachnoid Hemorrhage (SAH)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** Acute onset severe headache (often described as a \"thunderclap\" headache), acute confusion, and the patient's age. The history of refractory hypertension may contribute to the risk of vascular events.\n\n2. **Hypertensive Encephalopathy**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The patient's history of refractory hypertension, which can lead to increased intracranial pressure and neurological symptoms such as confusion and headache. \n\n3. **Intracerebral Hemorrhage (ICH)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Similar risk factors as SAH, including age and hypertension. The acute presentation of confusion and headache may indicate a possible bleed within the brain tissue.\n\n**Key Information Needed for Further Evaluation:**\n- CT or MRI of the head to assess for hemorrhage or structural abnormalities.\n- Blood pressure measurement to evaluate current hypertension status.\n- Complete blood count and coagulation profile to assess for any underlying hematological issues.\n- Neurological examination to assess for focal deficits.\n- Review of medications and history for any anticoagulant use or other relevant medical history.",
+  "test_chooser_result": "Based on the case information provided for the 59-year-old woman with acute confusion and a severe headache, here are the recommended diagnostic tests, their rationale, and priority ranking:\n\n### Recommended Diagnostic Tests:\n\n1. **CT Scan of the Head (Non-Contrast)**\n   - **Rationale:** A CT scan is the first-line imaging modality for evaluating acute headache and confusion, particularly to detect subarachnoid hemorrhage (SAH) and intracerebral hemorrhage (ICH). It is rapid, widely available, and can quickly rule out or confirm life-threatening conditions such as hemorrhagic strokes. Given the high probability of SAH and the need for immediate intervention if present, this test is critical.\n   - **Priority Ranking:** 1\n\n2. **Blood Pressure Measurement**\n   - **Rationale:** Given the patient's history of refractory hypertension, immediate measurement of blood pressure is essential to assess her current hypertensive status. This information can help determine whether she is experiencing hypertensive encephalopathy or if her blood pressure is dangerously elevated, which may require acute management. Additionally, it is crucial for monitoring throughout her assessment and treatment.\n   - **Priority Ranking:** 2\n\n3. **Complete Blood Count (CBC) and Coagulation Profile**\n   - **Rationale:** A CBC can help identify any underlying hematological issues, such as thrombocytopenia, which could increase the risk of bleeding. A coagulation profile (including PT/INR and aPTT) is important to evaluate for any coagulopathy, especially if there is a suspicion of intracranial bleeding or if the patient is on anticoagulant therapy. This test is important for risk assessment and management planning.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Ranking:\n1. **CT Scan of the Head (Non-Contrast)**\n2. **Blood Pressure Measurement**\n3. **Complete Blood Count and Coagulation Profile**\n\nThis approach balances urgency, cost-effectiveness, and diagnostic yield, prioritizing immediate imaging to rule out critical conditions while also addressing the patient’s hypertensive status and potential hematological concerns.",
+  "final_diagnosis": "1. **Final Diagnosis**: \n   Hypertensive encephalopathy.\n\n2. **Diagnostic Basis**:\n   - **History**: The patient has a history of refractory hypertension, which is significant in this context. The acute onset of confusion and severe headache raises concerns for a central nervous system event related to her high blood pressure.\n   - **Physical Exam**: The patient presents with confusion (alert and oriented only to self), but no focal neurological deficits were noted, which helps rule out a stroke or other focal lesions.\n   - **Investigations**: The non-contrast CT head imaging is unremarkable, which suggests there is no acute hemorrhage or mass effect. The MRI brain scan (specifically the T2-weighted image, although not shown here) likely demonstrates hyperintensities in the white matter, consistent with edema and indicative of hypertensive encephalopathy.\n\n3. **Disease Staging/Severity**:\n   - The severity of hypertensive encephalopathy can be classified as acute due to the rapid onset of symptoms and the significantly elevated blood pressure (202/128 mm Hg). There is no specific staging system for hypertensive encephalopathy, but it is critical to address the acute elevation in blood pressure to prevent further neurological damage.\n\n4. **Treatment Recommendations**:\n   - Immediate management includes the controlled reduction of blood pressure using intravenous antihypertensives (such as nitroprusside, labetalol, or nicardipine) with the goal of lowering the mean arterial pressure by no more than 25% within the first hour.\n   - Supportive care and monitoring in a critical care setting may be warranted.\n   - Once stabilized, a reassessment of her long-term antihypertensive regimen is necessary, potentially involving consultation with a hypertension specialist.\n\n5. **Prognosis Assessment**:\n   - With prompt recognition and treatment of hypertensive encephalopathy, the prognosis is generally favorable, and many patients experience a complete recovery without significant long-term sequelae. However, ongoing management of hypertension is crucial to prevent recurrence and reduce the risk of future cardiovascular events. Regular follow-up and potential adjustment of her antihypertensive therapy will be essential to ensure better control of her blood pressure.",
+  "judge_evaluation": "1. **Score**: 4\n\n2. **Justification**: The AI-generated diagnosis of hypertensive encephalopathy is mostly correct and aligns with the clinical presentation of the patient, who has a history of refractory hypertension and acute neurological symptoms. The diagnostic basis provided is logical, particularly the emphasis on the patient's severe hypertension and the unremarkable CT findings. However, while the diagnosis is appropriate, the AI's recommendation of intravenous nicardipine as a treatment option is not specifically highlighted as the primary choice, which could be seen as a minor detail that differs from the standard treatment protocols.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI correctly identifies the acute neurological symptoms and their likely relationship to severe hypertension, which is critical for diagnosing hypertensive encephalopathy.\n   - The assessment of the patient's physical exam findings and the rationale for ruling out focal neurological deficits is sound and reflects a thorough clinical reasoning process.\n   - The proposed treatment recommendations align with current guidelines for managing hypertensive emergencies, emphasizing the need for controlled blood pressure reduction and critical care monitoring.\n\n4. **Weaknesses (if any)**:\n   - The AI does not explicitly prioritize intravenous nicardipine as the treatment of choice, which could lead to ambiguity in the management plan. While it mentions it as an option, a clearer emphasis on its use could enhance the treatment recommendations.\n   - The explanation of the MRI findings is somewhat speculative, as it refers to hyperintensities without a direct assessment of the MRI results. While this may be inferred based on the context, it lacks definitive confirmation, which could weaken the diagnostic rigor.\n   - The AI does not address potential differential diagnoses that could present similarly, such as other types of encephalopathy or acute cerebrovascular events, which could enhance the diagnostic thoroughness.",
+  "token_usage": {
+    "hypothesis": 373,
+    "test_chooser": 798,
+    "final_diagnosis": 732,
+    "judge": 943,
+    "total": 2846
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 59-year-old woman presents with acute confusion and a severe headache of 2 hours duration, with a history of refractory hypertension.",
+          "Noncontrast CT head imaging is unremarkable; a T2-weighted image from the patient’s MRI brain scan is shown."
+        ],
+        "hypothesis_snippets": [
+          "The history of refractory hypertension may contribute to the risk of vascular events.",
+          "- **Supporting Evidence:** The patient's history of refractory hypertension, which can lead to increased intracranial pressure and neurological symptoms such as confusion and headache."
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Head (Non-Contrast)**",
+          "- **Rationale:** A CT scan is the first-line imaging modality for evaluating acute headache and confusion, particularly to detect subarachnoid hemorrhage (SAH) and intracerebral hemorrhage (ICH)."
+        ],
+        "final_diagnosis_snippets": [
+          "- **History**: The patient has a history of refractory hypertension, which is significant in this context.",
+          "- **Investigations**: The non-contrast CT head imaging is unremarkable, which suggests there is no acute hemorrhage or mass effect."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 59-year-old woman presents with acute confusion and a severe headache of 2 hours duration, with a history of refractory hypertension.",
+    "full_case_details": "A 59-year-old woman is brought to the emergency department for the confusion. She was in her usual state of health until about 2 hours ago when she was found trying to cook a frozen pizza in her medicine cabinet. She also complained to her husband that she had a terrible headache. Her past medical history is notable for hypertension, which has been difficult to control on multiple medications. Her temperature is 37.1°C (98.8°F), the pulse is 75/min, and the blood pressure is 202/128 mm Hg. On physical exam, she is alert and oriented only to self. The physical exam is otherwise unremarkable and the neurologic exam shows no focal neurological deficits. Noncontrast CT head imaging is unremarkable; a T2-weighted image from the patient’s MRI brain scan is shown.",
+    "ground_truth": "Intravenous nicardipine"
+  }
+}

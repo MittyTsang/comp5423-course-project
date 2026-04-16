@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00138",
+  "timestamp": "2026-04-16T15:56:03.048073",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00138.json",
+  "model": "gpt-4o",
+  "ground_truth": "Ureteroscopy",
+  "hypothesis_result": "**Differential Diagnoses:**\n\n1. **Urolithiasis (Kidney Stone)**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** Colicky left flank pain is characteristic of kidney stones, often causing intense discomfort. Nausea is a common associated symptom due to visceral pain. The acute nature of the onset and the location of the pain strongly suggest this diagnosis, especially considering the patient's age and typical risk factors.\n\n2. **Pyelonephritis**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** This condition can present with flank pain and nausea, though typically accompanied by fever and urinary symptoms like dysuria or frequency. The lack of fever and potential urinary signs reduces the probability but still warrants consideration given the acute presentation.\n\n3. **Acute Diverticulitis**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** While left lower quadrant pain is more indicative, colicky abdominal pain can occur in diverticulitis. Nausea is also possible. The probability remains lower due to the prominence of flank pain without gastrointestinal symptoms commonly associated with diverticulitis.\n\n**Key Information Needed for Further Evaluation:**\n\n- **History:** Recent urinary changes (frequency, urgency, hematuria), previous history of kidney stones, gastrointestinal symptoms.\n- **Physical Examination:** Vital signs, presence of fever, abdominal tenderness (location and characteristics), costovertebral angle tenderness.\n- **Diagnostic Tests:** Urinalysis (looking for hematuria, pyuria), imaging (abdominal CT or ultrasound), CBC and serum creatinine levels to evaluate kidney function and signs of infection.\n",
+  "test_chooser_result": "Based on the information provided and considering the differential diagnoses, the most valuable diagnostic tests for this patient's presentation are as follows:\n\n1. **Non-contrast Computed Tomography (CT) of the Abdomen and Pelvis**\n   - **Rationale:** A non-contrast CT scan is the gold standard for confirming the presence of urolithiasis (kidney stones). It provides detailed imaging of the urinary tract, allowing for visualization of stones and assessing their size and location. This test can also help differentiate between other potential causes of flank pain, such as diverticulitis or pyelonephritis, through incidental findings. Given the 70% probability estimate of kidney stones, this test is the most direct and effective approach for diagnosis.\n   - **Priority Ranking:** 1\n\n2. **Urinalysis**\n   - **Rationale:** Urinalysis is a cost-effective and quick test to assess for hematuria, which is commonly associated with kidney stones. Additionally, the presence of pyuria and bacteriuria can suggest infection, which could indicate pyelonephritis. This test provides immediate clues that can guide further management and testing.\n   - **Priority Ranking:** 2\n\n3. **Complete Blood Count (CBC) and Serum Creatinine Levels**\n   - **Rationale:** While not specific, these lab tests can provide supportive information. CBC can help identify signs of infection, such as leukocytosis, which would be more consistent with pyelonephritis or diverticulitis, assisting in narrowing down the differential diagnosis. Serum creatinine levels will help assess kidney function in the presence of potential obstruction or infection.\n   - **Priority Ranking:** 3\n\nThese tests should provide a comprehensive understanding of the underlying cause of the patient's symptoms, effectively ruling out or confirming the most probable diagnosis of kidney stones while considering other conditions. Given the high probability of urolithiasis, the non-contrast CT scan remains the top priority for immediate and accurate diagnosis.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Ureteral colic secondary to a likely left renal calculus.\n\n2. **Diagnostic Basis:**\n   - **History:** The patient presents with acute-onset, severe, colicky left flank pain accompanied by nausea. The description of the pain and the history of nephrolithiasis suggest a calculus in the urinary tract.\n   - **Physical Examination:** Severe left costovertebral angle tenderness is indicative of a renal origin for the pain, possibly due to obstruction.\n   - **Investigations:**\n     - **Urinalysis:** Gross hematuria is commonly associated with nephrolithiasis as stones cause irritation and damage to the ureteral lining.\n     - **CT Scan of the Abdomen:** Given no mention of stones or hydronephrosis on the scan, the stone may be small or recent, potentially located in the ureter or bladder. The normal appearance of other abdominal structures supports the exclusion of alternative diagnoses such as acute appendicitis or diverticulitis.\n\n3. **Disease Staging/Severity:**\n   - Assuming no hydronephrosis or visible large stones on CT suggests the stone may be small or has not yet caused significant urinary obstruction. The patient's stable vital signs indicate no systemic involvement, suggesting a localized issue at this time.\n\n4. **Treatment Recommendations:**\n   - **Analgesia:** Continue with NSAIDs or opioids as required for pain control.\n   - **Hydration:** Encourage oral or IV fluids to facilitate stone passage.\n   - **Medical Expulsive Therapy:** Consider alpha-blockers like tamsulosin to facilitate stone passage.\n   - **Follow-up Imaging:** If the patient does not pass the stone or symptoms worsen, repeat imaging or further urological evaluation may be necessary.\n   - **Referral:** If stone passage is problematic or if further complications arise, refer to urology for possible intervention, such as lithotripsy or ureteroscopy.\n\n5. **Prognosis Assessment:**\n   - The prognosis is generally favorable for small ureteral stones <5mm, with a high likelihood of spontaneous passage within weeks. With appropriate pain management and medical therapy, the patient should experience symptom amelioration. Regular monitoring and follow-up care are essential to ensure no complications develop, such as recurrent stone formation or urinary tract infections.",
+  "judge_evaluation": "1. Score: 3 - Partially correct\n\n2. Justification:\n   The AI-generated diagnosis correctly identifies the symptomatology and clinical findings suggestive of ureteral colic due to a probable renal calculus. However, it does not align with the ground truth diagnosis of ureteroscopy, which implies an interventional procedure for direct examination and possibly treatment of conditions such as ureteral stones. The AI-generated diagnosis accurately captures a likely scenario leading to the need for ureteroscopy, but it misses recognition of the procedure as the final diagnosis.\n\n3. Strengths of AI diagnosis:\n   - The AI correctly interprets the clinical signs and symptoms aligning with ureteral colic secondary to nephrolithiasis.\n   - Insightfully addresses diagnostic tests and results, like the absence of large stones or hydronephrosis on CT, indicative of early or small stone obstruction.\n   - Comprehensive in treatment recommendations, covering pain management, medical expulsive therapy, and considerations for follow-up.\n\n4. Weaknesses:\n   - The differentiation between a clinical condition (ureteral colic due to renal calculus) and a procedural diagnosis (ureteroscopy) was not made, failing to match the ground truth.\n   - Assumption of a non-visible stone on the CT scan without more definitive imaging data may overlook the exact reason for recommending ureteroscopy.\n   - Limited emphasis on the role of ureteroscopy as a diagnostic and therapeutic intervention, potentially necessary if calculi do not spontaneously pass or if complications arise.",
+  "token_usage": {
+    "hypothesis": 437,
+    "test_chooser": 832,
+    "final_diagnosis": 845,
+    "judge": 896,
+    "total": 3010
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the abdomen.",
+          "The bladder appears distended and there are no visible signs of obstruction or abnormal masses in the surrounding tissues.",
+          "The intestines show normal gas patterns without any signs of dilation or obstruction."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Colicky left flank pain is characteristic of kidney stones, often causing intense discomfort.",
+          "The acute nature of the onset and the location of the pain strongly suggest this diagnosis, especially considering the patient's age and typical risk factors."
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Computed Tomography (CT) of the Abdomen and Pelvis**",
+          "- **Rationale:** A non-contrast CT scan is the gold standard for confirming the presence of urolithiasis (kidney stones)."
+        ],
+        "final_diagnosis_snippets": [
+          "The description of the pain and the history of nephrolithiasis suggest a calculus in the urinary tract.",
+          "- **Physical Examination:** Severe left costovertebral angle tenderness is indicative of a renal origin for the pain, possibly due to obstruction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 57-year-old man presents with acute-onset nausea and severe, colicky left flank pain starting 10 hours ago.",
+    "full_case_details": "A 57-year-old man presents with acute-onset nausea and left flank pain. He says his symptoms suddenly started 10 hours ago and have not improved. He describes the pain as severe, colicky, intermittent, and localized to the left flank. The patient denies any fever, chills, or dysuria. His past medical history is significant for nephrolithiasis, incidentally diagnosed 10 months ago on a routine ultrasound, for which he has not been treated. His family history is unremarkable. The patient is afebrile, and his vital signs are within normal limits. On physical examination, he is writhing in pain and moaning. Severe left costovertebral angle tenderness is noted. Gross hematuria is present on urinalysis. The image is a CT scan of the abdomen. The bladder appears distended and there are no visible signs of obstruction or abnormal masses in the surrounding tissues. The intestines show normal gas patterns without any signs of dilation or obstruction. The liver, spleen, and kidneys appear normal with no visible lesions or abnormalities. The vertebral column shows normal alignment and density. There are no signs of free fluid or air in the abdominal cavity.. Initial management, consisting of IV fluid resuscitation, antiemetics, and analgesia, is administered.",
+    "ground_truth": "Ureteroscopy"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00142",
+  "timestamp": "2026-04-16T15:56:10.192294",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00142.json",
+  "model": "gpt-4o",
+  "ground_truth": "Reduce the dosage of anti-seizure medication",
+  "hypothesis_result": "**Differential Diagnosis List:**\n\n1. **Recurrent Cerebrovascular Accident (Stroke)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient has a history of cerebrovascular accident (CVA), putting her at heightened risk for recurrent strokes. The sudden onset of slurred speech, diplopia, and dizziness is consistent with ischemic or hemorrhagic stroke affecting areas like the brainstem or cerebellum.\n\n2. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** TIAs present with sudden-onset neurological symptoms that are usually temporary but may last up to 24 hours. Her symptoms of slurred speech, diplopia, and dizziness suggest possible transient cerebral or ocular ischemia, especially given her past stroke history.\n\n3. **Vertebrobasilar Insufficiency**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Vertebrobasilar insufficiency can cause symptoms like dizziness, diplopia, and dysarthria due to reduced blood flow to parts of the brain supplied by the vertebrobasilar artery system. Her symptoms could be related to brief episodes of reduced blood flow in these areas.\n\n**Key Information Needed for Further Evaluation:**\n1. Detailed neurological examination to assess focal deficits and determine the severity and localization of symptoms.\n2. Neuroimaging (e.g., CT scan, MRI) to identify acute stroke, TIA evidence, or other structural issues.\n3. Vascular studies, including carotid and vertebral artery Doppler or MRA, to check for vessel occlusion or stenosis.\n4. EKG and cardiac monitoring to assess for arrhythmias or embolic sources.\n5. Review of current medications and any recent changes, given possible medication interaction effects.\n6. Laboratory tests for metabolic or infectious causes, including blood glucose, electrolytes, and complete blood count.",
+  "test_chooser_result": "Given the clinical presentation and differential diagnoses, the most valuable diagnostic tests should be selected based on their ability to provide rapid and definitive information to either confirm or exclude the most likely diagnoses. Here are the recommendations:\n\n1. **MRI of the Brain with Diffusion-Weighted Imaging (DWI)**\n   - **Rationale:** An MRI with DWI is highly sensitive for detecting acute ischemic changes and can differentiate between stroke and TIA by identifying recent infarctions that may not be visible on a CT scan. This is crucial for early diagnosis and management, especially considering the high probability (40%) of a recurrent stroke.\n   - **Priority Ranking:** 1\n\n2. **CT Angiography (CTA) of the Head and Neck**\n   - **Rationale:** CTA provides detailed images of the blood vessels, including the vertebrobasilar system. It is instrumental in identifying vascular abnormalities like occlusions or stenoses associated with vertebrobasilar insufficiency (20% probability) and can help in evaluating the source of her symptoms related to TIA (30% probability). Given the possible urgency of vascular intervention, this test is highly valuable.\n   - **Priority Ranking:** 2\n\n3. **EKG and Continuous Cardiac Monitoring (Telemetry)**\n   - **Rationale:** Cardiac monitoring is essential for detecting arrhythmias, such as atrial fibrillation, which could serve as an embolic source leading to stroke or TIA. As this involves relatively low cost and is non-invasive, it complements findings from neuroimaging and can guide secondary prevention.\n   - **Priority Ranking:** 3\n\nThese tests provide a comprehensive evaluation of both structural brain changes and vascular abnormalities, addressing the most serious and probable conditions first. The cost-effectiveness is maximized by the high likelihood of yielding actionable information that directly informs urgent treatment decisions.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - The most likely diagnosis for this patient is Wernicke's Encephalopathy.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient's history of poor nutrition due to depression, compounded by the recent increase in paroxetine, suggests possible nutritional deficiencies.\n     - The presence of slurred speech, diplopia, and dizziness develops acutely, which aligns with Wernicke's Encephalopathy presentation.\n   \n   - **Physical Exam:**\n     - The patient exhibits nystagmus and an ataxic gait, classic signs of Wernicke’s Encephalopathy.\n     - Confusion in mental status is consistent with the diagnosis and could be seen as part of an \"encephalopathy\" picture.\n   \n   - **Investigations:**\n     - The CT scan findings show an old infarct in the left temporal lobe but no acute changes that can explain her current acute symptoms. This suggests her current presentation is not due to a new CVA.\n     - The absence of hemorrhage or mass effect and normal ventricles/sulci further support a non-structural cause for the acute presentation.\n\n3. **Disease Staging/Severity:**\n   - Wernicke's Encephalopathy is an acute and emergent condition. Its severity is related to the degree of neurologic impairment present. In this case, the patient is showing the classic triad of symptoms (ocular disturbance, confusion, and ataxia), indicating a typical presentation that requires immediate intervention.\n\n4. **Treatment Recommendations:**\n   - Immediate administration of intravenous thiamine (Vitamin B1), as oral absorption can be inadequate for acute encephalopathy cases.\n   - Ensure adequate nutrition and hydration.\n   - Monitor neurological status and correct any electrolyte imbalances if present.\n   - Transition to oral thiamine after initial IV treatment as the patient's condition stabilizes.\n   - Evaluate and manage underlying causes leading to nutritional deficiencies, including her depression and potential medication review.\n\n5. **Prognosis Assessment:**\n   - With timely and appropriate treatment, the symptoms of Wernicke's Encephalopathy can be significantly improved; however, any delay in treatment can lead to irreversible damage, particularly memory issues progressing to Korsakoff syndrome.\n   - Given the patient’s frailty and medical history, close follow-up and comprehensive nutritional management will be essential to prevent recurrence or further complications.\n   - The prognosis is good if treated promptly, but with potential risks of long-term cognitive deficits if the condition is not adequately addressed immediately.",
+  "judge_evaluation": "1. **Score (1-5):** 2\n\n2. **Justification:**\n   The AI-generated diagnosis of Wernicke's Encephalopathy (WE) is not aligned with the ground truth diagnosis of \"Reduce the dosage of anti-seizure medication.\" This suggests a significant misalignment in the foundational diagnosis. While the AI has performed an in-depth analysis of the symptoms that could resemble WE, it failed to incorporate or recognize the relevance of anti-seizure medication dosage in the presentation of the patient's symptoms. Therefore, the AI diagnosis is directed incorrectly when considering the ground truth provided.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI did provide a comprehensive evaluation of common symptoms associated with Wernicke's Encephalopathy, such as ocular disturbances, ataxia, and confusion. \n   - It thoroughly outlined a treatment strategy for WE, emphasizing the urgency and methodology, including the administration of intravenous thiamine.\n   - The diagnostic basis considered a multifaceted approach, evaluating the patient’s history, physical exam, and available investigations for possible deficiencies or conditions.\n\n4. **Weaknesses:**\n   - The primary weakness lies in ignoring the impact of anti-seizure medications on the patient’s condition, which was the correct area of focus according to the ground truth diagnosis. It did not address how anti-seizure medication adjustments could relate to the patient's acute symptoms.\n   - The AI did not explore differential diagnoses beyond Wernicke’s Encephalopathy, which might have included evaluating medication side effects or interactions that could cause similar neurological symptoms.\n   - It failed to consider that slurred speech and dizziness could be side effects of certain medications or reflect an overdose/toxicity issue, which might necessitate a dosage reduction.\n   - The AI's identification and recommendation are not congruent with the given ground truth, leading to a major diagnostic oversight.",
+  "token_usage": {
+    "hypothesis": 496,
+    "test_chooser": 864,
+    "final_diagnosis": 842,
+    "judge": 1031,
+    "total": 3233
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The scan shows a hypodense area in the left temporal lobe, which could be indicative of an old infarct or encephalomalacia.",
+          "There are no signs of acute hemorrhage or mass effect."
+        ],
+        "hypothesis_snippets": [
+          "The sudden onset of slurred speech, diplopia, and dizziness is consistent with ischemic or hemorrhagic stroke affecting areas like the brainstem or cerebellum.",
+          "Neuroimaging (e.g., CT scan, MRI) to identify acute stroke, TIA evidence, or other structural issues."
+        ],
+        "test_chooser_snippets": [
+          "Given the clinical presentation and differential diagnoses, the most valuable diagnostic tests should be selected based on their ability to provide rapid and definitive information to either confirm or exclude the most likely diagnoses.",
+          "- **Rationale:** An MRI with DWI is highly sensitive for detecting acute ischemic changes and can differentiate between stroke and TIA by identifying recent infarctions that may not be visible on a CT scan."
+        ],
+        "final_diagnosis_snippets": [
+          "- Confusion in mental status is consistent with the diagnosis and could be seen as part of an \"encephalopathy\" picture.",
+          "- The CT scan findings show an old infarct in the left temporal lobe but no acute changes that can explain her current acute symptoms."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old woman with a history of CVA presents with slurred speech, diplopia, and dizziness for eight hours.",
+    "full_case_details": "A 78-year-old woman with a history of cerebrovascular accident (CVA) presents to the emergency department with slurred speech, diplopia and dizziness that has persisted for eight hours. Upon further questioning you find that since her CVA one year ago, she has struggled with depression and poor nutrition. Her dose of paroxetine has been recently increased. Additionally, she is on anti-seizure prophylaxis due to sequelae from her CVA. The image is a CT scan of the brain. The scan shows a hypodense area in the left temporal lobe, which could be indicative of an old infarct or encephalomalacia. There are no signs of acute hemorrhage or mass effect. The ventricles and sulci appear normal, suggesting there is no significant atrophy or hydrocephalus. The midline structures are intact without any shift.. Vital signs are within normal limits. On physical exam you find the patient appears frail. She is confused and has nystagmus and an ataxic gait.",
+    "ground_truth": "Reduce the dosage of anti-seizure medication"
+  }
+}

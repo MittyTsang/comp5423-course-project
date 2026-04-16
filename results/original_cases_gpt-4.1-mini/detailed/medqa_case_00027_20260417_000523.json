@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00027",
+  "timestamp": "2026-04-17T00:04:54.307556",
+  "source_case_file": "cases\\original_cases\\medqa_case_00027.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Boerhaave syndrome",
+  "hypothesis_result": "1. Differential Diagnoses:\n\na) Boerhaave Syndrome (Spontaneous Esophageal Rupture)  \n- Probability: 50%  \n- Supporting evidence: Forceful vomiting in an alcoholic; sudden onset chest pain post-emesis; classic presentation in middle-aged males with alcohol use.\n\nb) Mallory-Weiss Tear  \n- Probability: 30%  \n- Supporting evidence: History of persistent vomiting; risk increased with alcohol abuse; typically presents with hematemesis but may have chest discomfort.\n\nc) Acute Myocardial Infarction  \n- Probability: 15%  \n- Supporting evidence: Chest pain after vomiting; alcohol use is a cardiovascular risk factor; need to exclude cardiac cause due to overlapping symptoms.\n\n2. Key Information Needed for Further Evaluation:  \n- Characterization of chest pain (quality, radiation, relation to breathing or swallowing)  \n- Presence of subcutaneous emphysema or signs of mediastinitis  \n- Vital signs and hemodynamic stability  \n- Evidence of hematemesis or melena  \n- ECG and cardiac enzymes to rule out myocardial ischemia  \n- Chest X-ray and/or CT scan to detect pneumomediastinum, pleural effusion, or mediastinal air  \n- Esophagram with water-soluble contrast if rupture suspected  \n- Laboratory studies including CBC, electrolytes, and coagulation profile",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnoses, here are the most valuable diagnostic tests to prioritize:\n\n---\n\n**1. Chest X-ray (CXR)**  \n- **Rationale:**  \n  - First-line, non-invasive, cost-effective imaging to detect indirect signs of esophageal rupture such as pneumomediastinum, pleural effusion (often left-sided), or subcutaneous emphysema.  \n  - Can also suggest alternative diagnoses (e.g., pneumonia, pneumothorax) and initial cardiac silhouette assessment.  \n- **Priority:** #1 (Immediate, low cost, critically informative)  \n\n---\n\n**2. Electrocardiogram (ECG) + Cardiac Enzymes (e.g., Troponin I/T)**  \n- **Rationale:**  \n  - Chest pain differential always must prioritize excluding acute myocardial infarction, especially in a patient with risk factors such as alcohol abuse.  \n  - ECG is rapid, bedside, inexpensive, and can detect ischemic changes.  \n  - Cardiac enzymes confirm/exclude myocardial injury.  \n- **Priority:** #2 (Urgent to exclude life-threatening cardiac causes)  \n\n---\n\n**3. Contrast Esophagram with Water-Soluble Contrast (e.g., Gastrografin)**  \n- **Rationale:**  \n  - Gold standard to detect and localize esophageal perforation (Boerhaave syndrome).  \n  - After initial stabilization and imaging (CXR), this test confirms diagnosis and guides surgical management.  \n  - Water-soluble contrast chosen first over barium to prevent mediastinal contamination in case of perforation.  \n- **Priority:** #3 (Diagnostic confirmation after ruling out cardiac etiologies and initial imaging)  \n\n---\n\n### Summary Priority Ranking:\n\n| Priority | Test                                   | Purpose                                         |\n|----------|--------------------------------------|------------------------------------------------|\n| 1        | Chest X-ray                          | Detect pneumomediastinum, pleural effusion     |\n| 2        | ECG + Cardiac enzymes                | Rule out acute myocardial infarction            |\n| 3        | Water-soluble contrast esophagram   | Confirm esophageal rupture and guide treatment |\n\n---\n\nThis sequence balances cost-effectiveness, clinical urgency, and diagnostic yield. If chest X-ray is strongly suggestive of rupture or clinical condition deteriorates, proceed urgently to esophagram and surgical consultation.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nSpontaneous (Boerhaave) esophageal rupture.\n\n2. **Diagnostic Basis:**  \n- **History:**  \n  - Forceful and persistent vomiting following heavy alcohol intake, a classic precipitating event for Boerhaave syndrome.  \n  - Subsequent onset of severe, sharp chest pain.  \n- **Physical Examination:**  \n  - Toxic appearance indicating systemic inflammatory response or sepsis.  \n  - Tachycardia (pulse 107/min) and hypotension (BP 90/68 mm Hg) consistent with early shock.  \n  - Neck fullness and subcutaneous emphysema suggested by the \"crunching, rasping sound\" on chest auscultation (Hamman’s sign), indicating mediastinal air.  \n- **Investigations:**  \n  - Upright chest X-ray revealing free mediastinal air (pneumomediastinum), a hallmark of transmural esophageal perforation.  \n\n3. **Disease Staging/Severity:**  \n- The patient is presenting with acute esophageal rupture with evidence of mediastinal contamination and systemic toxicity (toxic appearance, hypotension, tachycardia). This represents a severe, emergent stage of the disease requiring immediate intervention.\n\n4. **Treatment Recommendations:**  \n- **Initial stabilization:**  \n  - Secure airway, breathing, and circulation; oxygen supplementation.  \n  - IV fluid resuscitation for hypotension.  \n  - Broad-spectrum intravenous antibiotics targeting oral flora including anaerobes to prevent mediastinitis and sepsis.  \n- **Definitive management:**  \n  - Urgent surgical consultation for primary surgical repair of the esophageal perforation if within 24 hours; this is the preferred treatment to prevent morbidity and mortality.  \n  - If surgery is contraindicated or delayed, consider endoscopic stenting as a temporizing measure.  \n  - Nutritional support via parenteral nutrition or feeding distal to the perforation.  \n- Avoid oral intake until perforation is confirmed to be sealed and healing begins.\n\n5. **Prognosis Assessment:**  \n- The prognosis depends heavily on the time elapsed from perforation to intervention; early diagnosis and surgical repair within 24 hours significantly improve survival rates.  \n- Delay increases risk of mediastinitis, sepsis, multi-organ failure, and mortality rates can exceed 20-40%.  \n- Given the patient’s hemodynamic instability and toxic appearance, aggressive supportive care and prompt surgical management are critical for survival.\n\n**Summary:** The patient most likely has Boerhaave syndrome evidenced by forceful vomiting prior to sudden chest pain, subcutaneous emphysema, and mediastinal air on imaging. This is a surgical emergency requiring rapid diagnosis, supportive care, and definitive treatment to improve outcomes.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis precisely identifies Boerhaave syndrome as the underlying pathology and accurately captures the classic clinical scenario, physical findings, diagnostic imaging, staging, therapeutic approach, and prognosis. The diagnostic reasoning is methodical and aligns with established medical knowledge. The management plan is consistent with current standards emphasizing early diagnosis, stabilization, and urgent surgical intervention.\n\n3. Strengths of AI diagnosis:  \n- Clear identification of the key precipitating event (forceful vomiting after alcohol intake) and classical signs (Hamman’s sign, subcutaneous emphysema).  \n- Accurate interpretation of imaging findings as definitive evidence for transmural esophageal rupture.  \n- Comprehensive clinical assessment including hemodynamics and systemic toxicity.  \n- Detailed and appropriate treatment recommendations, including initial stabilization and definitive management options.  \n- Well-articulated prognosis with emphasis on timing of intervention and potential complications.  \n- Logical, structured, and thorough presentation enhancing clarity and clinical relevance.\n\n4. Weaknesses (if any):  \n- No significant weaknesses identified. The AI diagnosis covers all critical aspects without omission or inaccuracy.  \n- Minor opportunity could be to briefly mention differential diagnoses excluded or potential diagnostic modalities (e.g., contrast esophagography or CT esophagography) to confirm perforation, but this omission does not detract from the correctness or completeness of the diagnosis.",
+  "token_usage": {
+    "hypothesis": 369,
+    "test_chooser": 842,
+    "final_diagnosis": 834,
+    "judge": 965,
+    "total": 3010
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "c) Acute Myocardial Infarction  \n- Probability: 15%  \n- Supporting evidence: Chest pain after vomiting; alcohol use is a cardiovascular risk factor; need to exclude cardiac cause due to overlapping symptoms.",
+          "Key Information Needed for Further Evaluation:  \n- Characterization of chest pain (quality, radiation, relation to breathing or swallowing)  \n- Presence of subcutaneous emphysema or signs of mediastinitis  \n- Vital signs and hemodynamic stability  \n- Evidence of hematemesis or melena  \n- ECG and cardiac enzymes to rule out myocardial ischemia  \n- Chest X-ray and/or CT scan to detect pneumomediastinum, pleural effusion, or mediastinal air  \n- Esophagram with water-soluble contrast if rupture suspected  \n- Laboratory studies including CBC, electrolytes, and coagulation profile"
+        ],
+        "test_chooser_snippets": [
+          "- First-line, non-invasive, cost-effective imaging to detect indirect signs of esophageal rupture such as pneumomediastinum, pleural effusion (often left-sided), or subcutaneous emphysema.",
+          "Electrocardiogram (ECG) + Cardiac Enzymes (e.g., Troponin I/T)**  \n- **Rationale:**"
+        ],
+        "final_diagnosis_snippets": [
+          "- Broad-spectrum intravenous antibiotics targeting oral flora including anaerobes to prevent mediastinitis and sepsis."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The attending physician orders an upright chest X-ray, showing free mediastinal air."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Characterization of chest pain (quality, radiation, relation to breathing or swallowing)  \n- Presence of subcutaneous emphysema or signs of mediastinitis  \n- Vital signs and hemodynamic stability  \n- Evidence of hematemesis or melena  \n- ECG and cardiac enzymes to rule out myocardial ischemia  \n- Chest X-ray and/or CT scan to detect pneumomediastinum, pleural effusion, or mediastinal air  \n- Esophagram with water-soluble contrast if rupture suspected  \n- Laboratory studies including CBC, electrolytes, and coagulation profile"
+        ],
+        "test_chooser_snippets": [
+          "Chest X-ray (CXR)**  \n- **Rationale:**",
+          "| Priority | Test                                   | Purpose                                         |\n|----------|--------------------------------------|------------------------------------------------|\n| 1        | Chest X-ray                          | Detect pneumomediastinum, pleural effusion     |\n| 2        | ECG + Cardiac enzymes                | Rule out acute myocardial infarction            |\n| 3        | Water-soluble contrast esophagram   | Confirm esophageal rupture and guide treatment |"
+        ],
+        "final_diagnosis_snippets": [
+          "- Upright chest X-ray revealing free mediastinal air (pneumomediastinum), a hallmark of transmural esophageal perforation."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 51-year-old male alcoholic presents with persistent, forceful vomiting and subsequent chest pain.",
+    "full_case_details": "A 51-year-old man alcoholic presents to the emergency department with persistent vomiting. He was found vomiting forcefully next to an empty bottle of vodka. His medical history is significant for Lyme disease, currently being treated with doxycycline. After a prolonged episode of retching, the patient begins choking and coughing forcefully in between bouts of chest pain in the ER. At this point, the patient is unable to communicate. The patient appears toxic. His temperature is 37°C (98.6°F), respiratory rate is 15/min, pulse is 107/min, and blood pressure is 90/68 mm Hg. A quick physical exam reveals fullness at the base of the neck and a crunching, rasping sound on auscultation of the chest. The attending physician orders an upright chest X-ray, showing free mediastinal air.",
+    "ground_truth": "Boerhaave syndrome"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00138",
+  "timestamp": "2026-04-16T15:57:08.458272",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00138.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Ureteroscopy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n   1. **Ureteric (kidney) stone**\n      - Probability: 60%\n      - Supporting evidence: Acute onset of severe, colicky pain localized to the left flank is classic; associated nausea common; typical age group; pain characteristically intermittent and may radiate to groin.\n\n   2. **Acute pyelonephritis**\n      - Probability: 20%\n      - Supporting evidence: Flank pain and nausea can occur; often accompanied by fever, urinary symptoms (dysuria, frequency), but can start similarly; consider if infection signs present.\n\n   3. **Abdominal aortic aneurysm (AAA) rupture or expansion**\n      - Probability: 10%\n      - Supporting evidence: Presents with sudden severe flank or back pain; life-threatening; more common in older males; absence of fever; consider if hypotension or pulsatile abdominal mass noted.\n\n2. Key information needed for further evaluation:\n   - Presence of hematuria on urinalysis\n   - Vital signs assessment (fever, blood pressure, heart rate)\n   - Associated symptoms: dysuria, urinary frequency, fever, chills\n   - Past medical history: history of nephrolithiasis, vascular disease\n   - Physical examination findings: abdominal palpation for mass or tenderness\n   - Imaging studies: non-contrast CT abdomen/pelvis or ultrasound\n   - Laboratory tests: CBC, serum creatinine, urine microscopy and culture",
+  "test_chooser_result": "1. **Non-contrast CT scan of the abdomen and pelvis**\n   - **Rationale:** This imaging modality is the gold standard for diagnosing ureteric stones, with high sensitivity and specificity. It can confirm the presence, size, and location of stones and identify complications such as obstruction. It also can help exclude other diagnoses like AAA or other abdominal pathology.\n   - **Priority:** 1 (Highest priority)\n\n2. **Urinalysis (including microscopy for hematuria and urine culture)**\n   - **Rationale:** Presence of microscopic or gross hematuria supports ureteric stone diagnosis. Urinalysis also helps identify urinary tract infection, which would support or raise suspicion for pyelonephritis. Urine culture evaluates for bacterial infection if infection is suspected.\n   - **Priority:** 2\n\n3. **Vital signs measurement and basic laboratory tests (CBC, serum creatinine)**\n   - **Rationale:** Vital signs identify systemic infection (fever, tachycardia), or hypotension that might suggest AAA rupture or sepsis. CBC can reveal leukocytosis (infection or inflammation); serum creatinine assesses kidney function, important before contrast use if indicated later.\n   - **Priority:** 3\n\n**Summary:**\n\n| Rank | Test                          | Purpose                                    |\n|-------|------------------------------|--------------------------------------------|\n| 1     | Non-contrast CT abdomen/pelvis | Confirm ureteric stone; rule out AAA or other pathology |\n| 2     | Urinalysis and urine culture  | Detect hematuria; identify infection        |\n| 3     | Vital signs + CBC + serum creatinine | Assess for infection, renal function, hemodynamic status |\n\nThis approach balances diagnostic utility, speed, and cost-effectiveness, focusing on confirming the most likely diagnosis (ureteric stone) while not missing life-threatening conditions (AAA rupture, pyelonephritis).",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute left-sided renal colic due to nephrolithiasis (kidney stone).\n\n2. Diagnostic Basis:\n- History: Sudden onset of severe, colicky, intermittent left flank pain lasting 10 hours, associated with nausea but no fever/chills/dysuria. Past history of nephrolithiasis diagnosed incidentally 10 months prior.\n- Physical Exam: Writhing in pain, severe left costovertebral angle tenderness.\n- Laboratory: Gross hematuria on urinalysis, consistent with kidney stone passage or irritation.\n- Imaging: Non-contrast CT scan of the abdomen shows no masses or other abnormalities; no signs of hydronephrosis or urinary obstruction described. Kidneys appear normal without visible lesions; bladder is distended but no obstruction is visible.\n\n3. Disease Staging/Severity:\n- This is an acute presentation of nephrolithiasis causing renal colic with no signs of infection or obstruction.\n- No evidence of urinary tract obstruction, infection (no fever), or renal impairment.\n- Mild to moderate severity: severe pain but hemodynamically stable, afebrile, no complications evident.\n\n4. Treatment Recommendations:\n- Continue IV fluid hydration to ensure adequate urine output and facilitate stone passage.\n- Analgesia: NSAIDs (such as ketorolac) are first-line for pain control in renal colic; opioids may be used as needed.\n- Antiemetics for nausea.\n- Medical expulsive therapy: Consider alpha-blockers (e.g., tamsulosin) to facilitate stone passage.\n- Monitor for signs of obstruction or infection (fever, worsening pain, decreased urine output).\n- If pain is uncontrolled or obstruction develops, urologic intervention (e.g., ureteral stenting or lithotripsy) may be needed.\n- Educate patient on hydration and follow-up imaging to confirm stone passage.\n- Investigate stone composition if passed and arrange metabolic evaluation to reduce recurrence risk.\n\n5. Prognosis Assessment:\n- Favorable prognosis, most renal colic episodes resolve conservatively with stone passage.\n- Risk of recurrence high given history of nephrolithiasis; preventive measures are important.\n- Absence of infection or obstruction lowers risk of complications.\n- Close follow-up needed to monitor resolution and manage any complications.",
+  "judge_evaluation": "1. Score: 3 - Partially correct\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the clinical presentation as acute left-sided renal colic caused by nephrolithiasis, based on compatible history, physical exam, and urinalysis. The diagnostic reasoning and management recommendations are appropriate for uncomplicated renal colic. However, the AI diagnosis is not the \"ground truth\" diagnosis which is a procedural intervention—ureteroscopy. The presence of ureteroscopy as ground truth implies that either intervention was performed or indicated to treat the nephrolithiasis, but the AI report does not mention any procedural treatment or the rationale for surgery or endoscopic intervention. Additionally, the imaging reportedly shows no hydronephrosis or obstruction, which contrasts with the clinical indication for ureteroscopy that usually requires either failure of conservative treatment, persistent obstruction, or stone size/location warranting intervention. Thus, the AI misses the crucial information leading to invasive management and focuses only on conservative assessment.\n\n3. Strengths of AI diagnosis:  \n- Accurate clinical assessment and correlation of history and physical findings with nephrolithiasis.  \n- Appropriate identification of acute renal colic without infection or obstruction.  \n- Sound, evidence-based outpatient and inpatient management recommendations for uncomplicated renal colic.  \n- Good prognostic discussion and preventive advice.\n\n4. Weaknesses:  \n- Failure to include or acknowledge the need for invasive intervention (e.g., ureteroscopy) evident in the ground truth diagnosis.  \n- No discussion of stone size, location, or imaging findings that justify ureteroscopy.  \n- Missing consideration of treatment escalation criteria (e.g., pain refractory to medical treatment, obstruction, or large stone burden) that led to ureteroscopy.  \n- Imaging interpretation conflicts with the need for ureteroscopy.  \n- Overall, incomplete diagnosis that addresses only initial clinical presentation and conservative management without integrating the final interventional approach.",
+  "token_usage": {
+    "hypothesis": 408,
+    "test_chooser": 794,
+    "final_diagnosis": 840,
+    "judge": 970,
+    "total": 3012
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the abdomen.",
+          "The bladder appears distended and there are no visible signs of obstruction or abnormal masses in the surrounding tissues.",
+          "The intestines show normal gas patterns without any signs of dilation or obstruction."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Acute onset of severe, colicky pain localized to the left flank is classic; associated nausea common; typical age group; pain characteristically intermittent and may radiate to groin.",
+          "- Supporting evidence: Flank pain and nausea can occur; often accompanied by fever, urinary symptoms (dysuria, frequency), but can start similarly; consider if infection signs present."
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast CT scan of the abdomen and pelvis**",
+          "It can confirm the presence, size, and location of stones and identify complications such as obstruction."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: Non-contrast CT scan of the abdomen shows no masses or other abnormalities; no signs of hydronephrosis or urinary obstruction described.",
+          "Kidneys appear normal without visible lesions; bladder is distended but no obstruction is visible."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 57-year-old man presents with acute-onset nausea and severe, colicky left flank pain starting 10 hours ago.",
+    "full_case_details": "A 57-year-old man presents with acute-onset nausea and left flank pain. He says his symptoms suddenly started 10 hours ago and have not improved. He describes the pain as severe, colicky, intermittent, and localized to the left flank. The patient denies any fever, chills, or dysuria. His past medical history is significant for nephrolithiasis, incidentally diagnosed 10 months ago on a routine ultrasound, for which he has not been treated. His family history is unremarkable. The patient is afebrile, and his vital signs are within normal limits. On physical examination, he is writhing in pain and moaning. Severe left costovertebral angle tenderness is noted. Gross hematuria is present on urinalysis. The image is a CT scan of the abdomen. The bladder appears distended and there are no visible signs of obstruction or abnormal masses in the surrounding tissues. The intestines show normal gas patterns without any signs of dilation or obstruction. The liver, spleen, and kidneys appear normal with no visible lesions or abnormalities. The vertebral column shows normal alignment and density. There are no signs of free fluid or air in the abdominal cavity.. Initial management, consisting of IV fluid resuscitation, antiemetics, and analgesia, is administered.",
+    "ground_truth": "Ureteroscopy"
+  }
+}

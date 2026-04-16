@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00065",
+  "timestamp": "2026-04-15T16:14:58.372054",
+  "source_case_file": "cases\\original_cases\\medqa_case_00065.json",
+  "ground_truth": "Laparotomy",
+  "hypothesis_result": "**Differential Diagnosis List**\n\n1. **Postoperative Ileus**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient recently underwent coronary artery bypass graft (CABG), which can lead to temporary paralysis of the bowel due to surgical stress, manipulation, or anesthesia. Symptoms of abdominal fullness and bloating are consistent with ileus, and the inability to pass stool or flatus for four days aligns with this diagnosis.\n\n2. **Mechanical Bowel Obstruction**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** Although less likely immediately post-CABG, the history of abdominal fullness and inability to pass stool raises concern for a possible obstruction. Factors such as adhesions from prior surgeries, hernias, or other anatomical issues could contribute. The absence of flatus is particularly suggestive of an obstruction.\n\n3. **Colonic Pseudo-Obstruction (Ogilvie's Syndrome)**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** This condition can occur in older adults, especially after surgery or due to electrolyte imbalances. Symptoms of abdominal distension and inability to pass stool or gas align with this diagnosis, particularly following a significant surgical procedure.\n\n**Key Information Needed for Further Evaluation:**\n- **Physical Examination:** Assess for tenderness, distention, bowel sounds, and signs of peritonitis.\n- **Imaging Studies:** An abdominal X-ray or CT scan to evaluate for obstruction or ileus.\n- **Laboratory Tests:** Complete blood count (CBC), electrolytes, and possibly a metabolic panel to assess for electrolyte imbalances or signs of infection.\n- **History Review:** Inquiry about bowel habits prior to surgery, any prior abdominal surgeries, or history of gastrointestinal disorders.",
+  "test_chooser_result": "Based on the case information provided and the differential diagnosis, here are the recommended 2-3 most valuable diagnostic tests, along with their rationale and priority ranking:\n\n### Recommended Diagnostic Tests:\n\n1. **Abdominal X-ray**\n   - **Rationale:** An abdominal X-ray is a cost-effective and quick initial imaging study that can help identify signs of bowel obstruction (such as air-fluid levels and distended bowel loops) or confirm the presence of postoperative ileus. Given the patient’s symptoms of abdominal fullness and inability to pass stool or flatus, this test will provide crucial information to differentiate between ileus and mechanical obstruction.\n   - **Priority Ranking:** 1\n\n2. **CT Scan of the Abdomen and Pelvis**\n   - **Rationale:** If the abdominal X-ray suggests an obstruction or if the clinical suspicion remains high despite a normal X-ray, a CT scan is more sensitive and specific for diagnosing both mechanical bowel obstruction and ileus. It can provide detailed images of the bowel and surrounding structures, helping to identify any complications such as adhesions, hernias, or other anatomical issues. While more expensive than an X-ray, it offers a comprehensive evaluation that can guide management effectively.\n   - **Priority Ranking:** 2\n\n3. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC is essential for assessing the patient's overall health status, checking for signs of infection (elevated white blood cell count) or dehydration (elevated hematocrit). In the context of this patient, it can help rule out infection or other hematological issues, which may be relevant given the recent surgical procedure. It's a straightforward and cost-effective test that provides valuable baseline information.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Rankings:\n1. **Abdominal X-ray** - Quick, cost-effective, initial evaluation for obstruction or ileus.\n2. **CT Scan of the Abdomen and Pelvis** - Detailed assessment if X-ray is inconclusive or if clinical suspicion remains high.\n3. **Complete Blood Count (CBC)** - Basic health assessment to rule out infection or dehydration.\n\nThese tests will provide a comprehensive approach to evaluating the patient's condition while maintaining a focus on cost-effectiveness and clinical relevance.",
+  "final_diagnosis": "### 1. Final Diagnosis\nAcute colonic pseudo-obstruction (Ogilvie's syndrome) secondary to postoperative ileus.\n\n### 2. Diagnostic Basis\n- **History**: The patient is a 60-year-old male who underwent coronary artery bypass graft surgery and has experienced abdominal fullness, bloating, and inability to pass stool or flatus for four days postoperatively. He had a history of regular bowel movements prior to surgery.\n  \n- **Physical Examination**: The patient exhibits abdominal distension, tympanic abdomen, guarding, and rebound tenderness. Bowel sounds are hypoactive, indicating reduced intestinal motility.\n\n- **Investigations**:\n  - **Abdominal X-ray**: Showed diffuse distention of the colon loops.\n  - **CT Scan with Contrast**: Confirmed the X-ray findings and revealed significant cecal dilation measuring 14 cm, indicating a risk for perforation and severe colonic distention.\n\n### 3. Disease Staging/Severity\nThe patient's condition can be considered severe due to the significant cecal dilation (14 cm), which poses a risk for colonic perforation. The presence of guarding and rebound tenderness further indicates potential bowel ischemia or perforation, which necessitates urgent intervention.\n\n### 4. Treatment Recommendations\n- **Immediate Management**:\n  - **NPO (Nil Per Os)**: The patient should not take anything by mouth.\n  - **IV Fluids**: To maintain hydration and electrolyte balance.\n  - **Nasogastric Tube**: Decompression to relieve abdominal distension.\n  \n- **Pharmacological Therapy**:\n  - Consider using prokinetic agents such as metoclopramide or erythromycin to stimulate bowel motility.\n  \n- **Surgical Intervention**: If there is no improvement with conservative management within 24-48 hours, or if the patient's condition worsens, surgical intervention (colonoscopy or laparotomy) may be required to relieve obstruction or assess for ischemia.\n\n### 5. Prognosis Assessment\nThe prognosis can vary based on promptness of intervention. With timely management, including decompression and supportive care, the patient can recover well. However, if the bowel becomes ischemic or perforates, the risk of morbidity and mortality increases significantly. Continuous monitoring is essential to assess for signs of deterioration or complications.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-generated diagnosis of acute colonic pseudo-obstruction (Ogilvie's syndrome) is incorrect in the context of the ground truth diagnosis of laparotomy. While acute colonic pseudo-obstruction can lead to significant abdominal distension and complications, the ground truth indicates that a laparotomy was performed, suggesting a different underlying issue that warranted surgical intervention. The AI diagnosis does not directly address the need for laparotomy, which is critical in cases of significant bowel obstruction or perforation risk.\n\n3. **Strengths of AI diagnosis**:\n   - The AI accurately identified the patient's symptoms and history, including abdominal fullness, bloating, and inability to pass stool or flatus postoperatively.\n   - The physical examination findings, such as abdominal distension, guarding, and rebound tenderness, were appropriately noted as indicators of potential complications.\n   - The imaging findings (abdominal X-ray and CT scan) were correctly interpreted, highlighting the significant cecal dilation, which is a serious concern that could lead to perforation.\n\n4. **Weaknesses**:\n   - The diagnosis does not align with the ground truth of laparotomy, indicating a misinterpretation of the clinical scenario or an oversight regarding the necessity for surgical intervention.\n   - There is a lack of emphasis on the potential need for urgent surgical evaluation and intervention given the signs of guarding and rebound tenderness, which suggest possible bowel ischemia or perforation.\n   - The treatment recommendations, while reasonable for acute colonic pseudo-obstruction, do not adequately address the surgical approach that may be required in the context of the patient's condition and the need for laparotomy.",
+  "token_usage": {
+    "hypothesis": 464,
+    "test_chooser": 914,
+    "final_diagnosis": 792,
+    "judge": 936,
+    "total": 3106
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin.",
+          "Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive.",
+          "Abdominal x-ray shows diffuse distention of the colon loops CT scan with contrast confirms the x-ray findings and shows a cecal dilation of 14 cm"
+        ],
+        "hypothesis_snippets": [
+          "**Mechanical Bowel Obstruction**",
+          "- **Supporting Evidence:** Although less likely immediately post-CABG, the history of abdominal fullness and inability to pass stool raises concern for a possible obstruction."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** An abdominal X-ray is a cost-effective and quick initial imaging study that can help identify signs of bowel obstruction (such as air-fluid levels and distended bowel loops) or confirm the presence of postoperative ileus.",
+          "Given the patient’s symptoms of abdominal fullness and inability to pass stool or flatus, this test will provide crucial information to differentiate between ileus and mechanical obstruction."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis\nAcute colonic pseudo-obstruction (Ogilvie's syndrome) secondary to postoperative ileus.",
+          "Bowel sounds are hypoactive, indicating reduced intestinal motility."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Abdominal x-ray shows diffuse distention of the colon loops CT scan with contrast confirms the x-ray findings and shows a cecal dilation of 14 cm"
+        ],
+        "hypothesis_snippets": [
+          "- **Imaging Studies:** An abdominal X-ray or CT scan to evaluate for obstruction or ileus."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray**",
+          "- **Rationale:** An abdominal X-ray is a cost-effective and quick initial imaging study that can help identify signs of bowel obstruction (such as air-fluid levels and distended bowel loops) or confirm the presence of postoperative ileus."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Abdominal X-ray**: Showed diffuse distention of the colon loops.",
+          "- **CT Scan with Contrast**: Confirmed the X-ray findings and revealed significant cecal dilation measuring 14 cm, indicating a risk for perforation and severe colonic distention."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 60-year-old man presents with abdominal fullness, bloating, and inability to pass stool or flatus for four days following a coronary artery bypass graft.",
+    "full_case_details": "Four days after undergoing a coronary artery bypass graft for coronary artery disease, a 60-year-old man complains of abdominal fullness and bloating. Since his surgery, he has not had a bowel movement and is unable to pass flatus. He has no nausea or vomiting. Prior to the operation, the patient had daily bowel movements without abnormalities. He has a history of bipolar disorder and hypertension. His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin. His temperature is 39°C (102.2°F), pulse is 110/min, and blood pressure is 120/80 mm Hg. Cardiopulmonary examination shows no abnormalities. Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive. Abdominal x-ray shows diffuse distention of the colon loops CT scan with contrast confirms the x-ray findings and shows a cecal dilation of 14 cm",
+    "ground_truth": "Laparotomy"
+  }
+}

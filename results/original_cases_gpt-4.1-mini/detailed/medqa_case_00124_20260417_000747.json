@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00124",
+  "timestamp": "2026-04-17T00:07:06.922498",
+  "source_case_file": "cases\\original_cases\\medqa_case_00124.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Ureterorenoscopy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Diagnosis: Nephrolithiasis (Ureteral stone)  \n   Probability estimate: 60%  \n   Supporting evidence: Acute onset of severe, colicky right flank pain is classic for renal colic. Vomiting is a common associated symptom. Pain localization and character are typical for ureteral obstruction.\n\nb) Diagnosis: Pyelonephritis  \n   Probability estimate: 20%  \n   Supporting evidence: Flank pain with vomiting can be caused by an upper urinary tract infection. Fever, costovertebral angle tenderness, and urinary symptoms would support this diagnosis.\n\nc) Diagnosis: Acute Appendicitis (retrocecal or atypical presentation)  \n   Probability estimate: 10%  \n   Supporting evidence: Right-sided abdominal pain with vomiting could represent early appendicitis, especially if pain radiates posteriorly or is localized high in the flank area.\n\n2. Key Information Needed for Further Evaluation:  \n- Vital signs (fever, blood pressure, heart rate)  \n- Presence of urinary symptoms (dysuria, frequency, hematuria)  \n- Physical examination findings (costovertebral angle tenderness, abdominal tenderness, rebound, guarding)  \n- Urinalysis and urine microscopy  \n- Complete blood count and inflammatory markers  \n- Imaging studies (renal ultrasound or non-contrast CT abdomen/pelvis)  \n- Past medical history including prior renal stones or urinary tract infections  \n- Menstrual/gynecologic history and pregnancy status to rule out gynecological causes",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, here are the recommended diagnostic tests:\n\n1. **Non-contrast CT scan of abdomen/pelvis**  \n   - **Rationale**: This is the gold standard imaging for suspected nephrolithiasis. It can accurately detect urinary tract stones, their size and location, and assess for obstruction. It also helps to exclude other causes such as appendicitis or other intra-abdominal emergencies. Given the high pre-test probability (60%) for nephrolithiasis, this test provides definitive diagnosis and guides management.  \n   - **Priority**: 1 (highest priority)\n\n2. **Urinalysis with microscopy**  \n   - **Rationale**: This can detect hematuria, which is common with stones, and pyuria or bacteriuria, which would support infection (pyelonephritis). It provides quick and cost-effective clues to differentiate between nephrolithiasis and pyelonephritis, and to identify urinary tract infection.  \n   - **Priority**: 2\n\n3. **Complete blood count (CBC) with differential and inflammatory markers (e.g., CRP)**  \n   - **Rationale**: Leukocytosis with a left shift and elevated inflammatory markers would support an infectious/inflammatory process like pyelonephritis or appendicitis. Normal counts do not rule out nephrolithiasis but are useful for assessing severity and guiding urgency of treatment.  \n   - **Priority**: 3\n\n---\n\n**Summary Priority Ranking:**\n\n1. Non-contrast CT abdomen/pelvis  \n2. Urinalysis with microscopy  \n3. CBC and inflammatory markers\n\nThis selection balances cost-effectiveness, diagnostic yield, and clinical urgency to effectively confirm nephrolithiasis and exclude alternative serious diagnoses.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Acute right ureteral calculus (right distal ureterolithiasis) causing right ureteric colic.\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - Severe, colicky right flank pain for 2 hours, intensity 9/10, typical for renal colic.\n     - Associated vomiting, common in ureteral obstruction.\n     - No prior episodes.\n\n   - **Physical Examination:**\n     - Mild tenderness in the right lower quadrant.\n     - Abdomen soft, no peritoneal signs (no guarding or rebound tenderness).\n     - Vital signs relatively stable, no fever or significant leukocytosis.\n\n   - **Investigations:**\n     - Urine dipstick: mild hematuria (positive for blood).\n     - Microscopic urinalysis: presence of RBCs, no WBCs, excluding urinary infection.\n     - Leukocyte count normal (7,400/mm³), no systemic infection.\n     - Low-dose non-contrast CT abdomen and pelvis: 12-mm stone located in distal right ureter, confirming obstruction.\n     - Reduced bowel sounds possibly due to visceral pain or minor ileus secondary to pain.\n\n3. **Disease Staging/Severity:**\n\n   - Size of stone: 12 mm, which is considered large; stones >5–6 mm rarely pass spontaneously.\n   - No signs of infection or sepsis.\n   - No signs of renal impairment reported or indicated yet.\n   - This is an acute obstructive uropathy due to distal ureteral stone with significant pain but no complication signs (e.g., infection, renal failure).\n\n4. **Treatment Recommendations:**\n\n   - **Acute Management:**\n     - Continue intravenous hydration with 0.9% saline to maintain urine flow and aid stone passage.\n     - Pain control with NSAIDs used here (intravenous ketorolac), which are first-line.\n   - **Further Management:**\n     - Given the size (12 mm), spontaneous passage is unlikely.\n     - Urology referral for evaluation for intervention, such as:\n       - Ureteroscopy with stone extraction or laser lithotripsy.\n       - Alternatively, extracorporeal shock wave lithotripsy (ESWL) depending on stone composition and availability.\n     - Monitor for signs of infection, worsening obstruction, or renal impairment.\n   - **Observation:**\n     - Regular monitoring of renal function.\n     - Ambulatory follow-up with imaging if conservative management attempted, but usually stones >10 mm require active removal.\n   - **Preventive Advice:**\n     - Weight reduction counseling due to morbid obesity (BMI 41 kg/m2) which increases risk of stone formation.\n     - Dietary and metabolic evaluation after acute phase.\n\n5. **Prognosis Assessment:**\n\n   - Prognosis is good with appropriate treatment.\n   - Without intervention, the large stone is unlikely to pass spontaneously, risking persistent obstruction and potential complications (hydronephrosis, infection, renal impairment).\n   - Timely urologic management usually leads to resolution of symptoms and prevention of complications.\n   - Long-term prognosis hinges on addressing metabolic risk factors and preventing recurrence.\n\n---\n\n**Summary:**  \nThe patient has an acute right distal ureteral stone of 12 mm causing ureteric colic. Diagnosis is confirmed by history of colicky flank pain, hematuria, and CT findings. Initial management involves pain control and hydration. Given stone size, urologic intervention is advised. Prognosis is favorable with timely treatment.",
+  "judge_evaluation": "1. **Score:** 5\n\n2. **Justification:**  \nThe AI-generated diagnosis correctly identifies the clinical presentation and confirms the diagnosis of right distal ureteral calculus causing acute ureteric colic, corresponding precisely to the ground truth \"Ureterorenoscopy\" context, which is a procedural intervention commonly performed for distal ureteral stones that are unlikely to pass spontaneously. The AI's diagnostic rationale is comprehensive, integrating history, physical exam, laboratory, and imaging findings. The management plan appropriately emphasizes initial conservative measures while recommending timely urologic intervention (ureteroscopy or lithotripsy) given stone size and symptom severity, aligning well with standard of care. Prognostic considerations are well summarized.\n\n3. **Strengths of AI Diagnosis:**  \n- Accurate and clear final diagnosis, precisely reflecting the clinical condition.  \n- Logical diagnostic reasoning combining clinical, laboratory, and imaging data.  \n- Appropriate staging considering stone size and absence of complications.  \n- Evidence-based treatment recommendations including pain management, hydration, and urological referral for intervention.  \n- Comprehensive prognosis discussion including potential complications and long-term considerations.  \n- Patient-centered preventive advice addressing metabolic risks.\n\n4. **Weaknesses:**  \n- None significant. The AI diagnosis is thorough, precise, and aligns well with current clinical standards for management of ureteral calculi requiring ureterorenoscopy.  \n- A minor potential note is the inclusion of ESWL as an alternative; while valid, stone size and location often make ureteroscopy preferable—however, this is a nuanced point rather than a flaw.\n\n**Overall:** The AI-generated diagnosis and management are entirely appropriate and reflect a high-quality clinical assessment consistent with the ground truth.",
+  "token_usage": {
+    "hypothesis": 413,
+    "test_chooser": 771,
+    "final_diagnosis": 1065,
+    "judge": 1180,
+    "total": 3429
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A low-dose CT scan of the abdomen and pelvis shows a round 12-mm stone in the distal right ureter."
+        ],
+        "hypothesis_snippets": [
+          "Pain localization and character are typical for ureteral obstruction.",
+          "Supporting evidence: Flank pain with vomiting can be caused by an upper urinary tract infection."
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast CT scan of abdomen/pelvis**",
+          "- **Rationale**: This is the gold standard imaging for suspected nephrolithiasis."
+        ],
+        "final_diagnosis_snippets": [
+          "- Associated vomiting, common in ureteral obstruction.",
+          "- Microscopic urinalysis: presence of RBCs, no WBCs, excluding urinary infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 33-year-old woman presents with severe, colicky right flank pain for 2 hours accompanied by vomiting.",
+    "full_case_details": "A 33-year-old woman comes to the emergency department because of severe right flank pain for 2 hours. The pain is colicky in nature and she describes it as 9 out of 10 in intensity. She has had 2 episodes of vomiting. She has no history of similar episodes in the past. She is 160 cm (5 ft 3 in) tall and weighs 104 kg (229 lb); BMI is 41 kg/m2. Her temperature is 37.3°C (99.1°F), pulse is 96/min, respirations are 16/min and blood pressure is 116/76 mm Hg. The abdomen is soft and there is mild tenderness to palpation in the right lower quadrant. Bowel sounds are reduced. The remainder of the examination shows no abnormalities. Her leukocyte count is 7,400/mm3. A low-dose CT scan of the abdomen and pelvis shows a round 12-mm stone in the distal right ureter. Urine dipstick is mildly positive for blood. Microscopic examination of the urine shows RBCs and no WBCs. 0.9% saline infusion is begun and intravenous ketorolac is administered.",
+    "ground_truth": "Ureterorenoscopy"
+  }
+}

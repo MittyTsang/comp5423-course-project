@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00073",
+  "timestamp": "2026-04-16T15:54:48.392625",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00073.json",
+  "model": "gpt-4o",
+  "ground_truth": "Initiate or resume oral antihypertensive therapy to gradually lower blood pressure over 24 to 48 hours.",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Essential Hypertension (Primary Hypertension)**\n   - **Probability Estimate:** 80%\n   - **Supporting Evidence:** Essential hypertension is the most common type of hypertension, especially in individuals over 60. The absence of symptoms and high readings following cessation of medication strongly suggest unmanaged essential hypertension. Previous reliance on medication implies a prior diagnosis of this condition.\n\n2. **Secondary Hypertension due to Medication Adherence Issues**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** While less common than essential hypertension, medications can unmask underlying conditions if not adhered to. In this age group, secondary causes such as renal artery stenosis or endocrine issues should be considered, but the abrupt change after running out of medication points to compliance rather than a secondary condition.\n\n3. **Pseudo-resistance due to White Coat Syndrome**\n   - **Probability Estimate:** 5%\n   - **Supporting Evidence:** Although elevated home readings might not typically suggest white coat hypertension, variations in self-monitoring techniques and stressed situations related to the absence of medication might give false elevated values.\n\n### Key Information Needed for Further Evaluation\n\n- **Detailed Medication History:** Understanding the duration of antihypertensive treatment and specific drugs taken can guide any reassessment of underlying conditions that might influence secondary hypertension.\n- **Blood Pressure Monitoring:** Compare current values with previous readings, both at home and clinical settings, to assess trends and adherence effects.\n- **Renal Function Tests:** Evaluate any underlying renal pathologies contributing to secondary hypertension.\n- **Lifestyle Factors:** Gather information on diet, exercise, alcohol consumption, and stress levels that might impact hypertension control.\n\nThese pieces of information are critical to accurately determine the underlying cause of the patient's elevated blood pressure in the context of medication adherence and rule out secondary causes.",
+  "test_chooser_result": "Given the case information and the differential diagnoses provided, the top priority is to confirm the likelihood of essential hypertension while ruling out any potential secondary causes. Here are the recommended diagnostic tests:\n\n1. **Basic Metabolic Panel (BMP) and Renal Function Tests**\n   - **Rationale:** These tests provide essential information on kidney health, which is crucial as renal pathologies can contribute to secondary hypertension. Changes in serum creatinine or electrolyte imbalances can indicate renal disease or complications from prior antihypertensive therapy.\n   - **Priority Ranking:** 1st. Since renal function is closely linked with blood pressure regulation, assessing kidney function addresses both primary and secondary hypertension concerns.\n\n2. **Ambulatory Blood Pressure Monitoring (ABPM)**\n   - **Rationale:** ABPM provides a comprehensive profile of blood pressure fluctuations over 24 hours, reducing the impact of white coat syndrome and offering insights into the patient's blood pressure during daily activities. It can differentiate between sustained hypertension and pseudo-resistance due to white coat effects.\n   - **Priority Ranking:** 2nd. This test is critical to confirm the persistence of hypertension outside the clinical setting and rule out pseudo-resistance.\n\n3. **Thyroid Stimulating Hormone (TSH) Test**\n   - **Rationale:** Hyperthyroidism can cause secondary hypertension, and evaluating thyroid function helps rule out this potential cause. Given the patient's age, thyroid dysfunction is a plausible secondary cause.\n   - **Priority Ranking:** 3rd. While less likely than renal issues, thyroid dysfunction is a relatively common endocrine cause of secondary hypertension.\n\nThese tests are chosen for their cost-effectiveness and ability to confirm the primary diagnosis of essential hypertension while efficiently screening for secondary causes.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Uncontrolled Hypertension due to Medication Non-Adherence.\n\n2. **Diagnostic Basis:**\n   - **History:** The patient has a documented history of hypertension and hyperlipidemia. He has been taking atenolol and atorvastatin for these conditions but recently ran out of atenolol, his antihypertensive medication. This lapse in medication adherence has led to the current elevated blood pressure readings.\n   - **Physical Examination:** The patient presents with a significant elevation in blood pressure at 201/139 mm Hg but remains asymptomatic, which suggests end-organ damage has not yet occurred or is minimal.\n   - **Investigations:** CT scan of the brain reveals normal anatomy and no evidence of acute changes or complications such as intracranial hemorrhage or infarction, supporting that symptoms are not attributable to acute neurological events.\n\n3. **Disease Staging/Severity:**\n   While the patient's blood pressure is critically high, he is asymptomatic and without signs of acute complications on the CT scan. This would classify as stage 2 hypertension, but without acute hypertensive urgency or emergency due to the absence of symptoms and end-organ damage.\n\n4. **Treatment Recommendations:**\n   - Immediate reinitiation of antihypertensive medication, preferably resuming atenolol or considering alternative options like a calcium channel blocker or an ACE inhibitor/ARB if deemed more appropriate for the clinical situation.\n   - Consider providing samples or assistance with medication refills through patient assistance programs, given the patient's lack of health insurance.\n   - Lifestyle modifications including dietary sodium restriction, weight management, regular physical activity, and stress management.\n   - Close follow-up for blood pressure monitoring to ensure control is reestablished.\n\n5. **Prognosis Assessment:**\n   The prognosis is generally favorable, assuming the patient can resume medication adherence and incorporate lifestyle changes. Without further intervention, there is a risk of developing complications associated with prolonged uncontrolled hypertension such as heart failure, kidney damage, stroke, or other cardiovascular events.",
+  "judge_evaluation": "1. **Score:** 5\n\n2. **Justification:**\n   The AI-generated diagnosis of \"Uncontrolled Hypertension due to Medication Non-Adherence\" aligns correctly with the ground truth diagnosis, suggesting the initiation or resumption of oral antihypertensive therapy. The AI identifies the lapse in medication adherence as the primary cause of the elevated blood pressure, which is substantiated by the patient's history and current condition. The exclusion of acute end-organ damage or complications through the evaluation of the patient's symptoms and CT findings further supports the diagnosis.\n\n3. **Strengths of AI Diagnosis:**\n   - **Comprehensive Assessment:** The AI diagnosis provides a thorough analysis, addressing history, physical examination, investigations, and treatment recommendations, which are all consistent with the clinical scenario and ground truth diagnosis.\n   - **Accurate Identification:** Correctly pinpoints the primary issue (medication non-adherence) leading to the uncontrolled hypertension.\n   - **Appropriate Severity Classification:** Accurately classifies the condition as stage 2 hypertension with high blood pressure readings but no hypertensive urgency/emergency given the lack of symptoms and end-organ damage.\n   - **Clear Treatment Plan:** Suggests immediate reinitiation of antihypertensive therapy and includes consideration for medication alternatives and patient support due to lack of insurance.\n   - **Prognosis and Follow-up:** Appropriately addresses prognosis and emphasizes the importance of adherence and lifestyle modifications.\n\n4. **Weaknesses:**\n   - **No significant weaknesses:** The AI diagnosis is precise, aligning well with clinical guidelines for the management of uncontrolled hypertension due to medication non-adherence. It covers essential considerations for treatment and prognosis. Additional minor recommendations for specific blood pressure targets upon medication resumption could enhance the specificity further, although the guidance provided is generally robust.",
+  "token_usage": {
+    "hypothesis": 467,
+    "test_chooser": 807,
+    "final_diagnosis": 737,
+    "judge": 907,
+    "total": 2918
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The brain structures appear normal, with no visible abnormalities or lesions.",
+          "The gray and white matter differentiation is clear, and there is no evidence of hemorrhage, infarction, or mass effect."
+        ],
+        "hypothesis_snippets": [
+          "- **Blood Pressure Monitoring:** Compare current values with previous readings, both at home and clinical settings, to assess trends and adherence effects.",
+          "- **Renal Function Tests:** Evaluate any underlying renal pathologies contributing to secondary hypertension."
+        ],
+        "test_chooser_snippets": [
+          "**Basic Metabolic Panel (BMP) and Renal Function Tests**",
+          "Changes in serum creatinine or electrolyte imbalances can indicate renal disease or complications from prior antihypertensive therapy."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** CT scan of the brain reveals normal anatomy and no evidence of acute changes or complications such as intracranial hemorrhage or infarction, supporting that symptoms are not attributable to acute neurological events.",
+          "While the patient's blood pressure is critically high, he is asymptomatic and without signs of acute complications on the CT scan."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 62-year-old man presents with asymptomatic high blood pressure readings at home after running out of his antihypertensive medication.",
+    "full_case_details": "A 62-year-old man is brought to the emergency department by his wife for high blood pressure readings at home. He is asymptomatic. He has a history of hypertension and hyperlipidemia for which he takes atenolol and atorvastatin, however, his wife reports that he recently ran out of atenolol and has not been able to refill it due to lack of health insurance. His temperature is 36.8°C (98.2°F), the pulse 65/min, the respiratory rate 22/min, and the blood pressure 201/139 mm Hg. He has no papilledema on fundoscopic examination. The image is a CT scan of the brain. The brain structures appear normal, with no visible abnormalities or lesions. The ventricles and sulci are within normal limits, indicating no signs of hydrocephalus or atrophy. The gray and white matter differentiation is clear, and there is no evidence of hemorrhage, infarction, or mass effect. The skull bones are intact without fractures. Overall, the CT scan shows a normal brain anatomy..",
+    "ground_truth": "Initiate or resume oral antihypertensive therapy to gradually lower blood pressure over 24 to 48 hours."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00243",
+  "timestamp": "2026-04-16T15:59:51.466970",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00243.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Cor pulmonale",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Pulmonary Embolism (PE)  \n- Probability: 50%  \n- Supporting Evidence: Sudden onset dyspnea and dry cough suggest acute pulmonary pathology; severe lower limb enlargement may indicate unilateral or bilateral lower extremity deep vein thrombosis as embolic source.\n\n2) Congestive Heart Failure (CHF) with acute decompensation  \n- Probability: 30%  \n- Supporting Evidence: Dyspnea and leg edema are cardinal features of volume overload; dry cough may reflect pulmonary congestion or interstitial edema.\n\n3) Acute Exacerbation of Interstitial Lung Disease (ILD) or Pneumonitis  \n- Probability: 10%  \n- Supporting Evidence: Persistent dry cough and dyspnea; less common cause of lower limb swelling but possible if right heart strain develops secondary to pulmonary pathology.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed history: presence of chest pain, fever, recent immobilization or travel, prior cardiac or lung disease, medication history  \n- Physical exam: limb asymmetry, signs of DVT, cardiovascular exam, oxygen saturation  \n- Laboratory tests: D-dimer, cardiac biomarkers (troponin, BNP), inflammatory markers  \n- Imaging: chest X-ray, ECG, lower limb Doppler ultrasound for DVT, CT pulmonary angiography to confirm/rule out PE  \n- Echocardiography to evaluate cardiac function and pulmonary pressures  \n\nThis approach will prioritize ruling out life-threatening causes and guide appropriate treatment.",
+  "test_chooser_result": "1. **Lower limb Doppler ultrasound**  \n   - **Rationale:** The patient's severe lower limb enlargement strongly suggests possible deep vein thrombosis (DVT), which is a common source of pulmonary embolism (PE). Identifying DVT non-invasively is cost-effective and can often confirm the source embolus, helping to stratify PE risk and determine need for anticoagulation.  \n   - **Priority:** 1 (high yield, relatively low cost, non-invasive)\n\n2. **D-dimer assay**  \n   - **Rationale:** Given the moderate probability of PE (50%), a D-dimer test is a sensitive screening tool to exclude venous thromboembolism in patients with low to moderate pretest probability. A negative D-dimer could reduce the need for costly imaging (CT pulmonary angiography). However, the patient's clinical probability is somewhat high and there is leg swelling, so a positive D-dimer would warrant imaging.  \n   - **Priority:** 2 (provides rapid, cost-effective rule-out if negative)\n\n3. **Chest X-ray**  \n   - **Rationale:** A chest X-ray is a low-cost, initial imaging modality to evaluate causes of dyspnea and cough. It can help identify signs of heart failure (cardiomegaly, vascular redistribution, edema), pneumonia, or interstitial lung disease. Although it cannot diagnose PE, it assists in evaluating alternate diagnoses and may guide further testing.  \n   - **Priority:** 3 (quick, inexpensive, and clinically informative)\n\n---\n\n### Summary priority ranking:  \n1. Lower limb Doppler ultrasound  \n2. D-dimer assay  \n3. Chest X-ray\n\nIf Doppler confirms DVT or if clinical suspicion for PE remains high with positive D-dimer, proceed promptly to CT pulmonary angiography. Echocardiography can be considered after initial tests for cardiac evaluation if CHF or right heart strain is suspected.",
+  "final_diagnosis": "1. Final Diagnosis:\nSevere idiopathic pulmonary fibrosis (IPF) complicated by right-sided congestive heart failure (cor pulmonale).\n\n2. Diagnostic Basis:\n\nHistory:\n- Sudden-onset dyspnea and dry cough lasting one week, worsening with exertion.\n- Severe lower limb edema.\n- Family history relevant for hypertension, but no significant mention of lung disease.\n\nPhysical Examination:\n- Tachycardia (HR 106/min), tachypnea (RR 28/min), borderline hypertension (BP 140/90).\n- Diminished thoracic expansion on the right.\n- Crackles and rhonchi in lower lung fields, left predominance.\n- Systolic murmur at tricuspid area, increased intensity with inspiration (consistent with tricuspid regurgitation due to right heart failure).\n- Jugular venous distention and positive hepatojugular reflux, indicating elevated right atrial pressure.\n- Hepatomegaly and right hypochondrium tenderness, consistent with congestive hepatopathy.\n- Pitting bilateral lower limb edema up to mid-calf, consistent with right heart failure.\n\nImaging and Other Investigations:\n- Chest CT scan showing extensive honeycombing predominantly in lower lobes and subpleural areas, with cystic air spaces (up to 1 cm), traction bronchiectasis, and architectural distortion typical for advanced pulmonary fibrosis.\n- Echocardiogram demonstrating right heart failure, likely due to pulmonary hypertension secondary to fibrosis.\n\n3. Disease Staging/Severity:\n- Advanced-stage idiopathic pulmonary fibrosis (based on extensive honeycombing and traction bronchiectasis on CT).\n- Presence of right heart failure indicates advanced pulmonary hypertension secondary to fibrotic lung disease (cor pulmonale).\n- NYHA functional class likely III-IV given marked dyspnea on exertion and right heart failure signs.\n\n4. Treatment Recommendations:\n- Oxygen therapy to correct hypoxemia and reduce pulmonary hypertension.\n- Antifibrotic agents such as pirfenidone or nintedanib to slow progression of IPF.\n- Diuretics to manage volume overload secondary to right heart failure.\n- Management of right heart failure: optimizing fluid status, monitoring electrolytes.\n- Consider pulmonary rehabilitation.\n- Evaluation for lung transplant candidacy, given advanced disease and poor prognosis.\n- Avoidance of smoking and other pulmonary insults.\n- Monitor for and treat complications (e.g., infections, pulmonary embolism).\n- Close cardiopulmonary follow-up.\n\n5. Prognosis Assessment:\n- Idiopathic pulmonary fibrosis has a poor prognosis, with median survival 3-5 years from diagnosis.\n- Presence of right heart failure and extensive fibrosis indicates advanced disease and worsens prognosis.\n- Antifibrotics may slow progression but do not cure.\n- Lung transplantation remains the only definitive treatment for eligible patients.\n- Supportive care is crucial to improve quality of life and manage complications.\n\nSummary:\nThis 35-year-old woman suffers from advanced idiopathic pulmonary fibrosis complicated by right heart failure due to secondary pulmonary hypertension. Clinical, imaging, and echocardiographic evidence supports this diagnosis. Management includes antifibrotic therapy, oxygen supplementation, heart failure management, and evaluation for lung transplantation. The prognosis remains guarded given disease severity.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies the core clinical problem—cor pulmonale (right-sided heart failure secondary to pulmonary pathology)—and correctly identifies idiopathic pulmonary fibrosis (IPF) as the underlying cause. The diagnostic basis is comprehensive, integrating history, physical examination findings, imaging, and echocardiographic evidence that support the diagnosis of advanced IPF complicated by secondary pulmonary hypertension and right heart failure. The disease staging, treatment recommendations, and prognosis assessment are well-aligned with current clinical knowledge and guidelines for managing IPF and cor pulmonale. The explanation is thorough, detailed, and precise.\n\n3. Strengths of AI Diagnosis:\n- Correct identification of cor pulmonale as a complication of severe IPF.\n- Comprehensive use of history, physical exam, imaging, and echocardiogram data.\n- Appropriate staging and severity classification.\n- Detailed, evidence-based treatment plan including both antifibrotic therapy and supportive measures for right heart failure.\n- Realistic prognosis discussion reflecting the natural history of IPF with cor pulmonale.\n- Consideration of lung transplantation candidacy, which is appropriate in advanced cases.\n\n4. Weaknesses (if any):\n- Minor potential issue: The age of 35 years is relatively young for idiopathic pulmonary fibrosis, which typically affects older adults (usually >60 years). This should prompt consideration of differential diagnoses or early-onset fibrotic lung disease variants, although the diagnosis is still plausible.\n- Family history of hypertension mentioned, but a more thorough evaluation for other causes of pulmonary hypertension or familial pulmonary fibrosis might be warranted; however, these details may be beyond the scope of the AI summary.\nOverall, these points do not significantly detract from the accuracy of the diagnosis and management plan.",
+  "token_usage": {
+    "hypothesis": 415,
+    "test_chooser": 801,
+    "final_diagnosis": 1095,
+    "judge": 1130,
+    "total": 3441
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Her cough was dry, persistent, and non-productive.",
+          "The image is a CT scan of the chest.",
+          "There are also areas of traction bronchiectasis and architectural distortion."
+        ],
+        "hypothesis_snippets": [
+          "2) Congestive Heart Failure (CHF) with acute decompensation  \n- Probability: 30%  \n- Supporting Evidence: Dyspnea and leg edema are cardinal features of volume overload; dry cough may reflect pulmonary congestion or interstitial edema.",
+          "Key Information Needed for Further Evaluation:  \n- Detailed history: presence of chest pain, fever, recent immobilization or travel, prior cardiac or lung disease, medication history  \n- Physical exam: limb asymmetry, signs of DVT, cardiovascular exam, oxygen saturation  \n- Laboratory tests: D-dimer, cardiac biomarkers (troponin, BNP), inflammatory markers  \n- Imaging: chest X-ray, ECG, lower limb Doppler ultrasound for DVT, CT pulmonary angiography to confirm/rule out PE  \n- Echocardiography to evaluate cardiac function and pulmonary pressures"
+        ],
+        "test_chooser_snippets": [
+          "Identifying DVT non-invasively is cost-effective and can often confirm the source embolus, helping to stratify PE risk and determine need for anticoagulation.",
+          "A negative D-dimer could reduce the need for costly imaging (CT pulmonary angiography)."
+        ],
+        "final_diagnosis_snippets": [
+          "Imaging and Other Investigations:\n- Chest CT scan showing extensive honeycombing predominantly in lower lobes and subpleural areas, with cystic air spaces (up to 1 cm), traction bronchiectasis, and architectural distortion typical for advanced pulmonary fibrosis.",
+          "Disease Staging/Severity:\n- Advanced-stage idiopathic pulmonary fibrosis (based on extensive honeycombing and traction bronchiectasis on CT)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Detailed history: presence of chest pain, fever, recent immobilization or travel, prior cardiac or lung disease, medication history  \n- Physical exam: limb asymmetry, signs of DVT, cardiovascular exam, oxygen saturation  \n- Laboratory tests: D-dimer, cardiac biomarkers (troponin, BNP), inflammatory markers  \n- Imaging: chest X-ray, ECG, lower limb Doppler ultrasound for DVT, CT pulmonary angiography to confirm/rule out PE  \n- Echocardiography to evaluate cardiac function and pulmonary pressures"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "- **Rationale:** A chest X-ray is a low-cost, initial imaging modality to evaluate causes of dyspnea and cough."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 35-year-old woman presents with a one-week history of sudden-onset dyspnea, persistent dry cough, and severe lower limb enlargement.",
+    "full_case_details": "A 35-year-old woman presents to the ER with shortness of breath, cough, and severe lower limb enlargement. The dyspnea was of sudden onset, started a week ago, and increased with exercise but did not disappear with rest. Her cough was dry, persistent, and non-productive. She has a family history of maternal hypertension. Her vital signs include heart rate 106/min, respiratory rate 28/min, and blood pressure 140/90 mm Hg. On physical examination, thoracic expansion was diminished on the right side with rhonchi and crackles on the lower two-thirds of both sides, with left predominance. A systolic murmur was heard on the tricuspid foci, which increased in intensity with inspiration. There was jugular engorgement when the bed was placed at 50°. Palpation of the abdomen was painful on the right hypochondrium, with hepatomegaly 4 cm below the lower coastal edge. Hepatojugular reflux was present. Soft, painless, pitting edema was present in both lower limbs up until the middle third of both legs. The image is a CT scan of the chest. The lungs show extensive honeycombing, predominantly in the lower lobes and subpleural regions, with cystic air spaces measuring up to 1 cm in diameter. There are also areas of traction bronchiectasis and architectural distortion. The heart appears normal in size and shape, and there are no significant abnormalities in the mediastinum or pleura. and transthoracic echocardiogram were performed and detected right heart failure and severe pulmonary fibrosis.",
+    "ground_truth": "Cor pulmonale"
+  }
+}

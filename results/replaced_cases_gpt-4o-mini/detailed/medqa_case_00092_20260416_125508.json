@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00092",
+  "timestamp": "2026-04-16T12:54:49.231213",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00092.json",
+  "ground_truth": "Administer heparin",
+  "hypothesis_result": "**Differential Diagnosis:**\n\n1. **Urinary Tract Infection (UTI) with Pyelonephritis**  \n   - **Probability Estimate:** 40%  \n   - **Supporting Evidence:** The presentation of hematuria and flank pain may suggest an upper urinary tract infection. The patient's age and gender make her more susceptible to UTIs, and flank pain is common with pyelonephritis.\n\n2. **Ureteral Stone (Urolithiasis)**  \n   - **Probability Estimate:** 35%  \n   - **Supporting Evidence:** Flank pain and hematuria are classic signs associated with urolithiasis. The complaint of pain can indicate obstructive symptoms due to a stone in the ureter. \n\n3. **Renal Cell Carcinoma**  \n   - **Probability Estimate:** 15%  \n   - **Supporting Evidence:** Although less common, hematuria can be a sign of malignancy. In a 30-year-old woman, this may be less likely, but it should still be considered, especially with flank pain.\n\n**Key Information Needed for Further Evaluation:**\n- **Urinalysis:** To check for signs of infection, hematuria, or crystals.\n- **Imaging Studies:** A renal ultrasound or CT scan to visualize the kidneys and urinary tract for stones, obstruction, or masses.\n- **Detailed History:** Including duration of symptoms, any associated symptoms (e.g., fever, nausea, urinary frequency), previous medical history, and family medical history.",
+  "test_chooser_result": "Based on the provided clinical scenario and differential diagnosis, here are the recommendations for the most valuable diagnostic tests:\n\n### Recommended Diagnostic Tests:\n\n1. **Urinalysis**  \n   **Rationale:**  \n   - A urinalysis is a cost-effective initial test that can provide important information quickly. It helps in assessing for the presence of hematuria, white blood cells, nitrites (for infection), and crystals (for stones). Given the patient's symptoms of hematuria and flank pain, this test could help confirm or rule out a urinary tract infection or the presence of urolithiasis.  \n   **Priority Ranking:** 1  \n   - This test is non-invasive and typically results are available within hours. \n\n2. **Non-contrast CT Scan of the Abdomen and Pelvis (CT KUB)**  \n   **Rationale:**  \n   - A non-contrast CT scan of the kidneys, ureters, and bladder (CT KUB) is the gold standard for diagnosing urolithiasis and can also help assess for any obstruction or malignancies, such as renal cell carcinoma. Given the differential diagnosis, this imaging will clarify whether there are any stones present and provide visualization of the renal anatomy.  \n   **Priority Ranking:** 2  \n   - While the cost is higher than urinalysis, the speed and sensitivity of CT in diagnosing urinary tract conditions justify its use, especially when there is a suspicion of urolithiasis.\n\n3. **Renal Ultrasound**  \n   **Rationale:**  \n   - A renal ultrasound can also be helpful to visualize the kidneys and urinary tract structures. It is particularly useful in detecting renal masses, hydronephrosis due to obstruction, or other abnormalities. While it is less sensitive than CT for stones, it is a useful adjunct especially to evaluate the kidney architecture without exposing the patient to radiation.  \n   **Priority Ranking:** 3  \n   - Ultrasound is generally less expensive and is a valuable option, especially if the patient is at risk of radiation exposure or in situations where a CT scan is contraindicated.\n\n### Summary:\n1. **Urinalysis** - Essential for initial assessment of infection or hematuria.\n2. **Non-contrast CT Scan of Abdomen/Pelvis** - Critical for definitive diagnosis if stones or obstruction are suspected.\n3. **Renal Ultrasound** - Helpful as a complementary imaging modality, particularly for malignancy and anatomical assessment.\n\nBy following this ordered approach, we can systematically assess the patient’s condition while balancing cost and diagnostic value.",
+  "final_diagnosis": "### 1. Final Diagnosis\nThe final diagnosis for this patient is **acute pancreatitis** with associated hematuria likely due to pancreatic inflammation and possible vascular issues leading to urinary complications.\n\n### 2. Diagnostic Basis\n- **History**: The patient has a history of **polycystic ovarian syndrome** but no previous kidney stones or abdominal trauma. The presence of hematuria combined with left flank pain suggests potential renal or urinary tract issues. However, acute pancreatitis was suggested by the CT findings.\n  \n- **Physical Exam**: The examination was within normal limits, which does not favor an acute surgical abdomen or other significant acute pathology outside of the findings on imaging.\n\n- **Investigations**: \n  - **CT Angiogram Findings**: The CT scan revealed an enlarged pancreas with areas of increased density suggestive of potential inflammation, which is consistent with acute pancreatitis. \n  - **Urinalysis**: Hematuria could be linked to inflammatory changes, possibly related to peritoneal irritation from acute pancreatitis.\n  - **Coagulation parameters**: PT and PTT are within normal limits, ruling out any significant hemostatic issues that could be causing the hematuria.\n\n### 3. Disease Staging/Severity\n- Based on the CT findings, if we consider the presence of edema and potential necrosis, this may categorize the patient as experiencing **mild acute pancreatitis**, recognizing that she does not exhibit severely compromised vital signs or significant systemic inflammatory response at this point. The presence of hematuria complicates the presentation but is suggested to be secondary.\n\n### 4. Treatment Recommendations\n- **Supportive care**: Initiate symptomatic management, including hospitalization, IV fluids, and electrolyte monitoring.\n- **Pain management**: Provide analgesics for pain control.\n- **Diet modification**: NPO (nothing by mouth) initially to allow the pancreas to rest before reintroducing oral intake.\n- **Close monitoring**: Observe for any signs of complications such as necrosis or infection, which may necessitate further intervention.\n- **Consider further investigation**: Address potential underlying causes of pancreatitis, such as biliary obstruction or metabolic factors (lipids, alcohol usage). \n\n### 5. Prognosis Assessment\nThe prognosis for acute pancreatitis is generally good with early intervention and supportive care, especially in cases designated as mild. Given her lack of severe complications, the patient is likely to experience a complete recovery with appropriate management. However, further development of pancreatitis-related complications, particularly in the context of a family history of cancer and her own risk factors (smoking), necessitates ongoing follow-up and symptom monitoring. After stabilizing the acute phase, she should be counseled regarding lifestyle changes to mitigate recurrence risks, especially smoking cessation.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-generated diagnosis incorrectly identifies acute pancreatitis as the primary diagnosis when the ground truth diagnosis is to administer heparin, frequently used in the context of thrombosis or anticoagulation therapy. The AI's reasoning correlates hematuria with pancreatitis rather than considering other immediate differential diagnoses that may necessitate heparin administration, such as a thrombotic event or other vascular complications. In addition, the focus on managing pancreatitis overlooks the potential urgent nature of the hematuria which could indicate a more pressing condition, such as renal vein thrombosis. \n\n3. **Strengths of AI Diagnosis**: \n   - The AI provides a structured approach to the diagnosis, including history, physical examination, diagnostic investigations, treatment recommendations, and prognosis.\n   - Identification of pancreatitis-related CT findings demonstrates an understanding of diagnostic imaging in the context of potential abdominal complications.\n   - A clear treatment trajectory is outlined, encompassing supportive care, pain management, and dietary modifications.\n\n4. **Weaknesses (if any)**: \n   - The primary flaw is the initial misdiagnosis. The main concern appears to be vascular or renal-related issues that necessitate heparin, but the AI fails to address this appropriately, leading to potentially dangerous oversight.\n   - There is a lack of sufficient exploration of the implications and management of hematuria. The hematuria's etiology is not adequately explored, including the potential for vascular issues that would require anticoagulation treatment.\n   - The AI diagnosis does not address more urgent complications that could stem from the symptoms presented, such as renal complications or other forms of vascular pathology, which could benefit from immediate heparin administration.",
+  "token_usage": {
+    "hypothesis": 405,
+    "test_chooser": 914,
+    "final_diagnosis": 973,
+    "judge": 1040,
+    "total": 3332
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "She is single and is not sexually active and denies a history of kidney stones or abdominal trauma.",
+          "The rest of the laboratory results including von Willebrand factor activity and lupus anticoagulant panel are pending.",
+          "A CT angiogram is ordered: The image is a CT scan of the abdomen."
+        ],
+        "hypothesis_snippets": [
+          "**Urinary Tract Infection (UTI) with Pyelonephritis**",
+          "- **Supporting Evidence:** The presentation of hematuria and flank pain may suggest an upper urinary tract infection."
+        ],
+        "test_chooser_snippets": [
+          "- A urinalysis is a cost-effective initial test that can provide important information quickly.",
+          "It helps in assessing for the presence of hematuria, white blood cells, nitrites (for infection), and crystals (for stones)."
+        ],
+        "final_diagnosis_snippets": [
+          "The presence of hematuria combined with left flank pain suggests potential renal or urinary tract issues.",
+          "However, acute pancreatitis was suggested by the CT findings."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 30-year-old woman presents with hematuria and left flank pain for an unspecified duration.",
+    "full_case_details": "A 30-year-old woman presents to her primary care provider with blood in her urine and pain in her left flank. She has a 5-year history of polycystic ovarian syndrome managed with oral contraceptives and metformin. She is single and is not sexually active and denies a history of kidney stones or abdominal trauma. She has a 15-pack-year smoking history but denies the use of other substances. Her family history is significant for fatal lung cancer in her father at age 50, who also smoked, and recently diagnosed bladder cancer in her 45-year-old brother, who never smoked. On review of systems, she denies weight loss, fever, fatigue, paresthesia, increased pain with urination, or excessive bleeding or easy bruising. She is admitted to the hospital for a workup and observation. Her vital signs and physical exam are within normal limits. A urine pregnancy test is negative. PT is 14 sec and PTT is 20 sec. The rest of the laboratory results including von Willebrand factor activity and lupus anticoagulant panel are pending. A CT angiogram is ordered: The image is a CT scan of the abdomen. The pancreas appears to be enlarged and there are areas of increased density within it, which may indicate inflammation or other pathological changes. The surrounding structures such as the liver, spleen, kidneys, and intestines appear normal in size and shape. No significant abnormalities are observed in these organs. The vertebral column and spinal cord also appear normal..",
+    "ground_truth": "Administer heparin"
+  }
+}

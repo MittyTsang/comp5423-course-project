@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00056",
+  "timestamp": "2026-04-15T16:14:37.405262",
+  "source_case_file": "cases\\original_cases\\medqa_case_00056.json",
+  "ground_truth": "Carotid endarterectomy",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** The sudden onset of neurological symptoms (right arm weakness, slurred speech, right leg weakness) that resolved within 30 minutes is characteristic of a TIA. TIAs are often caused by temporary disruptions in blood flow to the brain and can present with focal neurological deficits that resolve quickly.\n\n2. **Stroke (Ischemic or Hemorrhagic)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** While the symptoms resolved quickly, the possibility of a stroke cannot be entirely ruled out. A transient ischemic event may precede a full stroke, and the sudden nature of the deficits is concerning. Imaging may be warranted to assess for any acute changes.\n\n3. **Seizure (Postictal Weakness)**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** The sudden weakness and slurred speech could potentially be attributed to a focal seizure, particularly if there was a postictal state. However, the rapid resolution of symptoms is less typical for seizures, making this less likely.\n\n### Key Information Needed for Further Evaluation\n- **Neurological Exam:** Detailed neurological assessment to evaluate motor strength, sensory function, coordination, and reflexes.\n- **Imaging Studies:** CT or MRI of the brain to rule out acute ischemic or hemorrhagic stroke.\n- **Cardiovascular Evaluation:** Assessment of cardiovascular risk factors and potential sources of emboli (e.g., echocardiogram, carotid ultrasound).\n- **History of Symptoms:** Inquiry about any prior episodes, risk factors (e.g., hypertension, diabetes, atrial fibrillation), and the presence of any associated symptoms (e.g., headache, loss of consciousness).\n- **Laboratory Tests:** Blood tests including glucose, electrolytes, and coagulation profile to evaluate for metabolic causes.",
+  "test_chooser_result": "Given the clinical scenario and the differential diagnosis, here are the recommended diagnostic tests, along with their rationales and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **CT Scan of the Head**\n   - **Rationale:** A non-contrast CT scan is the first-line imaging modality in acute neurological presentations. It helps to quickly rule out hemorrhagic stroke, which requires immediate intervention. In the context of TIA or ischemic stroke, it can also identify any acute ischemic changes, although these may not be immediately visible. This test is critical due to the potentially serious consequences of a missed stroke diagnosis.\n   - **Priority Ranking:** 1\n\n2. **Neurological Examination**\n   - **Rationale:** A thorough neurological examination is essential for assessing the patient's current neurological status. It provides real-time information about motor strength, sensory function, coordination, reflexes, and speech. This examination can help evaluate the presence and extent of any neurological deficits, guiding further management and treatment decisions. While this is not a diagnostic test per se, it is vital for immediate clinical assessment.\n   - **Priority Ranking:** 2\n\n3. **Cardiac Evaluation (Echocardiogram or Carotid Ultrasound)**\n   - **Rationale:** Given the high likelihood of TIA and the potential for future strokes, it is important to assess for sources of embolism. An echocardiogram can identify structural heart issues, such as atrial fibrillation, while a carotid ultrasound can evaluate for carotid artery stenosis. These evaluations are crucial for stroke prevention and management of underlying risk factors post-event.\n   - **Priority Ranking:** 3\n\n### Summary\n- **CT Scan of the Head** is the most urgent test to rule out acute intracranial pathology.\n- A **Neurological Examination** is essential for immediate assessment of the patient's neurological status.\n- A **Cardiac Evaluation** is important for long-term management and prevention of future cerebrovascular events.\n\nThis prioritized approach ensures a balance between immediate diagnostic needs and long-term risk assessment while considering cost-effectiveness in the context of acute neurological symptoms.",
+  "final_diagnosis": "### 1. Final Diagnosis\nTransient Ischemic Attack (TIA)\n\n### 2. Diagnostic Basis\n- **History**: The patient experienced a sudden onset of right arm weakness, slurred speech, and right leg weakness that resolved completely within 30 minutes. This symptomatology is characteristic of a TIA, which is defined as a transient episode of neurological dysfunction caused by focal brain ischemia without acute infarction.\n- **Physical Exam**: The neurological examination was unremarkable upon arrival, consistent with the transient nature of the symptoms. However, the presence of a high-pitched sound (bruit) on neck auscultation suggests significant carotid artery stenosis.\n- **Investigations**: CT angiography of the head and neck revealed 80% stenosis of the left internal carotid artery and no active hemorrhage, further supporting the diagnosis of TIA due to compromised cerebral blood flow.\n\n### 3. Disease Staging/Severity\n- The TIA is categorized as a high-risk event due to the presence of significant carotid artery stenosis (≥70% stenosis is generally considered high risk for future strokes). The patient's history of hypertension and hyperlipidemia further contributes to the overall cardiovascular risk profile.\n\n### 4. Treatment Recommendations\n- **Immediate Management**: Initiate antiplatelet therapy (e.g., aspirin or clopidogrel) to reduce the risk of subsequent strokes.\n- **Risk Factor Management**: Address hypertension aggressively with antihypertensive medications and initiate statin therapy for hyperlipidemia.\n- **Referral**: Consider referral to a vascular surgeon for evaluation of carotid endarterectomy or other interventions given the 80% stenosis.\n- **Lifestyle Modifications**: Counsel the patient on lifestyle changes including diet, exercise, smoking cessation (if applicable), and regular follow-up.\n\n### 5. Prognosis Assessment\n- The risk of stroke is significantly elevated following a TIA, especially within the first 90 days. Studies indicate that approximately 10-20% of patients may experience a stroke within 3 months following a TIA. However, with appropriate management of risk factors and timely intervention, the long-term prognosis can be favorable. Continuous follow-up and adherence to treatment recommendations are crucial to minimize future cardiovascular events.",
+  "judge_evaluation": "1. **Score**: 4\n\n2. **Justification**: The AI-generated diagnosis of Transient Ischemic Attack (TIA) is mostly correct, given the patient's symptoms of sudden onset neurological deficits that resolved within 30 minutes, which align with the definition of a TIA. The identification of significant carotid artery stenosis (80%) is also pertinent as it is a critical risk factor for future strokes. However, the ground truth diagnosis is carotid endarterectomy, which suggests that there is a need for surgical intervention due to the high level of stenosis. While the AI correctly identifies the TIA and its implications, it does not emphasize the urgency of surgical evaluation, which is a key aspect of the management plan given the severity of the stenosis.\n\n3. **Strengths of AI diagnosis**:\n   - Accurate identification of the symptoms consistent with TIA.\n   - Recognition of significant carotid artery stenosis as a risk factor for future strokes.\n   - Appropriate recommendations for immediate management, including antiplatelet therapy and risk factor management.\n\n4. **Weaknesses**:\n   - The AI diagnosis lacks a stronger emphasis on the necessity for carotid endarterectomy as an urgent intervention, given the high degree of stenosis.\n   - While it mentions referral to a vascular surgeon, it does not adequately convey the urgency of this referral or the potential need for surgical intervention.\n   - The prognosis section, while informative, could benefit from a more explicit connection to the implications of the stenosis and the need for surgical intervention to prevent future strokes.",
+  "token_usage": {
+    "hypothesis": 508,
+    "test_chooser": 931,
+    "final_diagnosis": 817,
+    "judge": 905,
+    "total": 3161
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT angiography of the head and neck shows no active hemorrhage and 80% stenosis of the left internal carotid artery."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The sudden onset of neurological symptoms (right arm weakness, slurred speech, right leg weakness) that resolved within 30 minutes is characteristic of a TIA.",
+          "**Seizure (Postictal Weakness)**"
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Head**",
+          "- **Rationale:** A non-contrast CT scan is the first-line imaging modality in acute neurological presentations."
+        ],
+        "final_diagnosis_snippets": [
+          "This symptomatology is characteristic of a TIA, which is defined as a transient episode of neurological dysfunction caused by focal brain ischemia without acute infarction.",
+          "- **Investigations**: CT angiography of the head and neck revealed 80% stenosis of the left internal carotid artery and no active hemorrhage, further supporting the diagnosis of TIA due to compromised cerebral blood flow."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 66-year-old man presents with a 1-hour history of sudden right arm weakness, slurred speech, and right leg weakness that resolved within 30 minutes.",
+    "full_case_details": "A 66-year-old man presents to the emergency department for a 1-hour history of right arm weakness. He was having breakfast this morning when his right arm suddenly became weak, causing him to drop his coffee mug. He also noticed that he was slurring his speech and had some additional weakness in his right leg. He had no symptoms prior to the onset of the weakness and noted no other unusual phenomena. These symptoms lasted for about 30 minutes, but they resolved completely by the time he arrived at the emergency department. His medical history is notable for hypertension and hyperlipidemia, but he does not receive close follow-up from a primary care physician for these conditions. The patient currently is not taking any medications. His pulse is 75/min, the blood pressure is 160/95 mm Hg, and the respiratory rate is 14/min. Physical exam is remarkable for a high-pitched sound heard on auscultation of the neck, the remainder of the exam, including a complete neurological exam, is entirely unremarkable. CT angiography of the head and neck shows no active hemorrhage and 80% stenosis of the left internal carotid artery.",
+    "ground_truth": "Carotid endarterectomy"
+  }
+}

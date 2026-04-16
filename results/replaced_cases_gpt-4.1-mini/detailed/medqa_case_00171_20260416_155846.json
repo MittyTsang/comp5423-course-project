@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00171",
+  "timestamp": "2026-04-16T15:58:08.624102",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00171.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Nimodipine",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a) Subarachnoid Hemorrhage (SAH)\n      - Probability: 50%\n      - Supporting Evidence: Sudden severe headache (\"thunderclap\"), photophobia, neck stiffness suggest meningeal irritation; classic presentation for SAH due to ruptured aneurysm.\n\n   b) Acute Meningitis\n      - Probability: 30%\n      - Supporting Evidence: Headache, photophobia, neck stiffness typical for meningitis; acute onset supports infectious/inflammatory cause.\n\n   c) Migraine with Meningismus\n      - Probability: 15%\n      - Supporting Evidence: Severe headache and photophobia could represent migraine; neck stiffness can occasionally occur secondary to muscle spasm; however, sudden onset is less typical.\n\n2. Key Information Needed:\n   - Detailed history: presence of fever, recent infections, prior headaches/migraines, any trauma\n   - Vital signs including temperature and blood pressure\n   - Neurological examination focusing on focal deficits, level of consciousness\n   - Fundoscopic exam for papilledema or retinal hemorrhages\n   - Urgent non-contrast head CT to rule out hemorrhage\n   - Lumbar puncture if CT negative, to assess for blood or infectious etiology\n   - Blood tests: CBC, inflammatory markers, coagulation profile\n   - Imaging studies: CTA or MRA if SAH suspected to identify aneurysm",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, here are the recommended diagnostic tests to clarify the diagnosis efficiently and cost-effectively:\n\n---\n\n### 1. Urgent non-contrast Head CT scan  \n**Rationale:**  \n- Highest yield for detecting acute subarachnoid hemorrhage (SAH), especially within the first 6 hours of symptom onset.  \n- Rapid, widely available, non-invasive, and cost-effective initial test to rule in/out SAH, which is the most likely and most critical diagnosis here (50% probability).  \n- Also may show alternative causes like intracerebral hemorrhage or mass lesions.\n\n---\n\n### 2. Lumbar puncture (LP) — if Head CT is negative for hemorrhage  \n**Rationale:**  \n- To detect xanthochromia (bilirubin from blood breakdown) or RBCs in cerebrospinal fluid (CSF), confirming SAH that might have missed CT detection after several hours.  \n- Additionally, analysis for CSF cell count, glucose, protein and cultures can identify or rule out meningitis (2nd most likely diagnosis, 30%).  \n- Also useful in detecting inflammatory markers if infectious or inflammatory etiologies are considered.\n\n---\n\n### 3. Basic blood tests: CBC, inflammatory markers (CRP/ESR), coagulation profile  \n**Rationale:**  \n- To support diagnosis of infection (meningitis) by identifying leukocytosis or elevated inflammatory markers.  \n- Coagulation profile important if invasive procedures (like LP) are planned and to assess bleeding risk.  \n- Low-cost, rapid tests that help with ruling in infectious or inflammatory causes, guide antibiotic therapy or further testing.\n\n---\n\n## Priority Ranking:\n\n| Rank | Test                          | Reason                             |\n|-------|-------------------------------|----------------------------------|\n| 1     | Urgent non-contrast Head CT   | Rapidly identifies/excludes SAH  |\n| 2     | Lumbar Puncture (if CT negative) | Confirm SAH/meningitis            |\n| 3     | Blood tests (CBC, CRP, coags) | Support infectious etiology and procedural safety |\n\n---\n\n### Summary:  \nStart with an urgent non-contrast head CT to identify SAH. If negative but clinical suspicion remains high, proceed to lumbar puncture to detect subtle bleeding or meningitis. Concurrently obtain blood tests to look for infection and ensure safe LP. This approach balances diagnostic yield, cost, and timely management for the patient's critical presentation.",
+  "final_diagnosis": "1. Final Diagnosis:\n- Aneurysmal subarachnoid hemorrhage (SAH) with delayed cerebral ischemia resulting in a right lower extremity weakness (likely ischemic stroke or vasospasm complication).\n\n2. Diagnostic Basis:\n- History: Sudden-onset severe headache (\"thunderclap\"), photophobia, and neck stiffness indicate meningeal irritation and classic presentation of SAH.\n- Physical examination: Neck stiffness supports meningeal irritation.\n- Imaging: Brain CT scan within hours of presentation shows diffuse subarachnoid hemorrhage (hyperdense areas in subarachnoid spaces), no hydrocephalus or mass effect.\n- Procedures: Endovascular treatment (likely coiling of an aneurysm) confirms the source of hemorrhage.\n- One week later clinical deterioration with right lower extremity weakness (3/5 strength) suggests a new ischemic event commonly due to cerebral vasospasm or delayed cerebral ischemia post-SAH.\n\n3. Disease Staging/Severity:\n- Hunt and Hess grade at presentation (not explicitly stated but based on symptoms – likely grade 2 or 3, as the patient is awake and alert but with meningeal signs).\n- Fisher grade on CT: Diffuse SAH may correspond to Fisher Grade 3 or 4 (extensive SAH), which predicts risk of vasospasm.\n- Current status: Post-treatment complication consistent with delayed cerebral ischemia (DIND), occurring usually 4-14 days post-SAH.\n\n4. Treatment Recommendations:\n- Initial management of aneurysmal SAH: Secure aneurysm with endovascular coiling or neurosurgical clipping; blood pressure control; nimodipine administration to reduce vasospasm risk.\n- Post-procedure monitoring for vasospasm with transcranial Doppler.\n- When delayed neurological deficit occurs (as in this case):\n  - Hemodynamic augmentation (triple-H therapy — hypertension, hypervolemia, hemodilution) to improve cerebral perfusion.\n  - Consider repeat imaging (CT angiography, MRI) to confirm vasospasm or ischemia.\n  - Endovascular therapy such as intra-arterial vasodilators or balloon angioplasty if vasospasm severe.\n  - Supportive care including physiotherapy for motor deficits.\n  - Monitor and treat complications (hydrocephalus, hyponatremia).\n\n5. Prognosis Assessment:\n- Prognosis depends on severity of initial hemorrhage, neurological status at presentation, and development of complications.\n- The occurrence of delayed cerebral ischemia with neurological deficit worsens prognosis.\n- Early aneurysm securing improves survival.\n- With timely management and rehabilitation, partial recovery from focal deficits is possible, though some motor impairment may persist.\n- Mortality from aneurysmal SAH is significant (~30-40%), morbidity depends on complications like vasospasm and infarction.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis concisely and accurately identifies the primary diagnosis (aneurysmal subarachnoid hemorrhage) and the key related complication (delayed cerebral ischemia causing right lower extremity weakness). The diagnostic reasoning correctly integrates the clinical presentation, physical exam findings, imaging results, and procedural data consistent with SAH and its sequelae. The staging references (Hunt and Hess, Fisher grading) are appropriately inferred and clinically relevant. Treatment protocols including nimodipine administration and escalation for delayed ischemic deficit align fully with evidence-based guidelines. The prognosis section is well balanced and reflects realistic clinical outcomes.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive synthesis of history, physical, imaging, and procedural findings.  \n- Accurate recognition of vasospasm/delayed cerebral ischemia as a cause of new neurological deficit.  \n- Appropriate use of clinical grading scales and explanation of their prognostic significance.  \n- Detailed, guideline-concordant treatment recommendations including nimodipine use.  \n- Inclusion of monitoring strategies and potential interventions for complications.  \n- Balanced discussion of prognosis outlining mortality and morbidity factors.\n\n4. Weaknesses (if any):  \n- Minor: The exact Hunt and Hess grade is not explicitly stated due to lack of specific data, but this is reasonable given the information.  \n- No major omissions or inaccuracies noted.\n\nOverall, the AI-generated diagnosis represents a completely correct and precise diagnosis with thorough contextual understanding consistent with the ground truth focused on nimodipine use in aneurysmal SAH.",
+  "token_usage": {
+    "hypothesis": 394,
+    "test_chooser": 895,
+    "final_diagnosis": 832,
+    "judge": 1023,
+    "total": 3144
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The ventricles are not dilated, and there is no midline shift or mass effect observed.."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Headache, photophobia, neck stiffness typical for meningitis; acute onset supports infectious/inflammatory cause.",
+          "- Detailed history: presence of fever, recent infections, prior headaches/migraines, any trauma"
+        ],
+        "test_chooser_snippets": [
+          "Based on the clinical presentation and differential diagnosis, here are the recommended diagnostic tests to clarify the diagnosis efficiently and cost-effectively:",
+          "Urgent non-contrast Head CT scan  \n**Rationale:**  \n- Highest yield for detecting acute subarachnoid hemorrhage (SAH), especially within the first 6 hours of symptom onset."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: Brain CT scan within hours of presentation shows diffuse subarachnoid hemorrhage (hyperdense areas in subarachnoid spaces), no hydrocephalus or mass effect.",
+          "- Fisher grade on CT: Diffuse SAH may correspond to Fisher Grade 3 or 4 (extensive SAH), which predicts risk of vasospasm."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 52-year-old woman presents with sudden-onset severe headache, photophobia, and neck stiffness of 30 minutes duration.",
+    "full_case_details": "A 52-year-old woman is brought to the emergency department for a severe, sudden-onset headache, light-sensitivity, and neck stiffness that began 30 minutes ago. The image is a CT scan of the brain. It shows diffuse subarachnoid hemorrhage, which appears as hyperdense areas in the subarachnoid spaces around the brain. The ventricles are not dilated, and there is no midline shift or mass effect observed.. The patient undergoes an endovascular procedure. One week later, she falls as she is returning from the bathroom. Neurologic examination shows 3/5 strength in the right lower extremity and 5/5 in the left lower extremity.",
+    "ground_truth": "Nimodipine"
+  }
+}

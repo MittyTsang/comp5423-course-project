@@ -1,0 +1,70 @@
+{
+  "case_id": "medqa_case_00299",
+  "timestamp": "2026-04-17T00:10:47.087521",
+  "source_case_file": "cases\\original_cases\\medqa_case_00299.json",
+  "model": "gpt-4.1",
+  "ground_truth": "使用含 oxaliplatin/fluorouracil/leucovorin 的處方進行輔助性化學治療",
+  "hypothesis_result": "**Top 3 Differential Diagnoses**\n\n1. **Colon Adenocarcinoma**  \n   - **Probability:** 80%  \n   - **Supporting evidence:** Elderly male with anemia (likely iron-deficiency, suggests chronic blood loss), colonoscopy showing ascending colon mass; epidemiology and clinical presentation highly suggest malignancy.\n\n2. **Colonic Tuberculosis**  \n   - **Probability:** 10%  \n   - **Supporting evidence:** Chronic colonic lesions can mimic tumors (especially in the right colon); more common in regions with higher TB prevalence, but less likely in absence of systemic symptoms or contact history.\n\n3. **Colonic Lymphoma**  \n   - **Probability:** 5%  \n   - **Supporting evidence:** Lymphoma can present as colonic mass, particularly in older adults; often associated with systemic \"B\" symptoms (fever, weight loss, night sweats), which are not mentioned here.\n\n---\n\n**Key Information Needed for Further Evaluation:**\n- Pathology/biopsy results of the tumor\n- Laboratory data: type of anemia (microcytic?), iron studies\n- Symptoms: weight loss, abdominal pain, changes in bowel habits, \"B\" symptoms\n- Family history of gastrointestinal cancers or syndromes\n- Personal or travel history (TB risk factors)\n- Imaging (CT scan) for locoregional/distant spread assessment",
+  "test_chooser_result": "Certainly! Here’s a targeted, cost-effective test selection and rationale for this case:\n\n---\n\n### 1. **Tumor Biopsy and Histopathological Examination**\n- **Rationale:**  \n  - Provides definitive diagnosis—critical for distinguishing between adenocarcinoma, lymphoma, tuberculosis, or other etiologies.\n  - Guides treatment decisions (surgery vs chemotherapy; anti-tuberculous therapy if infectious, etc.).\n- **Priority:** **#1**  \n  - *Absolutely essential* to establish the specific pathology of the mass.\n\n---\n\n### 2. **Iron Studies (Serum Iron, Ferritin, TIBC, Transferrin Saturation)**\n- **Rationale:**  \n  - Confirms iron-deficiency anemia as the mechanism, supporting chronic gastrointestinal blood loss.\n  - Helps clarify whether the anemia is due to chronic disease/inflammation (which could support lymphoma or TB).\n- **Priority:** **#2**  \n  - **Cost-effective** and quickly adds diagnostic clarity regarding the etiology of anemia.\n\n---\n\n### 3. **Contrast-Enhanced CT Scan of Abdomen and Pelvis**\n- **Rationale:**  \n  - Assesses for locoregional/distant spread (staging if cancer), bowel wall/adjacent organ involvement, and possible lymphadenopathy (helpful for lymphoma).\n  - Information critical for surgical planning or consideration of chemotherapy/radiation.\n- **Priority:** **#3**  \n  - Necessary for clinical staging, influences both diagnosis and management strategies.\n\n---\n\n## **Summary Table**\n\n| Rank | Test                                    | Rationale                                                    |\n|------|-----------------------------------------|--------------------------------------------------------------|\n| 1    | Tumor Biopsy & Histopathology           | Definitive pathology; guides further management/diagnosis    |\n| 2    | Iron Studies                            | Confirms anemia type/iron deficiency, aids differential      |\n| 3    | Contrast-Enhanced Abdominal/Pelvic CT   | Disease staging, identifies extent, guides treatment         |\n\n---\n\n## **Notes:**\n- These three tests are cost-effective and directly inform both diagnosis and next steps.\n- If resources are extremely limited, priority should always be given to **tumor biopsy/histology** first, as it is the cornerstone of diagnosis.\n\nLet me know if you need recommendations for additional/supplemental tests or specific test parameters!",
+  "final_diagnosis": "**1. Final Diagnosis:**  \nAscending colon adenocarcinoma, stage III (T3N2M0).\n\n**2. Diagnostic Basis:**  \n- **History:**  \n  - 60-year-old male presenting with anemia (likely due to chronic gastrointestinal blood loss).\n- **Physical Examination:**  \n  - Exam may be notable for pallor; otherwise not specified.\n- **Investigations:**  \n  - Colonoscopy: Tumor identified in the ascending colon.\n  - Biopsy: Pathology confirms adenocarcinoma.\n  - CT scan: No evidence of distant metastasis.\n  - Surgical findings: Tumor invading through the right colon into pericolonic fat, involvement of mesenteric lymph nodes.\n  - Histopathology: 5 mesenteric lymph nodes positive for cancer.\n\n**3. Disease Staging/Severity:**  \n- **AJCC/TNM Staging:**  \n  - **T3**: Tumor invades through the muscularis propria into pericolonic fat.\n  - **N2**: Metastasis in ≥4 regional lymph nodes (in this case, 5).\n  - **M0**: No distant metastasis on imaging.\n  - **Overall stage:** Stage III colon cancer (specifically, T3N2M0).\n\n**4. Treatment Recommendations:**  \n- **Surgical resection:** Already performed (right hemicolectomy).\n- **Adjuvant chemotherapy:** Strongly recommended for stage III colon cancer (e.g., FOLFOX regimen—5-FU/leucovorin/oxaliplatin).\n- **Ongoing surveillance:** Regular follow-up with CEA monitoring, colonoscopy, and imaging as per guidelines.\n- **Supportive care:** Management of anemia and nutritional support.\n\n**5. Prognosis Assessment:**  \n- **Stage III colon cancer is potentially curable but recurrence risk exists.**\n- **With adjuvant chemotherapy, 5-year survival rates are approximately 50-60%.**\n- **Prognosis is influenced by number of lymph nodes involved, tumor grade, patient’s comorbidities, and response to adjuvant therapy.**\n- **Early and appropriate intervention improves outcomes.**\n\n**Summary:**  \nThis patient has a stage III (T3N2M0) ascending colon adenocarcinoma, confirmed by clinical presentation, imaging, surgical findings, and pathology. Stage III disease warrants adjuvant chemotherapy following curative resection. The prognosis is guarded, but substantial chance of cure exists with comprehensive management.",
+  "judge_evaluation": "1. **Score:**  \n**5 - Completely correct, precise diagnosis**\n\n2. **Justification:**  \nThe AI-generated diagnosis accurately describes a patient with stage III (T3N2M0) ascending colon adenocarcinoma, confirmed through clinical presentation, imaging, surgical, and pathological findings. The recommendation for adjuvant chemotherapy consisting of oxaliplatin, fluorouracil, and leucovorin (i.e., FOLFOX regimen) aligns perfectly with the ground truth diagnosis of adjuvant chemotherapy using these agents. The treatment plan and prognosis assessment are consistent with current best practices for stage III colon cancer.\n\n3. **Strengths of AI Diagnosis:**  \n- **Diagnostic Accuracy:** The diagnosis is correct and specific, including staging details (T3N2M0) and references to relevant findings (anemia, colonoscopy, CT, surgical pathology).  \n- **Treatment Recommendations:** Suggests standard-of-care adjuvant chemotherapy, directly matching the ground truth statement.  \n- **Prognosis and Follow-Up:** Provides realistic prognosis figures and recommends ongoing surveillance, consistent with guidelines.  \n- **Comprehensive Summary:** Clearly summarizes the case, including diagnosis, treatment, and prognostic considerations.  \n\n4. **Weaknesses (if any):**  \n- **No major weaknesses:** The only minor point is the absence of specific mention of the actual initiation of chemotherapy; however, the recommendation for FOLFOX is clearly stated and matches the ground truth.  \n- In real clinical writing, it is sometimes helpful to indicate actual start date of treatment or response status, but this is not expected in the diagnostic evaluation stage and does not detract from overall accuracy.\n\n**Overall, this AI-generated diagnosis is thorough, clinically accurate, and precisely aligned with the provided ground truth.**",
+  "token_usage": {
+    "hypothesis": 384,
+    "test_chooser": 859,
+    "final_diagnosis": 757,
+    "judge": 1021,
+    "total": 3021
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Supporting evidence:** Chronic colonic lesions can mimic tumors (especially in the right colon); more common in regions with higher TB prevalence, but less likely in absence of systemic symptoms or contact history.",
+          "**Key Information Needed for Further Evaluation:**\n- Pathology/biopsy results of the tumor\n- Laboratory data: type of anemia (microcytic?), iron studies\n- Symptoms: weight loss, abdominal pain, changes in bowel habits, \"B\" symptoms\n- Family history of gastrointestinal cancers or syndromes\n- Personal or travel history (TB risk factors)\n- Imaging (CT scan) for locoregional/distant spread assessment"
+        ],
+        "test_chooser_snippets": [
+          "Here’s a targeted, cost-effective test selection and rationale for this case:",
+          "- Guides treatment decisions (surgery vs chemotherapy; anti-tuberculous therapy if infectious, etc.)."
+        ],
+        "final_diagnosis_snippets": [
+          "- CT scan: No evidence of distant metastasis.",
+          "Treatment Recommendations:**  \n- **Surgical resection:** Already performed (right hemicolectomy)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "60歲男性，因貧血就診，大腸鏡發現上升結腸腫瘤。",
+    "full_case_details": "一位 60 歲男性病人，因貧血就診，大腸鏡發現上升結腸有腫瘤，切片病理報告為腺癌，電腦斷層檢查顯示無遠端轉移，經右半結腸切除發現腫瘤吃穿右結腸至結腸周圍脂肪組織，腸繫膜淋巴結，顆中有 5 顆有癌細胞侵犯，故分期為 T3N2M0。",
+    "ground_truth": "使用含 oxaliplatin/fluorouracil/leucovorin 的處方進行輔助性化學治療"
+  }
+}

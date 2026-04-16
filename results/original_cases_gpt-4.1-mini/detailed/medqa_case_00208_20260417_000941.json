@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00208",
+  "timestamp": "2026-04-17T00:09:11.814338",
+  "source_case_file": "cases\\original_cases\\medqa_case_00208.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Second branchial cleft cyst",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a) Branchial Cleft Cyst  \n   - Probability: 50%  \n   - Supporting evidence: Young adult with a slowly enlarging painless lateral neck mass; cysts may become tender or infected after URIs.\n\n   b) Reactive Lymphadenopathy / Chronic Cervical Lymphadenitis  \n   - Probability: 30%  \n   - Supporting evidence: Tenderness following upper respiratory infection suggests lymph node involvement; chronicity and gradual enlargement could reflect persistent reactive process.\n\n   c) Thyroglossal Duct Cyst  \n   - Probability: 15%  \n   - Supporting evidence: Midline or paramedian neck mass, often painless and slowly enlarging; may become tender if infected post-URI.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Exact location and consistency of the mass (midline vs lateral, cystic vs solid)  \n   - Presence or absence of systemic symptoms (fever, weight loss, night sweats)  \n   - History of associated symptoms (dysphagia, hoarseness, respiratory difficulty)  \n   - Duration and progression pattern of the mass  \n   - History of smoking, tuberculosis exposure, or malignancy risk factors  \n   - Imaging studies (ultrasound, CT) to characterize the lesion  \n   - Fine needle aspiration cytology (FNAC) or biopsy results if indicated",
+  "test_chooser_result": "1. **Neck Ultrasound (Priority 1)**  \n   - *Rationale:* Ultrasound is a cost-effective, non-invasive imaging modality that can determine the exact location (midline vs lateral), size, and internal characteristics (cystic vs solid) of the mass. It can differentiate cystic lesions typical of branchial cleft or thyroglossal duct cysts from solid lymphadenopathy. It also guides further diagnostic steps such as FNAC.  \n\n2. **Fine Needle Aspiration Cytology (FNAC) (Priority 2)**  \n   - *Rationale:* If the ultrasound shows a solid or complex mass or a suspicious lymph node, FNAC is a minimally invasive procedure that provides cytological diagnosis, helping to distinguish inflammatory/reactive processes from neoplastic conditions such as lymphoma or metastatic disease. This will also help differentiate reactive lymphadenopathy from congenital cysts if the mass is solid or complicated.  \n\n3. **Chest X-ray (Priority 3)**  \n   - *Rationale:* Given the chronicity, lymphadenopathy possibility, and the recent infection, chest X-ray is a low-cost test to screen for pulmonary tuberculosis or other chest pathology that might explain lymphadenopathy or suggest systemic disease. It is less specific but valuable in resource-conscious settings when suspecting infection such as tuberculosis.  \n\n**Summary Priority Ranking:**  \n1) Neck Ultrasound  \n2) FNAC (guided by ultrasound findings)  \n3) Chest X-ray  \n\nThis approach balances diagnostic yield, invasiveness, and cost-effectiveness, moving from non-invasive imaging to tissue diagnosis only if indicated, while screening for systemic infectious etiologies.",
+  "final_diagnosis": "1. **Final Diagnosis**: Branchial cleft cyst (most likely second branchial cleft cyst)\n\n2. **Diagnostic Basis**:  \n- **History**: Young adult male with a painless, gradually enlarging neck mass over 3 years, which became tender and increased in size after an upper respiratory infection, consistent with secondary infection/inflammation.  \n- **Physical Exam**: Mass located anteromedial to the right sternocleidomastoid muscle, a classic location for a second branchial cleft cyst.  \n- **Imaging**:  \n   - Ultrasound showing a single, round cystic lesion with uniform low echogenicity and no internal septations, typical for a benign cystic structure.  \n   - Contrast-enhanced CT demonstrating a homogeneous cystic mass with central low attenuation and smooth rim enhancement, without solid components or lymphadenopathy, compatible with a branchial cleft cyst.\n\n3. **Disease Staging/Severity**:  \n- Branchial cleft cysts are congenital benign cysts without formal staging. However, the secondary infection suggested by tenderness and rapid increase in size post-URI indicates an acute inflammatory complication.\n\n4. **Treatment Recommendations**:  \n- **Acute phase**: Treat any superimposed infection with appropriate oral antibiotics and analgesics.  \n- **Definitive management**: Surgical excision (complete cyst and tract removal) after resolution of infection to prevent recurrence. Preoperative imaging to delineate cyst anatomy is recommended.  \n- Counsel patient about potential risks such as nerve injury or scarring.\n\n5. **Prognosis Assessment**:  \n- Excellent prognosis following complete surgical excision.  \n- Low recurrence rate if entire cyst and tract are removed.  \n- Complications are uncommon and generally related to secondary infection or surgery.\n\n**Summary**: This young man’s presentation is classic for a second branchial cleft cyst complicated by infection. Imaging supports the diagnosis, and definitive treatment with surgical excision is highly effective with excellent long-term outcomes.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis precisely identifies the condition as a second branchial cleft cyst, aligning exactly with the ground truth. The diagnostic reasoning integrates pertinent historical, physical, and imaging data consistent with this congenital cystic anomaly, explicitly noting the typical anatomical location. The recognition of secondary infection from clinical evolution and its impact on management is appropriate. Treatment recommendations and prognosis are evidence-based and standard for this condition.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive inclusion of history, physical exam, and imaging findings that support the diagnosis.  \n- Accurate anatomical correlation (anteromedial to sternocleidomastoid muscle) consistent with second branchial cleft cysts.  \n- Appropriate distinction of acute infection from chronic cyst presence affecting treatment timing.  \n- Clear and practical treatment recommendations with emphasis on surgical excision and perioperative considerations.  \n- Proper prognosis assessment highlighting excellent outcomes and low recurrence after complete excision.  \n- Well-structured summary confirming diagnostic confidence.\n\n4. Weaknesses (if any):  \n- Minor omissions include not explicitly differentiating second branchial cleft cyst from other branchial cleft anomalies or differential diagnoses; however, this does not detract from correctness.  \n- No mention of possible confirmatory fine needle aspiration cytology or histopathology post-excision, which could add completeness but is not mandatory in initial clinical diagnosis.\n\nOverall, the AI-generated diagnosis is accurate, thorough, and well justified, corresponding fully with current clinical standards for a second branchial cleft cyst.",
+  "token_usage": {
+    "hypothesis": 392,
+    "test_chooser": 721,
+    "final_diagnosis": 633,
+    "judge": 846,
+    "total": 2592
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 20-year-old man presents with a painless neck mass that has gradually increased in size over 3 years, becoming tender after an upper respiratory infection.",
+          "The mass increased in size and became more tender following an upper respiratory infection.",
+          "A contrast-enhanced CT scan of the neck shows a homogeneous mass with low attenuation centrally and with smooth rim enhancement"
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Young adult with a slowly enlarging painless lateral neck mass; cysts may become tender or infected after URIs.",
+          "b) Reactive Lymphadenopathy / Chronic Cervical Lymphadenitis"
+        ],
+        "test_chooser_snippets": [
+          "- *Rationale:* Ultrasound is a cost-effective, non-invasive imaging modality that can determine the exact location (midline vs lateral), size, and internal characteristics (cystic vs solid) of the mass.",
+          "It can differentiate cystic lesions typical of branchial cleft or thyroglossal duct cysts from solid lymphadenopathy."
+        ],
+        "final_diagnosis_snippets": [
+          "**Diagnostic Basis**:  \n- **History**: Young adult male with a painless, gradually enlarging neck mass over 3 years, which became tender and increased in size after an upper respiratory infection, consistent with secondary infection/inflammation.",
+          "- Ultrasound showing a single, round cystic lesion with uniform low echogenicity and no internal septations, typical for a benign cystic structure."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "**Chest X-ray (Priority 3)**",
+          "- *Rationale:* Given the chronicity, lymphadenopathy possibility, and the recent infection, chest X-ray is a low-cost test to screen for pulmonary tuberculosis or other chest pathology that might explain lymphadenopathy or suggest systemic disease."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 20-year-old man presents with a painless neck mass that has gradually increased in size over 3 years, becoming tender after an upper respiratory infection.",
+    "full_case_details": "A 20-year-old man presents with a painless neck mass that has gradually increased in size. The mass is anteromedial to the right sternocleidomastoid muscle and has been present for 3 years. The mass increased in size and became more tender following an upper respiratory infection. An ultrasound of the neck identifies a single, round cystic mass with uniform, low echogenicity, and no internal septations. A contrast-enhanced CT scan of the neck shows a homogeneous mass with low attenuation centrally and with smooth rim enhancement",
+    "ground_truth": "Second branchial cleft cyst"
+  }
+}

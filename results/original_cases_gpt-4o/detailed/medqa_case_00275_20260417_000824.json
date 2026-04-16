@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00275",
+  "timestamp": "2026-04-17T00:08:04.517963",
+  "source_case_file": "cases\\original_cases\\medqa_case_00275.json",
+  "model": "gpt-4o",
+  "ground_truth": "改用azithromycin 10 mg/kg/day qd",
+  "hypothesis_result": "**Top 3 Differential Diagnoses**\n\n1. **Pediatric Viral Pneumonia**\n   - **Probability Estimate:** 65%\n   - **Supporting Evidence:** \n     - Common cause of fever and cough in children.\n     - Bilateral fine crackles on lung auscultation suggest viral etiology.\n     - Typically follows a pattern of gradual onset and mild symptoms which are present here.\n\n2. **Bacterial Pneumonia (likely Streptococcus pneumoniae)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** \n     - Bacterial pneumonia can cause fever, cough, and lung findings.\n     - High prevalence in school-age children.\n     - Would need more severe symptoms or unilateral lung findings to increase probability.\n\n3. **Atypical Pneumonia (Mycoplasma pneumoniae)**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** \n     - Common in older children and adolescents; less common in younger children but possible.\n     - Symptoms often include cough and bilateral lung involvement.\n     - Typically presents with prolonged cough but can start with acute febrile illness.\n\n**Key Information Needed for Further Evaluation**\n- **History of Recent Illness:** Recent exposure to sick contacts or outbreaks in the community.\n- **Vaccination History:** Check for pneumococcal vaccine status and recent influenza vaccination.\n- **Clinical Symptoms Assessment:** Monitor for severity of respiratory distress, presence of wheezing, or nasal congestion.\n- **Diagnostic Tests:** Consider chest X-ray to look for consolidation or bilateral infiltrates, and viral/bacterial panels to identify specific pathogens. Blood tests such as CBC to assess for leukocytosis can help differentiate between viral and bacterial causes.\n- **Response to Treatment:** Observe changes with supportive treatment or empiric antibiotics if initiated, which may help refine diagnosis.",
+  "test_chooser_result": "Based on the information provided and the differential diagnoses considered, here are the recommended diagnostic tests for this case:\n\n1. **Chest X-ray**\n   - **Rationale:** A chest X-ray is valuable in differentiating between viral and bacterial pneumonia by revealing patterns of lung involvement such as consolidation or bilateral infiltrates. It helps identify severity, the presence of complications like pleural effusion, and can help rule out other pathological findings.\n   - **Priority Ranking:** 1\n   - **Cost-Effectiveness:** Although more costly than some laboratory tests, it offers clear insights into the lung condition, providing crucial information to guide further management.\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC can help differentiate between viral and bacterial infections. Leukocytosis with neutrophil predominance suggests bacterial infection, while leukopenia or a normal white blood cell count can be more indicative of a viral infection.\n   - **Priority Ranking:** 2\n   - **Cost-Effectiveness:** Relatively inexpensive and provides immediate, actionable data to refine the differential diagnosis.\n\n3. **Viral Respiratory Panel**\n   - **Rationale:** This test can identify common viral pathogens responsible for respiratory infections in children. Knowing the exact viral etiology can confirm the primary diagnosis of viral pneumonia and prevent unnecessary antibiotic use.\n   - **Priority Ranking:** 3\n   - **Cost-Effectiveness:** Although more costly than a CBC, it prevents the use of antibiotics for viral infections and informs about potential community viral trends, aiding public health responses.\n\nThese tests should be complemented by clinical observations and response to initial treatments. Furthermore, considering vaccination history and recent illness exposure can provide additional context to interpret these diagnostic findings accurately.",
+  "final_diagnosis": "**Final Diagnosis:**\nAtypical pneumonia, likely due to Mycoplasma pneumoniae or another atypical pathogen.\n\n**Diagnostic Basis:**\n\n1. **History:**\n   - Age: 7-year-old male.\n   - Symptoms: Fever and cough lasting 3 days.\n   - Treatment history: Received cefotaxime (a broad-spectrum third-generation cephalosporin) for 3 days with persistent fever but maintained good energy level.\n\n2. **Physical Examination:**\n   - Auscultation: Bilateral fine crackles heard upon lung examination.\n   - No signs of respiratory distress despite fever and cough.\n\n3. **Investigations:**\n   - Chest X-ray: Symmetric interstitial infiltration, indicative of atypical pneumonia rather than lobar consolidation.\n   - Persistence of fever despite broad-spectrum antibiotic use suggests infection with a pathogen not typically covered by cefotaxime (e.g., Mycoplasma or viral causes).\n\n**Disease Staging/Severity:**\nThis condition can be considered mild to moderate atypical pneumonia. The patient exhibits no respiratory distress and maintains good activity levels, indicating a stable condition.\n\n**Treatment Recommendations:**\n\n1. **Antibiotic Adjustment:**\n   - Discontinue cefotaxime. Consider initiating a macrolide antibiotic such as azithromycin, which is effective against atypical pathogens like Mycoplasma pneumoniae.\n   - Dosage for azithromycin typically starts at 10 mg/kg on day one, followed by 5 mg/kg once daily for 4 days, or a standard course depending on specific guidelines and sensitivity patterns.\n\n2. **Supportive Care:**\n   - Ensure adequate hydration and nutrition.\n   - Monitor temperature and respiratory rate regularly.\n\n3. **Follow-up:**\n   - Arrange for follow-up to assess response to macrolide therapy and overall clinical improvement.\n   - Consider further diagnostics if fever persists (e.g., blood tests, PCR for atypical pathogens, and other investigations).\n\n**Prognosis Assessment:**\nThe prognosis for atypical pneumonia in children is generally good, particularly when treated with appropriate antibiotics that target the causative pathogen. Given the absence of respiratory distress and good energy levels, it is expected that this patient will make a full recovery within a week following initiation of appropriate therapy. Regular monitoring and supportive care will aid in ensuring complete resolution of symptoms.",
+  "judge_evaluation": "1. **Score: 4 - Mostly correct, minor details differ**\n\n2. **Justification:**\n   The AI-generated diagnosis is largely accurate in identifying atypical pneumonia and recommending a switch to azithromycin, which is appropriate given the suspected Mycoplasma pneumoniae infection. However, the ground truth diagnosis specifies a precise azithromycin dosage of 10 mg/kg/day qd, while the AI's broader recommendation could have been more specific and aligned with the ground truth. The AI-generated diagnosis also suggests a starting 10 mg/kg dose on day one followed by 5 mg/kg daily for subsequent days which is more typical, but could further match the provided diagnosis by omitting this tapering plan.\n\n3. **Strengths of AI diagnosis:**\n   - The AI correctly identifies the lack of response to cefotaxime and suggests the presence of an atypical pathogen, such as Mycoplasma pneumoniae, which is a common cause of atypical pneumonia in children.\n   - The suggestion to switch to a macrolide antibiotic like azithromycin is appropriate and aligns with common clinical practice.\n   - Comprehensive assessment includes consideration of history, physical examination, and investigation results, which are well-integrated to support the proposed diagnosis.\n   - Acknowledges the good prognosis generally associated with atypical pneumonia in children when treated properly.\n\n4. **Weaknesses:**\n   - The AI-generated diagnosis could be better aligned with the ground truth by adhering more closely to the recommended dosage of azithromycin, 10 mg/kg/day as a single dose, rather than introducing a tapering schedule.\n   - The AI's dosage suggestion, though common, slightly deviates from the precise treatment regimen provided in the ground truth diagnosis, which recommends 10 mg/kg/day qd.\n   - It would have been beneficial for the AI to explicitly recognize and rectify the ground truth error, or if grounded in differing standard practice, explain the rationale behind any deviation from the stated dose and duration.\n",
+  "token_usage": {
+    "hypothesis": 476,
+    "test_chooser": 821,
+    "final_diagnosis": 682,
+    "judge": 1009,
+    "total": 2988
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Bacterial Pneumonia (likely Streptococcus pneumoniae)**",
+          "- Bacterial pneumonia can cause fever, cough, and lung findings."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** A chest X-ray is valuable in differentiating between viral and bacterial pneumonia by revealing patterns of lung involvement such as consolidation or bilateral infiltrates.",
+          "- **Cost-Effectiveness:** Although more costly than some laboratory tests, it offers clear insights into the lung condition, providing crucial information to guide further management."
+        ],
+        "final_diagnosis_snippets": [
+          "- Treatment history: Received cefotaxime (a broad-spectrum third-generation cephalosporin) for 3 days with persistent fever but maintained good energy level.",
+          "- Persistence of fever despite broad-spectrum antibiotic use suggests infection with a pathogen not typically covered by cefotaxime (e.g., Mycoplasma or viral causes)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Diagnostic Tests:** Consider chest X-ray to look for consolidation or bilateral infiltrates, and viral/bacterial panels to identify specific pathogens."
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "- **Rationale:** A chest X-ray is valuable in differentiating between viral and bacterial pneumonia by revealing patterns of lung involvement such as consolidation or bilateral infiltrates."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray: Symmetric interstitial infiltration, indicative of atypical pneumonia rather than lobar consolidation."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "7歲男童發燒、咳嗽3天，肺部聽診兩側有細囉音。",
+    "full_case_details": "7歲男童發燒、咳嗽3天，肺部聽診兩側有細囉音（fine crackles），經使用cefotaxime 150 mg/kg/day q6h治療3天之後，發燒持續存在，但該男童活力良好，無呼吸窘迫，胸部X光片呈對稱性間質性浸潤。",
+    "ground_truth": "改用azithromycin 10 mg/kg/day qd"
+  }
+}

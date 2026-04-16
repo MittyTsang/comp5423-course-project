@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00244",
+  "timestamp": "2026-04-16T15:59:51.876620",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00244.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "CT-guided percutaneous drainage",
+  "hypothesis_result": "1. Differential Diagnoses\n\n- Diagnosis: Diverticulitis  \n  Probability: 60%  \n  Supporting evidence: Left lower abdominal pain typical of sigmoid colon pathology; low-grade fever indicating inflammation; history of constipation predisposing to diverticular disease; acute presentation over days.\n\n- Diagnosis: Acute Left-Sided Colonic Obstruction (e.g., carcinoma or volvulus)  \n  Probability: 20%  \n  Supporting evidence: Absence of bowel movements suggesting obstruction; left lower quadrant pain; age group at risk for colorectal neoplasm; constipation history.\n\n- Diagnosis: Infectious Colitis (e.g., bacterial colitis)  \n  Probability: 15%  \n  Supporting evidence: Abdominal pain and fever compatible with colonic infection; although fever is low-grade, this cannot be excluded; constipation may alter bowel flora.\n\n2. Key Information Needed  \n- Detailed bowel movement history (presence of flatus, stool characteristics)  \n- Associated symptoms (nausea, vomiting, diarrhea, tenesmus)  \n- Past medical history (previous diverticulitis, colorectal cancer screening results)  \n- Vital signs and physical exam findings (abdominal tenderness, palpable masses, peritoneal signs)  \n- Laboratory tests (CBC, inflammatory markers, blood cultures if febrile)  \n- Imaging studies (abdominal CT scan with contrast) to evaluate for diverticulitis, obstruction, or masses  \n- Stool studies if infectious colitis suspected",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, the following diagnostic tests are recommended:\n\n1. **Abdominal CT scan with intravenous (IV) contrast**\n   - **Rationale:** This is the most valuable imaging modality to differentiate diverticulitis from colonic obstruction or masses. CT can confirm the presence of diverticular inflammation, abscess, or perforation. It can also identify causes of obstruction such as tumors or volvulus, and evaluate for complications requiring urgent intervention. It provides comprehensive anatomical detail crucial for accurate diagnosis and management planning.\n   - **Priority:** 1 (Highest)\n\n2. **Complete Blood Count (CBC) with differential and C-Reactive Protein (CRP)**\n   - **Rationale:** CBC can reveal leukocytosis supporting infection or inflammation, which would strengthen the diagnosis of diverticulitis or infectious colitis. CRP is a sensitive inflammatory marker that may help assess severity and monitor response to treatment. Both are relatively low-cost and provide useful, quick information about systemic inflammation.\n   - **Priority:** 2\n\n3. **Stool studies (including culture, ova and parasites, Clostridioides difficile toxin)**\n   - **Rationale:** If CT and clinical assessment do not conclusively support diverticulitis or obstruction, stool testing can confirm or exclude infectious colitis. This is especially relevant if symptoms evolve or if there is diarrhea or systemic signs of infection. It is less urgent but important in a comprehensive evaluation.\n   - **Priority:** 3\n\n---\n\n### Summary and Ordering by Priority:\n\n| Rank | Test                         | Rationale                                                    |\n|-------|------------------------------|--------------------------------------------------------------|\n| 1     | Abdominal CT with IV contrast | Definitive differentiation of diverticulitis, obstruction, or mass; guides management |\n| 2     | CBC with differential and CRP | Detects systemic inflammation/infection; supports diagnosis |\n| 3     | Stool studies                | Identifies infectious etiologies if suspected; rules out colitis |\n\nThis approach balances diagnostic yield, urgency, and cost-effectiveness to guide appropriate and timely treatment.",
+  "final_diagnosis": "1. Final Diagnosis:  \nAcute uncomplicated diverticulitis of the sigmoid colon.\n\n2. Diagnostic Basis:  \n- History: The patient is a 56-year-old man with a history of chronic constipation presenting with a 3-day history of left lower quadrant abdominal pain, low-grade fever, and absence of bowel movements. The left lower quadrant pain and constipation are classical features suggestive of colonic pathology, particularly diverticulitis in this age group.  \n- Physical Examination: Left lower quadrant tenderness without peritoneal signs (no guarding or rebound), indicating likely localized inflammation without perforation or generalized peritonitis. Vital signs show low-grade fever with stable hemodynamics.  \n- Imaging: Abdominal CT scan (not described as containing free air, abscess, obstruction, or perforation) showed no signs of bowel obstruction or free fluid/air; intestines have gas but no abnormal dilation; no complications of diverticulitis such as abscess or perforation visualized.  \n\nThese clinical and radiographic findings are consistent with a diagnosis of acute uncomplicated diverticulitis.\n\n3. Disease Staging/Severity:  \nAccording to the Hinchey classification, this patient corresponds to Hinchey Stage I (confined pericolic inflammation or phlegmon) or mild diverticulitis without abscess or perforation. Absence of abscess, peritonitis, or severe systemic signs supports mild severity.\n\n4. Treatment Recommendations:  \n- Initial management includes bowel rest and intravenous fluid hydration.  \n- Administration of broad-spectrum antibiotics covering anaerobic and gram-negative organisms is appropriate; ciprofloxacin and metronidazole are suitable agents.  \n- Analgesia with intravenous morphine is acceptable for pain control.  \n- Close clinical monitoring for signs of worsening infection or complications is important.  \n- Once clinically improved, transition to oral antibiotics and gradual reintroduction of diet can be initiated.  \n- Evaluate the patient for the need of colonoscopy after resolution to rule out underlying malignancy, especially given age >50.  \n- Smoking cessation counseling is also advised.  \n\n5. Prognosis Assessment:  \n- Uncomplicated diverticulitis generally has a good prognosis with appropriate conservative management.  \n- Risk of progression to complicated disease exists but is low if promptly treated.  \n- Recurrence risk is approximately 20-30%.  \n- Overall, this patient is expected to recover with no immediate surgical intervention. Monitoring for complications or failure to improve is warranted.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"CT-guided percutaneous drainage,\" which strongly implies the presence of a localized intra-abdominal abscess or fluid collection requiring percutaneous intervention. The AI-generated diagnosis states \"acute uncomplicated diverticulitis,\" explicitly noting absence of abscess, perforation, or other complications on imaging. This represents a significant diagnostic discrepancy. Acute uncomplicated diverticulitis does not typically require percutaneous drainage; rather, it is managed conservatively as the AI suggests. Therefore, the AI diagnosis fails to identify the presence of an abscess or fluid collection warranting drainage and thus misses important severity information. It is thus considered to be in the wrong diagnostic direction relative to the ground truth.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical description correlating history, examination, and imaging findings with typical features of uncomplicated diverticulitis.  \n- Appropriate discussion of disease staging, treatment, and prognosis for uncomplicated diverticulitis.  \n- Detailed and logical reasoning based on clinical data and the imaging findings it was provided.\n\n4. Weaknesses:  \n- Failure to identify or suspect complicated diverticulitis with abscess formation requiring drainage, despite presence of such under the ground truth.  \n- Overreliance on negative imaging findings without consideration of potential need for intervention.  \n- Lack of acknowledgment that interventional radiology procedures like CT-guided drainage are sometimes necessary in diverticulitis with abscesses, leading to an incomplete and potentially misleading diagnosis and management plan.",
+  "token_usage": {
+    "hypothesis": 403,
+    "test_chooser": 819,
+    "final_diagnosis": 898,
+    "judge": 927,
+    "total": 3047
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He underwent a cholecystectomy at the age of 53 years.",
+          "The image is a CT scan of the abdomen.",
+          "The intestines show some gas accumulation but no signs of obstruction or abnormal dilation."
+        ],
+        "hypothesis_snippets": [
+          "- Diagnosis: Acute Left-Sided Colonic Obstruction (e.g., carcinoma or volvulus)",
+          "Supporting evidence: Absence of bowel movements suggesting obstruction; left lower quadrant pain; age group at risk for colorectal neoplasm; constipation history."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal CT scan with intravenous (IV) contrast**",
+          "- **Rationale:** This is the most valuable imaging modality to differentiate diverticulitis from colonic obstruction or masses."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: Abdominal CT scan (not described as containing free air, abscess, obstruction, or perforation) showed no signs of bowel obstruction or free fluid/air; intestines have gas but no abnormal dilation; no complications of diverticulitis such as abscess or perforation visualized.",
+          "- Administration of broad-spectrum antibiotics covering anaerobic and gram-negative organisms is appropriate; ciprofloxacin and metronidazole are suitable agents."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "These clinical and radiographic findings are consistent with a diagnosis of acute uncomplicated diverticulitis."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 56-year-old man with a history of constipation presents with a 3-day history of left lower abdominal pain, low-grade fever, and absence of bowel movements.",
+    "full_case_details": "A 56-year-old man is brought to the emergency department for the evaluation of a 3-day history of left lower abdominal pain. During this period, the patient has also had a low-grade fever and has not had a bowel movement. He has a history of constipation. He underwent a cholecystectomy at the age of 53 years. He has smoked one pack of cigarettes daily for the last 30 years. His temperature is 38.8°C (101.8°F), pulse is 80/min, respirations are 18/min, and blood pressure is 130/84 mm Hg. Cardiopulmonary examination shows no abnormalities. Abdominal examination shows left lower quadrant tenderness with no guarding or rebound. There is no edema of his lower extremities. The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and shape. There are no visible abnormalities or lesions in these organs. The intestines show some gas accumulation but no signs of obstruction or abnormal dilation. The abdominal aorta and inferior vena cava are clearly visible with no apparent aneurysms or dissections. The vertebral column appears intact without any fractures or deformities. No free fluid or air is observed in the peritoneal cavity.. Intravenous fluids and bowel rest are started. Treatment with intravenous morphine, ciprofloxacin, and metronidazole is begun.",
+    "ground_truth": "CT-guided percutaneous drainage"
+  }
+}

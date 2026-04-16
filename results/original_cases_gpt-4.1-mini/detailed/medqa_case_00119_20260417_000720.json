@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00119",
+  "timestamp": "2026-04-17T00:06:48.365557",
+  "source_case_file": "cases\\original_cases\\medqa_case_00119.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Ceftriaxone, vancomycin, and ampicillin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) **Bacterial Meningitis**  \n   - Probability: 50%  \n   - Supporting evidence: Acute onset fever, severe headache, neck pain, photophobia; classic meningitis signs in an elderly patient.\n\n2) **Viral (Aseptic) Meningitis**  \n   - Probability: 30%  \n   - Supporting evidence: Similar presentation but often less severe; photophobia and neck stiffness support meningeal irritation.\n\n3) **Subarachnoid Hemorrhage (SAH)**  \n   - Probability: 15%  \n   - Supporting evidence: Sudden severe headache (“worst headache of life”) and neck pain; photophobia can occur from meningeal irritation due to blood.\n\n2. Key Information Needed for Further Evaluation  \n- Detailed neurological examination (meningeal signs, focal deficits)  \n- Vital signs including blood pressure and temperature trends  \n- Presence of rash or other systemic symptoms  \n- History of trauma, anticoagulant use, or recent infections  \n- Blood tests: CBC, inflammatory markers (CRP, ESR), blood cultures  \n- Neuroimaging (CT head without contrast) to exclude hemorrhage before lumbar puncture  \n- Lumbar puncture with CSF analysis (cell count, glucose, protein, Gram stain, culture, viral PCR)",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, here are the recommended diagnostic tests:\n\n---\n\n### 1. Non-contrast CT Head  \n**Rationale:**  \n- Rapidly excludes subarachnoid hemorrhage or other intracranial hemorrhages that would contraindicate lumbar puncture.  \n- Helps identify alternative causes of headache.  \n- High sensitivity in the first 24 hours for SAH.  \n\n**Cost-effectiveness:**  \n- Essential before LP to avoid complications; relatively low cost compared to missing hemorrhage.  \n\n**Priority:** #1 (Urgent)\n\n---\n\n### 2. Lumbar Puncture with CSF Analysis (including cell count, glucose, protein, Gram stain, culture, viral PCR)  \n**Rationale:**  \n- Definitive test to differentiate bacterial vs. viral meningitis.  \n- Provides critical information about the infectious agent (bacteria vs. virus).  \n- CSF Gram stain and culture help guide targeted antimicrobial therapy.  \n- Viral PCR increases diagnostic yield for viral meningitis.  \n\n**Cost-effectiveness:**  \n- High value test; directly influences treatment decisions and outcomes.  \n\n**Priority:** #2 (After CT confirms no contraindication)\n\n---\n\n### 3. Blood Tests: CBC, Blood Cultures, CRP/ESR  \n**Rationale:**  \n- CBC can show leukocytosis indicating infection.  \n- Blood cultures support identification of causative bacteria if bacteremia is present.  \n- CRP and ESR provide inflammatory status; useful for monitoring but less specific.  \n\n**Cost-effectiveness:**  \n- Relatively inexpensive screening tests with helpful systemic information to complement CSF findings.  \n\n**Priority:** #3 (Concurrently with or prior to LP)\n\n---\n\n### Summary of Recommended Tests with Priority:\n\n| Rank | Test                           | Purpose                                 | Notes                      |\n|-------|------------------------------|-----------------------------------------|----------------------------|\n| 1     | Non-contrast head CT          | Rule out SAH, contraindication to LP    | Do immediately             |\n| 2     | Lumbar puncture + CSF analysis| Diagnose type of meningitis/infection   | Perform if CT is negative  |\n| 3     | CBC, blood cultures, CRP/ESR | Support diagnosis, guide management     | Can be done simultaneously |\n\n---\n\nThis sequence balances patient safety, diagnostic yield, and cost-effectiveness.",
+  "final_diagnosis": "1. Final Diagnosis:  \nAcute bacterial meningitis, most likely community-acquired bacterial meningitis (likely pathogens include Streptococcus pneumoniae or Neisseria meningitidis).\n\n2. Diagnostic Basis:  \n\n- History:  \n  - Acute onset over 2 days of fever, severe headache, neck pain, and photophobia suggests meningeal irritation.  \n- Physical Examination:  \n  - Fever (38.5°C), tachycardia (pulse 110/min), and nuchal rigidity, indicated by involuntary flexion of hips and knees with passive neck flexion (positive Brudzinski's sign).  \n- Investigations:  \n  - CSF analysis:  \n    - Elevated leukocyte count (1200/mm³) with neutrophilic predominance (76% segmented neutrophils), consistent with bacterial meningitis.  \n    - Elevated protein (113 mg/dL), consistent with blood-brain barrier disruption.  \n    - Low CSF glucose (21 mg/dL) compared to normal serum glucose, indicating bacterial metabolism and consumption, which supports bacterial etiology.  \n  - Brain CT scan:  \n    - Leptomeningeal enhancement confirms inflammation of the meninges, supporting meningitis diagnosis and rules out contraindications to lumbar puncture (e.g., mass lesion).\n\n3. Disease Staging/Severity:  \n- The patient is elderly with systemic signs of infection and meningeal signs. Presence of fever, tachycardia, and CNS symptoms indicate severe infection.  \n- No documented altered mental status or focal neurological deficits yet, but advanced age is a poor prognostic factor.  \n- Severity assessment may be guided by tools such as the Glasgow Coma Scale, but in this case, detailed neurological status is not provided.\n\n4. Treatment Recommendations:  \n- Empiric intravenous antibiotic therapy should be started immediately after blood cultures and prior to or immediately after lumbar puncture:  \n  - Recommended empiric regimen for elderly adults:  \n    - Vancomycin plus a third-generation cephalosporin (e.g., ceftriaxone 2 g IV every 12 hours)  \n    AND  \n    - Ampicillin (to cover Listeria monocytogenes, which has higher prevalence in elderly patients).  \n- Adjunctive therapy:  \n  - Dexamethasone IV, initiated before or with the first dose of antibiotics, to reduce inflammation and risk of neurological complications (typically 10 mg IV every 6 hours for 4 days).  \n- Supportive care:  \n  - Hydration, antipyretics, monitoring for complications such as increased intracranial pressure or seizures.  \n- Monitor clinical response and adjust antibiotics based on CSF cultures and sensitivities when available.\n\n5. Prognosis Assessment:  \n- Bacterial meningitis in elderly patients carries a relatively high mortality rate (up to 30%) and risk of neurological sequelae.  \n- Early diagnosis and prompt initiation of appropriate antibiotic therapy improve outcomes.  \n- Prognosis worsens with delay in treatment, presence of altered mental status, seizures, and comorbidities.  \n- Close monitoring in hospital capable of intensive care is required.  \n\n**Summary:** This 84-year-old woman presents with classic findings of acute bacterial meningitis, supported by CSF and imaging studies. Immediate empiric antibiotic therapy combined with adjunctive corticosteroids should be initiated to reduce morbidity and mortality. Prognosis depends largely on rapid treatment and the patient’s clinical course.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the clinical syndrome as acute bacterial meningitis, correctly accounting for the patient's age and epidemiological risk factors. It properly cites the key clinical features, CSF findings, and imaging results that support the diagnosis. Treatment recommendations correspond exactly to standard guidelines for community-acquired bacterial meningitis in elderly patients, including the use of ceftriaxone, vancomycin, and ampicillin. Adjunctive dexamethasone is correctly advised. The prognosis discussion is balanced and in line with current understanding. There are no significant errors or omissions.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive synthesis of history, physical, lab, and imaging evidence to support diagnosis.  \n- Inclusion of detailed microbiological considerations relevant to elderly patients, especially Listeria coverage with ampicillin.  \n- Appropriate empiric antibiotic regimen consistent with guidelines (IDSA, etc.).  \n- Emphasis on adjunctive corticosteroid use to reduce complications.  \n- Thoughtful discussion of severity and prognosis, highlighting factors affecting outcome.  \n- Clear, structured presentation enhancing clarity and educational value.\n\n4. Weaknesses (if any):  \n- Minor: The AI notes the Glasgow Coma Scale as a potential severity tool but does not report a GCS score from the case (this may be due to lack of information rather than omission).  \n- Otherwise, no significant weaknesses; the diagnosis and management plan are clinically precise and guideline-concordant.",
+  "token_usage": {
+    "hypothesis": 377,
+    "test_chooser": 852,
+    "final_diagnosis": 974,
+    "judge": 1144,
+    "total": 3347
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the brain shows leptomeningeal enhancement."
+        ],
+        "hypothesis_snippets": [
+          "1) **Bacterial Meningitis**",
+          "Key Information Needed for Further Evaluation  \n- Detailed neurological examination (meningeal signs, focal deficits)  \n- Vital signs including blood pressure and temperature trends  \n- Presence of rash or other systemic symptoms  \n- History of trauma, anticoagulant use, or recent infections  \n- Blood tests: CBC, inflammatory markers (CRP, ESR), blood cultures  \n- Neuroimaging (CT head without contrast) to exclude hemorrhage before lumbar puncture  \n- Lumbar puncture with CSF analysis (cell count, glucose, protein, Gram stain, culture, viral PCR)"
+        ],
+        "test_chooser_snippets": [
+          "Non-contrast CT Head  \n**Rationale:**  \n- Rapidly excludes subarachnoid hemorrhage or other intracranial hemorrhages that would contraindicate lumbar puncture.",
+          "**Cost-effectiveness:**  \n- Essential before LP to avoid complications; relatively low cost compared to missing hemorrhage."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:  \nAcute bacterial meningitis, most likely community-acquired bacterial meningitis (likely pathogens include Streptococcus pneumoniae or Neisseria meningitidis).",
+          "- Elevated leukocyte count (1200/mm³) with neutrophilic predominance (76% segmented neutrophils), consistent with bacterial meningitis."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "An 84-year-old woman presents with a 2-day history of fever, severe headache, neck pain, and photophobia.",
+    "full_case_details": "An 84-year-old woman is brought by her caretaker to the physician because of a 2-day history of fever, severe headache, neck pain, and aversion to bright light. She appears uncomfortable. Her temperature is 38.5°C (101.3°F), pulse is 110/min, and blood pressure is 145/75 mm Hg. Physical examination shows involuntary flexion of the bilateral hips and knees with passive flexion of the neck. Cerebrospinal fluid analysis shows a leukocyte count of 1200/mm3 (76% segmented neutrophils, 24% lymphocytes), a protein concentration of 113 mg/dL, and a glucose concentration of 21 mg/dL. A CT scan of the brain shows leptomeningeal enhancement.",
+    "ground_truth": "Ceftriaxone, vancomycin, and ampicillin"
+  }
+}

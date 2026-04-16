@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00216",
+  "timestamp": "2026-04-16T15:59:11.305285",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00216.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Azithromycin",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   a) Acute Bronchitis\n   - Probability: 50%\n   - Supporting Evidence: Prodrome of low-grade fever, rhinorrhea, and fatigue preceding cough; cough duration of 2 weeks with recent worsening; typical clinical course.\n\n   b) Community-Acquired Pneumonia (early stage)\n   - Probability: 30%\n   - Supporting Evidence: Worsening cough over 2 days, systemic symptoms; although lacking classic signs like high fever or focal chest findings, early pneumonia can present subtly.\n\n   c) COVID-19 Infection\n   - Probability: 15%\n   - Supporting Evidence: Viral prodrome symptoms consistent with COVID-19; persistent cough; considering prevalence and presentation variability.\n\n2. Key Information Needed for Further Evaluation:\n   - Detailed cough characteristics (productive vs. dry, sputum color)\n   - Presence of dyspnea, chest pain, or hemoptysis\n   - Physical examination findings (lung auscultation)\n   - Vital signs including oxygen saturation\n   - Exposure history (contact with sick individuals, travel, occupational hazards)\n   - History of smoking or underlying lung disease\n   - Laboratory tests: CBC, chest X-ray, SARS-CoV-2 PCR test, influenza testing as indicated\n   - Response to any prior treatments administered",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\n   a) Chest X-ray (CXR)  \n      Rationale: To evaluate for pneumonia or other lung pathology such as infiltrates or consolidation that would support community-acquired pneumonia over acute bronchitis. This is important since clinical signs may be subtle early on, and pneumonia requires different management.  \n\n   b) SARS-CoV-2 PCR test  \n      Rationale: Given the viral prodrome consistent with COVID-19 and its current prevalence, confirming or excluding COVID-19 infection is essential both for patient management and infection control purposes. It can guide isolation and treatment decisions.  \n\n   c) Complete Blood Count (CBC) with differential  \n      Rationale: To assess for leukocytosis or left shift suggestive of bacterial infection (which would support pneumonia) versus viral infection. It also helps evaluate overall patient status and rule out significant systemic infection.\n\n2. Priority Ranking (most to least):\n\n   1) Chest X-ray  \n   2) SARS-CoV-2 PCR test  \n   3) CBC with differential  \n\nThis prioritization balances the need for diagnostic clarity regarding pneumonia (which most impacts management), detection of COVID-19 given the current pandemic context, and initial laboratory markers of infection/inflammation, all while being cost-effective and practical. Influenza testing can be considered based on clinical and epidemiological context but is not the highest yield given the information provided.",
+  "final_diagnosis": "1. Final Diagnosis:\nSubacute post-infectious cough, likely post-viral bronchitis.\n\n2. Diagnostic Basis:\n- History: The patient presents with a 2-week history of cough that started after a viral prodrome consisting of low-grade fever, rhinorrhea, and fatigue. The cough has worsened and disturbed sleep in the last 2 days. The initial upper respiratory symptoms have resolved except for the persistent cough.\n- Physical Exam: Normal vital signs; pharynx with erythematous mucosa without exudate; clear lungs without adventitious sounds; no signs of lower respiratory tract infection on auscultation.\n- Investigations: Chest X-ray is normal, showing clear lung fields without consolidation, effusion, or other abnormalities. This rules out pneumonia, mass lesions, or other structural causes.\n\nThe clinical picture is consistent with a post-infectious (post-viral) cough syndrome, which commonly persists for several weeks following an upper respiratory tract infection. The absence of fever or systemic symptoms and normal chest imaging supports this diagnosis.\n\n3. Disease Staging/Severity:\nPost-infectious cough is generally classified by duration:\n- Acute cough: <3 weeks\n- Subacute cough: 3–8 weeks\n- Chronic cough: >8 weeks\n\nThis patient’s cough duration is approximately 2 weeks, bordering acute to subacute, but increasing severity and sleep disturbance suggests moderate symptom burden.\n\n4. Treatment Recommendations:\n- Symptomatic management: \n  - Cough suppressants (e.g., dextromethorphan) at bedtime to improve sleep.\n  - Humidified air and adequate hydration.\n- Avoidance of irritants such as smoke or allergens.\n- Monitor symptoms and inform the patient that post-viral coughs can last up to 8 weeks.\n- If cough persists beyond 8 weeks or worsens, further workup for other causes (asthma, GERD, pertussis, or other) should be considered.\n- Since the patient is otherwise healthy and examination/imaging are normal, no antibiotics are indicated.\n\n5. Prognosis Assessment:\n- The prognosis for post-infectious cough is excellent, with spontaneous resolution over weeks to months.\n- Most patients improve without specific therapy.\n- Rarely, cough may persist longer but generally resolves without complications.\n- No complications or evidence of serious underlying pathology are present at this time.\n\nSummary:\nThis 37-year-old man has a typical post-viral subacute cough post-URI with normal examination and chest X-ray. Symptomatic treatment and reassurance are warranted, with follow-up if persistence beyond 8 weeks or development of new symptoms occurs.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe ground truth diagnosis is \"Azithromycin,\" which refers to a specific antibiotic treatment rather than a diagnostic entity. The AI-generated diagnosis identifies a clinical diagnosis of subacute post-infectious cough likely due to post-viral bronchitis and explicitly recommends against antibiotics, including azithromycin. Since the AI diagnosis focuses on a clinical diagnosis and management approach that explicitly excludes antibiotic use, it contradicts the ground truth if the latter implicitly or explicitly prescribes azithromycin as the diagnosis or treatment.\n\nIf the ground truth intended to indicate that the patient was diagnosed with a bacterial infection warranting azithromycin treatment, the AI’s diagnosis completely misses this and instead favors a typical viral etiology with symptomatic management only.\n\nTherefore, the AI’s diagnostic direction is fundamentally different from the ground truth \"diagnosis\" indicating azithromycin, which suggests either a bacterial infection or the need for antibiotic therapy.\n\n3. Strengths of AI diagnosis:\n- Thorough clinical reasoning based on history, physical exam, and chest X-ray findings.\n- Correctly identifies typical post-viral cough syndrome as a common cause of persistent cough after URI.\n- Appropriately stage and define duration and severity of cough.\n- Offers evidence-based symptomatic treatment recommendations and rationale against routine antibiotic use.\n- Provides clear prognosis and follow-up plan.\n\n4. Weaknesses:\n- Fails to incorporate or reconcile the ground truth diagnosis of azithromycin, missing any indication or rationale for antibiotic prescription.\n- Does not consider alternative diagnoses that may warrant azithromycin, such as pertussis or bacterial bronchitis.\n- Possibly over-relies on a viral cough diagnosis without discussing differential diagnoses that could justify antibiotic therapy.\n\nSummary:\nThe AI diagnosis is clinically sound for a post-viral cough without evidence for antibiotics but diverges from the ground truth indicating azithromycin treatment. This results in a wrong diagnostic direction relative to the provided ground truth, warranting a score of 2.",
+  "token_usage": {
+    "hypothesis": 386,
+    "test_chooser": 666,
+    "final_diagnosis": 936,
+    "judge": 1052,
+    "total": 3040
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Sclerae are not jaundiced and there are no signs of conjunctivitis.",
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities.."
+        ],
+        "hypothesis_snippets": [
+          "c) COVID-19 Infection",
+          "- Detailed cough characteristics (productive vs."
+        ],
+        "test_chooser_snippets": [
+          "Rationale: Given the viral prodrome consistent with COVID-19 and its current prevalence, confirming or excluding COVID-19 infection is essential both for patient management and infection control purposes.",
+          "Rationale: To assess for leukocytosis or left shift suggestive of bacterial infection (which would support pneumonia) versus viral infection."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nSubacute post-infectious cough, likely post-viral bronchitis.",
+          "- Physical Exam: Normal vital signs; pharynx with erythematous mucosa without exudate; clear lungs without adventitious sounds; no signs of lower respiratory tract infection on auscultation."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- Laboratory tests: CBC, chest X-ray, SARS-CoV-2 PCR test, influenza testing as indicated"
+        ],
+        "test_chooser_snippets": [
+          "a) Chest X-ray (CXR)",
+          "1) Chest X-ray"
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Chest X-ray is normal, showing clear lung fields without consolidation, effusion, or other abnormalities.",
+          "Summary:\nThis 37-year-old man has a typical post-viral subacute cough post-URI with normal examination and chest X-ray."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 37-year-old man presents with a chronic cough for 2 weeks, worsening over the last 2 days, following a prodrome of low-grade fever, rhinorrhea, and fatigue.",
+    "full_case_details": "A 37-year-old man presents to the clinic for evaluation of a chronic cough that has increased in frequency and severity for the past 2 days. His cough began 2 weeks ago but was not as bothersome as now. He states that he can hardly get to sleep because he is coughing all the time. Upon further questioning, he says that he had a low-grade fever, runny nose, and fatigue. However, everything resolved except for his cough. He has a history of hyperlipidemia and takes simvastatin. His vital signs are within normal limits. On physical examination, the patient is in no apparent distress and is alert and oriented. His head is normocephalic with non-tender sinuses. Sclerae are not jaundiced and there are no signs of conjunctivitis. Nares are clear without erythema. Examination of the pharynx shows erythematous mucosa without exudate. Lungs are clear to auscultation bilaterally. The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size and shape appear normal. The diaphragm and costophrenic angles are sharp and well-defined. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no fractures or abnormalities..",
+    "ground_truth": "Azithromycin"
+  }
+}

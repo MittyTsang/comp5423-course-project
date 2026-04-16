@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00168",
+  "timestamp": "2026-04-16T15:56:36.566059",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00168.json",
+  "model": "gpt-4o",
+  "ground_truth": "Somatic symptom disorder",
+  "hypothesis_result": "1. **Ankylosing Spondylitis**\n   - **Probability Estimate**: 35%\n   - **Supporting Evidence**: The chronic back pain, particularly in a young male patient, is suggestive of ankylosing spondylitis, especially if the pain is inflammatory (worse in the morning and improves with activity). Additionally, gastrointestinal manifestations such as abdominal bloating and altered bowel habits can be associated with this condition, often linked to secondary inflammatory bowel disease.\n\n2. **Irritable Bowel Syndrome (IBS) with Referred Pain**\n   - **Probability Estimate**: 30%\n   - **Supporting Evidence**: The combination of chronic abdominal symptoms (bloating, constipation) over a few weeks points towards IBS, a functional gastrointestinal disorder. The back pain could be attributable to referred pain due to bowel issues, particularly if the pain is generalized and not particularly inflammatory.\n\n3. **Chronic Pancreatitis**\n   - **Probability Estimate**: 20%\n   - **Supporting Evidence**: This condition can present with abdominal pain, bloating, and constipation due to exocrine pancreatic insufficiency. Chronic back pain might be a referred pain symptom due to retroperitoneal involvement. This diagnosis is less likely in a patient without a history of alcohol use or gallstones but should be considered.\n\n**Key Information Needed for Further Evaluation**:\n- Detailed history of back pain (onset, duration, characteristics, alleviating and aggravating factors)\n- History of gastrointestinal symptoms, dietary habits, and any changes in stool frequency or appearance\n- Personal and family history of autoimmune or gastrointestinal diseases\n- Physical examination findings focusing on spine mobility and tenderness, abdominal examination for any palpable masses or tenderness\n- Laboratory tests: CBC, CRP/ESR, HLA-B27\n- Imaging: X-ray of the sacroiliac joints and lumbar spine, abdominal ultrasound or CT scan\n- Response to any previous treatments (NSAIDs, dietary changes)",
+  "test_chooser_result": "Based on the provided case information and differential diagnoses, here are the recommended diagnostic tests, their rationale, and priority ranking:\n\n1. **HLA-B27 Testing**\n   - **Rationale**: The HLA-B27 gene is strongly associated with ankylosing spondylitis. Given the high probability estimate for ankylosing spondylitis (35%) and the patient's presentation with chronic back pain, particularly if it is inflammatory, this test is valuable in confirming or ruling out the condition. It provides decisive information that can significantly influence the diagnosis and subsequent management plan.\n   - **Priority**: High. Ankylosing spondylitis is a leading possibility, and identifying HLA-B27 positivity can support this diagnosis.\n\n2. **X-ray of the Sacroiliac Joints**\n   - **Rationale**: Sacroiliac joint involvement is characteristic of ankylosing spondylitis. X-ray imaging can reveal changes such as sclerosis, erosions, or fusion of the sacroiliac joints, which are diagnostic for ankylosing spondylitis. This test will provide specific evidence regarding structural changes associated with the condition.\n   - **Priority**: High. Alongside HLA-B27 testing, confirmatory imaging is crucial for diagnosing ankylosing spondylitis.\n\n3. **Abdominal CT Scan**\n   - **Rationale**: Although IBS can often be a diagnosis of exclusion, it is essential to rule out organic pathology, such as chronic pancreatitis, especially given the abdominal symptoms (bloating, constipation) and back pain. An abdominal CT scan can provide detailed images of the pancreas and other abdominal structures to assess for any abnormalities, including pancreatitis or other abdominal conditions that might be contributing to the symptoms.\n   - **Priority**: Medium. While IBS is another leading possibility, the chronic nature of symptoms warrants thorough investigation to rule out more serious conditions.\n\nThese tests balance the need for specificity and sensitivity in confirming the most probable diagnoses, while considering cost-effectiveness and the clinical utility of the results.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - The diagnosis is likely to be chronic non-specific low back pain, possibly related to mechanical issues from his job that involve logistics work, combined with symptoms of functional gastrointestinal disorder, such as irritable bowel syndrome (IBS), possibly exacerbated by stress.\n\n2. **Diagnostic Basis:**\n   - **History:** The patient is a 28-year-old male employed in logistics, experiencing chronic back pain without morning stiffness or neurological symptoms. The back pain started after employment, and he reports stress due to work pressures. The abdominal bloating and constipation began three weeks prior, with episodic chest pain previously evaluated with no abnormal findings. No personal history of smoking or alcohol use and normal dietary supplementation practices.\n   - **Physical Exam:** Abdominal examination shows a soft, non-tender, non-distended abdomen, indicating no acute abdominal pathology. Mild bilateral paraspinal muscle tenderness suggests muscle strain or tension.\n   - **Investigations:** Laboratory studies are normal. Lumbar spine X-ray shows normal vertebral alignment and preserved intervertebral disc spaces, ruling out structural spinal abnormalities.\n\n3. **Disease Staging/Severity:**\n   - Chronic non-specific low back pain does not have formal staging. The severity appears moderate based on mild physical examination findings and the chronic nature of the symptoms. The functional gastrointestinal disorder is mild, given the lack of severe symptoms or lab abnormalities.\n\n4. **Treatment Recommendations:**\n   - **Chronic Back Pain:** Focus on non-pharmacological management (exercise, physical therapy, ergonomics assessment at work). Encourage regular physical activity tailored to his abilities and possible referral to a physical therapist for guided exercises.\n   - **Abdominal Symptoms:** Dietary modifications (increase fiber intake, adequate hydration), stress management techniques (consider referral for cognitive-behavioral therapy or relaxation exercises), and reassurance. Over-the-counter remedies may be used for symptom relief (e.g., fiber supplements or mild laxatives as needed).\n   - **General Health:** Continue maintaining a healthy lifestyle (balanced diet, stress reduction, multivitamins as needed).\n\n5. **Prognosis Assessment:**\n   - With appropriate management and lifestyle adjustments, the prognosis for chronic non-specific low back pain and irritable bowel syndrome is generally good. These conditions can be effectively managed to improve quality of life. The stress-related component should be addressed actively to prevent exacerbations. Regular follow-up is essential to monitor progress and adjust treatment plans as necessary.",
+  "judge_evaluation": "1. **Score**: 2 - Wrong diagnostic direction\n\n2. **Justification**:\n   - The AI diagnosis identifies specific physical conditions such as chronic non-specific low back pain and a functional gastrointestinal disorder like IBS. However, the ground truth diagnosis is somatic symptom disorder (SSD), which is primarily a mental health condition characterized by significant focus on physical symptoms that results in distress and disruption in daily life. SSD involves excessive thoughts, feelings, or behaviors related to the symptoms, as opposed to physical abnormalities or mechanisms discussed in the AI-generated diagnosis.\n   - The AI diagnosis overlooks the possibility that the symptoms might be primarily psychological in origin, which would align more accurately with SSD, particularly given the stress-related components mentioned. Somatic symptom disorder requires a different approach to treatment focused more on psychological support than targeting physical manifestations alone.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI diagnosis provides a thorough analysis of physical symptoms and potential mechanical causes. It incorporates lifestyle factors such as job-related stress, which can exacerbate physical symptoms, showing an understanding of psychosomatic elements.\n   - The suggested treatment plans for the physical symptoms are sensible for managing conditions like chronic low back pain and IBS, focusing on lifestyle modification and non-pharmacological strategies.\n\n4. **Weaknesses**:\n   - The AI missed the psychological aspect central to somatic symptom disorder, where symptoms and distress might stem from mental health rather than physical conditions.\n   - It did not include consideration or assessment of excessive thoughts, feelings, or preoccupations regarding the physical symptoms, which are critical in diagnosing SSD.\n   - Treatment recommendations focused on physical interventions without integrating psychological therapies, which are important for SSD, such as cognitive-behavioral therapy or psychoeducation about the nature of the disorder.",
+  "token_usage": {
+    "hypothesis": 507,
+    "test_chooser": 919,
+    "final_diagnosis": 929,
+    "judge": 973,
+    "total": 3328
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He would like to undergo a CT scan of his abdomen for reassurance.",
+          "The vertebral bodies from L1 to L5 are visible, with normal alignment and no evidence of fractures or dislocations.",
+          "The spinous processes and transverse processes are intact."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence**: The chronic back pain, particularly in a young male patient, is suggestive of ankylosing spondylitis, especially if the pain is inflammatory (worse in the morning and improves with activity).",
+          "- **Supporting Evidence**: The combination of chronic abdominal symptoms (bloating, constipation) over a few weeks points towards IBS, a functional gastrointestinal disorder."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale**: Sacroiliac joint involvement is characteristic of ankylosing spondylitis.",
+          "This test will provide specific evidence regarding structural changes associated with the condition."
+        ],
+        "final_diagnosis_snippets": [
+          "- The diagnosis is likely to be chronic non-specific low back pain, possibly related to mechanical issues from his job that involve logistics work, combined with symptoms of functional gastrointestinal disorder, such as irritable bowel syndrome (IBS), possibly exacerbated by stress.",
+          "No personal history of smoking or alcohol use and normal dietary supplementation practices."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is an X-ray of the lumbar spine."
+        ],
+        "hypothesis_snippets": [
+          "**Key Information Needed for Further Evaluation**:\n- Detailed history of back pain (onset, duration, characteristics, alleviating and aggravating factors)\n- History of gastrointestinal symptoms, dietary habits, and any changes in stool frequency or appearance\n- Personal and family history of autoimmune or gastrointestinal diseases\n- Physical examination findings focusing on spine mobility and tenderness, abdominal examination for any palpable masses or tenderness\n- Laboratory tests: CBC, CRP/ESR, HLA-B27\n- Imaging: X-ray of the sacroiliac joints and lumbar spine, abdominal ultrasound or CT scan\n- Response to any previous treatments (NSAIDs, dietary changes)"
+        ],
+        "test_chooser_snippets": [
+          "**X-ray of the Sacroiliac Joints**",
+          "X-ray imaging can reveal changes such as sclerosis, erosions, or fusion of the sacroiliac joints, which are diagnostic for ankylosing spondylitis."
+        ],
+        "final_diagnosis_snippets": [
+          "Lumbar spine X-ray shows normal vertebral alignment and preserved intervertebral disc spaces, ruling out structural spinal abnormalities."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 28-year-old man presents with a 1-year history of chronic back pain and 3 weeks of abdominal bloating and constipation.",
+    "full_case_details": "A 28-year-old man comes to the physician because of a 1-year history of chronic back pain. He explains that the pain started after getting a job at a logistics company. He does not recall any trauma and does not have morning stiffness or neurological symptoms. He has been seen by two other physicians for his back pain who did not establish a diagnosis. The patient also has abdominal bloating and a feeling of constipation that started 3 weeks ago. After doing extensive research on the internet, he is concerned that the symptoms might be caused by pancreatic cancer. He would like to undergo a CT scan of his abdomen for reassurance. He has a history of episodic chest pain, for which he underwent medical evaluation with another healthcare provider. Tests showed no pathological results. He does not smoke or drink alcohol. He reports that he is under significant pressure from his superiors due to frequent performance evaluations. He takes daily multivitamins and glucosamine to prevent arthritis. His vital signs are within normal limits. Examination shows a soft, non-tender, non-distended abdomen and mild bilateral paraspinal muscle tenderness. The remainder of the examination, including a neurologic examination, shows no abnormalities. Laboratory studies are within the reference range. The image is an X-ray of the lumbar spine. The vertebral bodies from L1 to L5 are visible, with normal alignment and no evidence of fractures or dislocations. The intervertebral disc spaces appear preserved without signs of significant degeneration. The spinous processes and transverse processes are intact. No abnormal calcifications or soft tissue masses are observed in the surrounding areas..",
+    "ground_truth": "Somatic symptom disorder"
+  }
+}

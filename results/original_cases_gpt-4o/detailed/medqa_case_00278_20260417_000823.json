@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00278",
+  "timestamp": "2026-04-17T00:08:06.695841",
+  "source_case_file": "cases\\original_cases\\medqa_case_00278.json",
+  "model": "gpt-4o",
+  "ground_truth": "擴張型心肌症",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Congestive Heart Failure (CHF)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** Chronic alcohol consumption is a risk factor for cardiomyopathy, which can lead to heart failure. Symptoms such as dyspnea and orthopnea (difficulty breathing when lying flat) are characteristic of CHF.\n\n2. **Alcohol-Induced Cardiomyopathy**\n   - **Probability Estimate:** 35%\n   - **Supporting Evidence:** Long-term alcohol use can directly cause weakening of the heart muscle, leading to cardiomyopathy. This condition often presents with respiratory symptoms consistent with heart failure.\n\n3. **Chronic Obstructive Pulmonary Disease (COPD)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** While chiefly related to smoking, chronic alcohol use may co-occur with risk factors for COPD. Dyspnea is a common symptom of COPD, though orthopnea would be less typical unless severe pulmonary hypertension is present.\n\n### Key Information Needed\n\n1. **Detailed Alcohol Consumption History:** Quantity, frequency, duration, and any changes in drinking habits.\n   \n2. **Complete Medical History:** Including past diagnoses, smoking status, and any previous cardiovascular or pulmonary issues.\n   \n3. **Physical Examination Findings:** Particularly cardiac and pulmonary examination results, to assess for signs of heart failure or lung disease.\n   \n4. **Diagnostic Tests:**\n   - **Chest X-ray:** Look for signs of heart enlargement or pulmonary congestion.\n   - **Echocardiogram:** To assess cardiac function and structure.\n   - **Pulmonary Function Tests (PFTs):** To evaluate for obstructive lung disease.\n   - **BNP Levels:** To indicate heart failure.\n   - **Blood Tests:** Liver function tests, complete blood count, and electrolytes to assess overall health and any potential contributing factors.\n\n5. **Symptom Timeline and Progression:** Onset, duration, and evolution of respiratory difficulties and any other associated symptoms.",
+  "test_chooser_result": "Based on the provided case information and initial differential diagnoses, the following diagnostic tests are recommended, prioritized by their utility in clarifying the likely diagnosis, cost-effectiveness, and potential to swiftly influence treatment decisions:\n\n### 1. Echocardiogram\n**Rationale:** \n- An echocardiogram is essential to evaluate cardiac function and structure. It will directly assess for alcohol-induced cardiomyopathy, which is a major concern given the patient's history of chronic alcohol consumption. It will also help identify signs of congestive heart failure (CHF) such as reduced ejection fraction or ventricular dilation.\n- Priority Ranking: **1**\n- This test provides definitive insights into cardiac health, making it the highest priority to differentiate between heart failure and alcohol-induced cardiomyopathy.\n\n### 2. BNP Levels (B-type Natriuretic Peptide)\n**Rationale:**\n- BNP levels are a cost-effective blood test that serve as a biomarker for heart failure. Elevated BNP can strongly suggest CHF, helping to distinguish it from other causes of dyspnea.\n- Priority Ranking: **2**\n- A rapid and inexpensive way to assess cardiac stress and load, this test will support findings from the echocardiogram and help focus on cardiac-related dyspnea.\n\n### 3. Chest X-ray\n**Rationale:**\n- The chest X-ray is crucial to identify pulmonary congestion, heart enlargement, or other lung-related pathologies like COPD that could contribute to the dyspnea and orthopnea symptoms.\n- Priority Ranking: **3**\n- Although less specific than an echocardiogram, it provides valuable insights into both cardiac and pulmonary systems, aiding in ruling out or corroborating the presence of CHF or possible concurrent lung disease.\n\nThese tests, when taken together, provide a comprehensive approach to elucidate the primary cause of the patient’s symptoms, particularly distinguishing between cardiac-related issues and secondary or coexistent respiratory problems.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Alcoholic Cardiomyopathy leading to Congestive Heart Failure.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient is a 48-year-old male with a significant history of chronic alcohol consumption, which is a known risk factor for developing alcoholic cardiomyopathy. His recent symptoms of dyspnea and orthopnea suggest cardiac involvement.\n   \n   - **Physical Exam:**\n     - Blood pressure of 118/72 mmHg and regular heart rate of 114/min indicate possible compensatory tachycardia due to reduced cardiac output.\n     - Jugular venous distension, presence of rales at the lung bases, and audible S3 heart sound are classic signs of congestive heart failure.\n\n   - **Investigations:**\n     - Chest X-ray findings of moderate cardiomegaly and mild pulmonary edema further support heart failure.\n     - The electrocardiogram showing low voltage and left atrial enlargement aligns with dilated cardiomyopathy due to alcoholic damage.\n   \n3. **Disease Staging/Severity:**\n   - The presence of symptoms like orthopnea and findings such as jugular venous distension, pulmonary rales, and S3, along with the imaging results, suggest advanced heart failure, likely New York Heart Association (NYHA) Class III or IV, indicating significant limitations in physical activity.\n\n4. **Treatment Recommendations:**\n   - Lifestyle modification with immediate cessation of alcohol intake.\n   - Pharmacological treatment aimed at managing heart failure, including:\n     - ACE inhibitors or ARBs to reduce cardiac afterload.\n     - Beta-blockers to manage heart rate and improve cardiac function.\n     - Diuretics (such as furosemide) for symptomatic relief of pulmonary congestion.\n     - Consider aldosterone antagonists if indicated.\n   - Regular cardiac follow-up and potential involvement in a heart failure management program.\n   - Evaluation and management of any nutritional deficiencies due to chronic alcohol use, such as thiamine supplementation.\n\n5. **Prognosis Assessment:**\n   - Prognosis in alcoholic cardiomyopathy can vary significantly. If alcohol consumption is completely stopped and heart failure is optimally managed, improvement in cardiac function is possible. However, continued alcohol use will likely lead to worsening heart failure and poor outcomes. Comprehensive lifestyle changes and adherence to medical recommendations can improve quality of life and possibly slow disease progression.",
+  "judge_evaluation": "1. **Score:** 3 - Partially correct\n\n2. **Justification:** The AI-generated diagnosis of \"Alcoholic Cardiomyopathy leading to Congestive Heart Failure\" aligns with the clinical findings and history provided, suggesting a form of dilated cardiomyopathy due to chronic alcohol consumption. However, the ground truth diagnosis specifies \"擴張型心肌症\" (translated as \"dilated cardiomyopathy\"), which is a broader category that may not exclusively be caused by alcohol use. While alcoholic cardiomyopathy is a subtype of dilated cardiomyopathy, the AI's conclusions might overemphasize the role of alcohol without considering other potential etiologies of dilated cardiomyopathy, which can include genetic factors, viral infections, and more.\n\n3. **Strengths of AI diagnosis:**\n   - The AI correctly identifies clinical signs and symptoms consistent with heart failure, such as dyspnea, orthopnea, jugular venous distension, pulmonary rales, and S3 heart sound.\n   - It appropriately connects the patient’s history of chronic alcohol consumption to the potential development of alcoholic cardiomyopathy.\n   - The AI offers comprehensive treatment recommendations focusing on lifestyle changes and heart failure management strategies, including pharmacological considerations.\n   - The AI provides a thoughtful prognosis assessment underscoring the importance of lifestyle adjustments and ceasing alcohol consumption.\n\n4. **Weaknesses:**\n   - The AI might have prematurely narrowed the diagnosis to \"Alcoholic Cardiomyopathy\" without exclusion or consideration of other causes of dilated cardiomyopathy.\n   - The reliance on a single risk factor (alcoholism) may not account for concurrent etiological factors that could contribute to the cardiomyopathy.\n   - The AI offers a comprehensive management plan, but there is limited differentiation about whether further investigations are needed to rule out other causes of dilated cardiomyopathy beyond the initial history and exam.\n\nOverall, the AI-generated diagnosis reflects a clear understanding of symptomatic presentation and appropriate management strategies for heart failure but requires further exploration to fully address differential diagnoses inherent in dilated cardiomyopathy.",
+  "token_usage": {
+    "hypothesis": 506,
+    "test_chooser": 888,
+    "final_diagnosis": 738,
+    "judge": 1035,
+    "total": 3167
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Chronic alcohol consumption is a risk factor for cardiomyopathy, which can lead to heart failure.",
+          "Symptoms such as dyspnea and orthopnea (difficulty breathing when lying flat) are characteristic of CHF."
+        ],
+        "test_chooser_snippets": [
+          "Based on the provided case information and initial differential diagnoses, the following diagnostic tests are recommended, prioritized by their utility in clarifying the likely diagnosis, cost-effectiveness, and potential to swiftly influence treatment decisions:",
+          "Echocardiogram\n**Rationale:** \n- An echocardiogram is essential to evaluate cardiac function and structure."
+        ],
+        "final_diagnosis_snippets": [
+          "- The patient is a 48-year-old male with a significant history of chronic alcohol consumption, which is a known risk factor for developing alcoholic cardiomyopathy.",
+          "- The electrocardiogram showing low voltage and left atrial enlargement aligns with dilated cardiomyopathy due to alcoholic damage."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Chest X-ray:** Look for signs of heart enlargement or pulmonary congestion."
+        ],
+        "test_chooser_snippets": [
+          "Chest X-ray\n**Rationale:**\n- The chest X-ray is crucial to identify pulmonary congestion, heart enlargement, or other lung-related pathologies like COPD that could contribute to the dyspnea and orthopnea symptoms."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray findings of moderate cardiomegaly and mild pulmonary edema further support heart failure."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "48歲男性，長期飲酒，近期出現呼吸困難及端坐呼吸。",
+    "full_case_details": "一位 48 歲男性，以前並無明顯的高血壓，他有長期喝酒的習慣，最近他逐漸出現呼吸困難及端坐呼吸的症狀，身體檢查血壓 118/72 mmHg，規則心跳 114/min，頸靜脈擴大，肺基部可聽到 rales，心臟可聽到 S3，胸部 X 光顯示心陰影有中等擴大，肺部輕微積水，心電圖為低電位以及左心房擴大。",
+    "ground_truth": "擴張型心肌症"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "case_id": "medqa_case_00250",
+  "timestamp": "2026-04-16T16:00:15.808283",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00250.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Osteosarcoma",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Osteoarthritis of the Right Hip  \n- Probability: 40%  \n- Supporting Evidence: Age >60; common cause of chronic hip pain; pain often worsens with activity but can be severe; may have nocturnal worsening due to inflammation.\n\n2) Metastatic Bone Disease  \n- Probability: 30%  \n- Supporting Evidence: Older age increases risk of malignancy; severe night pain is classic for bone metastases; hip is a common site; 2-month duration suggests progressive pathology.\n\n3) Avascular Necrosis (AVN) of the Femoral Head  \n- Probability: 20%  \n- Supporting Evidence: Severe hip pain, often worse at night; can progress over weeks to months; common in elderly; may have risk factors such as steroid use, alcohol (if elicited).\n\n2. Key Information Needed for Further Evaluation:\n\n- Detailed pain characteristics (onset, radiation, relation to activity)  \n- History of trauma, steroid use, alcohol intake, or known malignancy  \n- Presence of systemic symptoms (weight loss, fever, night sweats)  \n- Physical examination findings (range of motion, tenderness, neurovascular status)  \n- Imaging studies (X-ray pelvis and hip, MRI if needed)  \n- Laboratory tests (CBC, inflammatory markers, serum calcium, PSA if indicated)  \n- History of prior cancers or other comorbidities",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\n1) Plain Radiographs (X-ray) of the Pelvis and Right Hip  \n2) MRI of the Right Hip  \n3) Basic Laboratory Panel including CBC, ESR/CRP, and Serum Calcium  \n\n---\n\n2. Rationale for Each Test:\n\n1) **Pelvic and Hip X-rays:**  \n- Initial, cost-effective imaging to evaluate for osteoarthritis (joint space narrowing, osteophytes), detect any lytic or blastic lesions suspicious for metastasis, and assess bone architecture.  \n- Can show femoral head sclerosis or collapse if AVN is advanced.  \n- Quick and widely available.\n\n2) **MRI of the Right Hip:**  \n- Gold standard for early detection of AVN (bone marrow edema, subchondral changes) before X-ray changes appear.  \n- Highly sensitive in detecting bone metastases and soft tissue involvement.  \n- Helps differentiate between AVN and metastatic disease which can both present with severe night pain and normal or equivocal X-rays.\n\n3) **Laboratory Tests (CBC, ESR/CRP, Serum Calcium):**  \n- CBC may reveal anemia or other hematologic abnormalities suggestive of malignancy or systemic inflammation.  \n- ESR/CRP to assess for inflammation/infection or malignancy.  \n- Serum calcium: hypercalcemia can be a paraneoplastic sign of bone metastases.  \n- PSA (if male, over 50, and concerned about prostate cancer metastasis) can be considered after initial labs if suspicion remains high.\n\n---\n\n3. Priority Ranking (based on diagnostic value and cost-effectiveness):\n\n1) **Pelvic and Hip X-rays** – First-line, least expensive, broad differential coverage.  \n2) **Basic Laboratory Panel** – Non-invasive, inexpensive, useful for systemic clues and cancer markers.  \n3) **MRI of the Right Hip** – High diagnostic yield but costlier; reserved after initial X-ray and labs or if diagnosis remains unclear.\n\n---\n\nSummary: Start with plain X-rays and labs to identify obvious osteoarthritic changes or metastatic lesions and systemic clues. If inconclusive or to clarify AVN vs metastasis, proceed to MRI. This approach balances cost, diagnostic yield, and patient burden effectively.",
+  "final_diagnosis": "1. Final Diagnosis:  \nOsteoid osteoma of the right hip (proximal femur region).\n\n2. Diagnostic Basis:  \n- **History:**  \n  - Severe, localized right hip pain for 2 months, worse at night, a classic description for osteoid osteoma.  \n  - Chronic headaches and back pain are less specific but the current symptomatology points toward a bone lesion.  \n- **Physical Examination:**  \n  - Hip tenderness localized to the right side supporting a focal bone pathology.  \n  - Mild sensorineural hearing loss is likely unrelated or a coincidental finding.  \n- **Investigations:**  \n  - X-ray pelvis shows intact bone architecture without fractures or joint space narrowing, ruling out advanced osteoarthritis or fracture.  \n  - The absence of obvious masses or calcifications on X-ray is consistent with a small osteoid osteoma which may not be conspicuous on plain radiographs.  \n  - Histopathology from the wide excision shows classic features of osteoid osteoma: small nidus composed of osteoid and woven bone with surrounding reactive sclerosis.  \n  - The lesion excision and microscopic confirmation are definitive.\n\n3. Disease Staging/Severity:  \n- Osteoid osteoma is a benign, small, and typically less than 2 cm lesion. It is considered a localized bone tumor without systemic spread. No formal staging system applies, but symptoms and lesion size indicate the severity.  \n- The lesion’s location near the proximal femur and symptoms affecting quality of life demonstrate clinical severity.\n\n4. Treatment Recommendations:  \n- Surgical excision is the treatment of choice for osteoid osteoma causing disabling pain unresponsive to NSAIDs or when diagnosis is uncertain. This patient had a wide excision of the lesion, which is appropriate.  \n- Alternatives include CT-guided percutaneous radiofrequency ablation, which is less invasive and highly effective.  \n- Post-operative management focuses on pain control and physical rehabilitation for hip function.  \n- Vitamin D and calcium supplementation are supportive but not curative of the lesion.  \n- Regular follow-up with imaging if symptoms recur.\n\n5. Prognosis Assessment:  \n- Excellent prognosis after complete excision or ablation.  \n- The pain usually resolves immediately or soon after treatment.  \n- Recurrence is uncommon but possible if the nidus is incompletely removed.  \n- Malignant transformation does not occur with osteoid osteoma.  \n- Overall, patients regain full function with minimal morbidity.\n\n---\n\n**Summary:**  \nA 69-year-old man with nocturnal right hip pain and localized tenderness diagnosed with osteoid osteoma confirmed by excision biopsy. Surgical excision is curative with excellent prognosis and symptom resolution expected.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is osteosarcoma, which is a highly malignant primary bone tumor, often requiring aggressive management and characterized by aggressive radiologic, histopathologic, and clinical features. The AI diagnosis of osteoid osteoma is a fundamentally different entity—a benign, small, slow-growing bone lesion with very different clinical implications, prognosis, and management. The AI mistakenly identified a benign lesion when the correct diagnosis is a malignant tumor. While the AI’s description of symptoms and investigative findings fits a benign lesion, it does not match the aggressive nature of osteosarcoma. This represents a wrong diagnostic direction because the two diagnoses differ drastically in pathology, treatment urgency, and prognosis. The AI’s rationale and staging, as well as treatment and prognosis, do not align with osteosarcoma.\n\n3. Strengths of AI diagnosis:  \n- Detailed clinical reasoning linking symptoms such as nocturnal pain and localized tenderness with an osteoid osteoma diagnosis.  \n- Appropriate mention and explanation of diagnostic modalities and histopathological confirmation for osteoid osteoma.  \n- Clear description of treatment options and prognosis for osteoid osteoma, demonstrating knowledge of this lesion’s management.  \n- Well-structured and coherent presentation of the diagnostic thought process and differential.\n\n4. Weaknesses:  \n- Failure to recognize or consider the malignant diagnosis of osteosarcoma, especially in an elderly patient where such diagnosis is more relevant.  \n- Over-reliance on symptom description typical of a benign lesion without adequately addressing aggressive features or differential diagnoses.  \n- Inappropriate disease classification leading to a fundamentally incorrect diagnosis with significant clinical implications.  \n- No mention or discussion of important osteosarcoma features such as aggressive radiologic findings, elevated alkaline phosphatase, or systemic symptoms.  \n- No commentary on the grave prognosis or need for oncologic evaluation, unlike what is essential for osteosarcoma.\n\nOverall, the AI diagnosis is a wrong diagnostic direction when the ground truth is osteosarcoma, hence a score of 2.",
+  "token_usage": {
+    "hypothesis": 390,
+    "test_chooser": 839,
+    "final_diagnosis": 842,
+    "judge": 1083,
+    "total": 3154
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There are no obvious fractures or dislocations in the pelvic bones.",
+          "Soft tissue structures around the pelvis do not show any abnormal calcifications or masses.",
+          "A photomicrograph of a section of the lesion is shown."
+        ],
+        "hypothesis_snippets": [
+          "1) Osteoarthritis of the Right Hip  \n- Probability: 40%  \n- Supporting Evidence: Age >60; common cause of chronic hip pain; pain often worsens with activity but can be severe; may have nocturnal worsening due to inflammation.",
+          "3) Avascular Necrosis (AVN) of the Femoral Head  \n- Probability: 20%  \n- Supporting Evidence: Severe hip pain, often worse at night; can progress over weeks to months; common in elderly; may have risk factors such as steroid use, alcohol (if elicited)."
+        ],
+        "test_chooser_snippets": [
+          "1) **Pelvic and Hip X-rays:**  \n- Initial, cost-effective imaging to evaluate for osteoarthritis (joint space narrowing, osteophytes), detect any lytic or blastic lesions suspicious for metastasis, and assess bone architecture.",
+          "2) **MRI of the Right Hip:**  \n- Gold standard for early detection of AVN (bone marrow edema, subchondral changes) before X-ray changes appear."
+        ],
+        "final_diagnosis_snippets": [
+          "- X-ray pelvis shows intact bone architecture without fractures or joint space narrowing, ruling out advanced osteoarthritis or fracture.",
+          "- Histopathology from the wide excision shows classic features of osteoid osteoma: small nidus composed of osteoid and woven bone with surrounding reactive sclerosis."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is an X-ray of the pelvis."
+        ],
+        "hypothesis_snippets": [
+          "- Detailed pain characteristics (onset, radiation, relation to activity)  \n- History of trauma, steroid use, alcohol intake, or known malignancy  \n- Presence of systemic symptoms (weight loss, fever, night sweats)  \n- Physical examination findings (range of motion, tenderness, neurovascular status)  \n- Imaging studies (X-ray pelvis and hip, MRI if needed)  \n- Laboratory tests (CBC, inflammatory markers, serum calcium, PSA if indicated)  \n- History of prior cancers or other comorbidities"
+        ],
+        "test_chooser_snippets": [
+          "1) Plain Radiographs (X-ray) of the Pelvis and Right Hip  \n2) MRI of the Right Hip  \n3) Basic Laboratory Panel including CBC, ESR/CRP, and Serum Calcium",
+          "1) **Pelvic and Hip X-rays:**  \n- Initial, cost-effective imaging to evaluate for osteoarthritis (joint space narrowing, osteophytes), detect any lytic or blastic lesions suspicious for metastasis, and assess bone architecture."
+        ],
+        "final_diagnosis_snippets": [
+          "- X-ray pelvis shows intact bone architecture without fractures or joint space narrowing, ruling out advanced osteoarthritis or fracture.",
+          "- The absence of obvious masses or calcifications on X-ray is consistent with a small osteoid osteoma which may not be conspicuous on plain radiographs."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 69-year-old man presents with a 2-month history of severe right hip pain that is worse at night.",
+    "full_case_details": "A 69-year-old man comes to the physician because of a 2-month history of severe right hip pain. The pain is worse at night. He has chronic headaches and back pain for which he takes vitamin D, calcium supplements, and ibuprofen. Examination shows hip tenderness and mild sensorineural hearing loss. The image is an X-ray of the pelvis. The pelvic bones, including the ilium, ischium, and pubis, are clearly visible. The sacrum and coccyx are also present at the base of the spine. The hip joints show the femoral heads articulating with the acetabula. There are no obvious fractures or dislocations in the pelvic bones. The joint spaces appear normal without signs of significant degeneration. Soft tissue structures around the pelvis do not show any abnormal calcifications or masses. Wide excision of the lesion is performed. A photomicrograph of a section of the lesion is shown.",
+    "ground_truth": "Osteosarcoma"
+  }
+}

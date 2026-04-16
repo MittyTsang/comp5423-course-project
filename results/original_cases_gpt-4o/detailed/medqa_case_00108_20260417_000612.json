@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00108",
+  "timestamp": "2026-04-17T00:05:45.087413",
+  "source_case_file": "cases\\original_cases\\medqa_case_00108.json",
+  "model": "gpt-4o",
+  "ground_truth": "Intravenous nitroprusside",
+  "hypothesis_result": "1. **Differential Diagnoses:**\n\n   a. **Hypertensive Emergency (Hypertensive Crisis with Target Organ Damage)**\n   - **Probability Estimate**: 50%\n   - **Supporting Evidence**: The patient has a history of hypertension with recent non-compliance to medication, which significantly increases the risk of a hypertensive crisis. Severe headache and blurry vision suggest possible end-organ damage, such as hypertensive encephalopathy or retinal changes.\n\n   b. **Intracranial Hemorrhage (e.g., Subarachnoid Hemorrhage or Intracerebral Hemorrhage)**\n   - **Probability Estimate**: 30%\n   - **Supporting Evidence**: Sudden onset of a severe headache, often described as \"thunderclap,\" combined with focal neurological deficits like blurry vision, may indicate a hemorrhagic event. Hypertension is a significant risk factor for such events.\n\n   c. **Migraine with Aura**\n   - **Probability Estimate**: 20%\n   - **Supporting Evidence**: Although migraines typically have a prodrome or history of previous episodes, the severe headache and visual changes could represent a migraine, especially if there are no focal neurological deficits found upon further examination. However, the lack of history of migraines and the context of hypertension make this less likely.\n\n2. **Key Information Needed for Further Evaluation:**\n   - **Blood Pressure Measurement:** Immediate assessment of the current blood pressure to evaluate for severe hypertension.\n   - **Neurological Examination:** Detailed exam to assess for any focal neurological deficits or signs of increased intracranial pressure.\n   - **Fundoscopic Examination:** To check for hypertensive retinopathy or papilledema.\n   - **Imaging Studies:** Urgent head CT to rule out intracranial hemorrhage.\n   - **Review of Medical History and Compliance:** Detailed history of hypertension management, recent blood pressure trends, and any episodes of severe headache or vision changes in the past.\n   - **Laboratory Tests:** Basic metabolic panel, complete blood count, and coagulopathy profile to assess overall health status and potential complications of hypertensive emergencies.",
+  "test_chooser_result": "Based on the case presentation and differential diagnoses, the following diagnostic tests are recommended, prioritized by their urgency and relevance to ruling out life-threatening conditions:\n\n1. **Blood Pressure Measurement**\n   - **Rationale**: Immediate evaluation of the patient's blood pressure is crucial for confirming the presence of hypertensive crisis, which is the most probable differential diagnosis given the history of hypertension and medication non-compliance. Elevated blood pressure could support diagnosis of a hypertensive emergency, driving rapid treatment decisions.\n   - **Priority**: High\n   - **Cost-Effectiveness**: This test is quick, requires no advanced equipment, and provides essential information needed to guide acute management.\n\n2. **Head CT Scan**\n   - **Rationale**: This imaging study is vital for ruling out an intracranial hemorrhage, such as a subarachnoid or intracerebral hemorrhage, which is the second most likely diagnosis. Given the sudden onset of severe headache and blurry vision, it's crucial to exclude hemorrhagic events as they can be life-threatening.\n   - **Priority**: High\n   - **Cost-Effectiveness**: While more costly than blood pressure monitoring, the urgency and potential impact on treatment protocols justify the expense. It provides rapid visualization of intracranial anatomy and can guide emergency interventions if needed.\n\n3. **Neurological Examination**\n   - **Rationale**: A thorough neurological exam can identify any focal neurological deficits, aiding in excluding or supporting other conditions like intracranial hemorrhage or hypertensive encephalopathy. This serves as an adjunct to imaging findings and helps refine the clinical assessment.\n   - **Priority**: Moderate\n   - **Cost-Effectiveness**: Highly cost-effective, as it requires no equipment and can be conducted quickly at bedside, offering high yield information critical to immediate diagnosis and patient management.\n\nThese tests will provide essential information to address the most serious potential diagnoses, allowing for immediate and effective intervention.",
+  "final_diagnosis": "1. **Final Diagnosis:** \n   - Hypertensive crisis, specifically hypertensive emergency due to end-organ damage as evidenced by hypertensive retinopathy.\n\n2. **Diagnostic Basis:**\n   - **History:** \n     - Severe headache and blurry vision for the past 3 hours, with known hypertension and recent medication non-compliance.\n   - **Physical Exam:**\n     - Patient is only oriented to time and person, indicating possible cerebral involvement.\n     - Blood Pressure: 245/115 mm Hg, indicative of severe hypertension.\n     - Fundoscopy findings show bilateral retinal hemorrhages and exudates, suggesting retinal damage due to elevated blood pressure.\n   - **Investigations:**\n     - Normal CT of the brain, ruling out stroke or intracerebral hemorrhage.\n     - Normal complete blood count and serum concentrations of electrolytes, glucose, and creatinine, suggesting no immediate renal or electrolyte derangements.\n\n3. **Disease Staging/Severity:** \n   - This patient is experiencing a hypertensive emergency, evidenced by acute end-organ damage (specifically hypertensive retinopathy) associated with severely elevated blood pressure. The disorientation further suggests possible cerebral involvement, although no focal neurological deficits or intracranial pathology were identified.\n\n4. **Treatment Recommendations:**\n   - Immediate blood pressure reduction is necessary, preferably with intravenous medication:\n     - Administer IV antihypertensives, such as labetalol or nitroprusside, to gradually reduce blood pressure.\n     - Monitor neurological status and retinal findings to assess for improvement.\n     - Transition to oral antihypertensives, including reinstatement of hydrochlorothiazide and perhaps addition of an ACE inhibitor or calcium channel blocker for long-term management once the crisis is controlled.\n   - Address and reinforce medication adherence and lifestyle modifications (e.g., diet, exercise).\n\n5. **Prognosis Assessment:**\n   - Prognosis depends on response to treatment and ability to manage blood pressure effectively in the long term.\n   - With prompt and effective treatment of the hypertensive emergency, the acute symptoms (headache, blurry vision, disorientation) have a good chance of improvement.\n   - Long-term prognosis is contingent upon consistent blood pressure control and adherence to medication, which can mitigate the risk of future complications such as stroke, heart attack, or chronic kidney disease.",
+  "judge_evaluation": "1. **Score:** 4 - Mostly correct, minor details differ\n\n2. **Justification:**  \n   The AI-generated diagnosis aptly captures the critical aspects of a hypertensive emergency diagnosis, with evidence of end-organ damage due to severely elevated blood pressure. The inclusion of hypertensive retinopathy and disorientation suggests cerebral involvement, supporting the diagnosis. While nitroprusside is an appropriate treatment recommendation for this condition, the AI lacks specificity in its focus on the direct reason for nitroprusside administration—whether for cerebrally induced hypertension or another specific cause of emergency. Additionally, the AI should more robustly connect the use of nitroprusside with urgent blood pressure management rather than simply prioritizing treatment recommendations.\n\n3. **Strengths of AI diagnosis:**  \n   - **Identification of Hypertensive Emergency:** The AI correctly recognizes the hypertensive crisis, emphasizing clinical findings such as severe hypertension, fundoscopic exam results indicating retinopathy, and potential cerebral involvement.\n   - **Comprehensive Diagnostic Approach:** The AI integrates patient history, examination findings, and investigation results well, providing a nuanced understanding of the acute event and potential long-term ramifications.\n   - **Appropriate Treatment Strategy:** The recommendation for intravenous antihypertensives, specifically nitroprusside, aligns with the urgent need to reduce blood pressure in hypertensive emergencies.\n   - **Emphasis on patient education and adherence:** The AI correctly highlights the importance of medication adherence and lifestyle changes for long-term management and prevention of similar future crises.\n\n4. **Weaknesses (if any):**  \n   - **Lack of Specificity Regarding Nitroprusside Justification:** While the AI suggests nitroprusside as an appropriate treatment, it could expand on reasoning for its selection over other IV antihypertensives, such as labetalol.\n   - **Limited Prognostic Details:** Although the AI mentions treatment aids recovery of acute symptoms, it could better distinguish between the prognosis for retinal and cerebral improvement, given possible variability in response to treatment.\n   - **Scope for Further Differential Diagnosis:** Adding brief consideration of other potential causes of acute symptoms (such as transient ischemic attack) may further enhance diagnostic specificity and prevention strategies.",
+  "token_usage": {
+    "hypothesis": 539,
+    "test_chooser": 926,
+    "final_diagnosis": 742,
+    "judge": 1047,
+    "total": 3254
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A complete blood count and serum concentrations of electrolytes, glucose, and creatinine are within the reference range.",
+          "A CT scan of the brain shows no abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "Hypertension is a significant risk factor for such events.",
+          "- **Imaging Studies:** Urgent head CT to rule out intracranial hemorrhage."
+        ],
+        "test_chooser_snippets": [
+          "- **Cost-Effectiveness**: This test is quick, requires no advanced equipment, and provides essential information needed to guide acute management.",
+          "**Head CT Scan**"
+        ],
+        "final_diagnosis_snippets": [
+          "- Normal CT of the brain, ruling out stroke or intracerebral hemorrhage.",
+          "- Normal complete blood count and serum concentrations of electrolytes, glucose, and creatinine, suggesting no immediate renal or electrolyte derangements."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 44-year-old man presents with severe headache and blurry vision for 3 hours, with a history of hypertension and recent medication non-compliance.",
+    "full_case_details": "A 44-year-old man comes to the emergency department because of a severe headache and blurry vision for the past 3 hours. He has hypertension treated with hydrochlorothiazide. He has missed taking his medication for the past week as he was traveling. He is only oriented to time and person. His temperature is 37.1°C (98.8°F), pulse is 92/min and regular, and blood pressure is 245/115 mm Hg. Cardiopulmonary examination shows no abnormalities. Fundoscopy shows bilateral retinal hemorrhages and exudates. Neurologic examination shows no focal findings. A complete blood count and serum concentrations of electrolytes, glucose, and creatinine are within the reference range. A CT scan of the brain shows no abnormalities.",
+    "ground_truth": "Intravenous nitroprusside"
+  }
+}

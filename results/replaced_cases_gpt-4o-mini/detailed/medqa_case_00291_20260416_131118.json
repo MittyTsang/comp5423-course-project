@@ -1,0 +1,80 @@
+{
+  "case_id": "medqa_case_00291",
+  "timestamp": "2026-04-16T13:11:01.759707",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00291.json",
+  "ground_truth": "多發性骨髓瘤",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Osteoporotic Vertebral Fracture**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient is a 67-year-old female, which places her at increased risk for osteoporosis and subsequent vertebral fractures, especially without notable trauma. The persistent nature of the back pain over a month and absence of systemic symptoms (fever, malaise) further supports this possibility.\n\n2. **Multiple Myeloma**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** Although there are no reported systemic symptoms like weight loss or recurrent infections, age and the presence of persistent back pain raise suspicion for multiple myeloma. A more thorough workup could reveal other symptoms or lab findings suggesting malignancy.\n\n3. **Spinal Stenosis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The chronic back pain in an older adult can suggest spinal stenosis, which could manifest as pain exacerbated by certain positions or activities. Neurological symptoms, if present, could help strengthen this diagnosis.\n\n### Key Information Needed for Further Evaluation\n- **Physical examination findings:** Neurological assessment, tenderness, and range of motion evaluation.\n- **Imaging studies:** X-ray or MRI of the spine to assess for fractures, structural abnormalities, or stenosis.\n- **Laboratory tests:** Complete blood count, serum protein electrophoresis, and calcium levels to rule out multiple myeloma and evaluate for other metabolic causes.\n- **Patient history:** Inquiry into any history of falls, trauma, or family history of osteoporosis or malignancy.",
+  "test_chooser_result": "Based on the case information provided and the differential diagnosis list, the following diagnostic tests are recommended to evaluate the patient’s persistent back pain efficiently and cost-effectively:\n\n### Recommended Diagnostic Tests\n\n1. **X-ray of the Spine**\n   - **Rationale:** An X-ray is a cost-effective first-line imaging study to assess for any vertebral fractures, which is highly relevant considering the patient's age and the likelihood of osteoporotic fractures. X-rays can also reveal signs of spinal degeneration or structural abnormalities that could correlate with spinal stenosis.\n   - **Priority Ranking:** **1st** - Quick, non-invasive, and readily available. Critical in ruling out or confirming the most likely diagnosis of osteoporotic vertebral fracture.\n\n2. **Complete Blood Count (CBC) and Serum Protein Electrophoresis (SPEP)**\n   - **Rationale:** A CBC can help assess for anemia, which may support the suspicion of multiple myeloma or other hematologic processes. The SPEP is specifically important in evaluating for monoclonal proteins and can help confirm or rule out multiple myeloma, given its significant probability in this case. Although slightly more expensive than a CBC alone, it's crucial for diagnosis.\n   - **Priority Ranking:** **2nd** - Provides critical lab data that can clarify the suspicion of multiple myeloma while also giving insight into the overall hematologic status of the patient.\n\n3. **MRI of the Spine** (if indicated by initial results)\n   - **Rationale:** An MRI would be valuable if the X-ray findings suggest abnormalities or if there are neurological symptoms present. An MRI is more sensitive than X-ray in detecting soft tissue issues, spinal stenosis, disc herniation, and further assessing any focal bone lesions that might indicate malignancy.\n   - **Priority Ranking:** **3rd** - While not immediately ordered, it should follow based on prior test results and remaining clinical suspicion, especially in complex cases or if further clarification is needed.\n\n### Summary of Priority Ranking:\n1. **X-ray of the Spine** - Immediate, effective for ruling out fractures.\n2. **Complete Blood Count and Serum Protein Electrophoresis** - Evaluates hematological abnormalities and potential malignancy.\n3. **MRI of the Spine** - Considered based on findings from the initial tests and clinical judgement.\n\nThis approach ensures that the most common and likely conditions are evaluated first while maintaining cost-effectiveness and minimizing unnecessary procedures.",
+  "final_diagnosis": "### Final Diagnosis\nPrimary Hyperparathyroidism (PHPT) likely secondary to parathyroid adenoma.\n\n### Diagnostic Basis\n1. **History**: \n   - 67-year-old female with a month-long history of persistent back pain.\n   - No significant past medical history, fever, or signs of malnutrition.\n \n2. **Physical Exam**:\n   - Physical examination not detailed, but back pain may suggest possible complications related to hypercalcemia such as bone pain.\n\n3. **Investigations**:\n   - **Lateral Chest X-ray**: Clear lungs, normal heart size and shape, no consolidation, masses, pleural effusion, or pneumothorax. Bony structures appear normal.\n   - **Blood Tests**: \n     - Albumin: 2.5 gm/dL (hypoalbuminemia)\n     - Total protein: 10.1 gm/dL (elevated, suggesting potential monoclonal gammopathy or other issues)\n     - Serum Calcium: 11.0 mg/dL (elevated, indicating hypercalcemia).\n   - The combination of elevated calcium along with low albumin is indicative of hyperparathyroidism.\n\n### Disease Staging/Severity\n- The analysis of degree of hypercalcemia is essential:\n  - Mild to moderate hypercalcemia (11.0 mg/dL falls in this range).\n- No significant fragility issues or other complications noted at this stage, so further categorization on severity is based on symptomatology and lab results.\n\n### Treatment Recommendations\n1. **Surgical intervention**: Parathyroidectomy is recommended if primary hyperparathyroidism is confirmed with further imaging studies such as an ultrasound or sestamibi scan showing an adenoma.\n2. **Symptomatic Management**:\n   - For back pain, analgesics may be administered. \n   - Ensure adequate hydration and monitor renal function closely.\n\n### Prognosis Assessment\n- **Short Term**: After surgical intervention, the prognosis is often excellent, with significant improvement in symptoms and calcium levels.\n- **Long Term**: Risk of complications from untreated PHPT, such as osteoporosis and kidney stones, could develop without intervention. With appropriate management, the patient can expect a good quality of life post-treatment with resolution of hypercalcemia and related symptoms. Monitoring of calcium levels and renal function post-treatment is advisable.",
+  "judge_evaluation": "1. **Score**: 1 - Completely incorrect\n\n2. **Justification**: The AI-generated diagnosis of Primary Hyperparathyroidism (PHPT) secondary to parathyroid adenoma is entirely incorrect given the ground truth diagnosis of 多發性骨髓瘤 (multiple myeloma). Key indicators for multiple myeloma include elevated total protein levels due to monoclonal protein, hypoalbuminemia, and the potential for bone lesions, but these symptoms are misinterpreted as relating to hyperparathyroidism.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI correctly identifies the presence of elevated calcium and abnormal protein levels, which warrant further investigation.\n   - It reasonably suggests the need for imaging studies such as ultrasound or sestamibi scan for adenoma confirmation, which is standard in diagnosing hyperparathyroidism.\n\n4. **Weaknesses**:\n   - The diagnosis does not consider critical signs of multiple myeloma (e.g., bone lesions, kidney impairment, anemia), which should have been prioritized considering the patient's symptoms and lab findings.\n   - The implications of the elevated total protein level were not explored adequately—this is a significant oversight since such levels are typically suggestive of multiple myeloma, not hyperparathyroidism.\n   - The AI failed to address a comprehensive evaluation of the potential symptomatic link between the patient’s back pain and multiple myeloma, such as vertebral fractures or other skeletal-related events. \n\nIn conclusion, the AI's diagnosis of PHPT instead of multiple myeloma is fundamentally flawed and represents a misunderstanding of the clinical context.",
+  "token_usage": {
+    "hypothesis": 438,
+    "test_chooser": 929,
+    "final_diagnosis": 752,
+    "judge": 931,
+    "total": 3050
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bony structures, including the ribs and spine, show no signs of fractures or abnormalities.。血液檢顯示 Albumin: 2.5 gm/dL ; Total protein: 10.1 gm/dL ; Ca（calcium）: 11.0 mg/dL。"
+        ],
+        "hypothesis_snippets": [
+          "**Osteoporotic Vertebral Fracture**",
+          "- **Supporting Evidence:** The patient is a 67-year-old female, which places her at increased risk for osteoporosis and subsequent vertebral fractures, especially without notable trauma."
+        ],
+        "test_chooser_snippets": [
+          "Based on the case information provided and the differential diagnosis list, the following diagnostic tests are recommended to evaluate the patient’s persistent back pain efficiently and cost-effectively:",
+          "- **Rationale:** An X-ray is a cost-effective first-line imaging study to assess for any vertebral fractures, which is highly relevant considering the patient's age and the likelihood of osteoporotic fractures."
+        ],
+        "final_diagnosis_snippets": [
+          "Bony structures appear normal.",
+          "**Surgical intervention**: Parathyroidectomy is recommended if primary hyperparathyroidism is confirmed with further imaging studies such as an ultrasound or sestamibi scan showing an adenoma."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "67歲女性，主訴持續性背痛一個月，無特別病史、發燒或營養不良。\n一位67歲的女性，無特別病史、發燒或營養不良狀況。主訴一個月來有持續性背痛，The image is a lateral chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- **Imaging studies:** X-ray or MRI of the spine to assess for fractures, structural abnormalities, or stenosis."
+        ],
+        "test_chooser_snippets": [
+          "**X-ray of the Spine**",
+          "- **Rationale:** An X-ray is a cost-effective first-line imaging study to assess for any vertebral fractures, which is highly relevant considering the patient's age and the likelihood of osteoporotic fractures."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Lateral Chest X-ray**: Clear lungs, normal heart size and shape, no consolidation, masses, pleural effusion, or pneumothorax."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "67歲女性，主訴持續性背痛一個月，無特別病史、發燒或營養不良。",
+    "full_case_details": "一位67歲的女性，無特別病史、發燒或營養不良狀況。主訴一個月來有持續性背痛，The image is a lateral chest X-ray. The lungs are clear, with no evidence of consolidation or masses. The heart size and shape appear normal. The diaphragm and costophrenic angles are well-defined. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no signs of fractures or abnormalities.。血液檢顯示 Albumin: 2.5 gm/dL ; Total protein: 10.1 gm/dL ; Ca（calcium）: 11.0 mg/dL。",
+    "ground_truth": "多發性骨髓瘤"
+  }
+}

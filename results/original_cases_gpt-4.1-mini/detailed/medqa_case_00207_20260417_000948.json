@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00207",
+  "timestamp": "2026-04-17T00:09:11.343411",
+  "source_case_file": "cases\\original_cases\\medqa_case_00207.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Warfarin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Transient Ischemic Attack (TIA)  \n- Probability: 60%  \n- Supporting evidence: Sudden onset of transient neurological symptoms (left leg weakness, slurred speech, transient aphasia), age >65 is a risk factor, symptoms resolved which is characteristic of TIA.\n\n2) Complex Migraine (Migraine with aura)  \n- Probability: 15%  \n- Supporting evidence: Transient neurological deficits including unilateral weakness and aphasia may occur in migraines, although less common in this age group; confusion could represent postdrome.\n\n3) Hypoglycemia  \n- Probability: 15%  \n- Supporting evidence: Acute confusion and focal neurological symptoms can occur with low blood sugar; reversible nature; must be excluded urgently.\n\n2. Key Information Needed for Further Evaluation  \n- Onset and duration of symptoms  \n- Past medical history: vascular risk factors (hypertension, diabetes, atrial fibrillation, prior stroke), migraine history  \n- Blood glucose levels at presentation  \n- Vital signs and cardiovascular examination  \n- Neurological examination after symptom resolution  \n- Brain imaging (MRI or CT) to exclude acute infarct or hemorrhage  \n- ECG and cardiac monitoring for arrhythmias  \n- Laboratory tests: electrolytes, CBC, inflammatory markers  \n- Medication history including anticoagulants or antiplatelet agents  \n- Family history of cerebrovascular or neurological diseases",
+  "test_chooser_result": "For the case of a 68-year-old woman with transient neurological symptoms suggestive of TIA but differential including complex migraine and hypoglycemia, the following diagnostic tests are most valuable:\n\n---\n\n### 1. Blood Glucose Measurement (Point-of-Care Glucose Test)\n- **Rationale:** Rapidly excludes hypoglycemia, an urgent and reversible cause of acute confusion and focal neurological deficits. It is low-cost, immediately available, and can prevent unnecessary further testing if hypoglycemia is confirmed.\n- **Priority Ranking:** 1 (highest priority – quick exclusion of treatable metabolic cause)\n\n---\n\n### 2. Brain Imaging – Non-Contrast CT Head (or MRI Brain if available)\n- **Rationale:** Essential to exclude acute intracranial hemorrhage, infarction, or other structural causes mimicking TIA; MRI is more sensitive for ischemic changes but CT is more accessible and faster in acute settings. Imaging aids in confirming diagnosis and guiding further management.\n- **Priority Ranking:** 2\n\n---\n\n### 3. Electrocardiogram (ECG) and Cardiac Monitoring (e.g., telemetry or Holter)\n- **Rationale:** To detect arrhythmias, especially atrial fibrillation, a major risk factor for embolic TIA/stroke. ECG is inexpensive, easily available, and guides urgent anticoagulation decisions to prevent recurrent events.\n- **Priority Ranking:** 3\n\n---\n\n### Summary Priority List:  \n1. Point-of-care blood glucose test  \n2. Brain imaging (CT head initially)  \n3. ECG and cardiac monitoring  \n\nThis sequence balances urgency, diagnostic yield, and cost-effectiveness to confirm or exclude reversible/metabolic causes and establish vascular etiology to guide early management.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nTransient Ischemic Attack (TIA) likely due to cardioembolism in the setting of atrial fibrillation, left carotid artery mild stenosis, and risk factors (hypertension, diabetes, smoking).\n\n2. **Diagnostic Basis:**  \n- **History:**  \n  - Sudden onset of transient neurological symptoms involving left leg weakness, acute confusion, transient expressive and receptive aphasia (difficulty understanding words, slurred speech) lasting minutes and resolving completely. This pattern is classic for TIA.  \n  - Vascular risk factors: hypertension, type 2 diabetes mellitus, long-standing smoking.  \n- **Physical Examination:**  \n  - Irregularly irregular pulse at 110 bpm consistent with atrial fibrillation.  \n  - Mild bruit over left carotid artery suggests atherosclerosis but Doppler shows only mild stenosis, unlikely the main cause of TIA.  \n  - Cardiac auscultation reveals a late systolic murmur with midsystolic click, strongly suggestive of mitral valve prolapse (MVP), a potential structural heart abnormality that can be an arrhythmic substrate.  \n  - Cold extremities may indicate peripheral vasoconstriction or poor peripheral perfusion; to be considered in overall vascular assessment.  \n- **Investigations:**  \n  - ECG shows irregularly spaced QRS complexes, no P waves indicating atrial fibrillation. This is the likely embolic source causing cerebral ischemia even with no infarction on imaging.  \n  - Doppler ultrasound: Mild left carotid stenosis, improbable as main cause given only mild narrowing and transient symptoms; no evidence of critical carotid disease.  \n  - CT and diffusion-weighted MRI brain: No acute infarcts, consistent with TIA rather than completed stroke.  \n\n3. **Disease Staging/Severity:**  \n- TIA by definition is a transient episode without permanent neurological deficit or imaging evidence of infarction.  \n- Atrial fibrillation is untreated or suboptimally controlled (tachycardia and irregular rhythm noted). This represents a high-risk state for recurrent embolic strokes.  \n- Carotid artery disease is mild, not hemodynamically significant.  \n- Patient has multiple vascular risk factors contributing to overall increased stroke risk.\n\n4. **Treatment Recommendations (Brief):**  \n- **Acute:**  \n  - Confirmation of diagnosis and exclusion of mimics completed.  \n  - Initiate anticoagulation as soon as safe (usually 48 hours after TIA if no hemorrhage), for stroke prevention in atrial fibrillation. Preferred options include direct oral anticoagulants (DOACs) unless contraindicated.  \n  - Rate control of atrial fibrillation using beta-blockers or calcium channel blockers as appropriate.  \n  - Control risk factors: optimize blood pressure, diabetes management.  \n- **Long-term:**  \n  - Smoking cessation strongly advised.  \n  - Continue antiplatelet agents only if anticoagulation contraindicated; otherwise, anticoagulation alone is preferred.  \n  - Consider echocardiography to further evaluate mitral valve prolapse and risk of embolism.  \n  - Statin therapy for atherosclerosis.  \n  - Lifestyle modifications and regular follow-up.  \n  - Neurology and cardiology consultation for comprehensive management.\n\n5. **Prognosis Assessment:**  \n- Without intervention, the risk of a major ischemic stroke post-TIA in atrial fibrillation patients is high, especially in the first days to weeks.  \n- With adequate anticoagulation and control of risk factors, the prognosis improves significantly.  \n- Mild carotid disease and absence of infarction on imaging are favorable factors.  \n- The presence of atrial fibrillation and structural heart disease (MVP) necessitates vigilant management to prevent recurrent events.  \n- Overall, prognosis depends on adherence to therapy and control of modifiable risk factors.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis provides a comprehensive and accurate assessment of the patient’s clinical presentation, consistent with the ground truth of a TIA managed with anticoagulation (warfarin). The diagnosis correctly identifies the TIA as likely cardioembolic in etiology due to atrial fibrillation, acknowledges the coexistence of mild carotid stenosis with low likelihood of being causative, and correctly excludes completed infarction on imaging. It appropriately highlights risk stratification, staging and the critical need for anticoagulation, which aligns well with the usage of warfarin as the ground truth treatment. The diagnostic reasoning is supported by history, physical examination, and investigation findings, and management recommendations are consistent with guideline-based care.\n\n3. Strengths of AI diagnosis:  \n- Accurate identification of TIA and differentiation from completed stroke.  \n- Appropriately emphasizes atrial fibrillation as the main embolic source.  \n- Thorough inclusion of relevant vascular risk factors and their role in pathogenesis and prognosis.  \n- Detailed and nuanced assessment of carotid artery disease, ruling it out as the dominant mechanism.  \n- Comprehensive treatment plan focused on anticoagulation, rate control, risk factor modification, and further workup.  \n- Prognosis analysis is realistic and evidence-based.  \n- Clear, structured, and clinically sound reasoning.\n\n4. Weaknesses (if any):  \n- No significant weaknesses noted. The AI omitted specifying that the final anticoagulant may be warfarin instead of DOACs, but it did mention preferred options include DOACs “unless contraindicated,” which encompasses warfarin use. This is minor and does not detract from the overall accuracy or completeness.  \n- The physical exam finding of mitral valve prolapse (MVP) is suggested but no confirmatory echocardiogram performed yet; this could be further emphasized as a potential embolic substrate needing evaluation.\n\nOverall, the AI-generated diagnosis is highly accurate, clinically appropriate, and well-aligned with the ground truth diagnosis of warfarin use for TIA secondary to atrial fibrillation.",
+  "token_usage": {
+    "hypothesis": 395,
+    "test_chooser": 741,
+    "final_diagnosis": 1118,
+    "judge": 1343,
+    "total": 3597
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Cardiac examination shows a grade 2/6 late systolic ejection murmur that begins with a midsystolic click.",
+          "A CT scan and diffusion-weighted MRI of the brain show no abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "1) Transient Ischemic Attack (TIA)  \n- Probability: 60%  \n- Supporting evidence: Sudden onset of transient neurological symptoms (left leg weakness, slurred speech, transient aphasia), age >65 is a risk factor, symptoms resolved which is characteristic of TIA.",
+          "Key Information Needed for Further Evaluation  \n- Onset and duration of symptoms  \n- Past medical history: vascular risk factors (hypertension, diabetes, atrial fibrillation, prior stroke), migraine history  \n- Blood glucose levels at presentation  \n- Vital signs and cardiovascular examination  \n- Neurological examination after symptom resolution  \n- Brain imaging (MRI or CT) to exclude acute infarct or hemorrhage  \n- ECG and cardiac monitoring for arrhythmias  \n- Laboratory tests: electrolytes, CBC, inflammatory markers  \n- Medication history including anticoagulants or antiplatelet agents  \n- Family history of cerebrovascular or neurological diseases"
+        ],
+        "test_chooser_snippets": [
+          "Brain Imaging – Non-Contrast CT Head (or MRI Brain if available)\n- **Rationale:** Essential to exclude acute intracranial hemorrhage, infarction, or other structural causes mimicking TIA; MRI is more sensitive for ischemic changes but CT is more accessible and faster in acute settings.",
+          "Electrocardiogram (ECG) and Cardiac Monitoring (e.g., telemetry or Holter)\n- **Rationale:** To detect arrhythmias, especially atrial fibrillation, a major risk factor for embolic TIA/stroke."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:**  \nTransient Ischemic Attack (TIA) likely due to cardioembolism in the setting of atrial fibrillation, left carotid artery mild stenosis, and risk factors (hypertension, diabetes, smoking).",
+          "- Vascular risk factors: hypertension, type 2 diabetes mellitus, long-standing smoking."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 68-year-old woman presents with acute confusion, sudden left leg weakness, slurred speech, and difficulty understanding words, all of which were transient.",
+    "full_case_details": "A 68-year-old woman is brought to the emergency department by her husband because of acute confusion and sudden weakness of her left leg that lasted for about 30 minutes. One hour prior to admission, she was unable to understand words and had slurred speech for about 15 minutes. She has type 2 diabetes mellitus and hypertension. She has smoked 1 pack of cigarettes daily for 30 years. Current medications include metformin and hydrochlorothiazide. Her pulse is 110/min and irregular; blood pressure is 135/84 mmHg. Examination shows cold extremities. There is a mild bruit heard above the left carotid artery. Cardiac examination shows a grade 2/6 late systolic ejection murmur that begins with a midsystolic click. Neurological and mental status examinations show no abnormalities. An ECG shows irregularly spaced QRS complexes with no discernible P waves. Doppler ultrasonography shows mild left carotid artery stenosis. A CT scan and diffusion-weighted MRI of the brain show no abnormalities.",
+    "ground_truth": "Warfarin"
+  }
+}

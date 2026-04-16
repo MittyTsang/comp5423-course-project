@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00001",
+  "timestamp": "2026-04-17T00:04:17.945625",
+  "source_case_file": "cases\\original_cases\\medqa_case_00001.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Clopidogrel",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Acute Ischemic Stroke  \n- Probability: 70%  \n- Supporting Evidence: Sudden onset right-sided weakness; age > 65; focal neurological deficit consistent with likely vascular territory involvement.\n\nb) Intracerebral Hemorrhage  \n- Probability: 15%  \n- Supporting Evidence: Acute focal neurological deficit; common in elderly; can present similarly to ischemic stroke; hypertension status and imaging would clarify.\n\nc) Todd’s Paralysis (Postictal paralysis)  \n- Probability: 10%  \n- Supporting Evidence: Acute focal weakness can follow focal seizure; need history of seizures; transient deficit; no other systemic signs of stroke.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed medical history including hypertension, atrial fibrillation, anticoagulation use, previous stroke, or seizures  \n- Time of symptom onset and progression details  \n- Presence of headache, loss of consciousness, or seizures  \n- Vital signs including blood pressure and glucose level  \n- Urgent neuroimaging (non-contrast head CT or MRI) to distinguish ischemic vs hemorrhagic stroke  \n- Cardiac evaluation for arrhythmias or embolic sources  \n- Laboratory tests: CBC, coagulation profile, electrolytes, glucose  \n- Neurological examination to characterize deficits and stroke severity (e.g., NIHSS score)",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Non-contrast Head CT scan  \nb) Blood glucose measurement  \nc) Electrocardiogram (ECG)\n\n2. Rationale:\n\na) Non-contrast Head CT scan  \n- Purpose: To rapidly differentiate ischemic stroke from intracerebral hemorrhage.  \n- Importance: Treatment strategies diverge significantly; thrombolysis is contraindicated if hemorrhage is present. CT is fast, widely available, and cost-effective compared to MRI in the acute setting.  \n- Priority: Highest priority, must be done immediately upon presentation.\n\nb) Blood glucose measurement  \n- Purpose: To rule out hypoglycemia or hyperglycemia, which can mimic or exacerbate stroke symptoms.  \n- Importance: Correcting glucose abnormalities is critical and can affect clinical management and diagnostic accuracy.  \n- Priority: Immediate, should be done at bedside or laboratory in parallel with imaging.\n\nc) Electrocardiogram (ECG)  \n- Purpose: To detect arrhythmias, especially atrial fibrillation, a common source of cardioembolic stroke.  \n- Importance: Identifying embolic source influences secondary prevention and treatment decisions.  \n- Priority: High priority but can be done immediately after or concurrently with imaging and glucose checks.\n\n3. Priority Ranking:\n\n1) Non-contrast Head CT scan (most urgent)  \n2) Blood glucose measurement (immediate bedside test)  \n3) Electrocardiogram (early in evaluation, within initial assessment)\n\nThese tests balance rapid diagnosis, cost-effectiveness, and clinical impact for guiding urgent treatment in acute focal neurological deficit consistent with stroke.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute ischemic stroke involving the left cerebral hemisphere, presenting with right-sided hemiparesis.\n\n2. Diagnostic Basis:\n- History:\n  - Sudden onset of right-sided weakness (arm and leg) four hours prior to presentation.\n  - Patient’s report of dropping his teacup at onset.\n  - Known risk factors: hypertension and dyslipidemia.\n  - Medication: lisinopril and atorvastatin.\n  - Aspirin allergy, which is important for treatment planning.\n- Physical Examination:\n  - Neurological exam reveals right-sided hemiparesis (arm and leg), possibly including decreased strength, tone, and reflexes consistent with upper motor neuron lesion.\n  - Possible facial weakness on the right side (not specified but should be assessed).\n  - No mention of speech disturbance or altered consciousness; likely alert and oriented.\n- Investigations:\n  - Non-contrast head CT reveals ischemic changes consistent with infarction in the left cerebral hemisphere.\n  - CT excludes intracerebral hemorrhage, confirming ischemic stroke.\n  - No hemorrhage or other contraindication to thrombolysis identified.\n  \n3. Disease Staging/Severity:\n- Using the NIH Stroke Scale (NIHSS), precise score needed but presence of right hemiparesis indicates moderate severity stroke.\n- Time from symptom onset is 4 hours; patient is at the upper limit for thrombolytic therapy eligibility.\n- No data on speech, vision, or higher cortical functions to fully stage severity.\n  \n4. Treatment Recommendations:\n- Acute phase:\n  - Given ischemic stroke within 4.5 hours, evaluate eligibility for intravenous thrombolysis with alteplase (tPA). Confirm no contraindications.\n  - Given the aspirin allergy, alternative antiplatelets should be planned after thrombolysis.\n- Supportive care:\n  - Monitor vital signs, glucose, oxygenation.\n  - Blood pressure control per stroke guidelines (avoid precipitous reduction).\n  - Initiate DVT prophylaxis.\n- Secondary prevention:\n  - After acute phase, initiate antiplatelet therapy avoiding aspirin due to allergy; consider clopidogrel or alternative.\n  - Optimize management of hypertension and dyslipidemia.\n  - Lifestyle counseling and rehabilitation referral.\n- Given allergy to aspirin and peanut (possibly relevant for medication formulation), review all medications for allergenic excipients.\n  \n5. Prognosis Assessment:\n- Early presentation and diagnosis improve prognosis.\n- Prognosis depends on stroke severity, extent of infarction, patient age, comorbidities, and timely management.\n- Moderate right-sided hemiparesis indicates some neurological deficits but potentially good recovery with rehabilitation.\n- Risk of recurrent stroke requires aggressive risk factor control.\n- Mortality risk moderate; functional outcome can range from good recovery to persistent disability depending on rehabilitation and complications.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:\nThe AI-generated diagnosis correctly identifies an acute ischemic stroke involving the left cerebral hemisphere, consistent with the clinical presentation and imaging findings. The diagnostic basis is thorough, incorporating history, physical exam, and imaging results. The treatment recommendations align well with current stroke guidelines, especially considering the aspirin allergy and the suggestion to use clopidogrel for secondary prevention. However, the Ground Truth Diagnosis is simply \"Clopidogrel,\" which likely indicates the key management or secondary prevention measure rather than the full diagnostic summary produced by the AI. The AI’s diagnosis includes the full clinical picture and treatment context, not just the medication. This makes the AI's output mostly correct but somewhat more expansive than the Ground Truth, which narrowly focuses on the medication.\n\n3. Strengths of AI diagnosis:\n- Comprehensive and well-structured diagnostic reasoning.\n- Appropriate consideration of aspirin allergy for antiplatelet therapy selection.\n- Integration of symptom timeline and imaging findings.\n- Detailed treatment recommendations for both acute and secondary phases.\n- Consideration of prognosis and rehabilitation needs.\n\n4. Weaknesses:\n- The AI’s diagnosis is broader and more detailed than the succinct Ground Truth (\"Clopidogrel\"), which represents a more focused answer likely emphasizing secondary prevention strategy.\n- No explicit statement correlating to the Ground Truth label, which is simply the medication choice (clopidogrel), so there is some lack of direct alignment.\n- Minor omission of assessing facial weakness and speech details in staging, although recognized as “should be assessed.”\n- NIHSS score not provided despite noting its importance.\n\nOverall, the AI diagnosis is clinically accurate and appropriate but somewhat more detailed and broader than the Ground Truth diagnosis given, reflecting a mostly correct assessment rather than a perfect match.",
+  "token_usage": {
+    "hypothesis": 379,
+    "test_chooser": 698,
+    "final_diagnosis": 814,
+    "judge": 1052,
+    "total": 2943
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He has a history of hypertension and dyslipidemia, for which he currently takes lisinopril and atorvastatin, respectively.",
+          "A computerized tomography (CT) scan shows evidence of an ischemic stroke"
+        ],
+        "hypothesis_snippets": [
+          "c) Todd’s Paralysis (Postictal paralysis)  \n- Probability: 10%  \n- Supporting Evidence: Acute focal weakness can follow focal seizure; need history of seizures; transient deficit; no other systemic signs of stroke.",
+          "Key Information Needed for Further Evaluation:  \n- Detailed medical history including hypertension, atrial fibrillation, anticoagulation use, previous stroke, or seizures  \n- Time of symptom onset and progression details  \n- Presence of headache, loss of consciousness, or seizures  \n- Vital signs including blood pressure and glucose level  \n- Urgent neuroimaging (non-contrast head CT or MRI) to distinguish ischemic vs hemorrhagic stroke  \n- Cardiac evaluation for arrhythmias or embolic sources  \n- Laboratory tests: CBC, coagulation profile, electrolytes, glucose  \n- Neurological examination to characterize deficits and stroke severity (e.g., NIHSS score)"
+        ],
+        "test_chooser_snippets": [
+          "a) Non-contrast Head CT scan  \nb) Blood glucose measurement  \nc) Electrocardiogram (ECG)",
+          "a) Non-contrast Head CT scan  \n- Purpose: To rapidly differentiate ischemic stroke from intracerebral hemorrhage."
+        ],
+        "final_diagnosis_snippets": [
+          "- Known risk factors: hypertension and dyslipidemia.",
+          "- Non-contrast head CT reveals ischemic changes consistent with infarction in the left cerebral hemisphere."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 69-year-old man presents with acute onset of right-sided weakness in the arm and leg occurring four hours ago.",
+    "full_case_details": "A 69-year-old man is brought by his son to the emergency department with weakness in his right arm and leg. The man insists that he is fine and blames his son for \"creating panic\". Four hours ago the patient was having tea with his wife when he suddenly dropped his teacup. He has had difficulty moving his right arm since then and cannot walk because his right leg feels stuck. He has a history of hypertension and dyslipidemia, for which he currently takes lisinopril and atorvastatin, respectively. He is allergic to aspirin and peanuts. A computerized tomography (CT) scan shows evidence of an ischemic stroke",
+    "ground_truth": "Clopidogrel"
+  }
+}

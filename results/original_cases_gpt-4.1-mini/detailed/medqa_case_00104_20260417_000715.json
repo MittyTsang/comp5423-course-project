@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00104",
+  "timestamp": "2026-04-17T00:06:37.898440",
+  "source_case_file": "cases\\original_cases\\medqa_case_00104.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Surgical clipping of the aneurysm",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1. Subarachnoid Hemorrhage (SAH)  \n      - Probability: 50%  \n      - Supporting Evidence: Sudden-onset \"thunderclap\" global headache, acute nausea, and vomiting are classic features of SAH.\n\n   2. Acute Migraine Headache  \n      - Probability: 25%  \n      - Supporting Evidence: Severe headache with nausea and vomiting; migraine can present suddenly, though global onset is less typical.\n\n   3. Meningitis (Acute Bacterial or Viral)  \n      - Probability: 15%  \n      - Supporting Evidence: Headache with nausea and vomiting can suggest meningeal irritation; however, time course is usually more gradual, and fever/neck stiffness would aid diagnosis.\n\n2. Key Information Needed for Further Evaluation:\n   - Onset characteristics (thunderclap vs gradual)  \n   - Presence of neurological deficits or altered mental status  \n   - Neck stiffness or photophobia  \n   - Past medical history of headaches or migraines  \n   - Vital signs including fever and blood pressure  \n   - Any recent trauma or anticoagulation use  \n   - Results of neurological examination  \n   - Imaging studies (non-contrast CT head)  \n   - Lumbar puncture if CT is negative and suspicion remains high",
+  "test_chooser_result": "Given the clinical scenario and differential diagnoses, here are the recommended diagnostic tests:\n\n---\n\n### 1. **Non-contrast CT Head**  \n**Rationale:**  \n- First-line imaging to identify acute subarachnoid hemorrhage (SAH), the leading diagnosis with the highest probability (50%).  \n- Highly sensitive (~95%) within 6 hours of headache onset for detecting SAH.  \n- Quick, non-invasive, and cost-effective initial diagnostic step.  \n- Can also identify other acute intracranial pathologies (e.g., intracerebral hemorrhage, mass).\n\n**Priority:** **#1**\n\n---\n\n### 2. **Lumbar Puncture (LP)**  \n**Rationale:**  \n- If the CT scan is negative but clinical suspicion for SAH remains high, LP is the gold standard next step to detect xanthochromia or red blood cells in cerebrospinal fluid, confirming hemorrhage.  \n- Also useful to evaluate for meningitis by assessing CSF cell count, glucose, and protein if infection is suspected.  \n- Usually done after CT to avoid contraindications (mass lesion, increased ICP).\n\n**Priority:** **#2**\n\n---\n\n### 3. **Basic Labs with Focus on Infection and Inflammation (CBC, CRP, Blood cultures if febrile)**  \n**Rationale:**  \n- Assess for systemic infection or inflammation to support or exclude meningitis.  \n- CBC may show leukocytosis, neutrophilia in bacterial meningitis.  \n- CRP or ESR assists in evaluating inflammatory state.\n\n**Priority:** **#3**\n\n---\n\n### Summary of Priority Ranking:  \n1. Non-contrast CT Head  \n2. Lumbar Puncture (if CT negative and suspicion remains)  \n3. Basic labs for infection/inflammation  \n\n---\n\nThis approach balances diagnostic yield, cost-effectiveness, and patient safety. It targets the most life-threatening condition first (SAH), then moves to confirmatory testing (LP), while screening for infectious causes with labs.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute subarachnoid hemorrhage (SAH), likely due to ruptured cerebral aneurysm.\n\n2. Diagnostic Basis:\n- History: Sudden-onset \"thunderclap\" global headache with nausea and vomiting, beginning abruptly while sitting; patient has risk factors including hypertension and smoking.\n- Physical Examination: Positive nuchal rigidity (hip and knee flexion upon neck flexion), indicating meningeal irritation; no focal neurological deficits.\n- Vital Signs: Mild fever (38.2°C), elevated blood pressure (150/90 mm Hg).\n- Neuroimaging: Head CT demonstrating hyperattenuation within subarachnoid spaces (basal cisterns and Sylvian fissures) consistent with acute subarachnoid hemorrhage.\n\n3. Disease Staging/Severity:\n- Clinical grading (Hunt and Hess scale) can help assess severity:\n   - Patient is alert and oriented without focal deficits (likely Hunt and Hess Grade 1 or 2).\n- Radiological grading (Fisher scale) assesses risk of vasospasm:\n   - Extensive hemorrhage in basal cisterns and Sylvian fissures indicates Fisher grade 3 (high risk of vasospasm).\n\n4. Treatment Recommendations:\n- Immediate:\n   - Admit to intensive care unit.\n   - Strict blood pressure control to prevent rebleeding (target systolic BP <140–160 mm Hg).\n   - Bed rest with head of bed elevated to 30 degrees.\n   - Analgesia for headache.\n   - Nimodipine to reduce risk of cerebral vasospasm.\n   - Monitor for hydrocephalus (may require external ventricular drain).\n- Definitive:\n   - Neurosurgical consultation for aneurysm repair, by microsurgical clipping or endovascular coiling depending on aneurysm characteristics and institutional expertise.\n- Supportive care:\n   - Monitor for complications: rebleeding, vasospasm, hydrocephalus, seizures, electrolyte abnormalities.\n   - Serial neurological assessments.\n\n5. Prognosis Assessment:\n- Prognosis depends on initial clinical grade and complications.\n- Early presentation with preserved consciousness and no focal deficits (Hunt and Hess I–II) has better outcome; however, risk of vasospasm and rebleeding exist.\n- Approximately 10–15% die before reaching hospital; among survivors, 30-day mortality is about 40%.\n- Long-term morbidity includes cognitive and neurological deficits; close follow-up and rehabilitation may be needed.\n\nSummary:\nThis patient’s history, exam, and imaging confirm acute subarachnoid hemorrhage. She requires urgent ICU admission, blood pressure control, nimodipine, and neurosurgical consultation for aneurysm repair to optimize outcome.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the acute clinical syndrome (subarachnoid hemorrhage) and its likely etiology (ruptured cerebral aneurysm), along with relevant clinical and imaging findings. The diagnostic basis, disease severity assessment using validated clinical and radiological grading scales, and the detailed treatment recommendations are appropriate and comprehensive for the diagnosis of aneurysmal SAH. However, the AI results in a diagnosis of \"Acute subarachnoid hemorrhage likely due to ruptured cerebral aneurysm\" without explicitly stating the definitive diagnosis as the \"need for surgical clipping of the aneurysm\" which is the Ground Truth Diagnosis. The AI only includes surgical clipping as one option among treatments, without affirming the definitive management performed or recommended in this particular case. The absence of an explicit definitive procedural diagnosis slightly weakens alignment with the Ground Truth.\n\n3. Strengths of AI diagnosis:  \n- Accurate identification of the patient's clinical presentation and diagnosis of aneurysmal subarachnoid hemorrhage.  \n- Comprehensive inclusion of clinical, examination, and imaging data supporting diagnosis.  \n- Appropriate use of clinical grading systems (Hunt and Hess, Fisher) to stage severity and risks.  \n- Detailed, evidence-based treatment recommendations covering ICU care, blood pressure control, pharmacological prevention of vasospasm, monitoring, and neurosurgical consultation.  \n- Appropriate inclusion of prognosis and complications, indicating broad understanding of disease course.\n\n4. Weaknesses:  \n- The AI did not explicitly state the definitive diagnosis as \"surgically clipped aneurysm\" or explicitly affirm surgical clipping as the final management, only mentioning it as one of multiple treatment options, which does not fully correspond to the Ground Truth Diagnosis.  \n- The diagnostic wording remains somewhat tentative (\"likely due to ruptured cerebral aneurysm\") rather than conclusive, which diminishes precision.  \n- No discussion of the rationale for favoring microsurgical clipping over endovascular coiling, as presumably reflected by the Ground Truth.  \n- The AI diagnosis could more explicitly link the diagnosis and management steps to the established Ground Truth procedure.\n\nOverall, the AI diagnosis is mostly correct and clinically comprehensive with minor gaps relative to the Ground Truth definitive diagnosis of surgical clipping of the aneurysm.",
+  "token_usage": {
+    "hypothesis": 374,
+    "test_chooser": 777,
+    "final_diagnosis": 894,
+    "judge": 1130,
+    "total": 3175
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Cranial nerves II–XII are intact."
+        ],
+        "hypothesis_snippets": [
+          "Meningitis (Acute Bacterial or Viral)",
+          "- Onset characteristics (thunderclap vs gradual)"
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast CT Head**  \n**Rationale:**  \n- First-line imaging to identify acute subarachnoid hemorrhage (SAH), the leading diagnosis with the highest probability (50%).",
+          "- Highly sensitive (~95%) within 6 hours of headache onset for detecting SAH."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- History: Sudden-onset \"thunderclap\" global headache with nausea and vomiting, beginning abruptly while sitting; patient has risk factors including hypertension and smoking.",
+          "- Neuroimaging: Head CT demonstrating hyperattenuation within subarachnoid spaces (basal cisterns and Sylvian fissures) consistent with acute subarachnoid hemorrhage."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 48-year-old woman presents with a 1-hour history of sudden-onset global headache, nausea, and vomiting.",
+    "full_case_details": "A 48-year-old woman is brought to the emergency department because of a 1-hour history of sudden-onset headache associated with nausea and vomiting. The patient reports she was sitting at her desk when the headache began. The headache is global and radiates to her neck. She has hypertension. She has smoked one pack of cigarettes daily for the last 10 years. She drinks alcohol occasionally. Her father had a stroke at the age 58 years. Current medications include hydrochlorothiazide. She is in severe distress. She is alert and oriented to person, place, and time. Her temperature is 38.2°C (100.8°F), pulse is 89/min, respirations are 19/min, and blood pressure is 150/90 mm Hg. Cardiopulmonary examination shows no abnormalities. Cranial nerves II–XII are intact. She has no focal motor or sensory deficits. She flexes her hips and knees when her neck is flexed while lying in a supine position. Hyperattenuating material within the subarachnoid space, including the basal cisterns and sylvian fissures, consistent with acute hemorrhage.",
+    "ground_truth": "Surgical clipping of the aneurysm"
+  }
+}

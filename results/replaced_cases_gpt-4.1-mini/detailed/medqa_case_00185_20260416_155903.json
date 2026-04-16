@@ -1,0 +1,82 @@
+{
+  "case_id": "medqa_case_00185",
+  "timestamp": "2026-04-16T15:58:30.564486",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00185.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Methotrexate",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a) **Rheumatoid Arthritis (RA)**\n   - Probability: 60%\n   - Supporting Evidence: Symmetrical bilateral joint pain involving hands, prolonged morning stiffness (>1 hour), intermittent swelling; classic presentation of inflammatory arthritis.\n\n   b) **Osteoarthritis (OA)**\n   - Probability: 20%\n   - Supporting Evidence: Joint pain and swelling predominantly in hands can occur; however, morning stiffness typically brief (<30 minutes), and swelling is less intermittent.\n\n   c) **Systemic Lupus Erythematosus (SLE)**\n   - Probability: 15%\n   - Supporting Evidence: Can present with symmetrical polyarthritis and joint swelling; intermittent symptoms over weeks; age and joint involvement compatible though other systemic features needed.\n\n2. Key Information Needed for Further Evaluation:\n- Detailed joint examination (synovitis signs, joint deformities, distribution pattern)\n- Laboratory tests: Rheumatoid factor (RF), anti-CCP antibodies, ESR, CRP, ANA, CBC\n- Imaging: Hand/wrist X-rays to assess joint space narrowing, erosions\n- Systemic symptoms: Fatigue, rash, oral ulcers, photosensitivity, Raynaud’s phenomenon\n- Family and personal autoimmune disease history",
+  "test_chooser_result": "Based on the clinical presentation and initial differential diagnoses, I recommend the following diagnostic tests prioritized by their diagnostic yield and cost-effectiveness:\n\n---\n\n### 1. Anti-Cyclic Citrullinated Peptide Antibody (Anti-CCP) Test  \n**Rationale:**  \n- Highly specific (~95%) for Rheumatoid Arthritis (RA).  \n- Helps confirm RA diagnosis early, especially when clinical features are suggestive but not definitive.  \n- Positive anti-CCP supports RA over OA and SLE, guiding treatment decisions.  \n**Priority:** 1 (Highest priority)\n\n---\n\n### 2. Rheumatoid Factor (RF)  \n**Rationale:**  \n- Commonly positive in RA (~70-80% sensitivity), but less specific than anti-CCP.  \n- A positive RF supports RA, though it can be positive in other autoimmune diseases and chronic infections.  \n- Also useful for disease prognosis in RA.  \n**Priority:** 2\n\n---\n\n### 3. Antinuclear Antibody (ANA)  \n**Rationale:**  \n- Sensitive screening test for SLE and other connective tissue diseases.  \n- Given the possibility of SLE in the differential, a positive ANA (especially with clinical correlation) can direct further specific antibody testing.  \n- Negative ANA makes SLE very unlikely.  \n**Priority:** 3\n\n---\n\n### Additional Considerations (if budget allows or based on initial results):  \n- ESR and CRP: Useful inflammatory markers but nonspecific; helpful for disease activity monitoring more than diagnosis.  \n- CBC: To assess for anemia of chronic disease or cytopenias seen in connective tissue diseases.  \n- Hand/Wrist X-rays: Important for assessing for joint erosions typical of RA but may be less sensitive early on.\n\n---\n\n### Summary Table:\n\n| Priority | Test                     | Purpose                                             | Target Diagnosis          |\n|----------|--------------------------|-----------------------------------------------------|--------------------------|\n| 1        | Anti-CCP antibody         | Specific diagnosis of RA                             | Rheumatoid Arthritis      |\n| 2        | Rheumatoid Factor (RF)    | Support RA diagnosis and prognosis                   | Rheumatoid Arthritis      |\n| 3        | ANA                      | Screening for SLE and other autoimmune diseases      | Systemic Lupus Erythematosus |\n\n---\n\nThis test sequence balances diagnostic accuracy, clinical value, and cost-effectiveness for the diagnoses most likely given the patient's symptoms.",
+  "final_diagnosis": "1. Final Diagnosis:\n   Rheumatoid arthritis (RA)\n\n2. Diagnostic Basis:\n   - History:\n     - Bilateral joint pain and intermittent swelling of the hands for 2 months\n     - Morning stiffness lasting over an hour, characteristic of inflammatory arthritis\n     - Symptoms improve with movement, typical of RA\n   - Physical Examination:\n     - Warm, swollen, and tender proximal interphalangeal (PIP), metacarpophalangeal (MCP) joints, and wrists bilaterally\n     - Symmetrical joint involvement, consistent with RA\n   - Investigations:\n     - Positive rheumatoid factor (RF), elevated 4-fold above ULN\n     - Positive anti-cyclic citrullinated peptide (anti-CCP) antibodies, 3-fold above ULN – highly specific for RA\n     - Elevated inflammatory markers: C-reactive protein (CRP) and erythrocyte sedimentation rate (ESR)\n     - Hand X-rays show no joint space narrowing, erosions, or bony deformities, indicating early disease without structural damage\n\n3. Disease Staging/Severity:\n   - Early rheumatoid arthritis (disease duration < 6 months)\n   - No radiographic evidence of joint erosion or deformities, suggesting early, potentially moderate disease activity\n   - Elevated inflammatory markers and positive autoantibodies indicate active systemic inflammation and poor prognostic factors\n\n4. Treatment Recommendations:\n   - Disease-modifying antirheumatic drugs (DMARDs) are the cornerstone of RA management\n   - Methotrexate (first-line DMARD), initiated as in this case, inhibits dihydrofolate reductase and is effective to control disease activity and prevent joint damage\n   - Adjunctive treatments may include:\n     - Nonsteroidal anti-inflammatory drugs (NSAIDs) or low-dose corticosteroids for symptom relief, especially during flares\n     - Physical therapy and occupational therapy to maintain joint function\n   - Regular monitoring of disease activity, laboratory parameters (CBC, liver function), and side effects\n   - Referral to rheumatology if not already involved for close follow-up and possible treatment escalation (biologic agents) depending on response\n\n5. Prognosis Assessment:\n   - Prognosis depends on early and effective treatment initiation; methotrexate started early is associated with better outcomes\n   - Presence of high titers of RF and anti-CCP antibodies and elevated inflammatory markers are poor prognostic indicators, suggesting higher risk of joint damage if untreated\n   - Absence of radiographic damage is favorable and suggests potential to achieve remission or low disease activity with current therapy\n   - With proper management, many patients maintain functional status and avoid disability; untreated or undertreated RA leads to progressive joint destruction and decreased quality of life\n\nIn summary, this patient has early, seropositive rheumatoid arthritis with active inflammation but no radiographic joint damage. Initiation of methotrexate is appropriate, and close monitoring and multidisciplinary care are essential for optimal long-term outcomes.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the underlying disease as rheumatoid arthritis, supported by a detailed and appropriate clinical, laboratory, and imaging evaluation that corresponds with the typical diagnostic criteria and features of RA. The explanation covers the early stage of the disease with no radiographic damage, aligning with the clinical presentation. The treatment recommendation of initiating methotrexate as the first-line DMARD therapy is the standard of care. The analysis of prognosis and the emphasis on monitoring and multidisciplinary management are consistent with current guidelines. Given the ground truth diagnosis was methotrexate (the treatment), the AI's focus on diagnosing RA accurately and linking it to methotrexate therapy is fully appropriate and correctly contextualized.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and structured diagnostic reasoning integrating history, examination, labs, and imaging.  \n- Correct application of RA diagnostic criteria including seropositivity and inflammation markers.  \n- Accurate disease staging and prognostic assessment.  \n- Evidence-based treatment recommendations with explanation of methotrexate mechanism and adjunct therapies.  \n- Emphasis on monitoring, multidisciplinary care, and rheumatology referral.  \n- Clear, precise, and professional presentation.\n\n4. Weaknesses (if any):  \n- No significant weaknesses identified. The diagnosis, rationale, and recommendations are complete and aligned with current standards.  \n- Although the ground truth is \"Methotrexate\" (a treatment rather than diagnosis), the AI correctly interprets this context and addresses both diagnosis and the rationale for methotrexate use.\n\nOverall, the AI-generated output is entirely accurate, well-reasoned, and clinically sound.",
+  "token_usage": {
+    "hypothesis": 368,
+    "test_chooser": 851,
+    "final_diagnosis": 972,
+    "judge": 1070,
+    "total": 3261
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 50-year-old woman presents with bilateral joint pain and intermittent swelling of the hands for 2 months, characterized by morning stiffness lasting over an hour.",
+          "Laboratory results are positive for rheumatoid factor (4-fold greater than the upper limit of normal (ULN)) and anti-cyclic citrullinated peptide (anti-CCP) antibodies (3-fold greater than ULN).",
+          "The bones are well-aligned, and there are no visible fractures or dislocations."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:\n- Detailed joint examination (synovitis signs, joint deformities, distribution pattern)\n- Laboratory tests: Rheumatoid factor (RF), anti-CCP antibodies, ESR, CRP, ANA, CBC\n- Imaging: Hand/wrist X-rays to assess joint space narrowing, erosions\n- Systemic symptoms: Fatigue, rash, oral ulcers, photosensitivity, Raynaud’s phenomenon\n- Family and personal autoimmune disease history"
+        ],
+        "test_chooser_snippets": [
+          "Based on the clinical presentation and initial differential diagnoses, I recommend the following diagnostic tests prioritized by their diagnostic yield and cost-effectiveness:",
+          "Rheumatoid Factor (RF)  \n**Rationale:**  \n- Commonly positive in RA (~70-80% sensitivity), but less specific than anti-CCP."
+        ],
+        "final_diagnosis_snippets": [
+          "- Morning stiffness lasting over an hour, characteristic of inflammatory arthritis",
+          "- Positive rheumatoid factor (RF), elevated 4-fold above ULN"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is an X-ray of the hand."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:\n- Detailed joint examination (synovitis signs, joint deformities, distribution pattern)\n- Laboratory tests: Rheumatoid factor (RF), anti-CCP antibodies, ESR, CRP, ANA, CBC\n- Imaging: Hand/wrist X-rays to assess joint space narrowing, erosions\n- Systemic symptoms: Fatigue, rash, oral ulcers, photosensitivity, Raynaud’s phenomenon\n- Family and personal autoimmune disease history"
+        ],
+        "test_chooser_snippets": [
+          "- Hand/Wrist X-rays: Important for assessing for joint erosions typical of RA but may be less sensitive early on."
+        ],
+        "final_diagnosis_snippets": [
+          "- Hand X-rays show no joint space narrowing, erosions, or bony deformities, indicating early disease without structural damage",
+          "- No radiographic evidence of joint erosion or deformities, suggesting early, potentially moderate disease activity"
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 50-year-old woman presents with bilateral joint pain and intermittent swelling of the hands for 2 months, characterized by morning stiffness lasting over an hour.",
+    "full_case_details": "A 50-year-old woman presents to the clinic with joint pain that has persisted for the last 2 months. She reports having intermittently swollen, painful hands bilaterally. She adds that when she wakes up in the morning, her hands are stiff and do not loosen up until an hour later. The pain tends to improve with movement. Physical examination is significant for warm, swollen, tender proximal interphalangeal joints, metacarpophalangeal joints, and wrists bilaterally. Laboratory results are positive for rheumatoid factor (4-fold greater than the upper limit of normal (ULN)) and anti-cyclic citrullinated peptide (anti-CCP) antibodies (3-fold greater than ULN). CRP and ESR are elevated. The image is an X-ray of the hand. The bones are well-aligned, and there are no visible fractures or dislocations. The joint spaces appear normal, with no signs of narrowing that might suggest arthritis. The soft tissues surrounding the bones do not show any abnormal swelling or masses. Overall, the bony structures and soft tissues appear within normal limits.. She was started on the first-line drug for her condition which inhibits dihydrofolate reductase.",
+    "ground_truth": "Methotrexate"
+  }
+}

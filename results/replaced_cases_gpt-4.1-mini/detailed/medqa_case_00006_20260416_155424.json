@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00006",
+  "timestamp": "2026-04-16T15:53:52.578034",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00006.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Rest and primary care follow-up",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Post-traumatic subdural hematoma  \n- Probability: 40%  \n- Supporting Evidence: Head injury history, delayed symptom onset (3 days), persistent headache, cognitive changes (confusion), vertigo which may indicate increased intracranial pressure or local mass effect.\n\nb) Concussion with post-concussive syndrome  \n- Probability: 35%  \n- Supporting Evidence: Recent head injury, low-grade headache, difficulty concentrating, confusion, vertigo are common symptoms of post-concussive syndrome manifesting days after trauma.\n\nc) Traumatic brain contusion or edema  \n- Probability: 15%  \n- Supporting Evidence: Head trauma can cause focal brain injury leading to headache, confusion, and vertigo; symptoms persisting or worsening suggest ongoing cerebral injury.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed neurological exam findings (level of consciousness, focal deficits)  \n- History of loss of consciousness or amnesia at injury  \n- Progression or changes in symptoms since injury  \n- Past medical history including bleeding disorders or anticoagulant use  \n- Imaging results (CT head to rule out hemorrhage or contusion)  \n- Vital signs assessing for signs of raised intracranial pressure or infection  \n- Presence of associated symptoms (nausea, vomiting, visual changes)",
+  "test_chooser_result": "Based on the case presentation and differential diagnoses, here are the recommended diagnostic tests with rationale and priority ranking:\n\n**1. Non-contrast Head CT scan (Priority: 1)**\n- **Rationale:** The highest priority test in a patient with recent head trauma and progressive neurological symptoms is a non-contrast CT of the head. It is the fastest, most cost-effective imaging modality to detect emergent conditions such as subdural hematoma, brain contusion, cerebral edema, or intracranial hemorrhage. This test can rapidly confirm or exclude life-threatening structural brain injury that requires urgent intervention.\n- **Cost-effectiveness:** Widely available, rapid, and inexpensive compared to MRI. Immediate results guide urgent management decisions.\n\n**2. Detailed Neurological Examination (Priority: 2)**\n- **Rationale:** A thorough bedside neurological exam assesses level of consciousness (Glasgow Coma Scale), focal neurological deficits, signs of raised intracranial pressure (papilledema), and cerebellar signs that relate to vertigo. This clinical information guides urgency, interpretation of imaging, and the need for further workup or observation.\n- **Cost-effectiveness:** No cost other than clinician time, essential for clinical decision-making.\n\n**3. Basic Laboratory Tests: CBC, Coagulation Panel including PT/INR, Platelet count (Priority: 3)**\n- **Rationale:** Evaluate for bleeding risk that may predispose to or worsen intracranial hemorrhage. As part of a trauma work-up, these tests can uncover coagulopathies that affect management. Also useful if surgical intervention is considered.\n- **Cost-effectiveness:** Inexpensive, easily available, and valuable adjunct information.\n\n**Summary Priority Ranking:**\n\n| Rank | Test                             | Reason                                                                                  |\n|-------|--------------------------------|-----------------------------------------------------------------------------------------|\n| 1     | Non-contrast Head CT            | Rapid detection of hematoma, contusion, edema; guides urgent management                 |\n| 2     | Detailed Neurological Exam      | Essential clinical assessment to interpret urgency and imaging findings                  |\n| 3     | CBC and Coagulation Studies     | Detect bleeding tendencies influencing diagnosis and treatment                          |\n\nIf the initial workup is inconclusive or symptoms persist/worsen, more advanced imaging (brain MRI) or neuropsychological testing might be considered later. However, focusing on CT and exam first is the best initial, cost-effective approach in this clinical scenario.",
+  "final_diagnosis": "1. Final Diagnosis:\nMild traumatic brain injury (mTBI)/concussion with post-concussive syndrome manifesting as persistent headache, cognitive difficulties, vertigo, and mood disturbance.\n\n2. Diagnostic Basis:\n- History: The patient sustained a head injury 3 days ago with subsequent persistent low-grade headache, trouble focusing, confusion, vertigo, and recent onset depression and sleep difficulty. These symptoms are typical post-concussion features.\n- Physical Exam: Neurological examination is normal, which is consistent with mild TBI without focal neurological deficits.\n- Imaging: CT brain is normal, showing no intracranial hemorrhage, fracture, edema, or mass effect, supporting the diagnosis of a mild injury without structural brain damage.\n\n3. Disease Staging/Severity:\nThis represents a mild traumatic brain injury by definition (Glasgow Coma Scale likely 13-15 at time of initial injury, no abnormal CT findings). Post-concussion symptoms are in the early phase (<1 week) but persistent beyond the typical resolution of 48-72 hours.\n\n4. Treatment Recommendations:\n- Patient education: Reassure about the usually favorable prognosis.\n- Symptomatic treatment: \n  - Analgesics for headache (acetaminophen preferred, avoid NSAIDs initially).\n  - Management of vertigo if significant (consider vestibular rehabilitation if symptoms persist).\n  - Supportive care for sleep disturbances and mood, possibly referral for counseling or psychotherapy if depressive symptoms worsen.\n- Cognitive rest: Gradual return to cognitive activities and physical exertion as tolerated.\n- Close follow-up: Monitor symptom progression, need for neuropsychological evaluation if symptoms persist >2-4 weeks.\n- Avoid alcohol and activities with risk of re-injury.\n\n5. Prognosis Assessment:\nThe prognosis in mild TBI is generally excellent, with most patients experiencing symptom resolution within 7-10 days. Some may have persistent post-concussive symptoms lasting weeks to months, but full recovery is expected in most cases. Early supportive care and monitoring help prevent complications. Persistent severe symptoms or focal deficits would warrant further evaluation.\n\nSummary:\nThis young man presents with classic post-concussion syndrome following mild TBI with a normal CT scan and no physical deficits. The management involves symptom control, education, and monitoring with an overall favorable prognosis.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe ground truth diagnosis specifies \"Rest and primary care follow-up,\" indicating an uncomplicated post-injury management approach without a formal diagnosis of concussion or post-concussion syndrome. In contrast, the AI-generated diagnosis posits a formal diagnosis of mild traumatic brain injury with post-concussive syndrome based on symptoms within three days post-injury, which may be premature for persistent syndrome diagnosis and potentially overstates clinical findings. Furthermore, the ground truth likely reflects a conservative management strategy without labeling the condition as mTBI or post-concussive syndrome, which has implications for treatment and prognostication. The discrepancy suggests the AI diagnosis represents a more aggressive diagnostic identification that was not established as the ground truth.\n\n3. Strengths of AI diagnosis:\n- Comprehensive assessment incorporating history, physical exam, and imaging.\n- Detailed staging and severity classification of mild TBI consistent with clinical criteria.\n- Thoughtful treatment recommendations addressing symptomatic management, patient education, and monitoring.\n- Prognostic considerations aligned with current knowledge on mild TBI recoveries.\n\n4. Weaknesses:\n- Premature assignment of post-concussive syndrome diagnosis within a 3-day symptom timeframe, which clinically typically requires persistence beyond weeks.\n- Over-diagnosis compared to the ground truth of rest and primary care follow-up without explicit concussion diagnosis.\n- Potentially introduces unnecessary complexity, which may lead to increased patient anxiety or overtreatment.\n- Does not align with the simpler, conservative management approach indicated by the ground truth.",
+  "token_usage": {
+    "hypothesis": 378,
+    "test_chooser": 868,
+    "final_diagnosis": 877,
+    "judge": 888,
+    "total": 3011
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The cerebral cortex appears intact, with no signs of atrophy or lesions.",
+          "There is no midline shift or mass effect observed."
+        ],
+        "hypothesis_snippets": [
+          "a) Post-traumatic subdural hematoma  \n- Probability: 40%  \n- Supporting Evidence: Head injury history, delayed symptom onset (3 days), persistent headache, cognitive changes (confusion), vertigo which may indicate increased intracranial pressure or local mass effect.",
+          "Key Information Needed for Further Evaluation:  \n- Detailed neurological exam findings (level of consciousness, focal deficits)  \n- History of loss of consciousness or amnesia at injury  \n- Progression or changes in symptoms since injury  \n- Past medical history including bleeding disorders or anticoagulant use  \n- Imaging results (CT head to rule out hemorrhage or contusion)  \n- Vital signs assessing for signs of raised intracranial pressure or infection  \n- Presence of associated symptoms (nausea, vomiting, visual changes)"
+        ],
+        "test_chooser_snippets": [
+          "Non-contrast Head CT scan (Priority: 1)**\n- **Rationale:** The highest priority test in a patient with recent head trauma and progressive neurological symptoms is a non-contrast CT of the head.",
+          "It is the fastest, most cost-effective imaging modality to detect emergent conditions such as subdural hematoma, brain contusion, cerebral edema, or intracranial hemorrhage."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: CT brain is normal, showing no intracranial hemorrhage, fracture, edema, or mass effect, supporting the diagnosis of a mild injury without structural brain damage.",
+          "Disease Staging/Severity:\nThis represents a mild traumatic brain injury by definition (Glasgow Coma Scale likely 13-15 at time of initial injury, no abnormal CT findings)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 24-year-old man presents with persistent low-grade headache, trouble focusing, confusion, and vertigo 3 days after a head injury.",
+    "full_case_details": "A 24-year-old man presents to his primary care physician for a persistent and low grade headache as well as trouble focusing. The patient was seen in the emergency department 3 days ago after hitting his head on a branch while biking under the influence of alcohol. The image is a CT scan of the brain. The ventricles are normal in size and shape, with no evidence of hydrocephalus or other abnormalities. The cerebral cortex appears intact, with no signs of atrophy or lesions. The basal ganglia and thalamus are also visible and appear normal. There is no midline shift or mass effect observed. The sulci and gyri are well-defined, indicating no significant swelling or edema. Overall, the brain structures appear symmetrical and within normal limits., and the patient was sent home with follow up instructions. Since the event, he has experienced trouble focusing on his school work and feels confused at times while listening to lectures. He states that he can’t remember the lectures and also says he has experienced a sensation of vertigo at times. On review of systems, he states that he has felt depressed lately and has had trouble sleeping, though he denies any suicidal or homicidal ideation. His temperature is 98.2°F (36.8°C), blood pressure is 122/65 mmHg, pulse is 70/min, respirations are 12/min, and oxygen saturation is 98% on room air. The patient’s neurological and cardiopulmonary exam are within normal limits.",
+    "ground_truth": "Rest and primary care follow-up"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00248",
+  "timestamp": "2026-04-17T00:10:32.721464",
+  "source_case_file": "cases\\original_cases\\medqa_case_00248.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Transient ischemic attack",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a. Transient Ischemic Attack (TIA)  \n   - Probability: 70%  \n   - Supporting evidence: Sudden onset focal neurological symptoms (left-leg weakness) resolving completely within hours; patient has vascular risk factors (hypertension, hyperlipidemia).\n\n   b. Seizure with Post-ictal Todd’s paresis  \n   - Probability: 15%  \n   - Supporting evidence: Sudden unilateral weakness can follow focal seizures; however, no reported seizure activity or altered consciousness.\n\n   c. Migraine with Aura (hemiplegic migraine)  \n   - Probability: 10%  \n   - Supporting evidence: Transient focal neurological deficits can occur; less likely given age and typical migraine history needed.\n\n2. Key Information Needed for Further Evaluation:  \n   - Detailed neurological examination findings  \n   - Onset characteristics and associated symptoms (e.g., speech changes, visual symptoms)  \n   - History of similar episodes or seizures  \n   - Presence of headache or migraine history  \n   - Cardiovascular evaluation including carotid Doppler, cardiac rhythm assessment (ECG, Holter)  \n   - Brain imaging (MRI preferred) to exclude acute infarct or structural lesions  \n   - Laboratory tests including glucose, electrolytes, coagulation profile",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na. Brain MRI with diffusion-weighted imaging (DWI)  \nb. Electrocardiogram (ECG)  \nc. Carotid Doppler ultrasound\n\n2. Rationale:\n\na. Brain MRI with DWI:  \n- This is the most sensitive imaging modality to detect acute or recent ischemic changes.  \n- Helps differentiate TIA (which typically shows no infarct) from stroke mimics and identifies infarction if present, guiding management.  \n- Also rules out structural lesions or alternative causes.\n\nb. Electrocardiogram (ECG):  \n- Detects cardiac arrhythmias, especially atrial fibrillation, a common embolic source in TIA.  \n- Readily available, low cost, non-invasive.  \n- Important for secondary stroke prevention strategies.\n\nc. Carotid Doppler ultrasound:  \n- Evaluates for carotid artery stenosis, a common cause of TIA affecting the lower limbs via cortical or subcortical ischemia.  \n- Non-invasive, moderately priced, and guides possible revascularization approaches.\n\n3. Priority Ranking:\n\n1. Brain MRI with DWI – highest priority for diagnosis confirmation/exclusion  \n2. ECG – quick, cost-effective test critical for embolic source identification  \n3. Carotid Doppler ultrasound – important for vascular assessment, performed after initial imaging and ECG\n\nOther tests such as Holter monitoring or laboratory tests can be considered subsequently based on the initial findings.",
+  "final_diagnosis": "1. Final Diagnosis:\nTransient ischemic attack (TIA) involving the left leg, likely due to transient ischemia in the right cerebral hemisphere motor pathways.\n\n2. Diagnostic Basis:\n- History: Sudden onset of focal neurological deficit characterized by left-leg weakness lasting approximately 3 hours with complete resolution by the time of presentation. The duration of symptoms less than 24 hours and complete resolution strongly suggest a TIA.\n- Risk factors: Age (68 years), longstanding hypertension, and hyperlipidemia increase the risk of cerebrovascular disease.\n- Physical exam: Normal neurological examination with no residual deficits after symptom resolution.\n- Imaging: Noncontrast CT head shows no acute hemorrhage or infarction, which is typical in TIA as symptoms resolve without permanent infarction.\n\n3. Disease Staging/Severity:\n- TIA is by definition a transient neurological event without permanent infarction.\n- Severity: Mild, with full neurological recovery and no residual deficit.\n- High risk for future stroke depending on underlying vascular pathology and risk factors.\n\n4. Treatment Recommendations:\n- Initiate or optimize secondary stroke prevention:\n  - Antiplatelet therapy (e.g., aspirin 81-325 mg daily; or combination aspirin + clopidogrel for short term if indicated).\n  - Control of hypertension aiming for BP <130/80 mm Hg.\n  - Lipid lowering therapy with high-intensity statin (e.g., atorvastatin 40-80 mg daily) regardless of baseline LDL.\n  - Lifestyle modification: smoking cessation if applicable, diet, exercise.\n  - Evaluate and manage diabetes if screening positive.\n- Diagnostic workup:\n  - Carotid duplex ultrasound to assess for carotid artery stenosis.\n  - Echocardiogram to rule out cardiac source of embolism.\n  - Electrocardiogram and possibly prolonged cardiac monitoring for atrial fibrillation detection.\n- Patient education about stroke symptoms and when to seek urgent care.\n\n5. Prognosis Assessment:\n- TIA indicates an increased risk of subsequent ischemic stroke, especially within the first 48 hours to 90 days.\n- Early intervention with appropriate secondary prevention can significantly reduce this risk.\n- Overall prognosis is favorable if risk factors are controlled and potential embolic sources are identified and managed.\n- Close follow-up with neurology and primary care is recommended.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the condition as a transient ischemic attack (TIA), consistent with the ground truth. It correctly interprets the clinical presentation, emphasizing the sudden, transient focal neurological deficit with complete resolution, and the absence of infarction on imaging. The diagnostic rationale incorporates relevant history, risk factors, physical exam findings, and imaging results that align with standard medical understanding of TIA. The treatment recommendations follow current guidelines for secondary stroke prevention, including antiplatelet therapy, risk factor control, diagnostic work-up for embolic sources, and patient education. The prognosis discussion acknowledges the increased risk of subsequent stroke and the importance of early intervention. Overall, the AI response is comprehensive, precise, and clinically appropriate.\n\n3. Strengths of AI diagnosis:  \n- Accurate and precise identification of the diagnosis.  \n- Thorough and logical diagnostic reasoning clearly tied to clinical features and investigation findings.  \n- Appropriate staging and severity classification.  \n- Comprehensive and guideline-consistent treatment and secondary prevention recommendations.  \n- Clear articulation of prognosis and need for follow-up.  \n- Inclusion of relevant diagnostic workup to rule out stroke etiologies.\n\n4. Weaknesses (if any):  \nNo significant weaknesses. The AI-generated diagnosis is complete and consistent with best practices. Minor differences in wording or elaboration do not detract from overall accuracy and clinical appropriateness.",
+  "token_usage": {
+    "hypothesis": 375,
+    "test_chooser": 671,
+    "final_diagnosis": 782,
+    "judge": 871,
+    "total": 2699
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A noncontrast CT scan of the head shows no evidence of acute intracranial hemorrhage, mass effect, or large territory infarction"
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Sudden onset focal neurological symptoms (left-leg weakness) resolving completely within hours; patient has vascular risk factors (hypertension, hyperlipidemia).",
+          "Seizure with Post-ictal Todd’s paresis"
+        ],
+        "test_chooser_snippets": [
+          "Electrocardiogram (ECG)  \nc.",
+          "Brain MRI with DWI:  \n- This is the most sensitive imaging modality to detect acute or recent ischemic changes."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- History: Sudden onset of focal neurological deficit characterized by left-leg weakness lasting approximately 3 hours with complete resolution by the time of presentation.",
+          "- Risk factors: Age (68 years), longstanding hypertension, and hyperlipidemia increase the risk of cerebrovascular disease."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 68-year-old woman with a history of hypertension and hyperlipidemia presents with sudden onset left-leg weakness that lasted 3 hours and resolved completely.",
+    "full_case_details": "A 68-year-old woman presents to the emergency department for leg weakness. About 4 hours ago, she was out walking her dog when she had a sudden onset of left-leg weakness. She had no prior symptoms and noticed nothing else except that she was unable to move her left leg like she normally could. This weakness lasted for roughly 3 hours, but it resolved completely while she was in the car on her way to the emergency department, she can move her leg normally now. Her medical history is notable for a 20-year history of hypertension and hyperlipidemia. Her heart rate is 80/min, the blood pressure is 148/92 mm Hg, and the respiratory rate is 14/min. Physical exam, including a thorough neurological exam, is unremarkable; strength is 5/5 throughout her bilateral upper and lower extremities. A noncontrast CT scan of the head shows no evidence of acute intracranial hemorrhage, mass effect, or large territory infarction",
+    "ground_truth": "Transient ischemic attack"
+  }
+}

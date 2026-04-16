@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00279",
+  "timestamp": "2026-04-16T13:10:03.064944",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00279.json",
+  "ground_truth": "乳房保留手術",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Malignant Breast Tumor (e.g., Invasive Carcinoma)**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** \n     - Age (46 years old) increases risk for breast cancer.\n     - A palpable, hard lump (2 cm) in the breast is concerning for malignancy.\n     - Irregular shape or fixed characteristics of the mass may further indicate malignancy upon clinical examination.\n\n2. **Fibroadenoma**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:**\n     - Common in premenopausal women and often presents as a well-circumscribed, mobile mass.\n     - The hard consistency may suggest fibroepithelial neoplasm but is generally not associated with the same level of suspicion as malignancy. \n\n3. **Cyst (likely a complex cyst)**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:**\n     - Cysts can present as palpable masses and may feel hard if there is a solid component.\n     - Typically asymptomatic but can cause concern if there are changes in size or discomfort.\n\n### Key Information Needed for Further Evaluation\n1. **Imaging Studies:** \n   - Mammogram and/or ultrasound to characterize the lesion (size, shape, margins, and the presence of cystic vs. solid components) and assess other breast tissues.\n\n2. **Clinical History:**\n   - Family history of breast cancer, any previous breast conditions, menstrual history, and associated symptoms (e.g., pain, nipple discharge).\n\n3. **Biopsy:**\n   - Needle biopsy (core or fine-needle aspiration) to obtain tissue for histopathological evaluation if imaging suggests a suspicious lesion.\n\n4. **Physical Examination Findings:**\n   - Characteristics of the lump (e.g., fixed or mobile, tender or non-tender) and any changes in skin or lymph node involvement.\n\nThe evaluation of these factors will be crucial to refine the differential diagnosis and guide management.",
+  "test_chooser_result": "Based on the case information provided and the need to evaluate the 2 cm hard lump in the right breast of the 46-year-old woman, the following diagnostic tests are recommended:\n\n### Recommended Diagnostic Tests\n\n1. **Mammogram**\n   - **Rationale:** A mammogram is crucial for initial evaluation of breast lumps to assess the characteristics of the mass and to look for additional lesions in both breasts. It provides valuable information on the density, shape, and margins of the lesion, which can help differentiate between benign and malignant findings. Given the patient's age and the palpable mass, a mammogram is a standard procedure that aligns with screening protocols for breast cancer.\n   - **Priority Ranking:** 1\n\n2. **Breast Ultrasound**\n   - **Rationale:** Breast ultrasound is effective in further characterizing the lump identified on the mammogram and is particularly useful for differentiating between solid and cystic masses. It can also help assess the vascularity of the lesion, which can provide additional information on its nature (benign vs malignant). Ultrasound is also beneficial in guiding potential needle biopsies for histological evaluation if necessary. \n   - **Priority Ranking:** 2\n\n3. **Core Needle Biopsy**\n   - **Rationale:** If imaging studies suggest a suspicious lesion (e.g., with irregular margins or microcalcifications), a core needle biopsy will provide definitive histopathological diagnosis. It allows for the evaluation of cellular characteristics and differentiation between malignant tumors, fibroadenomas, or cystic changes. Early diagnosis through biopsy is critical in planning appropriate management.\n   - **Priority Ranking:** 3\n\n### Summary\n1. **Mammogram** – Initial imaging to evaluate the lump and any associated lesions in the breast.\n2. **Breast Ultrasound** – Further characterization of the lump and assistance in decision-making for biopsy.\n3. **Core Needle Biopsy** – Definitive diagnosis to guide further management.\n\nThis prioritization of tests considers the need for immediate information regarding the potential malignancy while evaluating the cost-effectiveness of the procedures, ensuring that each subsequent step builds effectively on the findings of the previous tests.",
+  "final_diagnosis": "1. **Final Diagnosis**: \n   - Infiltrating ductal carcinoma (IDC) of the right breast.\n\n2. **Diagnostic Basis**: \n   - **History**: A 46-year-old female presented with a palpable hard mass in the upper outer quadrant of the right breast. The mass was first noted by the patient as approximately 2 cm in size.\n   - **Physical Exam**: Examination revealed a firm, irregularly shaped mass in the right breast. No lymphadenopathy was noted upon palpation of the axillary region.\n   - **Investigations**: \n     - **Mammogram**: Dense breast tissue with an irregularly shaped mass (approximately 2.5 cm) in the upper outer quadrant. The mass had spiculated margins and was accompanied by multiple small calcifications.\n     - **Core Needle Biopsy**: Confirmed the presence of infiltrating ductal carcinoma.\n\n3. **Disease Staging/Severity**: \n   - The disease is likely at least stage IIA based on the size (2.5 cm) and the invasion of the surrounding breast tissue. Further staging would depend on additional assessments, including lymph node involvement (via ultrasound or sentinel node biopsy) and potential distant metastasis (via imaging such as CT or PET scans).\n\n4. **Treatment Recommendations**: \n   - Surgical intervention: Lumpectomy or mastectomy depending on tumor size, location, and patient preference.\n   - Sentinel lymph node biopsy or axillary dissection to ascertain lymph node involvement.\n   - Adjuvant therapy: Consideration for chemotherapy and/or hormonal therapy (if receptor statuses indicate) depending on tumor characteristics (e.g., ER/PR, HER2 status).\n   - Radiation therapy: After lumpectomy or as indicated based on surgical findings and lymph node involvement.\n\n5. **Prognosis Assessment**: \n   - The prognosis for infiltrating ductal carcinoma varies, but with appropriate treatment, the 5-year survival rate can be quite favorable, especially if detected early. Factors influencing prognosis include tumor grade, receptor status, patient age, and lymph node involvement. Regular follow-up and monitoring will be essential to address any potential recurrence and manage the overall health of the patient.",
+  "judge_evaluation": "1. **Score**: 4\n\n2. **Justification**: The AI-generated diagnosis accurately identifies the condition as infiltrating ductal carcinoma (IDC) of the right breast based on a well-documented clinical history, physical examination, investigative findings, and appropriate treatment recommendations. The diagnosis of IDC appears to align with the clinical presentation (palpable mass, imaging findings, and biopsy results). However, the ground truth diagnosis of \"乳房保留手術\" (breast-conserving surgery) suggests a preference or requirement for lumpectomy rather than a diagnosis itself and does not negate the cancer diagnosis provided.\n\n3. **Strengths of AI Diagnosis**:\n   - Comprehensive history and physical examination context.\n   - Clear and structured diagnostic basis with supporting evidence from imaging and biopsy.\n   - Inclusion of a detailed treatment plan that aligns with established protocols for managing IDC.\n   - Proper staging considerations and prognosis assessment provide a thorough understanding of the disease progression and patient care.\n\n4. **Weaknesses**:\n   - The AI diagnosis focuses primarily on the malignancy (IDC) rather than addressing the specific preference for breast conservation expressed in the ground truth diagnosis. This could imply a misalignment with the patient's treatment desires or clinical scenario.\n   - While the staging and treatment recommendations are appropriate, the AI did not directly mention the importance of discussing surgical options specifically tailored to the patient's case regarding breast conservation, which might be crucial given the stated ground truth. \n\nIn summary, while the AI diagnosis is mostly accurate and provides relevant clinical information, it could improve its alignment with the treatment focus indicated in the ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 509,
+    "test_chooser": 937,
+    "final_diagnosis": 700,
+    "judge": 903,
+    "total": 3049
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There are also multiple small calcifications scattered throughout the breast tissue.。粗針（core needle）穿刺切片檢查證實為浸潤性乳管癌（infiltrating ductal carcinoma）。"
+        ],
+        "hypothesis_snippets": [
+          "- Irregular shape or fixed characteristics of the mass may further indicate malignancy upon clinical examination.",
+          "- Mammogram and/or ultrasound to characterize the lesion (size, shape, margins, and the presence of cystic vs."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** A mammogram is crucial for initial evaluation of breast lumps to assess the characteristics of the mass and to look for additional lesions in both breasts.",
+          "- **Rationale:** Breast ultrasound is effective in further characterizing the lump identified on the mammogram and is particularly useful for differentiating between solid and cystic masses."
+        ],
+        "final_diagnosis_snippets": [
+          "- Infiltrating ductal carcinoma (IDC) of the right breast.",
+          "- **Core Needle Biopsy**: Confirmed the presence of infiltrating ductal carcinoma."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "46歲女性，右側乳房外上方發現2公分硬塊。",
+    "full_case_details": "一位 46 歲女性，於右側乳房外上方，離乳頭 2 公分處，發現一大小約 2 公分之硬塊。The image is a mammogram of the right breast. It shows a dense, irregularly shaped mass in the upper outer quadrant of the breast. The mass has spiculated margins and measures approximately 2.5 cm in diameter. There are also multiple small calcifications scattered throughout the breast tissue.。粗針（core needle）穿刺切片檢查證實為浸潤性乳管癌（infiltrating ductal carcinoma）。",
+    "ground_truth": "乳房保留手術"
+  }
+}

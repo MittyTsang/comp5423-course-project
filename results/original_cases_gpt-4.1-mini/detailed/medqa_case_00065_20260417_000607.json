@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00065",
+  "timestamp": "2026-04-17T00:05:33.265516",
+  "source_case_file": "cases\\original_cases\\medqa_case_00065.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Laparotomy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Postoperative Ileus  \n   - Probability: 50%  \n   - Supporting evidence: Recent major surgery (CABG) is a common cause of postoperative ileus; symptoms of abdominal fullness, bloating, and inability to pass stool/flatus typical; usually occurs within days after surgery.\n\n2) Mechanical Large Bowel Obstruction  \n   - Probability: 30%  \n   - Supporting evidence: Constipation and inability to pass flatus raise concern for obstruction; abdominal fullness and bloating consistent; consider issues like volvulus or adhesions although less common post-cardiac surgery.\n\n3) Acute Colonic Pseudo-Obstruction (Ogilvie Syndrome)  \n   - Probability: 15%  \n   - Supporting evidence: Occurs in hospitalized or postoperative patients; presents with marked colonic distension causing similar symptoms without mechanical blockage.\n\n2. Key Information Needed for Further Evaluation  \n- Abdominal exam findings: distension, tenderness, bowel sounds (absent, hypoactive, hyperactive)  \n- History of passing flatus or stool since symptom onset  \n- Vital signs and signs of systemic toxicity (fever, tachycardia)  \n- Abdominal imaging (X-ray, CT scan) to evaluate for air-fluid levels, colonic dilatation, or obstruction  \n- Electrolyte and metabolic panel to assess for contributing factors (e.g., hypokalemia)  \n- Surgical and medication history (opioids, anticholinergics) influencing bowel motility",
+  "test_chooser_result": "Recommended Diagnostic Tests:\n\n1. **Abdominal X-ray (Plain Film)**\n   - **Rationale:**  \n     Quick, inexpensive, and readily available initial imaging to evaluate for bowel distension, air-fluid levels, and any signs suggestive of mechanical obstruction versus ileus or Ogilvie syndrome. It can detect colonic dilation and help differentiate mechanical obstruction from pseudo-obstruction.\n   - **Priority:** #1 (Highest priority)\n\n2. **Serum Electrolytes and Metabolic Panel**\n   - **Rationale:**  \n     Electrolyte abnormalities (especially hypokalemia, hypomagnesemia) can contribute to ileus or pseudo-obstruction and may need correction. Also provides information on renal function and metabolic status, which can influence management.\n   - **Priority:** #2\n\n3. **Contrast-enhanced Abdominal CT Scan**\n   - **Rationale:**  \n     If the abdominal X-ray is inconclusive or suggests obstruction, CT scan is more sensitive and specific to confirm diagnosis, identify the level and cause of mechanical obstruction, detect ischemia, and exclude other intra-abdominal pathology. While more costly, it provides detailed anatomical information crucial for decision-making.\n   - **Priority:** #3 (to be done if X-ray or clinical findings warrant)\n\nSummary Ranking:\n1. Abdominal X-ray (initial imaging)  \n2. Serum electrolytes (to identify correctable causes)  \n3. Abdominal CT scan (if indicated by initial findings)",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nAcute colonic pseudo-obstruction (Ogilvie syndrome) complicated by acute colonic ischemia and possible perforation.\n\n2. **Diagnostic Basis:**  \n- **History:**  \n  - Recent major surgery: coronary artery bypass graft 4 days ago (a recognized precipitating factor for Ogilvie syndrome due to immobility, electrolyte disturbances, and medications).  \n  - Symptoms of abdominal fullness, bloating, and failure to pass stool or flatus (signs of intestinal obstruction).  \n  - No nausea or vomiting, which may indicate a large bowel process rather than small bowel obstruction.\n\n- **Physical Examination:**  \n  - Fever (39°C), tachycardia (pulse 110/min), indicative of systemic inflammatory response.  \n  - Abdominal distension, tympany suggestive of gas accumulation.  \n  - Guarding and rebound tenderness indicate peritoneal irritation, raising concern for ischemia or perforation.  \n  - Hypoactive bowel sounds consistent with pseudo-obstruction or ileus.\n\n- **Investigations:**  \n  - Abdominal X-ray: shows diffuse colonic distension.  \n  - CT scan with contrast: confirms colonic distension, with cecal dilation of 14 cm (significantly above the safe threshold of 12 cm, signaling high risk for ischemia or perforation).  \n  - Clinical signs (fever, peritonitis) suggest progression to colonic ischemia or perforation.\n\n3. **Disease Staging/Severity:**  \n- This represents a **severe, complicated acute colonic pseudo-obstruction** with signs of peritonitis and systemic inflammatory response syndrome (SIRS), suggesting colonic ischemia and/or perforation.  \n- Cecal diameter >12 cm, peritoneal signs, and fever indicate an urgent surgical emergency.\n\n4. **Treatment Recommendations:**  \n- This case requires **urgent surgical consultation**. Given the signs of peritonitis and systemic infection, **emergent laparotomy and likely colectomy with diversion may be necessary**.  \n- Initial supportive care includes:  \n  - NPO status and nasogastric decompression (though limited effect in large bowel obstruction).  \n  - Aggressive fluid resuscitation and correction of electrolyte abnormalities.  \n  - Broad-spectrum intravenous antibiotics for suspected colonic ischemia or perforation.  \n- Pharmacologic decompression with neostigmine is contraindicated in suspected perforation or peritonitis.  \n- Close hemodynamic monitoring in ICU setting is warranted.\n\n5. **Prognosis Assessment:**  \n- Prognosis depends on prompt recognition and management.  \n- If treated early before perforation, Ogilvie syndrome has a good prognosis.  \n- However, presence of peritonitis and cecal dilation >12 cm carry significant risk of perforation, sepsis, and mortality (reported mortality rates increase up to 40% once perforation occurs).  \n- Postoperative morbidity is also increased due to the recent cardiac surgery and underlying comorbidities (bipolar disorder, hypertension).  \n- Overall, this is a high-risk situation requiring urgent surgical intervention for the best chance of recovery.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis identifies acute colonic pseudo-obstruction (Ogilvie syndrome) complicated by ischemia and possible perforation, which is a reasonable and clinically coherent interpretation of the history, examination, and imaging findings. The detailed rationale including the precipitating factor (recent cardiac surgery), clinical signs (abdominal distension, peritonitis), and imaging features (cecal dilation >12 cm) supports this diagnosis. The recommendation for urgent laparotomy aligns with the ground truth diagnosis, which is \"Laparotomy.\" However, the AI diagnosis is more descriptive of the clinical condition leading up to the need for laparotomy rather than simply naming the surgical procedure as the diagnosis. The ground truth diagnosis of \"Laparotomy\" itself refers to the surgical intervention rather than the underlying pathology. Thus, there is some difference in labeling: AI provides a pathological diagnosis plus surgical implications, whereas the ground truth states the therapeutic intervention. This distinction accounts for the minor difference.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical reasoning integrating history, exam, and imaging.  \n- Accurate identification of Ogilvie syndrome as underlying pathology.  \n- Appropriate recognition of complications warranting surgery.  \n- Clear, evidence-based treatment recommendations.  \n- Prognostic considerations included.\n\n4. Weaknesses:  \n- The AI diagnosis is more a pathophysiological diagnosis rather than a procedural diagnosis; ground truth \"Laparotomy\" is the operation performed rather than an underlying diagnosis.  \n- Could be clearer in explicitly stating the procedural diagnosis as laparotomy was the final diagnostic and therapeutic step.  \n- Potentially overemphasis on Ogilvie syndrome if ground truth intended to emphasize surgical intervention regardless of etiology.\n\nOverall, the AI diagnosis is well-founded and clinically meaningful, meriting a high but not perfect score due to the difference in framing relative to the ground truth.",
+  "token_usage": {
+    "hypothesis": 420,
+    "test_chooser": 714,
+    "final_diagnosis": 964,
+    "judge": 1154,
+    "total": 3252
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin.",
+          "Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive.",
+          "Abdominal x-ray shows diffuse distention of the colon loops CT scan with contrast confirms the x-ray findings and shows a cecal dilation of 14 cm"
+        ],
+        "hypothesis_snippets": [
+          "2) Mechanical Large Bowel Obstruction",
+          "- Supporting evidence: Constipation and inability to pass flatus raise concern for obstruction; abdominal fullness and bloating consistent; consider issues like volvulus or adhesions although less common post-cardiac surgery."
+        ],
+        "test_chooser_snippets": [
+          "Quick, inexpensive, and readily available initial imaging to evaluate for bowel distension, air-fluid levels, and any signs suggestive of mechanical obstruction versus ileus or Ogilvie syndrome.",
+          "It can detect colonic dilation and help differentiate mechanical obstruction from pseudo-obstruction."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:**  \nAcute colonic pseudo-obstruction (Ogilvie syndrome) complicated by acute colonic ischemia and possible perforation.",
+          "- Recent major surgery: coronary artery bypass graft 4 days ago (a recognized precipitating factor for Ogilvie syndrome due to immobility, electrolyte disturbances, and medications)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Abdominal x-ray shows diffuse distention of the colon loops CT scan with contrast confirms the x-ray findings and shows a cecal dilation of 14 cm"
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation  \n- Abdominal exam findings: distension, tenderness, bowel sounds (absent, hypoactive, hyperactive)  \n- History of passing flatus or stool since symptom onset  \n- Vital signs and signs of systemic toxicity (fever, tachycardia)  \n- Abdominal imaging (X-ray, CT scan) to evaluate for air-fluid levels, colonic dilatation, or obstruction  \n- Electrolyte and metabolic panel to assess for contributing factors (e.g., hypokalemia)  \n- Surgical and medication history (opioids, anticholinergics) influencing bowel motility"
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray (Plain Film)**",
+          "If the abdominal X-ray is inconclusive or suggests obstruction, CT scan is more sensitive and specific to confirm diagnosis, identify the level and cause of mechanical obstruction, detect ischemia, and exclude other intra-abdominal pathology."
+        ],
+        "final_diagnosis_snippets": [
+          "- Abdominal X-ray: shows diffuse colonic distension."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 60-year-old man presents with abdominal fullness, bloating, and inability to pass stool or flatus for four days following a coronary artery bypass graft.",
+    "full_case_details": "Four days after undergoing a coronary artery bypass graft for coronary artery disease, a 60-year-old man complains of abdominal fullness and bloating. Since his surgery, he has not had a bowel movement and is unable to pass flatus. He has no nausea or vomiting. Prior to the operation, the patient had daily bowel movements without abnormalities. He has a history of bipolar disorder and hypertension. His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin. His temperature is 39°C (102.2°F), pulse is 110/min, and blood pressure is 120/80 mm Hg. Cardiopulmonary examination shows no abnormalities. Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive. Abdominal x-ray shows diffuse distention of the colon loops CT scan with contrast confirms the x-ray findings and shows a cecal dilation of 14 cm",
+    "ground_truth": "Laparotomy"
+  }
+}

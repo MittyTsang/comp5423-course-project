@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00300",
+  "timestamp": "2026-04-16T16:00:10.029124",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00300.json",
+  "model": "gpt-4.1",
+  "ground_truth": "說明病情並使病患放心（Reassurance）",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n| Diagnosis                                   | Probability (%) | Supporting Evidence                                                                                   |\n|---------------------------------------------|----------------|------------------------------------------------------------------------------------------------------|\n| Musculoskeletal injury (contusion, fracture) | 60%           | Involved in a motor vehicle accident; most common injuries post-trauma in this demographic           |\n| Internal organ injury (solid organ, e.g., liver or spleen) | 25%           | Trauma history; internal injury must be considered even in absence of immediate symptoms              |\n| Occult vascular injury (e.g. internal bleeding)              | 10%           | Vehicle accident; sometimes occult bleeding may have minimal external signs initially                 |\n\n2. Key Information Needed for Further Evaluation\n\n- Chief complaint(s) and current symptoms (e.g., pain site, severity, neurological symptoms)\n- Mechanism and details of the accident (speed, seatbelt use, location in vehicle)\n- Vital signs and initial physical examination findings\n- Imaging or laboratory results (if any obtained)\n- History of previous relevant medical conditions or surgeries\n\n*This differential assumes no overt endocrine, gynecological, or pre-existing medical causes based on provided information.*",
+  "test_chooser_result": "Certainly, Dr. Test-Chooser here. Based on the case info, here’s the diagnostic strategy:\n\n**1. 2-3 Most Valuable Diagnostic Tests**\n\n| Test                                   | Rationale                                                                                       | Priority |\n|-----------------------------------------|--------------------------------------------------------------------------------------------------|----------|\n| Focused Assessment with Sonography for Trauma (FAST) | Rapid, non-invasive, bedside ultrasound to evaluate for internal bleeding and solid organ injury | 1        |\n| X-ray (targeted, e.g. chest, pelvis, or limbs as indicated by pain/location of injury) | Detects fractures, contusions, and gross vascular disruptions in musculoskeletal system         | 2        |\n| Complete Blood Count (CBC)              | Screens for occult blood loss (anemia), infection, and baseline values for ongoing management   | 3        |\n\n---\n\n**2. Rationale for Each Test**\n\n- **FAST ultrasound:**  \n  - Detects free intra-abdominal, pericardial, or pleural fluid (which suggests internal bleeding).\n  - Highly sensitive, quick, non-invasive, and cost-effective for trauma cases.\n\n- **Targeted X-ray:**  \n  - Determines presence and extent of fractures, dislocations, or gross injury in bones and joints.\n  - Essential in musculoskeletal trauma; inexpensive and accessible in most settings.\n\n- **CBC:**  \n  - Assesses for occult blood loss (via hemoglobin/hematocrit).\n  - Useful for ruling out significant bleeding (especially if imaging negative or equivocal).\n\n---\n\n**3. Priority Ranking**\n\n1. **FAST ultrasound**  \n   - Highest priority due to risk of hidden internal bleeding and organ injury.\n2. **X-ray (location based on history and exam)**  \n   - Targeted to where pain or injury is suspected, to rule out musculoskeletal trauma.\n3. **CBC**  \n   - Supportive role; checks for hidden blood loss and provides overall medical status.\n\n---\n\n**Summary Table**\n\n| Test                | Priority | Cost-effectiveness | Clinical Impact                    |\n|---------------------|----------|-------------------|------------------------------------|\n| FAST ultrasound     | 1        | High              | Rules out life-threatening internal injuries |\n| Targeted X-ray      | 2        | High              | Identifies fractures/dislocations  |\n| CBC                 | 3        | High              | Assesses for occult bleeding       |\n\n---\n\n**Remarks:**  \nIf initial tests are negative but suspicion remains high, further advanced imaging (CT abdomen/pelvis, CT angiogram) may be considered. But for initial triage and cost-effective evaluation, these are the top choices.",
+  "final_diagnosis": "Certainly. Here is a systematic evaluation based on the provided case details:\n\n---\n\n**1. Final Diagnosis**  \nThere is **no evidence of pituitary or intracranial pathology**. All exam findings—including clinical, laboratory, and imaging—are within normal limits. This is a case of **\"normal pituitary gland and endocrine function\" after trauma assessment**.\n\n---\n\n**2. Diagnostic Basis**\n\n**a. History:**  \n- 40-year-old woman, sustained minor head trauma in a car accident  \n- No current endocrine symptoms (normal menstruation, no abnormal fatigue, no polyuria/polydipsia, etc.)\n\n**b. Physical Examination:**  \n- Vitals stable: BP 130/80 mmHg, PR 80/min  \n- No neuroendocrine or focal neurological deficits  \n- No signs of pituitary dysfunction (normal menstrual history, no galactorrhea, no visual field abnormality)\n\n**c. Investigations:**  \n- **Sagittal head CT scan**: Pituitary gland is normal in size/shape; no lesions or structural abnormalities; surrounding brain anatomy normal; no hydrocephalus or sign of increased intracranial pressure  \n- **Laboratory studies:**  \n    - Fasting glucose: 90 mg/dL (normal)  \n    - Free T4: 1.2 ng/dL (normal: 0.8–1.8)  \n    - TSH: 1.0 μIU/mL (normal: 0.1–2.0)  \n    - Early morning cortisol: 15 μg/dL (normal: 8–18)  \n- **Conclusion:** Normal pituitary and hypothalamic function on imaging and laboratory tests; no evidence of acute or chronic dysfunction\n\n---\n\n**3. Disease Staging/Severity (if applicable)**  \n**Not applicable**, as there is no disease identified (no pituitary injury, no hormonal insufficiency).\n\n---\n\n**4. Treatment Recommendations (brief)**  \n- **No specific treatment required** for endocrine/pituitary concerns.  \n- Continue routine supportive care for any trauma-related symptoms as needed.  \n- Educate the patient on warning signs of delayed endocrinopathy (e.g., polyuria, fatigue, amenorrhea, visual changes) and advise prompt follow-up if new symptoms develop.  \n- No need for routine follow-up imaging or hormonal assays unless symptoms arise.\n\n---\n\n**5. Prognosis Assessment**  \n- **Prognosis is excellent.** There is no evidence of structural or functional pituitary injury.  \n- Risk of delayed pituitary dysfunction after minor head trauma is *extremely low*, particularly with initial normal imaging and labs.  \n- Patient can be reassured.\n\n---\n\n**Summary:**  \nThis 40-year-old woman, after head trauma, has a normal pituitary gland and normal endocrine function by history, physical, imaging, and laboratory workup. No further intervention is necessary, and her prognosis is excellent.",
+  "judge_evaluation": "**1. Score:** 5 - Completely correct, precise diagnosis\n\n**2. Justification:**  \nThe AI-generated diagnosis aligns perfectly with the ground truth (\"Reassurance\") by explicitly stating that there is no evidence of pituitary or intracranial pathology. The AI provides a comprehensive explanation based on history, physical examination, laboratories, and imaging, and concludes with reassurance and education on red-flag symptoms. This matches the clinical need for patient explanation and reassurance, with no further diagnostic or therapeutic intervention required.\n\n**3. Strengths of AI Diagnosis:**  \n- **Systematic and thorough:** The assessment covers all relevant domains (history, physical, labs, imaging), leaving little ambiguity.  \n- **Clear Reassurance:** Emphasizes the absence of disease and need for reassurance, mirroring the ground truth.  \n- **Appropriate Recommendations:** Outlines patient education and specific warnings about delayed symptoms, which supports ongoing reassurance and safety.  \n- **Accurate Prognosis:** Correctly states the excellent prognosis and the extremely low risk of delayed pituitary dysfunction.\n\n**4. Weaknesses (if any):**  \n- **Minor Limitation:** While the AI diagnosis is slightly more detailed and formal than the brief term \"Reassurance,\" this is not a weakness but an enhanced explanation. No clinical inaccuracies or misdirection are present.\n\n**Summary:**  \nThe AI's response is precise, accurate, and meets the expectations of the ground truth by providing reassurance grounded in appropriate clinical reasoning.",
+  "token_usage": {
+    "hypothesis": 342,
+    "test_chooser": 865,
+    "final_diagnosis": 949,
+    "judge": 1034,
+    "total": 3190
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "40歲女性，因車禍接受檢查，目前月經正常且無明顯內分泌症狀。\n一位40歲女性，因車禍接受頭部電腦斷層攝影檢查，The image is a sagittal CT scan of the head.",
+          "The surrounding structures, including the optic chiasm, hypothalamus, and brainstem, are also clearly visible and appear to be within normal limits.",
+          "Overall, the image suggests a healthy and normal pituitary gland and surrounding brain structures.。她目前月經正常，飯前血糖90 mg/dL，PR 80/min，BP 130/80 mmHg，free T4 1.2 ng/dL（normal range 0.8～1.8 ng/dL），TSH 1.0 μIU/mL（normal range 0.1～2.0 μIU/mL），early morning cortisol 15 μg/dL（normal range 8～18 μg/dL）。"
+        ],
+        "hypothesis_snippets": [
+          "| Diagnosis                                   | Probability (%) | Supporting Evidence                                                                                   |\n|---------------------------------------------|----------------|------------------------------------------------------------------------------------------------------|\n| Musculoskeletal injury (contusion, fracture) | 60%           | Involved in a motor vehicle accident; most common injuries post-trauma in this demographic           |\n| Internal organ injury (solid organ, e.g., liver or spleen) | 25%           | Trauma history; internal injury must be considered even in absence of immediate symptoms              |\n| Occult vascular injury (e.g."
+        ],
+        "test_chooser_snippets": [
+          "chest, pelvis, or limbs as indicated by pain/location of injury) | Detects fractures, contusions, and gross vascular disruptions in musculoskeletal system         | 2        |\n| Complete Blood Count (CBC)              | Screens for occult blood loss (anemia), infection, and baseline values for ongoing management   | 3        |",
+          "- Detects free intra-abdominal, pericardial, or pleural fluid (which suggests internal bleeding)."
+        ],
+        "final_diagnosis_snippets": [
+          "This is a case of **\"normal pituitary gland and endocrine function\" after trauma assessment**.",
+          "Physical Examination:**  \n- Vitals stable: BP 130/80 mmHg, PR 80/min  \n- No neuroendocrine or focal neurological deficits  \n- No signs of pituitary dysfunction (normal menstrual history, no galactorrhea, no visual field abnormality)"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "| Test                                   | Rationale                                                                                       | Priority |\n|-----------------------------------------|--------------------------------------------------------------------------------------------------|----------|\n| Focused Assessment with Sonography for Trauma (FAST) | Rapid, non-invasive, bedside ultrasound to evaluate for internal bleeding and solid organ injury | 1        |\n| X-ray (targeted, e.g.",
+          "- **Targeted X-ray:**"
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "40歲女性，因車禍接受檢查，目前月經正常且無明顯內分泌症狀。",
+    "full_case_details": "一位40歲女性，因車禍接受頭部電腦斷層攝影檢查，The image is a sagittal CT scan of the head. The pituitary gland appears to be normal in size and shape, with no visible abnormalities or lesions. The surrounding structures, including the optic chiasm, hypothalamus, and brainstem, are also clearly visible and appear to be within normal limits. The ventricles and other fluid-filled spaces in the brain are also well-defined and do not show any signs of enlargement or abnormality. Overall, the image suggests a healthy and normal pituitary gland and surrounding brain structures.。她目前月經正常，飯前血糖90 mg/dL，PR 80/min，BP 130/80 mmHg，free T4 1.2 ng/dL（normal range 0.8～1.8 ng/dL），TSH 1.0 μIU/mL（normal range 0.1～2.0 μIU/mL），early morning cortisol 15 μg/dL（normal range 8～18 μg/dL）。",
+    "ground_truth": "說明病情並使病患放心（Reassurance）"
+  }
+}

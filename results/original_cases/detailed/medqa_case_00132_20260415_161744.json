@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00132",
+  "timestamp": "2026-04-15T16:17:17.865875",
+  "source_case_file": "cases\\original_cases\\medqa_case_00132.json",
+  "ground_truth": "Discontinue antihypertensive medications",
+  "hypothesis_result": "### Differential Diagnosis\n\n1. **Orthostatic Hypotension**\n   - **Probability Estimate**: 40%\n   - **Supporting Evidence**: The patient's 2-week history of orthostatic dizziness suggests potential blood pressure dysregulation. The fall and loss of consciousness could be attributed to a sudden drop in blood pressure upon standing or position change.\n\n2. **Cerebrovascular Accident (CVA) / Transient Ischemic Attack (TIA)**\n   - **Probability Estimate**: 30%\n   - **Supporting Evidence**: The acute loss of consciousness and recent dizziness may indicate a vascular event. A CVA or TIA could present with transient neurological deficits and falls, especially in older patients.\n\n3. **Cardiac Arrhythmia**\n   - **Probability Estimate**: 20%\n   - **Supporting Evidence**: The presentation of syncope after dizziness raises the possibility of arrhythmias, particularly in an older patient. A potential underlying cardiac condition could lead to transient loss of consciousness.\n\n### Key Information Needed for Further Evaluation\n- **Vital Signs**: Blood pressure (lying and standing), heart rate, and rhythm.\n- **Neurological Assessment**: A focused neurological examination and a stroke scale assessment (e.g., NIHSS).\n- **Cardiac Monitoring**: ECG to assess for arrhythmias or other cardiac abnormalities.\n- **Laboratory Tests**: Complete blood count, electrolytes, glucose levels, and possibly a D-dimer if pulmonary embolism is suspected.\n- **Imaging Studies**: CT or MRI of the brain to rule out structural causes (e.g., hemorrhage or ischemia). \n\nThis information will help refine the diagnosis and guide management.",
+  "test_chooser_result": "Based on the information provided and the differential diagnoses, here are the recommended diagnostic tests along with their rationales and priority rankings:\n\n### Recommended Diagnostic Tests\n\n1. **Electrocardiogram (ECG)**\n   - **Rationale**: An ECG is crucial to evaluate for any underlying cardiac arrhythmias that might have caused the syncope and dizziness. Given the patient's age and the nature of her symptoms, identifying arrhythmias (such as atrial fibrillation, bradycardia, or other abnormal rhythms) can quickly guide further management. This test is cost-effective and provides immediate information about the cardiac status.\n   - **Priority Ranking**: 1\n\n2. **CT Head (Non-contrast)**\n   - **Rationale**: A non-contrast CT of the head is essential to rule out acute intracranial events, such as hemorrhage or ischemic stroke. Given the acute presentation of loss of consciousness and the history of dizziness, it is critical to exclude a cerebrovascular event, especially in a patient over 65 years old. This imaging study is also relatively quick and widely available.\n   - **Priority Ranking**: 2\n\n3. **Orthostatic Vital Signs Assessment**\n   - **Rationale**: Measuring blood pressure and heart rate in both supine and standing positions can help confirm or rule out orthostatic hypotension. Given the patient's reported history of orthostatic dizziness, this test is vital for assessing the hemodynamic status and understanding potential causes of syncope. It is a simple, non-invasive, and cost-effective test that can provide valuable insights into the patient's condition.\n   - **Priority Ranking**: 3\n\n### Summary of Test Prioritization\n1. **Electrocardiogram (ECG)** - To assess for arrhythmias.\n2. **CT Head (Non-contrast)** - To rule out hemorrhagic or ischemic strokes.\n3. **Orthostatic Vital Signs Assessment** - To evaluate for orthostatic hypotension.\n\nThese tests are prioritized to address the most critical and time-sensitive aspects of the differential diagnosis, ensuring a comprehensive and effective evaluation of the patient's condition.",
+  "final_diagnosis": "### Final Diagnosis\nThe final diagnosis for this patient is **orthostatic hypotension secondary to bradycardia and possible medication effects** (likely due to doxazosin, a medication that can cause hypotension).\n\n### Diagnostic Basis\n1. **History**: \n   - The patient has a 2-week history of orthostatic dizziness, which suggests issues with blood pressure regulation when changing positions.\n   - The recent fall and transient loss of consciousness indicate a significant drop in blood pressure, especially upon standing.\n\n2. **Physical Exam**: \n   - Notable findings include a supine blood pressure of 111/74 mm Hg and an orthostatic drop to 84/60 mm Hg upon standing, confirming orthostatic hypotension.\n   - The heart rate of 48/min indicates bradycardia, which can contribute to decreased cardiac output and episodes of dizziness.\n\n3. **Investigations**: \n   - CT scan of the head was unremarkable, ruling out intracranial causes for the fall and loss of consciousness.\n   - The electrocardiogram (ECG) shows a PR interval of 250 ms, indicating first-degree atrioventricular (AV) block, which can contribute to bradycardia and potential syncope.\n\n### Disease Staging/Severity\n- The severity of the orthostatic hypotension can be considered significant given the patient's symptomatic presentation (lightheadedness and loss of consciousness) and the marked drop in blood pressure upon standing. The bradycardia (heart rate of 48/min) also complicates the clinical picture.\n\n### Treatment Recommendations\n1. **Medication Review**: \n   - Assess and possibly adjust the patient's medications, particularly doxazosin, to mitigate the effects of orthostatic hypotension and bradycardia.\n   \n2. **Fluid Management**: \n   - Encourage oral hydration and consider intravenous fluids if indicated to help raise blood pressure.\n\n3. **Physical Therapy**: \n   - Recommend gradual changes in position (e.g., sitting up slowly) and possibly physical therapy to improve strength and balance.\n\n4. **Cardiology Consultation**: \n   - Consider referral to a cardiologist for further evaluation of bradycardia and AV block, potentially including a Holter monitor to assess for any transient arrhythmias.\n\n5. **Monitoring**: \n   - Close monitoring of blood pressure and heart rate, especially in the acute setting, to ensure stability before discharge.\n\n### Prognosis Assessment\nThe prognosis for this patient depends on the underlying causes of her orthostatic hypotension and bradycardia. If the issues are primarily medication-related and can be managed effectively, her symptoms may improve significantly. However, given her age and comorbidities (diabetes, chronic kidney disease), she may be at higher risk for further cardiovascular events. Long-term management will require regular follow-up to monitor her blood pressure and adjust treatments as necessary.",
+  "judge_evaluation": "1. **Score**: 4\n\n2. **Justification**: The AI-generated diagnosis accurately identifies orthostatic hypotension and bradycardia as significant clinical issues, along with a reasonable suspicion of medication effects, specifically from doxazosin. The assessment of the patient's history, physical exam findings, and investigations is thorough and supports the diagnosis. However, the recommendation to discontinue antihypertensive medications is not explicitly stated in the AI-generated diagnosis, which is a critical component given the ground truth diagnosis.\n\n3. **Strengths of AI diagnosis**:\n   - Comprehensive evaluation of the patient's history and symptoms, establishing a clear connection between orthostatic hypotension and bradycardia.\n   - Proper identification of the potential medication effect (doxazosin) on the patient's condition.\n   - Detailed treatment recommendations including medication review, fluid management, and the need for a cardiology consultation, which are appropriate for the clinical scenario.\n\n4. **Weaknesses (if any)**:\n   - The AI-generated diagnosis does not explicitly recommend the discontinuation of antihypertensive medications, which is the ground truth diagnosis. While it suggests assessing and possibly adjusting medications, it lacks the directness of discontinuation, which may be critical in managing the patient’s condition effectively.\n   - There is a slight lack of emphasis on the immediate need for monitoring and potential acute interventions, which could be crucial in a symptomatic patient with significant bradycardia and hypotension.",
+  "token_usage": {
+    "hypothesis": 454,
+    "test_chooser": 890,
+    "final_diagnosis": 931,
+    "judge": 1017,
+    "total": 3292
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT scan of the head is unremarkable.",
+          "Electrocardiogram reveals a PR interval of 250 ms."
+        ],
+        "hypothesis_snippets": [
+          "- **Laboratory Tests**: Complete blood count, electrolytes, glucose levels, and possibly a D-dimer if pulmonary embolism is suspected.",
+          "- **Imaging Studies**: CT or MRI of the brain to rule out structural causes (e.g., hemorrhage or ischemia)."
+        ],
+        "test_chooser_snippets": [
+          "**Electrocardiogram (ECG)**",
+          "This test is cost-effective and provides immediate information about the cardiac status."
+        ],
+        "final_diagnosis_snippets": [
+          "### Final Diagnosis\nThe final diagnosis for this patient is **orthostatic hypotension secondary to bradycardia and possible medication effects** (likely due to doxazosin, a medication that can cause hypotension).",
+          "- CT scan of the head was unremarkable, ruling out intracranial causes for the fall and loss of consciousness."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 66-year-old woman presents with a fall and loss of consciousness 4 hours ago, with a 2-week history of orthostatic dizziness.",
+    "full_case_details": "A 66-year-old woman presents to the emergency department after a fall 4 hours ago. She was on her way to the bathroom when she fell to the ground and lost consciousness. Although she regained consciousness within one minute, she experienced lightheadedness for almost half an hour. She has experienced on-and-off dizziness for the past 2 weeks whenever she tries to stand. She has a history of type 2 diabetes mellitus, hypertension, hypercholesterolemia, and chronic kidney disease secondary to polycystic kidneys. Her medications include aspirin, bisoprolol, doxazosin, erythropoietin, insulin, rosuvastatin, and calcium and vitamin D supplements. She has a blood pressure of 111/74 mm Hg while supine and 84/60 mm Hg on standing, the heart rate of 48/min, the respiratory rate of 14/min, and the temperature of 37.0°C (98.6°F). CT scan of the head is unremarkable. Electrocardiogram reveals a PR interval of 250 ms.",
+    "ground_truth": "Discontinue antihypertensive medications"
+  }
+}

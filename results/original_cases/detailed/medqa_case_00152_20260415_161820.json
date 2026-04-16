@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00152",
+  "timestamp": "2026-04-15T16:17:55.171557",
+  "source_case_file": "cases\\original_cases\\medqa_case_00152.json",
+  "ground_truth": "Heparin",
+  "hypothesis_result": "**Differential Diagnosis List:**\n\n1. **Cervical Artery Dissection**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient's presentation of severe headache and neck pain following physical exertion (half-marathon) raises concern for cervical artery dissection. The transient right upper extremity weakness and vision loss in the left eye suggest possible cerebral or retinal ischemia due to compromised blood flow.\n\n2. **Migraine with Aura**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The severe left-sided headache and transient neurological deficits (right upper extremity weakness and left eye vision loss) could indicate a migraine with aura, which can sometimes mimic stroke-like symptoms. This is particularly plausible given the patient's age and gender, as migraines are common in women in this demographic.\n\n3. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The transient neurological symptoms (right-sided weakness and vision loss) are indicative of a TIA, especially considering the acute onset following exertion. TIAs can present with similar symptoms and warrant thorough investigation.\n\n**Key Information Needed for Further Evaluation:**\n- Imaging studies (e.g., CT angiography or MRI/MRA of the brain and cervical vessels) to assess for vascular abnormalities or ischemic changes.\n- Detailed history regarding the onset, duration, and characteristics of the headache, as well as any associated symptoms (nausea, aura, family history of migraines or vascular disease).\n- Neurological examination to assess for any persistent deficits and evaluate other cranial nerve functions. \n- Blood tests to rule out hypercoagulable states or other systemic conditions.",
+  "test_chooser_result": "Based on the provided case information and the differential diagnosis list, here are the recommended diagnostic tests, their rationales, and priority rankings:\n\n### Recommended Diagnostic Tests\n\n1. **MRI/MRA of the Brain and Cervical Vessels**\n   - **Rationale:** MRI (Magnetic Resonance Imaging) is highly sensitive in detecting acute ischemic changes in the brain, and MRA (Magnetic Resonance Angiography) can assess the cervical arteries for any dissection or occlusion. Given the high probability of cervical artery dissection (40%) and the presence of neurological symptoms, this imaging study can help confirm or rule out this critical diagnosis. Additionally, it can help identify other potential causes of the patient's symptoms, such as stroke or TIA.\n   - **Priority Ranking:** 1\n\n2. **CT Angiography of the Neck and Head**\n   - **Rationale:** CT angiography is a rapid, non-invasive test that can quickly evaluate for cervical artery dissection and other vascular abnormalities. This test is particularly valuable if the patient presents with acute symptoms, as it can be performed quickly in an emergency or outpatient setting. It provides a good alternative to MRI in cases where MRI is contraindicated or not available.\n   - **Priority Ranking:** 2\n\n3. **Neurological Examination**\n   - **Rationale:** A comprehensive neurological exam is essential to assess for any persistent deficits and the overall neurological status of the patient. This can help guide further management and determine the urgency of imaging studies. While not a diagnostic test in the imaging sense, it provides critical information about the patient's current condition and can help in differentiating between the diagnoses on the differential list.\n   - **Priority Ranking:** 3\n\n### Summary\n1. **MRI/MRA of the Brain and Cervical Vessels** - High sensitivity for dissection and ischemic changes.\n2. **CT Angiography of the Neck and Head** - Rapid assessment for vascular abnormalities.\n3. **Neurological Examination** - Essential for evaluation of persistent deficits and guiding next steps.\n\nThese tests are prioritized based on their ability to provide critical information for diagnosis, the urgency of the patient's symptoms, and the potential need for immediate intervention.",
+  "final_diagnosis": "### Final Diagnosis\n**Left Internal Carotid Artery Dissection**\n\n### Diagnostic Basis\n1. **History**: \n   - The patient is a 35-year-old woman who experienced severe left-sided headache and neck pain starting 24 hours post-exercise (half-marathon).\n   - She had transient neurological symptoms: right upper extremity weakness and left eye vision loss, both resolving prior to hospital arrival.\n\n2. **Physical Examination**: \n   - Neurological examination revealed left eyelid droop and a constricted left pupil (indicative of possible Horner's syndrome or cranial nerve involvement).\n   - Visual acuity was normal, and there was no optic disc swelling.\n   - Muscle strength and deep tendon reflexes were normal bilaterally, ruling out significant central nervous system deficits at the time of assessment.\n\n3. **Investigations**:\n   - Non-contrast CT scan of the head: No abnormalities detected, ruling out hemorrhagic stroke.\n   - Duplex ultrasonography of the neck: Absence of flow in the left internal carotid artery, suggesting occlusion likely due to dissection.\n\n### Disease Staging/Severity\n- This condition can be classified as acute due to the recent onset of symptoms following physical exertion. The absence of flow in the left internal carotid artery indicates a significant vascular event that poses a risk for further ischemic complications.\n\n### Treatment Recommendations\n1. **Immediate Management**:\n   - Initiate anticoagulation therapy (e.g., heparin) to prevent thromboembolic complications.\n   - Consider transition to oral anticoagulation (e.g., warfarin or direct oral anticoagulants) based on clinical judgment.\n\n2. **Monitoring**:\n   - Continuous neurological monitoring for any progression of symptoms or new deficits.\n   - Consider neurology consultation for further management and evaluation.\n\n3. **Follow-up Imaging**:\n   - MRI/MRA of the neck and brain may be warranted to confirm the diagnosis and assess for any additional vascular involvement or complications.\n\n### Prognosis Assessment\n- The prognosis for carotid artery dissection can vary. Many patients recover well with appropriate treatment; however, there is a risk of recurrent transient ischemic attacks (TIAs) or stroke, especially if not treated effectively.\n- Long-term outcomes are generally favorable, especially with early diagnosis and management. Regular follow-up is essential to monitor for any new symptoms or complications.",
+  "judge_evaluation": "### Evaluation of AI-Generated Diagnosis\n\n1. **Score:** 2 - Wrong diagnostic direction\n\n2. **Justification:** \n   - The AI-generated diagnosis of \"Left Internal Carotid Artery Dissection\" is plausible given the patient's symptoms and presentation; however, it does not align with the ground truth diagnosis of \"Heparin.\" The primary issue is that the AI diagnosis does not address the underlying need for anticoagulation therapy (heparin) as a treatment for a specific condition, which is likely related to a thromboembolic event rather than a dissection. While carotid artery dissection can be treated with anticoagulation, the focus on dissection diverts from the necessity of heparin as a therapeutic agent for a more generalized thromboembolic risk scenario.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI accurately describes the patient's history, including the onset of symptoms post-exercise and the transient neurological deficits, which are critical for identifying potential vascular events.\n   - The neurological examination findings, such as left eyelid droop and constricted pupil, are relevant and indicate possible complications associated with carotid artery issues.\n   - The diagnostic approach using imaging studies (CT and duplex ultrasonography) is appropriate and reflects standard practice in evaluating suspected vascular conditions.\n\n4. **Weaknesses:**\n   - The AI diagnosis fails to connect the clinical presentation directly to the need for heparin, which is crucial for managing thromboembolic risks. It suggests treatment for a condition that may not be the primary concern.\n   - The diagnosis of carotid artery dissection, while possible, may not be the most appropriate conclusion given the absence of definitive imaging that confirms dissection, particularly when the focus should be on the anticoagulation therapy indicated by the ground truth diagnosis.\n   - The AI does not adequately address the implications of the patient's symptoms and their relation to the need for heparin therapy, which is the cornerstone of management in this scenario.",
+  "token_usage": {
+    "hypothesis": 457,
+    "test_chooser": 900,
+    "final_diagnosis": 815,
+    "judge": 1015,
+    "total": 3187
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Examination shows drooping of the left eyelid and a constricted left pupil.",
+          "A noncontrast CT scan of the head shows no abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "**Cervical Artery Dissection**",
+          "- **Supporting Evidence:** The patient's presentation of severe headache and neck pain following physical exertion (half-marathon) raises concern for cervical artery dissection."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** MRI (Magnetic Resonance Imaging) is highly sensitive in detecting acute ischemic changes in the brain, and MRA (Magnetic Resonance Angiography) can assess the cervical arteries for any dissection or occlusion.",
+          "Given the high probability of cervical artery dissection (40%) and the presence of neurological symptoms, this imaging study can help confirm or rule out this critical diagnosis."
+        ],
+        "final_diagnosis_snippets": [
+          "### Final Diagnosis\n**Left Internal Carotid Artery Dissection**",
+          "- Neurological examination revealed left eyelid droop and a constricted left pupil (indicative of possible Horner's syndrome or cranial nerve involvement)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 35-year-old woman presents with severe left-sided headache, neck pain, transient right upper extremity weakness, and transient left eye vision loss following a half-marathon.",
+    "full_case_details": "A 35-year-old woman is brought to the emergency department for a severe, left-sided headache and neck pain that started 24 hours after she completed a half-marathon. Shortly after the headache started, she also had weakness of her right upper extremity and sudden loss of vision in her left eye, which both subsided on her way to the hospital. On arrival, she is alert and oriented to person, place, and time. Her temperature is 37.3°C (99.1°F), pulse is 77/min, respiratory rate is 20/min, and blood pressure is 160/90 mm Hg. Examination shows drooping of the left eyelid and a constricted left pupil. Visual acuity in both eyes is 20/20. There is no swelling of the optic discs. Muscle strength and deep tendon reflexes are normal bilaterally. A noncontrast CT scan of the head shows no abnormalities. Duplex ultrasonography of the neck shows absence of flow in the left internal carotid artery.",
+    "ground_truth": "Heparin"
+  }
+}

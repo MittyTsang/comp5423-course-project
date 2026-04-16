@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00073",
+  "timestamp": "2026-04-16T15:55:28.605533",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00073.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Initiate or resume oral antihypertensive therapy to gradually lower blood pressure over 24 to 48 hours.",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1. Essential (Primary) Hypertension  \n   - Probability: 70%  \n   - Supporting evidence: Common in this age group; previously diagnosed with hypertension; asymptomatic elevated readings consistent with known condition; no acute symptoms reported.\n\n2. White Coat or Situational Hypertension  \n   - Probability: 15%  \n   - Supporting evidence: Elevated readings noted at home (could be anxiety-related); lack of symptoms; no mention of consistently elevated readings in clinical settings.\n\n3. Secondary Hypertension (e.g., Renal artery stenosis, Primary aldosteronism)  \n   - Probability: 15%  \n   - Supporting evidence: New or worsening hypertension after medication discontinuation may unmask secondary causes; age >60 increases risk; no symptoms yet but requires exclusion.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed medication history including previous blood pressure control and adherence  \n- Past medical history focusing on risk factors for secondary hypertension (renal disease, endocrine disorders)  \n- Physical examination findings (signs of end-organ damage, abdominal bruits)  \n- Laboratory investigations (renal function, electrolytes, aldosterone-renin ratio)  \n- Ambulatory blood pressure monitoring to confirm sustained hypertension  \n- Imaging studies if secondary causes suspected (renal ultrasound, CT angiography)",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\n1) Ambulatory Blood Pressure Monitoring (ABPM)  \n2) Basic Laboratory Panel: Serum Creatinine, Electrolytes, and Estimated Glomerular Filtration Rate (eGFR)  \n3) Plasma Aldosterone-Renin Ratio (ARR)\n\n---\n\n2. Rationale:\n\n1) Ambulatory Blood Pressure Monitoring (ABPM):  \n- Priority: #1  \n- Reason: Confirms true sustained hypertension versus white coat or situational hypertension by recording blood pressure over 24 hours in normal daily activities. This is crucial given the history of elevated home readings and the possibility of white coat effect. It guides treatment decisions and avoids unnecessary investigations or overtreatment.\n\n2) Basic Laboratory Panel (Renal function and Electrolytes):  \n- Priority: #2  \n- Reason: Evaluates for renal impairment or electrolyte abnormalities (e.g., hypokalemia) that may indicate secondary causes like renal artery stenosis or primary aldosteronism. Provides baseline organ function status and helps identify end-organ damage.\n\n3) Plasma Aldosterone-Renin Ratio (ARR):  \n- Priority: #3  \n- Reason: Screening test for primary aldosteronism, a common and treatable cause of secondary hypertension particularly in older adults with resistant or new-onset hypertension. Early detection allows targeted therapy.\n\n---\n\n3. Summary of Priority Ranking:\n\n1. Ambulatory Blood Pressure Monitoring (ABPM) – to confirm diagnosis and rule out white coat hypertension  \n2. Basic Laboratory Panel (renal function and electrolytes) – to assess for secondary causes and organ damage  \n3. Plasma Aldosterone-Renin Ratio – to screen for common endocrine secondary hypertension  \n\nThis approach balances diagnostic yield, cost-effectiveness, and clinical relevance in evaluating a 62-year-old man with asymptomatic elevated blood pressure readings after stopping medication.",
+  "final_diagnosis": "1. Final Diagnosis:\nHypertensive urgency in a patient with known hypertension, secondary to medication noncompliance.\n\n2. Diagnostic Basis:\n- History: A 62-year-old man with a known history of hypertension and hyperlipidemia, currently off atenolol due to inability to refill medication. Asymptomatic but with elevated home blood pressure readings.\n- Physical Examination: Elevated blood pressure measured at 201/139 mm Hg; pulse 65/min; no symptoms such as headache, chest pain, dyspnea, neurological deficits, or visual disturbances; no papilledema on fundoscopic exam.\n- Investigations: Normal non-contrast brain CT scan with no evidence of acute intracranial pathology (no hemorrhage, infarction, edema, or mass effect), which excludes hypertensive emergency-related target organ damage in the brain. No other acute end-organ damage signs reported.\n\n3. Disease Staging/Severity:\n- Hypertensive urgency: Severe hypertension (BP >180/120 mm Hg) without acute target organ damage.\n- No evidence of hypertensive emergency.\n\n4. Treatment Recommendations:\n- Reinstitution of antihypertensive therapy promptly with medications that the patient can afford or access; consider switching to an affordable beta-blocker or alternative class as appropriate.\n- Initiate or resume oral antihypertensives with gradual blood pressure reduction over hours to days to avoid cerebral hypoperfusion.\n- Address medication access barriers: social work consultation, patient assistance programs, or generic medication options.\n- Monitor blood pressure closely in an outpatient or observation setting.\n- Lifestyle modifications: sodium restriction, weight management, physical activity, and adherence counseling.\n- Evaluate for secondary causes of hypertension if blood pressure remains refractory after medication resumption.\n\n5. Prognosis Assessment:\n- Favorable prognosis if blood pressure is controlled and medication adherence is maintained.\n- Risk of progression to hypertensive emergency or long-term cardiovascular complications if untreated or poorly controlled.\n- Early intervention and addressing social determinants of health are key to preventing morbidity and mortality.\n\nSummary:\nThis is a case of hypertensive urgency in a 62-year-old man with known hypertension who ran out of atenolol, presenting with significantly elevated blood pressure but no acute target organ damage, supported by normal neurological exam and brain CT. The priority is safe blood pressure reduction with resumption of antihypertensive therapy and addressing medication access issues to prevent progression and complications.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis fully aligns with the ground truth and clinical guidelines for managing hypertensive urgency. It clearly identifies the condition as hypertensive urgency based on elevated blood pressure in the absence of target organ damage, supported by history, physical exam, and imaging. The treatment plan to resume oral antihypertensive therapy with gradual blood pressure reduction over 24 to 48 hours mirrors the standard of care. Additional important considerations such as medication noncompliance, access barriers, and lifestyle modifications are appropriately addressed. The prognosis and follow-up recommendations are also consistent with best practices.\n\n3. Strengths of AI diagnosis:\n- Accurate identification and staging of hypertensive urgency.\n- Comprehensive diagnostic rationale including history, exam, and imaging.\n- Detailed and appropriate treatment recommendations focusing on gradual BP control and addressing medication access.\n- Inclusion of social determinants of health and adherence counseling.\n- Well-rounded prognosis assessment emphasizing early intervention.\n\n4. Weaknesses (if any):\n- None significant. The summary could perhaps emphasize monitoring for subtle signs of target organ damage longitudinally, but this is a minor point and does not detract from overall accuracy and completeness.",
+  "token_usage": {
+    "hypothesis": 372,
+    "test_chooser": 734,
+    "final_diagnosis": 811,
+    "judge": 857,
+    "total": 2774
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The brain structures appear normal, with no visible abnormalities or lesions.",
+          "The gray and white matter differentiation is clear, and there is no evidence of hemorrhage, infarction, or mass effect."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Detailed medication history including previous blood pressure control and adherence  \n- Past medical history focusing on risk factors for secondary hypertension (renal disease, endocrine disorders)  \n- Physical examination findings (signs of end-organ damage, abdominal bruits)  \n- Laboratory investigations (renal function, electrolytes, aldosterone-renin ratio)  \n- Ambulatory blood pressure monitoring to confirm sustained hypertension  \n- Imaging studies if secondary causes suspected (renal ultrasound, CT angiography)"
+        ],
+        "test_chooser_snippets": [
+          "1) Ambulatory Blood Pressure Monitoring (ABPM)  \n2) Basic Laboratory Panel: Serum Creatinine, Electrolytes, and Estimated Glomerular Filtration Rate (eGFR)  \n3) Plasma Aldosterone-Renin Ratio (ARR)",
+          "1) Ambulatory Blood Pressure Monitoring (ABPM):  \n- Priority: #1  \n- Reason: Confirms true sustained hypertension versus white coat or situational hypertension by recording blood pressure over 24 hours in normal daily activities."
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Normal non-contrast brain CT scan with no evidence of acute intracranial pathology (no hemorrhage, infarction, edema, or mass effect), which excludes hypertensive emergency-related target organ damage in the brain.",
+          "- Initiate or resume oral antihypertensives with gradual blood pressure reduction over hours to days to avoid cerebral hypoperfusion."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 62-year-old man presents with asymptomatic high blood pressure readings at home after running out of his antihypertensive medication.",
+    "full_case_details": "A 62-year-old man is brought to the emergency department by his wife for high blood pressure readings at home. He is asymptomatic. He has a history of hypertension and hyperlipidemia for which he takes atenolol and atorvastatin, however, his wife reports that he recently ran out of atenolol and has not been able to refill it due to lack of health insurance. His temperature is 36.8°C (98.2°F), the pulse 65/min, the respiratory rate 22/min, and the blood pressure 201/139 mm Hg. He has no papilledema on fundoscopic examination. The image is a CT scan of the brain. The brain structures appear normal, with no visible abnormalities or lesions. The ventricles and sulci are within normal limits, indicating no signs of hydrocephalus or atrophy. The gray and white matter differentiation is clear, and there is no evidence of hemorrhage, infarction, or mass effect. The skull bones are intact without fractures. Overall, the CT scan shows a normal brain anatomy..",
+    "ground_truth": "Initiate or resume oral antihypertensive therapy to gradually lower blood pressure over 24 to 48 hours."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00250",
+  "timestamp": "2026-04-16T15:57:55.327532",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00250.json",
+  "model": "gpt-4o",
+  "ground_truth": "Osteosarcoma",
+  "hypothesis_result": "**Differential Diagnoses:**\n\n1. **Diagnosis Name: Osteoarthritis of the Hip**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** \n     - Common degenerative disease in older adults.\n     - Presents with joint pain that can be exacerbated by activity and sometimes worsen at night, though nighttime pain is less typical.\n     - Localized to the hip and often associated with reduced range of motion and possible crepitus.\n\n2. **Diagnosis Name: Trochanteric Bursitis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** \n     - Typically presents as lateral hip pain, often worse at night or when lying on the affected side.\n     - Common in older adults and can be associated with overuse or minor trauma.\n     - Pain may be exacerbated by pressure on the affected area or movement.\n\n3. **Diagnosis Name: Avascular Necrosis of the Femoral Head**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:**\n     - Characterized by hip pain that can be severe and progressive, often worsening with activity and potentially at night.\n     - In older individuals, may be associated with a history of corticosteroid use, alcohol consumption, or trauma.\n\n**Key Information Needed for Further Evaluation:**\n- **History:** Detailed account of the pain onset, progression, and any associated symptoms (e.g., fever, weight loss, mobility restriction). Inquiry into systemic symptoms and possible risk factors such as steroid use or alcohol consumption.\n- **Physical Examination:** Assessment of hip range of motion, palpation for tenderness, and evaluation of gait and posture.\n- **Imaging:** X-rays of the hip to assess for joint space narrowing, osteophyte formation, or a pattern suggestive of avascular necrosis.\n- **Laboratory Tests:** CBC, ESR, CRP to rule out inflammatory or infectious processes.",
+  "test_chooser_result": "To effectively narrow down the differential diagnoses for this patient and align with cost-effectiveness, here are the recommended diagnostic tests, their rationale, and priority ranking:\n\n### 1. X-rays of the Hip\n**Rationale:**\n- **Osteoarthritis:** X-rays are the primary imaging modality to identify osteoarthritis. They can show joint space narrowing, subchondral sclerosis, and osteophytes.\n- **Avascular Necrosis:** Although early stages may not be visible, X-rays can reveal changes in the femoral head shape or joint space irregularities in later stages.\n- **Trochanteric Bursitis:** Even though X-rays do not directly diagnose bursitis, they can exclude bony abnormalities or calcifications.\n\n**Priority Ranking:** 1\n- Given that X-ray imaging is relatively low-cost and directly assists in evaluating two of the three leading differentials, it should be the first test conducted.\n\n### 2. Physical Examination\n**Rationale:**\n- **Osteoarthritis and Avascular Necrosis:** Can indicate limitations in range of motion, presence of crepitus, or joint line tenderness.\n- **Trochanteric Bursitis:** The examination can reveal tenderness localized over the greater trochanter, worsening pain on hip abduction, and potential soft tissue swelling.\n\n**Priority Ranking:** 2\n- A thorough physical examination is a non-invasive and cost-effective initial step to gather vital information that can guide additional test requirements.\n\n### 3. Blood Tests (CBC, ESR, CRP)\n**Rationale:**\n- To rule out infectious or systemic inflammatory processes masquerading as mechanical hip pain.\n- **CRP and ESR:** Elevated levels may indicate an inflammatory or infectious process that would necessitate further investigation beyond the initial differential diagnoses.\n- **CBC:** Useful to identify any underlying infection or anemia.\n\n**Priority Ranking:** 3\n- While not directly diagnostic of any of the primary differentials, these tests are useful in excluding other systemic causes that may present with similar symptoms and are relatively low-cost.\n\nBy proceeding with these tests, you can cost-effectively pinpoint the most likely diagnosis or determine if further imaging, such as MRI (for avascular necrosis confirmation), is needed.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Paget's disease of bone (osteitis deformans), specifically affecting the pelvis.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient is a 69-year-old man with severe right hip pain, most pronounced at night.\n     - Chronic headaches and back pain.\n   - **Physical Exam:**\n     - Hip tenderness.\n     - Mild sensorineural hearing loss, which can be linked to Paget's disease due to bone turnover affecting the cochlea.\n   - **Imaging and Histopathology:**\n     - The X-ray shows no fractures or significant joint degeneration, but the symptoms and presentation suggest increased bone turnover, common in Paget's disease.\n     - Histopathological examination (as indicated by the mention of excision and photomicrograph) would likely show mosaic pattern of lamellar bone, typical of Paget's disease.\n   - **Additional Investigation:**\n     - Elevated serum alkaline phosphatase (not mentioned but typically elevated in Paget's disease due to increased bone turnover).\n\n3. **Disease Staging/Severity:**\n   Paget's disease severity could be assessed based on the extent of the bone involvement (monostotic vs polyostotic), biochemical markers, and the presence of complications such as fractures, arthritis, or neurological symptoms. In this case, the involvement primarily described is in the pelvis with symptoms indicating active disease.\n\n4. **Treatment Recommendations:**\n   - **Medications:**\n     - Bisphosphonates (e.g., Zoledronic acid or Alendronate) to reduce bone turnover and alleviate symptoms.\n     - Analgesics and anti-inflammatory medications (e.g., ibuprofen) for pain management.\n   - **Monitor:**\n     - Regular follow-up with serum alkaline phosphatase levels to monitor treatment response.\n   - **Hearing evaluation and management** due to sensorineural hearing loss.\n\n5. **Prognosis Assessment:**\n   - The prognosis for Paget's disease is generally good, especially with appropriate management. Symptoms and abnormal bone metabolism can often be controlled effectively with bisphosphonates.\n   - Long-term outcomes depend on vigilant monitoring and management of complications such as fractures or osteosarcoma (rare).\n   - The quality of life can be maintained with proper treatment and follow-up, but attention should be given to hearing loss and any potential neurological complications.",
+  "judge_evaluation": "1. Score (1-5): 1 - Completely incorrect\n\n2. Justification: The AI-generated diagnosis of Paget's disease of bone significantly diverges from the ground truth diagnosis of osteosarcoma. While Paget's disease and osteosarcoma can both present with bone pain and increased bone turnover markers, they are distinct conditions with specific diagnostic criteria. Osteosarcoma is a malignant bone tumor commonly associated with pain and swelling in the affected area, often requiring imaging and biopsy to confirm. The AI diagnosis omitted the potential indication of malignancy typical for osteosarcoma, which could significantly affect treatment and prognosis.\n\n3. Strengths of AI diagnosis:\n   - The AI correctly identified symptoms (hip pain, increased alkaline phosphatase) that align with increased bone turnover, seen in both Paget’s disease and osteosarcoma.\n   - Mention of specific characteristics on histopathology (mosaic pattern) shows an understanding of Paget's disease, though not applicable in this case.\n   - The proposed treatment plan for Paget's disease was appropriate if the diagnosis had been correct.\n\n4. Weaknesses:\n   - The primary weakness is the failure to diagnose osteosarcoma, which is distinctly different from Paget's disease both in etiology and treatment strategy.\n   - The AI incorrectly linked sensorineural hearing loss as a key component in establishing the diagnosis; while it can be associated with Paget's disease, it does not lead to excluding osteosarcoma.\n   - A lack of consideration for imaging findings that would point towards osteosarcoma, such as aggressive bone destruction or a sunburst pattern of new bone formation.\n   - Failure to consider a differential diagnosis that includes primary bone malignancy, which should have been a high priority given the described symptoms and age of the patient.",
+  "token_usage": {
+    "hypothesis": 487,
+    "test_chooser": 932,
+    "final_diagnosis": 788,
+    "judge": 980,
+    "total": 3187
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There are no obvious fractures or dislocations in the pelvic bones.",
+          "Soft tissue structures around the pelvis do not show any abnormal calcifications or masses.",
+          "A photomicrograph of a section of the lesion is shown."
+        ],
+        "hypothesis_snippets": [
+          "- Presents with joint pain that can be exacerbated by activity and sometimes worsen at night, though nighttime pain is less typical.",
+          "- Typically presents as lateral hip pain, often worse at night or when lying on the affected side."
+        ],
+        "test_chooser_snippets": [
+          "To effectively narrow down the differential diagnoses for this patient and align with cost-effectiveness, here are the recommended diagnostic tests, their rationale, and priority ranking:",
+          "- **Trochanteric Bursitis:** Even though X-rays do not directly diagnose bursitis, they can exclude bony abnormalities or calcifications."
+        ],
+        "final_diagnosis_snippets": [
+          "Paget's disease of bone (osteitis deformans), specifically affecting the pelvis.",
+          "- Mild sensorineural hearing loss, which can be linked to Paget's disease due to bone turnover affecting the cochlea."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is an X-ray of the pelvis."
+        ],
+        "hypothesis_snippets": [
+          "- **Imaging:** X-rays of the hip to assess for joint space narrowing, osteophyte formation, or a pattern suggestive of avascular necrosis."
+        ],
+        "test_chooser_snippets": [
+          "X-rays of the Hip\n**Rationale:**\n- **Osteoarthritis:** X-rays are the primary imaging modality to identify osteoarthritis.",
+          "- **Avascular Necrosis:** Although early stages may not be visible, X-rays can reveal changes in the femoral head shape or joint space irregularities in later stages."
+        ],
+        "final_diagnosis_snippets": [
+          "- The X-ray shows no fractures or significant joint degeneration, but the symptoms and presentation suggest increased bone turnover, common in Paget's disease."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 69-year-old man presents with a 2-month history of severe right hip pain that is worse at night.",
+    "full_case_details": "A 69-year-old man comes to the physician because of a 2-month history of severe right hip pain. The pain is worse at night. He has chronic headaches and back pain for which he takes vitamin D, calcium supplements, and ibuprofen. Examination shows hip tenderness and mild sensorineural hearing loss. The image is an X-ray of the pelvis. The pelvic bones, including the ilium, ischium, and pubis, are clearly visible. The sacrum and coccyx are also present at the base of the spine. The hip joints show the femoral heads articulating with the acetabula. There are no obvious fractures or dislocations in the pelvic bones. The joint spaces appear normal without signs of significant degeneration. Soft tissue structures around the pelvis do not show any abnormal calcifications or masses. Wide excision of the lesion is performed. A photomicrograph of a section of the lesion is shown.",
+    "ground_truth": "Osteosarcoma"
+  }
+}

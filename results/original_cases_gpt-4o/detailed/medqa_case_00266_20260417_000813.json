@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00266",
+  "timestamp": "2026-04-17T00:07:56.291810",
+  "source_case_file": "cases\\original_cases\\medqa_case_00266.json",
+  "model": "gpt-4o",
+  "ground_truth": "Cancel the surgery",
+  "hypothesis_result": "Top 3 Differential Diagnoses:\n\n1. **Peptic Ulcer Disease**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient's history of episodic abdominal pain that is relieved by antacids is highly suggestive of peptic ulcer disease. Acute severe abdominal pain could indicate a potential complication such as perforation. Risk factors including age may contribute to the likelihood of ulcers.\n\n2. **Acute Pancreatitis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Severe abdominal pain with vomiting is a typical presentation of acute pancreatitis. Age-related changes in health can make pancreatitis more likely. It's important to note risk factors such as alcohol consumption or gallstones, which are common contributing factors.\n\n3. **Biliary Colic/Gallstones**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The episodic nature of abdominal pain, and its relief by antacids, can sometimes overlap with symptoms of gallstones or biliary colic. Severe acute pain might occur if a stone temporarily obstructs the bile duct. The patient's age increases the likelihood as gallstones are more prevalent in older adults.\n\nKey Information Needed for Further Evaluation:\n- Detailed history of pain characteristics (location, radiation, duration, and triggers).\n- Past medical history, particularly concerning gastrointestinal issues or alcohol use.\n- Physical examination findings, notably abdominal examination for tenderness, guarding, or rebound tenderness.\n- Relevant laboratory results (including amylase, lipase, liver function tests).\n- Imaging studies (such as abdominal ultrasound or CT scan) for evidence of pancreatitis, gallstones, or ulcer complications.\n- Medication history, especially regarding the use of NSAIDs or other ulcerogenic drugs.",
+  "test_chooser_result": "To evaluate the differential diagnoses effectively, the following diagnostic tests are recommended based upon their ability to provide critical information for the suspected conditions:\n\n### 1. Serum Lipase and Amylase Levels\n**Rationale:** Elevated levels of serum lipase and amylase are indicative of acute pancreatitis, making this test essential given the patient's severe abdominal pain and vomiting. Lipase is more specific and remains elevated longer than amylase, aiding in diagnosing pancreatitis even if presentation occurs some time after symptom onset.\n\n**Priority Ranking:** **1**\n- **Cost-effectiveness:** This test is relatively inexpensive and provides rapid results, making it both a cost-effective and valuable initial diagnostic tool.\n\n### 2. Abdominal Ultrasound\n**Rationale:** An abdominal ultrasound can be invaluable for visualizing gallstones and assessing the biliary tree. It can identify gallstones or biliary obstruction, helping to distinguish between biliary colic and other potential gallbladder issues. While less directly informative for peptic ulcers, it can also provide information about liver and pancreas size and structure anomalies, including signs supportive of pancreatitis.\n\n**Priority Ranking:** **2**\n- **Cost-effectiveness:** Ultrasound is non-invasive, relatively low-cost, and does not involve radiation, making it a worthwhile choice for initial imaging, particularly for suspected gallstones.\n\n### 3. Upper Endoscopy (Gastroscopy)\n**Rationale:** Endoscopy is pertinent if peptic ulcer disease is suspected. It allows direct visualization of the mucosa, detecting ulcers, and possible complications like perforations or bleeding. It can also be diagnostic for other upper gastrointestinal tract disorders and help identify Helicobacter pylori infection, which is commonly associated with peptic ulcers.\n\n**Priority Ranking:** **3**\n- **Cost-effectiveness:** While more costly than blood tests and ultrasound, endoscopy provides direct visualization and is highly effective in diagnosing and managing peptic ulcer disease.\n\n### Summary:\nThe priority selection focuses first on laboratory and imaging tests that can quickly narrow down the differential diagnoses (pancreatitis and biliary issues) cost-effectively, followed by more invasive procedures if initial tests indicate peptic ulcers. Each test provides specific diagnostic clarity, facilitating targeted treatment.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Perforated peptic ulcer leading to acute peritonitis.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Presenting with acute, severe abdominal pain and vomiting.\n     - Past episodes of abdominal pain relieved by antacids suggest a history of peptic ulcer disease.\n   \n   - **Physical Examination:**\n     - The patient is hypotensive (blood pressure: 90/70 mm Hg) and tachycardic (pulse: 134/min), indicating possible shock due to abdominal catastrophe.\n     - Abdomen is rigid and diffusely tender with guarding and rebound tenderness, consistent with acute peritonitis.\n\n   - **Investigations:**\n     - CT of the abdomen revealing intestinal perforation, validating suspicions of perforated peptic ulcer.\n\n3. **Disease Staging/Severity:**\n   - The condition is acute and emergent, characterized by perforation leading to peritonitis. This is a critical stage requiring immediate surgical intervention to prevent life-threatening complications such as sepsis.\n\n4. **Treatment Recommendations:**\n   - **Immediate Interventions:**\n     - Continue with aggressive fluid resuscitation with 0.9% saline to stabilize cardiovascular status.\n     - Administer broad-spectrum intravenous antibiotics to address potential infection and reduce sepsis risk.\n   \n   - **Surgical Intervention:**\n     - Emergent exploratory laparotomy is advised to repair the perforation, clean the peritoneal cavity, and prevent further complications.\n\n5. **Prognosis Assessment:**\n   - Without surgical intervention, the prognosis is poor, with a high risk of complications such as sepsis and multi-organ failure due to ongoing peritoneal contamination.\n   - With prompt surgical intervention and appropriate post-operative care, the prognosis can improve significantly, although the patient's age and current vital signs indicate a challenging recovery.\n\nGiven the patient's decision to decline surgery after understanding the risks involved, it is crucial to respect her autonomy while ensuring she is aware of the consequences of her decision. Provide supportive care as needed and continue to re-evaluate her condition frequently, maintaining open communication about her choices and potential outcomes.",
+  "judge_evaluation": "1. **Score: 4**\n\n2. **Justification:**\n   - The AI-generated diagnosis of a perforated peptic ulcer leading to acute peritonitis is largely consistent with the provided clinical presentation. The details regarding the history, physical examination, and investigative findings support this diagnosis. The AI also appropriately outlines the emergent nature of the condition and the need for surgical intervention. However, the ground truth diagnosis was to cancel the surgery, indicating that either different clinical judgments or patient preferences have overridden the surgical recommendation.\n\n3. **Strengths of AI diagnosis:**\n   - The AI accurately identified key symptoms such as severe abdominal pain, hypotension, tachycardia, abdominal rigidity, and rebound tenderness, which are classic signs of a perforated peptic ulcer causing peritonitis.\n   - The use of CT imaging to confirm the diagnosis was appropriate and provided clear evidence for intestinal perforation.\n   - Correctly emphasized the need for aggressive resuscitation and antibiotics, which are standard in managing such acute cases to stabilize the patient and prevent sepsis.\n   - The AI laid out a clear plan for emergent surgical intervention, considering the critical stage of disease, which aligns with typical medical practice for such emergencies.\n   - The respect for patient autonomy and acknowledgment of her decision to decline surgery are presented thoughtfully, while maintaining the clinical realities of her condition.\n\n4. **Weaknesses (if any):**\n   - The AI’s diagnosis diverges from the ground truth diagnosis of canceling surgery, possibly indicating a mismatch in understanding patient autonomy or alternative patient management strategies.\n   - While details of the diagnosis are accurate, the conflict between the AI’s recommendation of surgery and the ground truth could reflect a misalignment with broader clinical decision-making, possibly influenced by factors such as patient preferences, broader clinical context, or other unstated medical considerations.\n   - The AI could have elaborated on alternative non-surgical management strategies if surgery is not performed, considering the patient's decision to decline operative intervention.",
+  "token_usage": {
+    "hypothesis": 461,
+    "test_chooser": 900,
+    "final_diagnosis": 785,
+    "judge": 954,
+    "total": 3100
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The rectal examination shows a collapsed rectum.",
+          "Infusion of 0.9% saline is begun, and CT of the abdomen shows intestinal perforation."
+        ],
+        "hypothesis_snippets": [
+          "Risk factors including age may contribute to the likelihood of ulcers.",
+          "It's important to note risk factors such as alcohol consumption or gallstones, which are common contributing factors."
+        ],
+        "test_chooser_snippets": [
+          "To evaluate the differential diagnoses effectively, the following diagnostic tests are recommended based upon their ability to provide critical information for the suspected conditions:",
+          "**Priority Ranking:** **1**\n- **Cost-effectiveness:** This test is relatively inexpensive and provides rapid results, making it both a cost-effective and valuable initial diagnostic tool."
+        ],
+        "final_diagnosis_snippets": [
+          "- CT of the abdomen revealing intestinal perforation, validating suspicions of perforated peptic ulcer.",
+          "- The condition is acute and emergent, characterized by perforation leading to peritonitis."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 63-year-old woman presents with severe abdominal pain and vomiting for 3 hours, with a history of episodic abdominal pain relieved by antacids.",
+    "full_case_details": "A 63-year-old woman is brought to the emergency department because of severe abdominal pain and vomiting for the past 3 hours. She reports previous episodes of abdominal pain that lasted for 10–15 minutes and resolved with antacids. She lives with her daughter and grandchildren. She divorced her husband last year. She is alert and oriented. Her temperature is 37.3°C (99.1°F), the pulse is 134/min, and the blood pressure is 90/70 mm Hg. The abdomen is rigid and diffusely tender. Guarding and rebound tenderness is present. The rectal examination shows a collapsed rectum. Infusion of 0.9% saline is begun, and CT of the abdomen shows intestinal perforation. The surgeon discusses with the patient the need for emergent exploratory laparotomy and she agrees to the surgery. Written informed consent is obtained. While in the holding area awaiting emergent transport to the operating room, she calls for the surgeon and informs him that she no longer wants the surgery. He explains to her the risks of not performing the surgery and she indicates that she understands, but is adamant about not proceeding with surgery.",
+    "ground_truth": "Cancel the surgery"
+  }
+}

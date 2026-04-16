@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00060",
+  "timestamp": "2026-04-17T00:05:31.586308",
+  "source_case_file": "cases\\original_cases\\medqa_case_00060.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Empiric treatment with pyrimethamine and sulfadiazine",
+  "hypothesis_result": "1. Differential Diagnoses\n\n- **Toxoplasma gondii Encephalitis**\n  - Probability: 50%\n  - Supporting Evidence: HIV-positive status with treatment non-adherence increases risk of opportunistic infections; new-onset headaches, low-grade fever, and focal neurological deficits are classic presentations; common central nervous system (CNS) opportunistic infection in immunocompromised patients.\n\n- **Primary CNS Lymphoma**\n  - Probability: 30%\n  - Supporting Evidence: Occurs frequently in advanced HIV/AIDS; presents with focal neurological signs and headaches; may have low-grade fever; often solitary or multiple brain lesions seen on imaging.\n\n- **Cryptococcal Meningitis**\n  - Probability: 15%\n  - Supporting Evidence: Common opportunistic infection in HIV; presents with headache and fever; focal neurological signs can develop if raised intracranial pressure or involvement of brain parenchyma occurs.\n\n2. Key Information Needed for Further Evaluation\n\n- CD4 count and HIV viral load to assess immune status\n- Neuroimaging (MRI with contrast preferred) to identify lesions or inflammation\n- Lumbar puncture with CSF analysis including opening pressure, cell count, glucose, protein, cryptococcal antigen, PCR for Toxoplasma, and cytology\n- Serologic tests for Toxoplasma antibodies\n- Assessment of treatment adherence and history of opportunistic infections",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) **Brain MRI with contrast**  \nb) **Lumbar puncture (LP) with cerebrospinal fluid (CSF) analysis** including:  \n   - Opening pressure measurement  \n   - Cell count, glucose, protein  \n   - Cryptococcal antigen (CrAg) test  \n   - PCR for Toxoplasma gondii DNA  \n   - Cytology for malignant cells  \nc) **Toxoplasma gondii IgG serology**\n\n2. Rationale:\n\na) **Brain MRI with contrast:**  \n- This is essential to differentiate among the top differential diagnoses by identifying lesion characteristics.  \n- Toxoplasma encephalitis tends to cause multiple ring-enhancing lesions with surrounding edema, often involving basal ganglia.  \n- Primary CNS lymphoma may appear as solitary or multiple enhancing lesions, frequently periventricular, sometimes crossing midline, and may have a characteristic homogeneous enhancement.  \n- Cryptococcal meningitis may show meningeal enhancement or gelatinous pseudocysts but often normal MRI in early stages.  \n- MRI findings will guide urgency and choice of subsequent diagnostic steps.  \n\nb) **Lumbar puncture with CSF analysis:**  \n- CSF opening pressure measurement is crucial to detect raised intracranial pressure, often elevated in cryptococcal meningitis.  \n- CSF cell count, glucose, and protein help distinguish infectious from neoplastic causes.  \n- Cryptococcal antigen testing in CSF is highly sensitive and specific, and can rapidly confirm cryptococcal meningitis.  \n- PCR for Toxoplasma DNA on CSF, although less sensitive than serology and imaging, can provide direct evidence of CNS infection.  \n- Cytology can detect malignant lymphoid cells supporting diagnosis of primary CNS lymphoma.  \n- Overall, CSF analysis provides critical complementary diagnostic information.  \n\nc) **Toxoplasma gondii IgG serology:**  \n- Majority of Toxoplasma encephalitis cases arise from reactivation of latent infection, so positive IgG supports likelihood of toxoplasmosis.  \n- Although positive IgG alone is not diagnostic, a negative IgG makes toxoplasmosis very unlikely.  \n- This is a cost-effective screening blood test to aid interpretation of imaging and CSF results.  \n\n3. Priority Ranking:  \n1) Brain MRI with contrast (highest priority to localize and characterize CNS lesions)  \n2) Lumbar puncture with full CSF analysis (to confirm/exclude infectious and neoplastic etiologies)  \n3) Toxoplasma IgG serology (supports interpretation of clinical/imaging findings)  \n\nThis approach balances cost-effectiveness and diagnostic yield, enabling targeted treatment decisions in this high-risk patient.",
+  "final_diagnosis": "1. Final Diagnosis:\nCerebral toxoplasmosis in an HIV-positive patient.\n\n2. Diagnostic Basis:\n- History: HIV-positive female with known treatment non-adherence, presenting with new-onset headache and low-grade fever.\n- Physical Examination: Neurological exam shows right-sided upper motor neuron signs, and cognitive deficits including inattention and difficulty concentrating, consistent with focal brain involvement.\n- Imaging: Head CT reveals multiple ring-enhancing lesions with surrounding vasogenic edema, primarily at basal ganglia and corticomedullary junction—classic radiologic features of toxoplasmosis in immunocompromised patients.\n- Clinical Context: In HIV patients with CD4 count typically <100 cells/µL (immunosuppressed), toxoplasmosis is a common cause of multiple ring-enhancing brain lesions.\n\n3. Disease Staging/Severity:\n- This represents an active CNS infection with focal neurological deficits and systemic symptoms (fever), indicating moderate disease severity.\n- No signs of raised intracranial pressure or severe systemic compromise noted.\n- Severity assessment should be complemented by laboratory CD4 counts and viral load, which are presumably low given non-adherence.\n\n4. Treatment Recommendations:\n- Initiate empiric anti-toxoplasma therapy promptly: combination of pyrimethamine, sulfadiazine, and leucovorin (to prevent pyrimethamine-induced hematologic toxicity).\n- If sulfadiazine intolerance, use clindamycin as alternative.\n- Adjunctive corticosteroids if significant mass effect or edema causing neurological deterioration, but use cautiously.\n- Anticonvulsants as needed if seizures occur.\n- Start or optimize antiretroviral therapy (ART) after stabilization to improve immune function.\n- Supportive care: hydration, monitoring for treatment toxicity.\n- Consider brain biopsy if no clinical or radiological improvement after 2 weeks of therapy.\n\n5. Prognosis Assessment:\n- With timely diagnosis and appropriate treatment, prognosis can be favorable; majority of patients improve within 1-2 weeks of therapy.\n- Prognosis worsens with advanced immunosuppression, delayed treatment, or if patient develops IRIS (immune reconstitution inflammatory syndrome) after ART initiation.\n- Non-adherence to ART remains a major challenge increasing risk of recurrence or other opportunistic infections.\n- Overall: prognosis is guarded but potentially good if adherence to therapy and follow-up care is ensured.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies cerebral toxoplasmosis in an HIV-positive patient, which aligns with the ground truth treatment of empiric pyrimethamine and sulfadiazine therapy. The diagnostic rationale is thorough, incorporating relevant clinical, imaging, and epidemiological features typical of CNS toxoplasmosis in a profoundly immunosuppressed patient. The staging, treatment recommendations, and prognosis assessment are all comprehensive and consistent with standard clinical guidelines for managing toxoplasmosis in HIV-infected individuals.\n\n3. Strengths of AI diagnosis:\n- Detailed and appropriate diagnostic criteria including clinical presentation, imaging findings, and patient context.\n- Correct identification of empiric therapy involving pyrimethamine and sulfadiazine, plus leucovorin.\n- Consideration of alternative regimens and adjunct treatments.\n- Inclusion of prognosis factors and emphasis on adherence and immune status.\n- Provides clear rationale, supporting clinical decision-making robustly.\n\n4. Weaknesses:\n- The AI could enhance precision by explicitly mentioning the need to test for Toxoplasma IgG serology as part of diagnostic confirmation.\n- Slightly hypothetical assumptions about CD4 count and viral load (\"presumably low\") could be clarified as pending lab evaluation rather than presumption.\n- Overall, these are minor points and do not detract from the accuracy or clinical utility of the diagnosis.\n\nSummary: The AI-generated diagnosis is fully consistent with the ground truth and clinical best practices, meriting a top score for completeness, accuracy, and clarity.",
+  "token_usage": {
+    "hypothesis": 392,
+    "test_chooser": 944,
+    "final_diagnosis": 694,
+    "judge": 917,
+    "total": 2947
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Head CT shows multiple ring-enhancing lesions with surrounding vasogenic edema, typically involving the basal ganglia or corticomedullary junction."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: HIV-positive status with treatment non-adherence increases risk of opportunistic infections; new-onset headaches, low-grade fever, and focal neurological deficits are classic presentations; common central nervous system (CNS) opportunistic infection in immunocompromised patients.",
+          "- Supporting Evidence: Common opportunistic infection in HIV; presents with headache and fever; focal neurological signs can develop if raised intracranial pressure or involvement of brain parenchyma occurs."
+        ],
+        "test_chooser_snippets": [
+          "a) **Brain MRI with contrast**  \nb) **Lumbar puncture (LP) with cerebrospinal fluid (CSF) analysis** including:",
+          "a) **Brain MRI with contrast:**  \n- This is essential to differentiate among the top differential diagnoses by identifying lesion characteristics."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: Head CT reveals multiple ring-enhancing lesions with surrounding vasogenic edema, primarily at basal ganglia and corticomedullary junction—classic radiologic features of toxoplasmosis in immunocompromised patients.",
+          "Disease Staging/Severity:\n- This represents an active CNS infection with focal neurological deficits and systemic symptoms (fever), indicating moderate disease severity."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old HIV-positive female with treatment non-adherence presents with new-onset headaches, low-grade fever, and focal neurological deficits.",
+    "full_case_details": "A 32-year-old HIV positive female known to be non-adherent to her treatment regimen, presents to the hospital with the complaint of new-onset headaches. Her vital signs are only significant for a low-grade fever. Neurological examination reveals right-sided upper motor neuron signs, as well as a inattention and difficulty with concentration. The patient currently does not have a primary medical provider. Head CT shows multiple ring-enhancing lesions with surrounding vasogenic edema, typically involving the basal ganglia or corticomedullary junction.",
+    "ground_truth": "Empiric treatment with pyrimethamine and sulfadiazine"
+  }
+}

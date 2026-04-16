@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00258",
+  "timestamp": "2026-04-17T00:10:42.256203",
+  "source_case_file": "cases\\original_cases\\medqa_case_00258.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Enteral nutrition via nasogastric tube",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) **Chronic Subdural Hematoma**  \n   - Probability: 50%  \n   - Supporting evidence: History of recent head trauma with subsequent delayed onset of neurological symptoms (somnolence, disorientation); common in young adults with falls.\n\n2) **Traumatic Brain Injury with Cerebral Contusion or Edema**  \n   - Probability: 30%  \n   - Supporting evidence: Significant mechanism of injury (fall from height), altered mental status points towards ongoing brain injury or swelling.\n\n3) **Post-Traumatic Seizure or Post-ictal State**  \n   - Probability: 15%  \n   - Supporting evidence: Somnolence and disorientation may follow a seizure induced by brain injury; seizures can be delayed after trauma.\n\n2. Key Information Needed:  \n- Detailed neurological examination (GCS, focal deficits)  \n- Imaging: Non-contrast head CT to evaluate for hemorrhage, contusion, edema, or skull fracture  \n- Vital signs and oxygenation status  \n- History of loss of consciousness or seizures post-fall  \n- Medication/substance use history  \n- Coagulation profile and platelet count (risk factors for bleeding)",
+  "test_chooser_result": "1. **Non-contrast Head CT Scan**  \n   - *Rationale:* Essential to detect or exclude intracranial hemorrhage (e.g., chronic subdural hematoma), brain contusions, edema, or skull fractures. This imaging directly addresses the top two differentials and guides urgent management. It is fast, widely available, and highly informative in post-trauma altered mental status.  \n   - *Priority:* 1 (highest priority)\n\n2. **Neurological Examination including Glasgow Coma Scale (GCS)**  \n   - *Rationale:* Provides clinical assessment of neurological status and severity of brain injury; helps triage urgency and guides the need for repeat imaging or intervention. Identification of focal deficits can localize injury and affect diagnosis.  \n   - *Priority:* 2\n\n3. **Coagulation Profile and Platelet Count**  \n   - *Rationale:* Assesses bleeding risk and potential for hematoma expansion, which is particularly relevant if chronic subdural hematoma is suspected. Identifying coagulopathy impacts therapy decisions (e.g., reversal agents). These blood tests are relatively low cost but high yield.  \n   - *Priority:* 3\n\n---\n\n**Summary Ranking:**  \n1) Non-contrast Head CT (most valuable and urgent)  \n2) Neurological exam with GCS (critical clinical assessment)  \n3) Coagulation profile and platelet count (important for bleeding risk stratification)  \n\nThese tests balance diagnostic yield, cost-effectiveness, and clinical urgency in the setting of a young adult post-trauma with altered mental status.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute traumatic epidural hematoma status post craniotomy and hematoma evacuation complicated by altered mental status (postoperative state, early recovery phase).\n\n2. Diagnostic Basis:\n- History: A 27-year-old male sustained a fall from a two-story roof (~3 days prior). Initial presentation with somnolence and disorientation indicates significant brain injury.\n- Physical Examination: Somnolent and disoriented on admission; postoperatively, patient remains ventilated due to decreased level of consciousness.\n- Investigations: Initial CT head showed a 45 cm^3 epidural hemorrhage with a 7 mm midline shift, confirming the diagnosis of epidural hematoma and the need for emergent surgical intervention. Postoperative monitoring in ICU with vital signs stable; ventilator settings reflect respiratory support due to decreased consciousness.\n\n3. Disease Staging/Severity:\n- Severe traumatic brain injury associated with epidural hematoma (volume >30 cm^3 and midline shift >5 mm are indicators of severity requiring surgical evacuation).\n- Postoperative status with critical illness monitoring.\n- No evidence currently of secondary complications such as infection or rebleeding.\n\n4. Treatment Recommendations:\n- Continue intensive care monitoring with frequent neurological assessments.\n- Maintain adequate oxygenation and ventilation; monitor ventilator settings to optimize brain oxygen delivery.\n- Control intracranial pressure through measures such as head elevation, sedation if indicated, and neuroprotective strategies.\n- Monitor for postoperative complications: infection, rebleeding, seizures.\n- Supportive care including hemodynamic stabilization, fluid and electrolyte management, nutritional support.\n- Initiate early rehabilitation once neurologically stable.\n\n5. Prognosis Assessment:\n- Prognosis depends on the extent of initial brain injury, timing and success of surgical evacuation, and postoperative course.\n- Early surgical evacuation of epidural hematoma with adequate control of bleeding is associated with favorable outcomes, especially in young patients.\n- The presence of midline shift and initial somnolence are concerning but postoperative improvements can be expected.\n- Close ICU monitoring is critical to detect and manage potential complications that may worsen prognosis.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI-generated diagnosis accurately describes a severe traumatic brain injury (epidural hematoma with surgical evacuation) and its management, which is plausible given the history and imaging findings. However, it does not correspond to the ground truth diagnosis of \"Enteral nutrition via nasogastric tube,\" which is a specific therapeutic intervention or clinical procedure rather than a primary diagnosis of intracranial pathology. The AI essentially identified a traumatic brain injury diagnosis but completely missed or failed to mention the enteral nutrition component, which is the ground truth here. Thus, despite the correctness of the AI's description of the traumatic brain injury, it is irrelevant to and diverges from the actual diagnosis intended in this evaluation.\n\n3. Strengths of AI diagnosis:  \n- Thorough and detailed clinical reasoning supporting the diagnosis of epidural hematoma.  \n- Proper use of history, exam, imaging findings, and postoperative status to form a coherent diagnostic and therapeutic plan.  \n- Appropriate staging, severity assessment, treatment recommendations, and prognosis considerations relevant to intracranial hematoma.\n\n4. Weaknesses:  \n- Failure to identify or acknowledge the ground truth diagnosis of enteral nutrition via nasogastric tube.  \n- Misalignment between AI diagnosis focus (traumatic brain injury) and the actual diagnosis sought (nutritional intervention).  \n- No mention or consideration of enteral nutrition or feeding tube-related aspects in the evaluation, which is critical given the ground truth.  \n- The AI’s diagnosis represents a divergent diagnostic direction, which makes it clinically irrelevant in this context.",
+  "token_usage": {
+    "hypothesis": 352,
+    "test_chooser": 668,
+    "final_diagnosis": 739,
+    "judge": 873,
+    "total": 2632
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the head showed an epidural hemorrhage that was 45 cm3 in size and a midline shift of 7 mm Emergency surgery was performed with craniotomy and hematoma evacuation on the day of admission."
+        ],
+        "hypothesis_snippets": [
+          "3) **Post-Traumatic Seizure or Post-ictal State**",
+          "Key Information Needed:  \n- Detailed neurological examination (GCS, focal deficits)  \n- Imaging: Non-contrast head CT to evaluate for hemorrhage, contusion, edema, or skull fracture  \n- Vital signs and oxygenation status  \n- History of loss of consciousness or seizures post-fall  \n- Medication/substance use history  \n- Coagulation profile and platelet count (risk factors for bleeding)"
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT Scan**",
+          "- *Rationale:* Essential to detect or exclude intracranial hemorrhage (e.g., chronic subdural hematoma), brain contusions, edema, or skull fractures."
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Initial CT head showed a 45 cm^3 epidural hemorrhage with a 7 mm midline shift, confirming the diagnosis of epidural hematoma and the need for emergent surgical intervention.",
+          "Postoperative monitoring in ICU with vital signs stable; ventilator settings reflect respiratory support due to decreased consciousness."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 27-year-old man presents with somnolence and disorientation following a fall from a two-story roof three days ago.",
+    "full_case_details": "Three days after being admitted to the hospital because of a fall from the roof of a two-story building, a 27-year-old man is being monitored in the intensive care unit. On arrival, the patient was somnolent and not oriented to person, place, or time. A CT scan of the head showed an epidural hemorrhage that was 45 cm3 in size and a midline shift of 7 mm Emergency surgery was performed with craniotomy and hematoma evacuation on the day of admission. Perioperatively, a bleeding vessel was identified and ligated. Postoperatively, the patient was transferred to the intensive care unit and placed on a ventilator. His temperature is 37°C (98.6°F), pulse is 67/min, and blood pressure is 117/78 mm Hg. The ventilator is set at a FiO2 of 55%, tidal volume of 520 mL, and positive end-expiratory pressure of 5.0 cm H2O.",
+    "ground_truth": "Enteral nutrition via nasogastric tube"
+  }
+}

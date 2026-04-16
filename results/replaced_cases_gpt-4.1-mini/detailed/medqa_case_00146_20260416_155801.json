@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00146",
+  "timestamp": "2026-04-16T15:57:27.674037",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00146.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous hydrocortisone",
+  "hypothesis_result": "1. Differential Diagnoses\n\n- Acute Severe Ulcerative Colitis Flare  \n  - Probability: 60%  \n  - Supporting evidence: History of ulcerative colitis, presentation with severe flare symptoms, numerous bloody stools, and fever correlating with active inflammation.\n\n- Infectious Colitis (e.g., Clostridioides difficile infection)  \n  - Probability: 25%  \n  - Supporting evidence: Fever and bloody diarrhea can also indicate superimposed infection, especially in patients with ulcerative colitis and possible recent antibiotic use or healthcare exposure.\n\n- Cytomegalovirus (CMV) Colitis  \n  - Probability: 10%  \n  - Supporting evidence: Immunocompromised state with ulcerative colitis on immunosuppressive therapy increases risk; fever, bloody diarrhea, and severe flare can be due to CMV reactivation.\n\n2. Key Information Needed for Further Evaluation\n\n- Detailed medication history including immunosuppressants or recent antibiotics  \n- Stool studies including C. difficile toxin assay and bacterial culture  \n- Colonoscopy with biopsy to assess inflammation severity and rule out CMV or other infections  \n- Vital signs and laboratory markers (CBC, CRP, ESR, electrolytes) to evaluate systemic involvement and severity  \n- Recent hospitalizations or exposures to infectious agents",
+  "test_chooser_result": "Based on the provided clinical scenario and differential diagnosis, I recommend the following diagnostic tests:\n\n---\n\n### 1. Stool C. difficile toxin assay (PCR or glutamate dehydrogenase + toxin test)\n**Rationale:**  \n- Infectious colitis with C. difficile is a common and treatable cause of severe colitis flare and fever.  \n- Must be ruled out promptly since it changes management (antibiotics vs. immunosuppressants).  \n- Non-invasive, relatively low cost, and high diagnostic yield.\n\n---\n\n### 2. Colonoscopy with biopsy\n**Rationale:**  \n- Essential to assess the severity and extent of colonic inflammation.  \n- Biopsies allow histologic confirmation of ulcerative colitis flare versus superimposed infections such as CMV.  \n- CMV colitis is an important differential in immunosuppressed patients and requires biopsy for diagnosis (immunohistochemistry or PCR on tissue).  \n- Although more invasive, this test informs both diagnosis and guides therapy.\n\n---\n\n### 3. Laboratory markers: CBC, CRP, ESR, electrolytes\n**Rationale:**  \n- Assess systemic inflammation, anemia from blood loss, and electrolyte imbalances due to diarrhea.  \n- Guide clinical severity assessment and risk stratification (e.g., leukocytosis, CRP elevation).  \n- Relatively low cost and rapid turnaround.\n\n---\n\n### Priority Ranking\n\n1. **Stool C. difficile toxin assay** – immediate ruling out of common infectious cause.  \n2. **Laboratory markers (CBC, CRP, ESR, electrolytes)** – easily available, necessary for severity assessment.  \n3. **Colonoscopy with biopsy** – critical diagnostic and management step but scheduled after stabilization and infection screening.\n\n---\n\nThis testing strategy balances diagnostic value, invasiveness, and cost-effectiveness, and targets the most probable and actionable diagnoses first.",
+  "final_diagnosis": "1. Final Diagnosis:\nSevere acute ulcerative colitis flare complicated by toxic megacolon.\n\n2. Diagnostic Basis:\n- History: The patient has known ulcerative colitis and presents with numerous bloody loose stools and fever, consistent with an acute severe flare.\n- Physical Exam: Markedly distended abdomen with tympany and tenderness without peritoneal signs. Vital signs reveal fever and mild tachycardia.\n- Investigations:\n  - Plain abdominal radiograph showing colonic dilation with loops measuring approximately 6 cm, indicative of colonic distension.\n  - CT abdomen showing dilated bowel loops but no evidence of mechanical obstruction, free air, or fluid.\nThe combination of significant colonic dilation (>6 cm), systemic toxicity (fever, tachycardia), severe flare symptoms, and abdominal distension confirms toxic megacolon secondary to ulcerative colitis.\n\n3. Disease Staging/Severity:\nAccording to Truelove and Witts criteria and recognizing toxic megacolon as a life-threatening complication, this represents fulminant or severe ulcerative colitis with toxic megacolon.\n\n4. Treatment Recommendations (Brief):\n- Hospital admission with close monitoring of vital signs and abdominal examination.\n- Supportive care: bowel rest, intravenous fluids, correction of electrolyte imbalances.\n- Broad-spectrum intravenous antibiotics covering enteric pathogens to prevent secondary infections.\n- High-dose intravenous corticosteroids (e.g., methylprednisolone) as first-line therapy for severe colitis.\n- Avoid anti-motility agents.\n- Frequent imaging and clinical reassessment to detect progression or perforation.\n- Early surgical consultation: if no improvement within 48–72 hours or clinical deterioration occurs, prompt subtotal colectomy is indicated to prevent perforation and sepsis.\n- Consider ICU admission if signs of systemic toxicity progress.\n\n5. Prognosis Assessment:\nToxic megacolon is a serious, potentially life-threatening complication of ulcerative colitis. With timely diagnosis and aggressive medical management, mortality has decreased significantly; however, risk of perforation, sepsis, and death remains. Surgical treatment offers definitive therapy in refractory or complicated cases, improving outcomes. Prognosis depends on rapidity of intervention and patient response to treatment.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the clinical picture and confirms severe acute ulcerative colitis complicated by toxic megacolon, which concords with the clinical findings and imaging data provided. The diagnostic reasoning is thorough, encompassing history, physical findings, labs, and imaging that support the final diagnosis. Treatment recommendations align well with current standards of care, including corticosteroids and supportive measures, as well as timely surgical consultation. However, the Ground Truth Diagnosis is specified as \"Intravenous hydrocortisone,\" which reflects a treatment modality rather than a diagnosis. The AI diagnosis correctly extends this by providing the clinical diagnosis necessitating such treatment rather than simply citing the therapy. Thus, it goes beyond a narrow diagnosis of treatment to a comprehensive clinical diagnosis.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and logically structured diagnostic reasoning.  \n- Accurate identification of toxic megacolon based on clinical and radiological criteria.  \n- Appropriate assessment of disease severity and staging.  \n- Evidence-based and detailed treatment plan including medical management and surgical indications.  \n- Realistic prognosis and potential complications addressed.\n\n4. Weaknesses:  \n- The AI’s diagnosis is more expansive than the Ground Truth, which may have intended to identify the treatment rather than the clinical diagnosis. Therefore, if the evaluation strictly required naming the treatment alone, the AI’s broader clinical diagnosis differs.  \n- Minor discrepancy in corticosteroid choice (methylprednisolone recommended by AI vs. hydrocortisone in Ground Truth), though both are reasonable options in severe colitis.  \n- No direct mention of hydrocortisone specifically, which was the Ground Truth therapy named.  \n\nOverall, the AI’s output is medically sound and clinically relevant, meriting a high score despite minor deviations in focus.",
+  "token_usage": {
+    "hypothesis": 369,
+    "test_chooser": 747,
+    "final_diagnosis": 799,
+    "judge": 934,
+    "total": 2849
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the abdomen.",
+          "The bowel loops show some gas but no evidence of obstruction or abnormal dilation.",
+          "The vertebral column shows normal alignment without fractures or significant degenerative changes."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: History of ulcerative colitis, presentation with severe flare symptoms, numerous bloody stools, and fever correlating with active inflammation.",
+          "- Infectious Colitis (e.g., Clostridioides difficile infection)"
+        ],
+        "test_chooser_snippets": [
+          "difficile toxin assay (PCR or glutamate dehydrogenase + toxin test)\n**Rationale:**  \n- Infectious colitis with C.",
+          "- Biopsies allow histologic confirmation of ulcerative colitis flare versus superimposed infections such as CMV."
+        ],
+        "final_diagnosis_snippets": [
+          "- CT abdomen showing dilated bowel loops but no evidence of mechanical obstruction, free air, or fluid.",
+          "- Supportive care: bowel rest, intravenous fluids, correction of electrolyte imbalances."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a plain abdominal radiograph."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- Plain abdominal radiograph showing colonic dilation with loops measuring approximately 6 cm, indicative of colonic distension."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 53-year-old woman with a history of ulcerative colitis presents with a severe flare, numerous bloody stools, and fever for two days.",
+    "full_case_details": "A 53 year-old woman with history of ulcerative colitis presents to the emergency department with a severe flare. The patient reports numerous bloody loose stools, and has been febrile for two days. Vital signs are: T 101.9 HR 98 BP 121/86 RR 17 Sat 100%. Abdominal exam is notable for markedly distended abdomen with tympani and tenderness to palpation without guarding or rebound. The image is a plain abdominal radiograph. The bowel loops are dilated, with the largest diameter measuring approximately 6 cm. There is no evidence of free air or free fluid in the abdomen. The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and density. There are no visible masses or lesions within these organs. The abdominal aorta and inferior vena cava are clearly visible without any signs of aneurysm or thrombosis. The bowel loops show some gas but no evidence of obstruction or abnormal dilation. The bladder is partially filled with urine and appears normal. No free fluid or air is seen in the peritoneal cavity. The vertebral column shows normal alignment without fractures or significant degenerative changes.",
+    "ground_truth": "Intravenous hydrocortisone"
+  }
+}

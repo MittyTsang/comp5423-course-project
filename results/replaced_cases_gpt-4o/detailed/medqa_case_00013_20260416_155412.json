@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00013",
+  "timestamp": "2026-04-16T15:53:50.301938",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00013.json",
+  "model": "gpt-4o",
+  "ground_truth": "Phytonadione and prothrombin complex concentrate",
+  "hypothesis_result": "1. **Differential Diagnoses:**\n\n   - **Mesenteric Ischemia**\n     - **Probability Estimate:** 40%\n     - **Supporting Evidence:** Atrial fibrillation increases the risk of embolism leading to mesenteric ischemia. The acute onset of diffuse abdominal pain and back radiation is typical. Warfarin use suggests recent initiation to manage atrial fibrillation, correlating with embolic events.\n\n   - **Abdominal Aortic Aneurysm (AAA) Rupture**\n     - **Probability Estimate:** 30%\n     - **Supporting Evidence:** Age and gender are consistent with risk factors for AAA. The sudden onset of severe, diffuse abdominal pain radiating to the back is a classic presentation. \n\n   - **Gastrointestinal Bleeding**\n     - **Probability Estimate:** 20%\n     - **Supporting Evidence:** Initiation of warfarin increases risk for bleeding complications. If there's occult bleeding, it could present with vague abdominal pain. Monitoring INR could provide insights into risk.\n\n2. **Key Information Needed for Further Evaluation:**\n\n   - Vital signs to assess hemodynamic stability.\n   - Physical examination focusing on abdominal tenderness, palpation, and potential signs of peritonitis.\n   - Laboratory tests including CBC, INR, lactate levels (to assess for ischemia), and type and screen.\n   - Imaging, especially a CT angiography of the abdomen, to evaluate for mesenteric ischemia and the presence or rupture of an AAA.\n   - Complete assessment of anticoagulation management and INR to evaluate bleeding risk.",
+  "test_chooser_result": "In this case, selecting the most valuable diagnostic tests involves balancing the likelihood of various conditions, the urgency of diagnosis, and cost-effectiveness. Given the patient's presentation and differential diagnosis, the following tests should be prioritized:\n\n1. **CT Angiography of the Abdomen**\n   - **Rationale:** This test is highly valuable as it can simultaneously evaluate for the presence of mesenteric ischemia and an abdominal aortic aneurysm (AAA). CT angiography provides detailed images of the vasculature, enabling the detection of embolic events or vascular abnormalities that could signal ischemia or an aneurysm rupture. The urgency of identifying conditions like mesenteric ischemia or AAA rupture, which may require immediate intervention, makes this test the top priority.\n   - **Priority Ranking:** 1\n\n2. **Laboratory Tests - Comprehensive Metabolic Panel (including lactate), CBC, and INR**\n   - **Rationale:** Laboratory tests are crucial for assessing the patient's overall condition and confirming suspicions raised during clinical evaluation. Elevated lactate levels can indicate mesenteric ischemia, while CBC can provide insights into anemia or acute bleeding. The INR is vital in understanding the extent of anticoagulation and assessing the risk and presence of bleeding complications, especially given the recent initiation of warfarin. These tests support the diagnosis and management plan.\n   - **Priority Ranking:** 2\n\n3. **Ultrasound of the Abdomen**\n   - **Rationale:** An abdominal ultrasound is less expensive and can quickly detect an AAA, though it’s not as definitive as CT angiography in assessing rupture or adjacent vascular issues. It's a useful tool for initial evaluation if CT is delayed or if immediate intervention is necessary to rule out major vascular issues particularly in resource-limited settings.\n   - **Priority Ranking:** 3\n\n**Consideration for Cost-Effectiveness:** CT angiography, although more expensive, is crucial for life-threatening conditions in this scenario. The comprehensive metabolic panel and CBC offer a more cost-effective initial evaluation of metabolic and hematologic status, complementing the imaging findings. An ultrasound can be used as an adjunct or initial screen in certain settings where cost concerns are paramount or when CT is contraindicated or delayed. Prioritization focuses on identifying life-threatening conditions quickly while utilizing cost-effective complementary tests when feasible.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - The diagnosis is likely a spontaneous retroperitoneal hematoma secondary to anticoagulation with warfarin. The large heterogeneous mass in the left kidney observed on the CT scan suggests bleeding into the retroperitoneal space around the kidney.\n\n2. **Diagnostic Basis:**\n   - History:\n     - 72-year-old woman with atrial fibrillation recently started on warfarin.\n     - Presentation of dull, diffuse abdominal pain radiating to the lower back.\n   - Physical Examination:\n     - Abdominal tenderness noted in both lower quadrants.\n   - Investigations:\n     - CT scan showing a large heterogeneous mass in the left kidney with irregular borders and areas suggestive of necrosis or cystic degeneration, likely representing a hematoma.\n     - The recent initiation of warfarin suggests that therapeutic or supratherapeutic anticoagulation could contribute to bleeding.\n\n3. **Disease Staging/Severity:**\n   - Given the size of the hematoma (approximately 10 cm) and the displacement of adjacent structures, this is a significant hematoma. Severity can be correlated with the mass effect on surrounding structures and symptoms, indicating a severe bleed.\n\n4. **Treatment Recommendations:**\n   - Immediate cessation of warfarin to prevent further bleeding.\n   - Consider reversal of anticoagulation with Vitamin K or prothrombin complex concentrates, particularly if INR is elevated.\n   - Consultation with a nephrologist or urologist for potential intervention.\n   - Pain management.\n   - Monitoring for hemodynamic stability, given the risk of hemorrhagic complications.\n   - Potential surgical intervention or radiologic embolization if bleeding is not controlled.\n\n5. **Prognosis Assessment:**\n   - Prognosis depends on the management of the bleeding and stabilization of the patient's clinical status. Recovery may be complete if no further complications arise and bleeding is effectively controlled. However, the risk of recurrent bleeding and renal impairment exists, especially in the context of anticoagulation therapy. Follow-up imaging and clinical monitoring will be essential for assessing resolution.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:\n   The AI-generated diagnosis is mostly correct, given the clinical scenario of a 72-year-old woman on warfarin presenting with symptoms suggestive of bleeding and a corresponding CT finding. The interpretation of the CT scan indicating a large retroperitoneal hematoma, possibly related to warfarin use, is aligned with the ground truth requiring reversal with phytonadione (Vitamin K1) and prothrombin complex concentrates. Minor details may differ in the interpretation of the CT findings suggesting the cause and extent of bleeding, and the differential considerations may not have been exhaustively discussed.\n\n3. Strengths of AI diagnosis:\n   - The AI accurately identifies the likely cause of the hematoma as anticoagulation therapy with warfarin, which aligns with the ground truth treatment approach of phytonadione and prothrombin complex concentrate for reversal.\n   - The treatment recommendations, including the cessation of warfarin and reversal strategies, are appropriate and correspond with clinical practice.\n   - Recognition of the need for specialist consultation and potential interventions aligns with high-quality care considerations.\n   - The prognosis assessment includes appropriate factors such as the risk of further bleeding and renal impairment.\n\n4. Weaknesses:\n   - The AI's explanation of the CT findings could mislead by emphasizing necrosis or cystic degeneration, which may not directly contribute to the acute management plan.\n   - The differential diagnosis didn't highlight considerations of other potential sources or causes of bleeding outside the initial hypothesis related to warfarin alone.\n   - While the diagnostic correlation with anticoagulation is strong, it may benefit from clearer delineation of the specific imaging findings supporting that conclusion, such as explicitly describing the retroperitoneal location over renal involvement.\n   - Prognosis could have included more about potential long-term renal outcomes or more details on the necessity and timing of follow-up imaging or assessments.",
+  "token_usage": {
+    "hypothesis": 435,
+    "test_chooser": 897,
+    "final_diagnosis": 759,
+    "judge": 933,
+    "total": 3024
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the abdomen.",
+          "It appears to be displacing adjacent structures, including the left ureter and possibly the left renal vein."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Age and gender are consistent with risk factors for AAA.",
+          "- Laboratory tests including CBC, INR, lactate levels (to assess for ischemia), and type and screen."
+        ],
+        "test_chooser_snippets": [
+          "In this case, selecting the most valuable diagnostic tests involves balancing the likelihood of various conditions, the urgency of diagnosis, and cost-effectiveness.",
+          "**CT Angiography of the Abdomen**"
+        ],
+        "final_diagnosis_snippets": [
+          "The large heterogeneous mass in the left kidney observed on the CT scan suggests bleeding into the retroperitoneal space around the kidney.",
+          "- CT scan showing a large heterogeneous mass in the left kidney with irregular borders and areas suggestive of necrosis or cystic degeneration, likely representing a hematoma."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 72-year-old woman presents with 6 hours of dull, diffuse abdominal pain radiating to the lower back, with a history of atrial fibrillation and recent warfarin initiation.",
+    "full_case_details": "A 72-year-old woman is brought to the emergency department because of increasing abdominal pain for 6 hours. The pain is dull and diffuse over her abdomen and radiates to her lower back bilaterally. Three weeks ago, she was diagnosed with atrial fibrillation and started on warfarin. Her only other medication is 1 g of acetaminophen daily for osteoarthritis of her knees. Her pulse is 87/min and blood pressure is 112/75 mm Hg. Physical examination shows abdominal tenderness to palpation at both lower quadrants. The image is a CT scan of the abdomen. There is a large heterogeneous mass in the left kidney, measuring approximately 10 cm in diameter. The mass has irregular borders and shows areas of necrosis or cystic degeneration. It appears to be displacing adjacent structures, including the left ureter and possibly the left renal vein. The right kidney appears normal with no visible abnormalities. The liver, spleen, pancreas, and bowel loops do not show any significant abnormalities. No enlarged lymph nodes are observed in the abdominal cavity..",
+    "ground_truth": "Phytonadione and prothrombin complex concentrate"
+  }
+}

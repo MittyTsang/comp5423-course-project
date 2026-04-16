@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00113",
+  "timestamp": "2026-04-16T15:56:32.434082",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00113.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous esmolol",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Aortic Dissection  \n   - Probability: 70%  \n   - Supporting evidence: Sudden onset of severe ripping upper back pain; history of poorly controlled hypertension, which is a major risk factor; typical presentation involves severe chest or back pain described as tearing or ripping.\n\n2) Acute Myocardial Infarction (MI)  \n   - Probability: 15%  \n   - Supporting evidence: Severe chest or upper back pain can be an anginal equivalent; hypertension increases cardiovascular risk; although pain quality (\"ripping\") is less typical, atypical presentations are possible.\n\n3) Pulmonary Embolism (PE)  \n   - Probability: 10%  \n   - Supporting evidence: Sudden severe chest/back pain can occur; though less likely without dyspnea, pleuritic pain, or risk factors for thrombosis, should be considered due to acute presentation.\n\n2. Key Information Needed for Further Evaluation:  \n- Vital signs including blood pressure in both arms (to detect differences) and heart rate  \n- Physical examination focusing on cardiovascular system (murmurs, pulse deficits)  \n- Presence of neurological deficits (possible spinal cord ischemia)  \n- ECG to assess for myocardial ischemia  \n- Chest X-ray to evaluate mediastinal widening  \n- D-dimer level if suspicion of PE is moderate  \n- Imaging: Urgent CT angiography of the aorta to confirm/disprove dissection  \n- Laboratory tests: cardiac enzymes, CBC, coagulation profile  \n- History of trauma, connective tissue disorders, smoking, or previous vascular disease",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\n1) **CT Angiography of the Chest (including the aorta)**  \n   - **Rationale:** This is the gold standard for rapidly diagnosing or excluding an acute aortic dissection. Given the high pre-test probability (70%) and the life-threatening nature, prompt definitive imaging is critical. It can also identify other thoracic vascular abnormalities.  \n   - **Priority:** #1 (highest priority)\n\n2) **12-lead Electrocardiogram (ECG)**  \n   - **Rationale:** Essential to evaluate for acute myocardial ischemia or infarction, which can present atypically and have an immediate management implication. It is inexpensive, rapidly available, and noninvasive.  \n   - **Priority:** #2\n\n3) **Chest X-ray**  \n   - **Rationale:** Although less sensitive, it is a quick, low-cost test that may reveal a widened mediastinum or other abnormalities suggestive of aortic dissection or alternative diagnoses. It helps in initial risk stratification and guides further imaging urgency.  \n   - **Priority:** #3\n\n---\n\n2. Tests generally not recommended initially for cost-effectiveness or lower yield:  \n- D-dimer (can be elevated in dissection and MI, less specific here)  \n- Cardiac enzymes (can be done after ECG if ischemia suspected)  \n\n---\n\n**Summary Priority Order:**  \n1. CT Angiography of the chest (to confirm/exclude aortic dissection)  \n2. ECG (to evaluate for myocardial infarction)  \n3. Chest X-ray (to assess mediastinum and chest anatomy)",
+  "final_diagnosis": "1. **Final Diagnosis:** \nAcute Stanford type B aortic dissection\n\n2. **Diagnostic Basis:**\n\n- **History:** Sudden onset of severe, ripping upper back pain is a classic presentation of an aortic dissection. The patient’s known history of hypertension, particularly non-compliance, is a major risk factor.\n  \n- **Physical Examination:** Elevated blood pressures with a significant difference between right and left arms (182/81 mm Hg vs. 155/71 mm Hg) suggests involvement of the aortic arch/branch vessels, consistent with an aortic dissection.\n\n- **Investigations:** The provided CT chest scan report does not show obvious abnormalities in lungs, heart, mediastinum, or bones, which may mean either the dissection is distal to the arch (descending aorta) or subtle findings not described. The absence of mediastinal widening or an intimal flap is not explicitly mentioned, but given the classic presentation and blood pressure discrepancy, an aortic dissection must be strongly suspected and needs targeted imaging (contrast-enhanced CT angiography of the aorta) to confirm.\n\n3. **Disease Staging/Severity:**\n\n- The patient’s presentation with upper back pain and blood pressure discrepancy between arms, along with absence of pericardial effusion or tamponade signs, suggests a Type B dissection (descending aorta), which typically spares the ascending aorta.\n\n- The fact that he is hemodynamically stable, no signs of organ malperfusion or ischemia indicated so far, suggests an uncomplicated Type B dissection.\n\n4. **Treatment Recommendations:**\n\n- **Urgent:** Control blood pressure and heart rate to reduce aortic wall stress.\n  - Target heart rate ~60 bpm using intravenous beta-blockers (e.g., esmolol).\n  - Lower systolic blood pressure to 100-120 mm Hg if tolerated.\n  \n- **Pain management:** Continue intravenous opioid analgesia.\n\n- **Imaging:** Proceed urgently with a contrast-enhanced CT angiogram of the aorta to confirm diagnosis and delineate extent.\n\n- **Monitor:** Frequent blood pressure and pulse checks; monitor for signs of complications (organ ischemia, rupture).\n\n- **Surgery:** Typically, uncomplicated type B dissections are managed medically. Surgery or endovascular repair is reserved for complications such as rupture, malperfusion, or expansion.\n\n- **Long-term:** Strict blood pressure control, lifestyle modification, and compliance with antihypertensives.\n\n5. **Prognosis Assessment:**\n\n- The acute phase carries a high risk for complications including rupture and death, but early diagnosis and strict blood pressure control improve outcomes significantly.\n\n- Uncomplicated Type B dissections have a better prognosis with medical management compared to Type A.\n\n- Compliance with therapy and follow-up imaging is critical to monitor for aneurysm formation or progression.\n\n- Without prompt treatment, risk of fatal complications is high.\n\n---\n\n**Summary:** Given this patient’s classic presentation and examination findings, an acute Type B aortic dissection is highly likely. Immediate blood pressure and pain control, confirmatory imaging with CT angiography, and close monitoring are essential. Early intervention significantly improves prognosis.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI-generated diagnosis provides a detailed assessment of an acute Stanford type B aortic dissection, with appropriate clinical reasoning and management plans consistent with such a diagnosis. However, the ground truth diagnosis is \"Intravenous esmolol,\" which is a treatment (a medication), not a diagnosis. The AI treats the patient's condition as an aortic dissection, a serious cardiovascular diagnosis, whereas the ground truth focuses on therapeutic intervention (the use of esmolol). Without context correlating the actual clinical diagnosis (for example, if the diagnosis was \"Hypertension requiring intravenous esmolol\") the AI’s diagnostic direction is inaccurate. It incorrectly identifies a disease entity where the ground truth reflects treatment only. Therefore, the diagnosis is in the wrong diagnostic direction.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive reasoning based on history, physical exam, and investigations.  \n- Accurate clinical features consistent with type B aortic dissection described.  \n- Appropriate management plan for aortic dissection (including esmolol as treatment) clearly outlined.  \n- Good understanding of prognosis and follow-up.  \n\n4. Weaknesses:  \n- Fundamental error in mistaking the ground truth (which specifies a therapeutic intervention) as a disease diagnosis.  \n- Does not address or provide differential diagnosis for the need of intravenous esmolol (which is primarily used for rate and blood pressure control in various conditions, including arrhythmias and hypertensive emergencies).  \n- The AI’s diagnosis is essentially a different clinical problem altogether, indicating a failure to align with the actual diagnostic data provided.  \n- Lack of clarity or explanation reconciling the ground truth with clinical findings or treatment, potentially missing the underlying diagnosis leading to esmolol use.",
+  "token_usage": {
+    "hypothesis": 432,
+    "test_chooser": 760,
+    "final_diagnosis": 1020,
+    "judge": 1125,
+    "total": 3337
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the chest.",
+          "The bronchial tree and pulmonary vasculature are well-defined without any signs of obstruction or abnormality.",
+          "The bony structures, including the ribs and vertebrae, show no fractures or lesions."
+        ],
+        "hypothesis_snippets": [
+          "1) Aortic Dissection",
+          "- Supporting evidence: Sudden onset of severe ripping upper back pain; history of poorly controlled hypertension, which is a major risk factor; typical presentation involves severe chest or back pain described as tearing or ripping."
+        ],
+        "test_chooser_snippets": [
+          "1) **CT Angiography of the Chest (including the aorta)**",
+          "- **Rationale:** This is the gold standard for rapidly diagnosing or excluding an acute aortic dissection."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:** \nAcute Stanford type B aortic dissection",
+          "- **History:** Sudden onset of severe, ripping upper back pain is a classic presentation of an aortic dissection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Vital signs including blood pressure in both arms (to detect differences) and heart rate  \n- Physical examination focusing on cardiovascular system (murmurs, pulse deficits)  \n- Presence of neurological deficits (possible spinal cord ischemia)  \n- ECG to assess for myocardial ischemia  \n- Chest X-ray to evaluate mediastinal widening  \n- D-dimer level if suspicion of PE is moderate  \n- Imaging: Urgent CT angiography of the aorta to confirm/disprove dissection  \n- Laboratory tests: cardiac enzymes, CBC, coagulation profile  \n- History of trauma, connective tissue disorders, smoking, or previous vascular disease"
+        ],
+        "test_chooser_snippets": [
+          "3) **Chest X-ray**",
+          "Chest X-ray (to assess mediastinum and chest anatomy)"
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 58-year-old man presents with sudden-onset severe ripping upper back pain for 1 hour, with a history of non-compliant hypertension.",
+    "full_case_details": "A 58-year-old man is brought to the emergency department by his family because of severe upper back pain, which he describes as ripping. The pain started suddenly 1 hour ago while he was watching television. He has hypertension for 13 years, but he is not compliant with his medications. He denies the use of nicotine, alcohol or illicit drugs. His temperature is 36.5°C (97.7°F), the heart rate is 110/min and the blood pressure is 182/81 mm Hg in the right arm and 155/71 mm Hg in the left arm. The image is a CT scan of the chest. The lungs appear clear with no visible masses, nodules, or areas of consolidation. The bronchial tree and pulmonary vasculature are well-defined without any signs of obstruction or abnormality. The heart is centrally located with normal size and shape; there are no signs of cardiomegaly or pericardial effusion. The mediastinum appears normal with no lymphadenopathy or masses. The bony structures, including the ribs and vertebrae, show no fractures or lesions. There is no evidence of pleural effusion or pneumothorax. Overall, the thoracic anatomy appears within normal limits. Intravenous opioid analgesia is started.",
+    "ground_truth": "Intravenous esmolol"
+  }
+}

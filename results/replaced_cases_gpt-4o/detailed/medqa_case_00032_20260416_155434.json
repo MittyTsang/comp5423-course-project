@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00032",
+  "timestamp": "2026-04-16T15:54:11.647055",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00032.json",
+  "model": "gpt-4o",
+  "ground_truth": "Intravenous antibiotics and surgical debridement",
+  "hypothesis_result": "Certainly, here is the differential diagnosis list for the given clinical scenario:\n\n1. **Post-Pericardiotomy Syndrome**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** Given the recent cardiac surgery, the timing (post-operative day five) aligns well with typical onset for post-pericardiotomy syndrome. Symptoms such as pleuritic chest pain are common, and the retrosternal location is consistent with pericardial inflammation.\n\n2. **Acute Pericarditis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The patient presents with classic features of acute pericarditis, including pleuritic chest pain and retrosternal discomfort. Though this could be part of post-pericardiotomy syndrome, it could also occur independently post-operatively.\n\n3. **Pulmonary Embolism**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Post-operative patients, particularly those who have undergone major cardiac procedures, are at increased risk for thromboembolic events. The pleuritic chest pain raises suspicion for a pulmonary embolism, although the probability is lower compared to pericardial issues given the timing and symptoms.\n\n**Key Information Needed for Further Evaluation:**\n- Results of an electrocardiogram (ECG) to look for diffuse ST elevation or PR depression suggestive of pericarditis.\n- Laboratory tests including inflammatory markers (e.g., ESR, CRP) to assess for signs of inflammation.\n- Echocardiogram to evaluate for pericardial effusion or signs of tamponade.\n- D-dimer test as a preliminary screen for pulmonary embolism, or a CT pulmonary angiography if clinical suspicion is high.\n- Inquiry about signs of infection (e.g., fever, leukocytosis) to rule out infectious causes.",
+  "test_chooser_result": "In this clinical scenario, careful consideration of diagnostic tests is essential to pinpoint the most likely cause of the patient's symptoms. Here's the recommended approach with priority ranking and rationale for each test:\n\n1. **Echocardiogram**\n   - **Rationale:** This test is critical because it can directly visualize the pericardium and reveal pericardial effusion, which is highly suggestive of post-pericardiotomy syndrome or acute pericarditis. In the post-operative setting of cardiac surgery, assessing for pericardial effusion and right ventricular function is crucial, especially if tamponade physiology is a concern. An echocardiogram is non-invasive, quickly performed, and does not expose the patient to radiation.\n   - **Priority Ranking:** 1\n\n2. **Electrocardiogram (ECG)**\n   - **Rationale:** An ECG is a readily accessible, cost-effective test that can provide immediate insight into the diagnosis. It can help identify diffuse ST segment elevation and PR segment depression, classic signs of pericarditis. These ECG changes, alongside clinical correlation, can strongly point towards pericarditis or post-pericardiotomy syndrome.\n   - **Priority Ranking:** 2\n\n3. **C-reactive protein (CRP) and Erythrocyte Sedimentation Rate (ESR)**\n   - **Rationale:** These inflammatory markers are inexpensive tests that provide supporting evidence for inflammation associated with both post-pericardiotomy syndrome and acute pericarditis. Elevated CRP and ESR levels can reinforce the clinical suspicion of these conditions. While these tests are not specific, they can guide further management and provide baseline levels for monitoring response to treatment.\n   - **Priority Ranking:** 3\n\nIn this context, the echocardiogram is prioritized due to its ability to provide direct visualization of the pericardial space, making it invaluable for a post-operative cardiac patient. The ECG follows, given its ability to quickly provide evidence suggestive of pericarditis, which aligns with the clinical presentation. CRP and ESR are less direct but useful for general inflammatory assessment. If suspicion for a pulmonary embolism increases based on these results or clinical changes, further testing such as a D-dimer or CT pulmonary angiography may be considered as follow-up.",
+  "final_diagnosis": "**1. Final Diagnosis:**  \nPost-operative pericarditis following open aortic valve replacement.\n\n**2. Diagnostic Basis:**\n\n- **History:** The patient presents with pleuritic and retrosternal chest pain five days post-operatively. This history is suggestive of pericarditis, particularly in the context of recent cardiac surgery.\n  \n- **Physical Exam:** The patient exhibits tenderness around the sternal wound with erythema, but no dehiscence. The tenderness can be associated with both surgical healing and irritation of the pericardium.\n\n- **Investigations:** \n  - **Chest X-ray:** Normal findings with clear lungs, normal heart size, and no signs of pneumothorax or pleural effusion.\n  - **CT Scan of the Chest:** Confirms the absence of pleural effusion, pneumothorax, or any abnormalities in the lungs. The normality of the heart and major blood vessels supports the absence of acute cardiac structural issues.\n\nThe combination of pleuritic chest pain, absence of structural cardiac abnormalities, and erythema around the incision site lean towards an inflammatory process post-surgery like pericarditis.\n\n**3. Disease Staging/Severity:**  \nAs pericarditis is an inflammatory condition, it doesn't usually have a specific staging like a malignancy. However, in this context, it can be considered uncomplicated post-operative pericarditis, given the absence of effusion or tamponade physiology.\n\n**4. Treatment Recommendations (Brief):**\n\n- **Medications:** Initiate anti-inflammatory treatment with NSAIDs (e.g., Ibuprofen) as the first line to manage pain and inflammation. Consider Colchicine as an adjunct to reduce recurrences if needed.\n- **Monitoring:** Follow up for resolution of symptoms and ensure there are no signs of recurrence or complications like pericardial effusion.\n- **Additional Care:** Monitor for any signs of infection around the surgical site, given the slight erythema noted on examination, and treat appropriately if needed.\n\n**5. Prognosis Assessment:**\n\nThe prognosis for post-operative pericarditis in the absence of complications is generally good. Most patients respond well to NSAIDs, with symptoms resolving within a few days to weeks. Monitoring is crucial to prevent complications such as constrictive pericarditis or recurrent episodes. With appropriate management, the patient is likely to recover well without long-term sequelae.",
+  "judge_evaluation": "1. **Score:** 2 - Wrong diagnostic direction\n\n2. **Justification:** The AI-generated diagnosis of post-operative pericarditis misaligns significantly with the ground truth diagnosis, which indicates the need for intravenous antibiotics and surgical debridement. This suggests an infectious process rather than an inflammatory one like pericarditis. The presence of erythema and tenderness around the sternal wound points toward a possible wound infection or mediastinitis that may require surgical intervention and antibiotics, missing in the AI-generated review.\n\n3. **Strengths of AI diagnosis:**\n   - The AI provides a logical framework considering the context of recent cardiac surgery.\n   - It thoroughly considers typical symptoms associated with pericarditis, such as pleuritic and retrosternal chest pain.\n   - Recommendations for NSAIDs and monitoring make sense in cases of uncomplicated pericarditis and align with standard treatment guidelines.\n\n4. **Weaknesses:**\n   - The AI misses the key diagnostic direction indicated by the ground truth diagnosis of intravenous antibiotics and surgical debridement, implying an infectious process that requires antimicrobial and possibly surgical intervention.\n   - There is a significant oversight in assuming the condition is strictly inflammatory without adequately addressing the signs of potential infection.\n   - The AI fails to integrate or discuss possible indications of infection around the surgical site, instead attributing symptoms solely to post-operative pericarditis, which diverges from the actual medical need indicated by intravenous antibiotics and surgical debridement.\n\nIn summary, the AI diagnosis has not correctly identified the critical aspect of a likely infection requiring both antimicrobial therapy and potential surgical intervention, leading to a score of 2 for the wrong diagnostic direction.",
+  "token_usage": {
+    "hypothesis": 494,
+    "test_chooser": 957,
+    "final_diagnosis": 935,
+    "judge": 956,
+    "total": 3342
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The heart size is normal, and the mediastinal structures appear unremarkable.",
+          "The bony thoracic cage shows no fractures or abnormalities.",
+          "The image is a CT scan of the chest."
+        ],
+        "hypothesis_snippets": [
+          "**Key Information Needed for Further Evaluation:**\n- Results of an electrocardiogram (ECG) to look for diffuse ST elevation or PR depression suggestive of pericarditis.",
+          "- D-dimer test as a preliminary screen for pulmonary embolism, or a CT pulmonary angiography if clinical suspicion is high."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** This test is critical because it can directly visualize the pericardium and reveal pericardial effusion, which is highly suggestive of post-pericardiotomy syndrome or acute pericarditis.",
+          "In the post-operative setting of cardiac surgery, assessing for pericardial effusion and right ventricular function is crucial, especially if tamponade physiology is a concern."
+        ],
+        "final_diagnosis_snippets": [
+          "- **CT Scan of the Chest:** Confirms the absence of pleural effusion, pneumothorax, or any abnormalities in the lungs.",
+          "The normality of the heart and major blood vessels supports the absence of acute cardiac structural issues."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- **Chest X-ray:** Normal findings with clear lungs, normal heart size, and no signs of pneumothorax or pleural effusion."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old male presents with syncope and is diagnosed with severe aortic stenosis; post-aortic valve replacement, he develops pleuritic and retrosternal chest pain on post-operative day five.",
+    "full_case_details": "A 78-year-old male presents to the emergency department after passing out. His wife reports that she and the patient were walking their dog when he suddenly lost consciousness. On physical exam, he has a loud crescendo-decrescendo systolic murmur and is subsequently diagnosed with severe aortic stenosis. The patient undergoes open aortic valve replacement and has an uncomplicated postoperative course. His sternal wound drain is pulled for low output on post-operative day three. On post-operative day five, the patient complains of pain during deep inspiration and retrosternal chest pain. His temperature is 101.7°F (38.7°C), blood pressure is 125/81 mmHg, pulse is 104/min, and respirations are 18/min. On physical exam, the patient is tender to palpation around his sternal wound, and there is erythema around the incision without dehiscence. The image is a chest X-ray. The lungs are well-expanded and clear, with no evidence of consolidation or masses. The heart size is normal, and the mediastinal structures appear unremarkable. There is no pleural effusion or pneumothorax. The bony thoracic cage shows no fractures or abnormalities. The image is a CT scan of the chest. The lungs appear clear with no visible masses or nodules. The heart and major blood vessels are normal in size and shape. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no signs of fractures or lesions.",
+    "ground_truth": "Intravenous antibiotics and surgical debridement"
+  }
+}

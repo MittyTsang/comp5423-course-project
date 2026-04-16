@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00151",
+  "timestamp": "2026-04-16T12:59:26.194591",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00151.json",
+  "ground_truth": "Explain that due to intoxication he lacks medical decision-making capacity and proceed with the necessary CT scan.",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Concussion / Mild Traumatic Brain Injury (mTBI)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient presents with a significant headache and scalp bruising, which are common signs following a head impact. Vomiting is also consistent with mTBI. Acute alcohol intoxication may exacerbate neurological symptoms but is not the primary cause.\n\n2. **Subdural Hematoma**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The mechanism of injury (motor vehicle accident) raises concern for intracranial bleeding, particularly in the presence of scalp bruising. Symptoms such as headache and vomiting can develop as a result of increased intracranial pressure.\n\n3. **Skull Fracture with Intracranial Hemorrhage**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The patient's presentation following a significant trauma, combined with facial lacerations and neurological symptoms like headache and vomiting, raises concern for a potential skull fracture and associated intracranial hemorrhage.\n\n### Key Information Needed for Further Evaluation\n- **Neurological Exam:** Assessment of Glasgow Coma Scale (GCS) and detailed neurological examination to determine level of consciousness and any focal deficits.\n- **Head Imaging:** CT scan of the head to evaluate for any fractures, hematomas, or other signs of intracranial injury.\n- **Alcohol Level and Toxicology Screening:** To determine the level of intoxication and rule out other substances that may influence the clinical picture.",
+  "test_chooser_result": "Based on the case information and the initial differential diagnosis, I recommend the following diagnostic tests:\n\n### Recommended Diagnostic Tests\n\n1. **CT Scan of the Head**\n   - **Rationale:** Given the mechanism of injury (motor vehicle accident) and the presence of significant headache, vomiting, and scalp bruising, a CT scan of the head is crucial. It provides rapid imaging that can help identify potentially life-threatening conditions such as subdural hematoma, intraparenchymal hemorrhage, or skull fractures. Early detection of these conditions is essential for timely intervention. It is the gold standard for evaluating acute intracranial injury.\n   - **Priority Ranking:** 1\n\n2. **Glasgow Coma Scale (GCS) Assessment**\n   - **Rationale:** A thorough neurological exam using the GCS will provide immediate insight into the patient’s level of consciousness and neurological status. It helps quantify the severity of any possible head injury and guide further management, including the need for intensive monitoring or intervention. This assessment is critical before any sedation or further imaging, especially in a patient with acute alcohol intoxication.\n   - **Priority Ranking:** 2\n\n3. **Alcohol Level and Toxicology Screening**\n   - **Rationale:** This test is important for understanding the extent of the patient’s acute alcohol intoxication, which may confound neurological symptoms and affect overall management. Determining the blood alcohol concentration (BAC) can help in making decisions regarding further interventions and monitoring. Screening for other substances may also be prudent, especially in the context of a motor vehicle accident where the effects of multiple substances can impact injury severity and treatment decisions.\n   - **Priority Ranking:** 3\n\n### Summary\nThese three diagnostic tests address the most immediate and potentially life-threatening concerns stemming from the motor vehicle accident. The CT scan provides crucial imaging for evaluating structural brain injury, the GCS assessment allows for ongoing evaluation of neurological status, and the alcohol/tox screening informs management strategies in the context of intentional overdose or polysubstance use. This prioritization follows a logic of addressing immediate safety and treatment decisions, followed by supportive care considerations.",
+  "final_diagnosis": "### 1. Final Diagnosis\n- **Concussion** (mild traumatic brain injury) secondary to motor vehicle accident\n\n### 2. Diagnostic Basis\n- **History**: Patient was a passenger in a motor vehicle accident, endorsing significant headache and vomiting. The presence of acute alcohol intoxication complicates the clinical picture but does not show direct evidence of intracranial injury.\n- **Physical Exam**: Multiple facial lacerations and scalp bruising were noted; however, vital signs remained stable, suggesting no immediate life-threatening injury. The patient is alert despite the headache and vomiting, indicating a possible concussion.\n- **Investigations**: \n  - **CT Scan of the Brain**: Demonstrates normal brain structures with no visible abnormalities or lesions. Symmetrical ventricles without evidence of hydrocephalus, preserved grey-white matter differentiation, no midline shift or mass effect, and intact skull bones further support the diagnosis of concussion. \n\n### 3. Disease Staging/Severity\n- **Severity**: Mild traumatic brain injury (concussion), as indicated by the absence of structural brain injury on imaging, despite symptoms of headache and vomiting, which can occur in mild TBIs.\n\n### 4. Treatment Recommendations\n- **Close observation** for neurologic symptoms since the patient exhibits symptoms of possible concussion.\n- **Symptomatic management** for headache (e.g., acetaminophen may be recommended if no contraindications are present due to alcohol intoxication).\n- **Reassurance and education**: Counsel the patient on concussion symptoms, the importance of rest, and when to seek further medical attention.\n- **Avoidance of alcohol and strenuous activity** until medically cleared.\n- **Follow-up**: After discharge, ensure an follow-up appointment with a primary care or neurology provider for re-evaluation.\n\n### 5. Prognosis Assessment\n- Generally, the prognosis for mild concussions is favorable. Most patients tend to recover fully within days to weeks, provided they avoid activities that could lead to another injury. Continuous education on symptoms of worsening condition is vital. If symptoms persist or worsen, further assessment will be needed to rule out any delayed complications. \n\nCareful monitoring and follow-up are essential for complete recovery.",
+  "judge_evaluation": "### Evaluation Scores and Justification\n\n**Score:** 3 - Partially correct\n\n**Justification:**\nThe AI-generated diagnosis correctly identifies the patient as having a concussion following a motor vehicle accident and follows up with relevant clinical findings and standard treatment recommendations. However, it fails to adequately address the most critical aspect of the scenario presented: the patient's intoxication leading to a lack of medical decision-making capacity.\n\nWhile the AI accurately notes the absence of structural brain injury on the CT scan, it does not highlight the patient's inability to participate in their care decision-making due to alcohol intoxication, which necessitates immediate CT imaging despite the absence of focal neurological deficits.\n\n**Strengths of AI Diagnosis:**\n1. **Comprehensive Assessment:** The diagnosis is well-structured with thorough documentation of history, physical examination, and investigative findings.\n2. **Appropriate Treatment Plans:** Treatment recommendations follow standard guidelines, particularly for concussion management.\n3. **Prognosis Statement:** The prognosis for most mild concussions typically being favorable is accurately noted.\n\n**Weaknesses:**\n1. **Lack of Decision-Making Capacity Consideration:** The most critical aspect of the scenario—addressing the patient's intoxication and resulting medical decision-making capacity—was overlooked.\n2. **Immediate Action Missing:** There is no urgency reflected in the recommendation to proceed with necessary imaging given the background of intoxication, which should lead to prioritizing imaging due to risk of intracranial complication despite negative initial assessments.\n3. **Failure to Address Risk Factors Properly:** The AI did not sufficiently emphasize the risks associated with intoxication and how these can complicate concussion symptoms and management.\n\nOverall, while the AI-generated diagnosis covers essential points regarding concussion diagnosis and management, it lacks the necessary focus on the patient's state due to intoxication, which is vital for a complete assessment and appropriate medical action.",
+  "token_usage": {
+    "hypothesis": 431,
+    "test_chooser": 854,
+    "final_diagnosis": 766,
+    "judge": 957,
+    "total": 3008
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "His vitals, however, are stable, and he is transported to the CT scanner.",
+          "The image is a CT scan of the brain.",
+          "The brain structures appear normal with no visible abnormalities or lesions."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The patient presents with a significant headache and scalp bruising, which are common signs following a head impact.",
+          "**Skull Fracture with Intracranial Hemorrhage**"
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Head**",
+          "- **Rationale:** Given the mechanism of injury (motor vehicle accident) and the presence of significant headache, vomiting, and scalp bruising, a CT scan of the head is crucial."
+        ],
+        "final_diagnosis_snippets": [
+          "The presence of acute alcohol intoxication complicates the clinical picture but does not show direct evidence of intracranial injury.",
+          "- **CT Scan of the Brain**: Demonstrates normal brain structures with no visible abnormalities or lesions."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 33-year-old male presents via ambulance following a motor vehicle accident with facial lacerations, scalp bruising, significant headache, and vomiting, complicated by acute alcohol intoxication.",
+    "full_case_details": "A 33-year-old man is brought by ambulance to the emergency room after being a passenger in a motor vehicle accident. An empty bottle of whiskey was found in his front seat, and the patient admits to having been drinking all night. He has multiple lacerations and bruising on his face and scalp and a supportive cervical collar is placed. He is endorsing a significant headache and starts vomiting in the emergency room. His vitals, however, are stable, and he is transported to the CT scanner. The image is a CT scan of the brain. The brain structures appear normal with no visible abnormalities or lesions. The ventricles are symmetrical and there is no evidence of hydrocephalus. The grey-white matter differentiation is preserved, indicating no acute ischemic changes. There is no midline shift or mass effect observed. The skull bones are intact without any fractures. While there, he states that he does not want to have a CT scan and asks to be released.",
+    "ground_truth": "Explain that due to intoxication he lacks medical decision-making capacity and proceed with the necessary CT scan."
+  }
+}

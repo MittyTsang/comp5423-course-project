@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00056",
+  "timestamp": "2026-04-17T00:05:28.011105",
+  "source_case_file": "cases\\original_cases\\medqa_case_00056.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Carotid endarterectomy",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   a) Transient Ischemic Attack (TIA)\n      - Probability: 70%\n      - Supporting evidence: Sudden onset of focal neurological deficits (right arm and leg weakness, slurred speech) resolving within 30 minutes; vascular risk in a 66-year-old man.\n\n   b) Complex Migraine (Hemiplegic Migraine)\n      - Probability: 15%\n      - Supporting evidence: Transient neurological deficits including motor weakness and speech disturbance; less common at this age but possible; no mention of headache.\n\n   c) Partial Seizure with Todd’s Paralysis\n      - Probability: 10%\n      - Supporting evidence: Transient focal neurological signs; resolution over minutes; might mimic stroke; no reported seizure activity though.\n\n2. Key Information Needed for Further Evaluation:\n   - Detailed past medical history including vascular risk factors (hypertension, diabetes, atrial fibrillation)\n   - History of similar episodes or migraines/seizures\n   - Complete neurological examination findings\n   - ECG and cardiac evaluation to rule out embolic source\n   - Brain imaging (MRI with DWI) to exclude infarct\n   - Laboratory tests including coagulation profile and glucose\n   - Assessment for carotid artery disease (ultrasound or CT angiography)",
+  "test_chooser_result": "Recommended Diagnostic Tests:\n\n1. Brain MRI with diffusion-weighted imaging (DWI)  \n   - Rationale: The best imaging modality to detect acute or recent cerebral ischemia; can confirm or exclude infarction that may not be visible on CT; helps differentiate TIA from stroke or mimics. This is critical given the initial presentation of transient neurological deficits.  \n   - Priority: 1 (highest priority)  \n\n2. Electrocardiogram (ECG)  \n   - Rationale: To identify atrial fibrillation or other arrhythmias that increase embolic risk, a common cause of TIA; ECG is low-cost, non-invasive, and essential for initial cardiac evaluation.  \n   - Priority: 2  \n\n3. Carotid artery ultrasound (Doppler)  \n   - Rationale: Evaluate for carotid artery stenosis or plaque that may cause embolic TIA; non-invasive and cost-effective screening tool to guide further management.  \n   - Priority: 3  \n\nSummary:  \n- Start with brain MRI DWI to clarify diagnosis and exclude infarction.  \n- ECG to detect cardioembolic sources.  \n- Carotid Doppler to assess vascular pathology contributing to TIA risk.  \n\nThis strategy balances diagnostic yield and cost-effectiveness in the evaluation of suspected TIA in a patient with transient focal neurological symptoms.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Transient ischemic attack (TIA) secondary to high-grade (80%) left internal carotid artery (ICA) stenosis.\n\n2. **Diagnostic Basis:**\n   - **History:** Sudden onset of right-sided weakness (arm and leg) and slurred speech lasting approximately 30 minutes, fully resolving by arrival to the ED. These focal neurological deficits are classic for a TIA affecting the left cerebral hemisphere.\n   - **Physical Examination:** Neurologic exam normal at presentation (consistent with resolution of symptoms). Presence of a high-pitched bruit over the neck suggests turbulent blood flow in a carotid artery.\n   - **Investigations:** CT angiography of head and neck reveals an 80% stenosis of the left internal carotid artery without intracranial hemorrhage, confirming significant atherosclerotic narrowing likely responsible for cerebral hypoperfusion or embolism causing the TIA.\n\n3. **Disease Staging/Severity:**\n   - The patient has a high-grade (≥70%) left ICA stenosis, a known major risk factor for recurrent strokes.\n   - Symptomatic carotid stenosis with TIA is considered high risk for subsequent ischemic stroke.\n\n4. **Treatment Recommendations:**\n   - **Acute:** Hospital admission for close monitoring and initiation of secondary stroke prevention.\n   - **Medical management:** Start antiplatelet therapy (aspirin or aspirin plus clopidogrel short-term), statin therapy for lipid control, and strict blood pressure control.\n   - **Surgical intervention:** Given symptomatic 80% carotid stenosis, carotid endarterectomy (CEA) is generally recommended within 2 weeks to reduce risk of future stroke.\n   - **Risk factor modification:** Optimize control of hypertension and hyperlipidemia, encourage smoking cessation if applicable, and lifestyle modifications.\n   - **Neurology and vascular surgery consultation** for assessment and timing of intervention.\n\n5. **Prognosis Assessment:**\n   - Without intervention, symptomatic high-grade carotid stenosis carries a high risk (~15% within 90 days) of progressing to a full ischemic stroke.\n   - Carotid endarterectomy in appropriately selected patients substantially reduces stroke risk.\n   - Prognosis with prompt surgical and medical treatment is good, but close follow-up and secondary prevention measures are critical to reduce recurrence and improve long-term outcomes.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the clinical scenario of a transient ischemic attack caused by a high-grade (80%) left internal carotid artery stenosis. It appropriately links the presenting symptoms to the vascular pathology confirmed by imaging. The diagnostic reasoning aligns with clinical standards. The staging and risk assessment are correct, highlighting the high risk associated with symptomatic carotid stenosis. Treatment recommendations are comprehensive, including both medical management and timely surgical intervention (carotid endarterectomy), in concordance with current guidelines. Prognosis details are well outlined and consistent with evidence-based expectations. Overall, the AI covers all critical aspects with appropriate detail and clinical relevance.\n\n3. Strengths of AI diagnosis:\n- Precise correlation of clinical presentation with vascular pathology.\n- Clear explanation of diagnostic basis including history, examination, and imaging.\n- Accurate risk stratification and disease severity assessment.\n- Evidence-based treatment recommendations including surgical timing.\n- Good discussion of prognosis and secondary prevention.\n- Inclusion of multidisciplinary management approach (neurology and vascular surgery consultation).\n\n4. Weaknesses (if any):\n- Minor stylistic or structural improvements could be made for enhanced readability, but this does not impact clinical accuracy.\n- No significant weaknesses identified in the diagnostic content or clinical reasoning.",
+  "token_usage": {
+    "hypothesis": 376,
+    "test_chooser": 645,
+    "final_diagnosis": 834,
+    "judge": 865,
+    "total": 2720
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT angiography of the head and neck shows no active hemorrhage and 80% stenosis of the left internal carotid artery."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Transient focal neurological signs; resolution over minutes; might mimic stroke; no reported seizure activity though.",
+          "- Detailed past medical history including vascular risk factors (hypertension, diabetes, atrial fibrillation)"
+        ],
+        "test_chooser_snippets": [
+          "- Rationale: The best imaging modality to detect acute or recent cerebral ischemia; can confirm or exclude infarction that may not be visible on CT; helps differentiate TIA from stroke or mimics.",
+          "Electrocardiogram (ECG)"
+        ],
+        "final_diagnosis_snippets": [
+          "These focal neurological deficits are classic for a TIA affecting the left cerebral hemisphere.",
+          "- **Investigations:** CT angiography of head and neck reveals an 80% stenosis of the left internal carotid artery without intracranial hemorrhage, confirming significant atherosclerotic narrowing likely responsible for cerebral hypoperfusion or embolism causing the TIA."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 66-year-old man presents with a 1-hour history of sudden right arm weakness, slurred speech, and right leg weakness that resolved within 30 minutes.",
+    "full_case_details": "A 66-year-old man presents to the emergency department for a 1-hour history of right arm weakness. He was having breakfast this morning when his right arm suddenly became weak, causing him to drop his coffee mug. He also noticed that he was slurring his speech and had some additional weakness in his right leg. He had no symptoms prior to the onset of the weakness and noted no other unusual phenomena. These symptoms lasted for about 30 minutes, but they resolved completely by the time he arrived at the emergency department. His medical history is notable for hypertension and hyperlipidemia, but he does not receive close follow-up from a primary care physician for these conditions. The patient currently is not taking any medications. His pulse is 75/min, the blood pressure is 160/95 mm Hg, and the respiratory rate is 14/min. Physical exam is remarkable for a high-pitched sound heard on auscultation of the neck, the remainder of the exam, including a complete neurological exam, is entirely unremarkable. CT angiography of the head and neck shows no active hemorrhage and 80% stenosis of the left internal carotid artery.",
+    "ground_truth": "Carotid endarterectomy"
+  }
+}

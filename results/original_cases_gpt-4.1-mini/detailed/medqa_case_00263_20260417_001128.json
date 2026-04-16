@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00263",
+  "timestamp": "2026-04-17T00:10:57.621385",
+  "source_case_file": "cases\\original_cases\\medqa_case_00263.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Vandetanib",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- Carcinoid Syndrome  \n  - Probability: 40%  \n  - Supporting evidence: Frequent flushing, fatigue, depression, sudden onset of shortness of breath; these symptoms can result from serotonin and other vasoactive substances secreted by carcinoid tumors.\n\n- Pulmonary Embolism (PE)  \n  - Probability: 30%  \n  - Supporting evidence: Sudden shortness of breath is a hallmark of PE; chronic symptoms like fatigue and depression may reflect underlying chronic illness or post-PE syndrome; flushing is less typical but can sometimes be seen with hypoxia or neuroendocrine tumors.\n\n- Chronic Heart Failure with Possible Neuroendocrine Tumor  \n  - Probability: 20%  \n  - Supporting evidence: Fatigue and shortness of breath are classic symptoms; flushing can occasionally occur in certain cardiac conditions or secondary to neuroendocrine tumors affecting the heart or lungs.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed history: onset, duration, triggers of flushing; associated gastrointestinal symptoms (diarrhea, abdominal pain); cardiac or respiratory history.  \n- Physical examination: signs of heart failure, skin changes, wheezing.  \n- Laboratory tests: 24-hour urinary 5-HIAA, serum chromogranin A, cardiac biomarkers, D-dimer.  \n- Imaging studies: Chest CT with contrast to evaluate for PE and pulmonary or mediastinal masses; echocardiogram.  \n- Pulmonary function tests and possibly somatostatin receptor scintigraphy or PET scan if carcinoid syndrome is suspected.",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Chest CT with contrast (CT pulmonary angiography)  \nb) 24-hour urinary 5-HIAA  \nc) Echocardiogram\n\n2. Rationale:\n\na) Chest CT with contrast:  \n- Priority #1 test for sudden onset shortness of breath, important to rule in or out pulmonary embolism, which is potentially life-threatening and requires urgent treatment.  \n- Also allows assessment for pulmonary or mediastinal masses suggestive of carcinoid tumors or other malignancies that could explain symptoms.  \n- Non-invasive and widely available, with relatively rapid results.\n\nb) 24-hour urinary 5-HIAA:  \n- Biochemical marker specific and sensitive for carcinoid syndrome due to serotonin secretion.  \n- Confirming carcinoid syndrome is critical given the flushing, fatigue, and depression symptoms.  \n- A positive test guides further localization and therapy.  \n- Cost-effective screening test compared to imaging like somatostatin receptor scans.\n\nc) Echocardiogram:  \n- Evaluates cardiac function to assess for chronic heart failure, which can explain fatigue and shortness of breath.  \n- Also screens for carcinoid heart disease if carcinoid syndrome is confirmed or suspected, which affects prognosis and management.  \n- Non-invasive, relatively low cost, and widely available.\n\n3. Priority Ranking:\n\n1) Chest CT with contrast – highest priority, to urgently assess for PE and possible tumor masses.  \n2) 24-hour urinary 5-HIAA – next priority, to biochemically confirm suspected carcinoid syndrome.  \n3) Echocardiogram – third priority, to evaluate cardiac function and presence of carcinoid heart disease.\n\nThis sequence balances urgency of diagnosis, cost-effectiveness, and the ability to narrow the differential diagnosis efficiently. Depending on initial test results, further specialized imaging (e.g., somatostatin receptor PET) can be considered.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Medullary thyroid carcinoma (MTC) with metastatic disease to the lung and probable systemic symptoms due to hormone secretion (likely calcitonin-related or associated with carcinoid syndrome-like symptoms).\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - Sudden onset shortness of breath (likely from pulmonary metastases).\n     - Six months of fatigue and depression.\n     - Frequent flushing episodes, initially attributed to menopausal symptoms but suggestive of hormonal syndrome.\n\n   - **Physical Examination:**\n     - Palpable, firm, non-tender thyroid nodule (2.5 cm) in the left lobe with cervical lymphadenopathy.\n   \n   - **Investigations:**\n     - CT showing multiple nodules in the left lung, consistent with metastatic disease.\n     - Fine needle aspiration cytology of the thyroid nodule highly suggestive of thyroid carcinoma.\n     - Markedly elevated basal serum calcitonin of 620 pg/mL (normal <10 pg/mL), highly specific for medullary thyroid carcinoma.\n     - Post-thyroidectomy, worsening flushing and diarrhea indicate persistent or progressive hormone secretion from residual or metastatic disease.\n\n3. **Disease Staging/Severity:**\n   - Medullary thyroid carcinoma is staged according to AJCC TNM classification.\n   - Presence of:\n     - Primary tumor >2 cm (T2 or higher depending on local invasion).\n     - Regional cervical lymph node involvement (N1).\n     - Distant metastases to lung nodules (M1).\n   - This corresponds to stage IV disease, indicating advanced/metastatic MTC.\n\n4. **Treatment Recommendations:**\n   - Initial treatment with total thyroidectomy and appropriate lymph node dissection (already performed).\n   - Since distant metastases are present, systemic therapy is necessary:\n     - Tyrosine kinase inhibitors (e.g., vandetanib, cabozantinib) approved for advanced/metastatic medullary thyroid carcinoma.\n   - Symptomatic treatment for flushing and diarrhea:\n     - Somatostatin analogs (e.g., octreotide) may reduce neuroendocrine symptoms.\n   - Regular monitoring of serum calcitonin and carcinoembryonic antigen (CEA) levels.\n   - Pulmonary metastases monitoring and palliative interventions if needed.\n   - Genetic counseling to evaluate for RET proto-oncogene mutations and screen family members for inherited forms of MTC (e.g., MEN 2).\n\n5. **Prognosis Assessment:**\n   - Prognosis depends on the stage at diagnosis.\n   - Locally advanced or metastatic MTC (stage IV) has a poorer prognosis.\n   - Five-year survival rates decline significantly with distant metastases (~40%).\n   - Persistent symptoms and biochemical markers post-thyroidectomy indicate active disease.\n   - Targeted therapies can improve symptoms and progression-free survival but are rarely curative in metastatic disease.\n   - Follow-up and supportive care are crucial to maintaining quality of life.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies medullary thyroid carcinoma (MTC) with metastatic spread to the lungs, supported by clinical symptoms, imaging, cytology, and elevated calcitonin levels. The diagnosis acknowledges the paraneoplastic hormonal syndrome representing flushing and diarrhea, which is typical for MTC. The disease staging, treatment recommendations (including the use of vandetanib and related tyrosine kinase inhibitors), and prognosis discussion are all appropriate and consistent with current standards of care. This aligns well with the ground truth diagnosis of vandetanib use (a treatment approved for advanced MTC), matching the clinical scenario and management plan precisely.\n\n3. Strengths of AI diagnosis:\n- Thorough integration of history, physical exam, imaging, cytology, and biochemical markers leading to a confident diagnosis.\n- Correct identification of metastatic disease and appropriate staging language.\n- Inclusion of targeted systemic therapy (vandetanib) consistent with the diagnosis.\n- Attention to symptomatic management (somatostatin analogs) and genetic counseling.\n- Detailed prognosis assessment that reflects the clinical reality of metastatic MTC.\n- Use of recognized clinical guidelines and pathophysiological understanding.\n\n4. Weaknesses:\n- Minor detail: The AI might have slightly over-interpreted the flushing as \"carcinoid syndrome-like\"; while such symptoms are common in MTC due to hormone secretion, carcinoid syndrome is classically related to serotonin-secreting neuroendocrine tumors rather than MTC per se. However, this does not detract significantly from diagnostic accuracy.\n- No explicit mention of CEA levels values though recommending monitoring, which could add clarity.\n- Overall, no clinically significant weaknesses to impact diagnostic accuracy or treatment recommendation.",
+  "token_usage": {
+    "hypothesis": 431,
+    "test_chooser": 817,
+    "final_diagnosis": 886,
+    "judge": 1084,
+    "total": 3218
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan shows multiple nodules in her left lung.",
+          "A thyroidectomy is performed but the patient presents again to the ER with flushing and diarrhea within 6 weeks."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Frequent flushing, fatigue, depression, sudden onset of shortness of breath; these symptoms can result from serotonin and other vasoactive substances secreted by carcinoid tumors.",
+          "- Supporting evidence: Sudden shortness of breath is a hallmark of PE; chronic symptoms like fatigue and depression may reflect underlying chronic illness or post-PE syndrome; flushing is less typical but can sometimes be seen with hypoxia or neuroendocrine tumors."
+        ],
+        "test_chooser_snippets": [
+          "a) Chest CT with contrast (CT pulmonary angiography)  \nb) 24-hour urinary 5-HIAA  \nc) Echocardiogram",
+          "a) Chest CT with contrast:  \n- Priority #1 test for sudden onset shortness of breath, important to rule in or out pulmonary embolism, which is potentially life-threatening and requires urgent treatment."
+        ],
+        "final_diagnosis_snippets": [
+          "- CT showing multiple nodules in the left lung, consistent with metastatic disease.",
+          "- Post-thyroidectomy, worsening flushing and diarrhea indicate persistent or progressive hormone secretion from residual or metastatic disease."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 54-year-old woman presents with sudden shortness of breath, 6 months of fatigue, depression, and frequent flushing.",
+    "full_case_details": "A 54-year-old woman presents to the emergency department with sudden shortness of breath. A CT scan shows multiple nodules in her left lung. She reports that for the past 6 months, she has been feeling tired and depressed. She also has frequently felt flushed, which she presumed is a symptom of getting closer to menopause. On physical examination, a nodule with a size of 2.5 cm is palpable in the left lobe of the thyroid gland; the nodule is firm and non-tender. Cervical lymphadenopathy is present. Cytology obtained by fine needle aspiration indicates a high likelihood of thyroid carcinoma. Laboratory findings show a serum basal calcitonin of 620 pg/mL. A thyroidectomy is performed but the patient presents again to the ER with flushing and diarrhea within 6 weeks.",
+    "ground_truth": "Vandetanib"
+  }
+}

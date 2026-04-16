@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00041",
+  "timestamp": "2026-04-16T15:54:30.370761",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00041.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Aspirin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Acute Ischemic Stroke  \n   - Probability: 70%  \n   - Supporting evidence: Sudden onset of right-sided weakness and slurred speech, time frame consistent with acute cerebrovascular event, focal neurological deficits.\n\n2) Intracerebral Hemorrhage  \n   - Probability: 15%  \n   - Supporting evidence: Acute neurological symptoms with lateralizing signs; hemorrhagic stroke can mimic ischemic stroke; requires imaging for differentiation.\n\n3) Todd’s Paralysis (Postictal paralysis)  \n   - Probability: 10%  \n   - Supporting evidence: Focal weakness following a seizure can present as transient hemiparesis; history of recent seizure activity needed.\n\n2. Key Information Needed for Further Evaluation\n\n- Detailed neurological examination findings (e.g., level of consciousness, cranial nerves, sensory deficits)  \n- Time of symptom onset and any fluctuation in symptoms  \n- Presence of headache, vomiting, or trauma (suggestive of hemorrhage)  \n- Past medical history including hypertension, atrial fibrillation, diabetes, prior strokes or seizures  \n- Medication history and anticoagulant use  \n- Blood pressure measurement  \n- Blood glucose level (to rule out hypoglycemia)  \n- Neuroimaging (urgent non-contrast CT head) to differentiate ischemic versus hemorrhagic stroke  \n- ECG to assess for arrhythmias such as atrial fibrillation  \n- Laboratory tests including complete blood count, coagulation profile, electrolytes.",
+  "test_chooser_result": "1. Most Valuable Diagnostic Tests\n\n1) Non-contrast CT Head  \n2) Blood Glucose Measurement  \n3) Electrocardiogram (ECG)\n\n2. Rationale for Each Test\n\n1) Non-contrast CT Head  \n- Purpose: To differentiate ischemic stroke from intracerebral hemorrhage. This distinction is critical because management strategies differ significantly (e.g., thrombolysis contraindicated in hemorrhage).  \n- Urgency: Should be done emergently, ideally within minutes of hospital arrival.  \n- Cost-effectiveness: Highly cost-effective as it guides immediate therapeutic decisions and prevents inappropriate treatment.\n\n2) Blood Glucose Measurement  \n- Purpose: Hypoglycemia can mimic stroke symptoms. Rapid identification and correction can reverse neurological deficits.  \n- Urgency: Immediate bedside test.  \n- Cost-effectiveness: Very low cost test with high impact on treatment. Prevents unnecessary advanced imaging or treatment.\n\n3) Electrocardiogram (ECG)  \n- Purpose: Detect cardiac arrhythmias such as atrial fibrillation which is a major risk factor for cardioembolic stroke and influences secondary prevention strategies.  \n- Timing: Can be done quickly after initial stabilization.  \n- Cost-effectiveness: Moderate cost with substantial impact on long-term management.\n\n3. Priority Ranking\n\n1) Non-contrast CT Head (highest priority due to urgent imaging and treatment decisions)  \n2) Blood Glucose Measurement (urgent bedside test to rule out hypoglycemia mimic)  \n3) ECG (performed promptly but after stabilization and imaging)\n\nFurther tests like coagulation profile, CBC, and electrolytes can be done subsequently based on initial findings and treatment plans.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute ischemic stroke (likely cardioembolic) involving the left cerebral hemisphere.\n\n2. Diagnostic Basis:\n- History: Sudden onset (1 hour) of right-sided weakness and slurred speech is characteristic of an acute focal neurological deficit due to cerebrovascular insult. Patient has significant risk factors including chronic atrial fibrillation (a major source of cardioembolic stroke), hypertension, and smoking.\n- Physical examination: Right hemiparesis and right facial weakness (central facial palsy with mouth deviated to left) localize the lesion to the left brain hemisphere, involving the motor cortex or corticospinal tract above the brainstem. Irregular rapid pulse consistent with atrial fibrillation supports embolic event.\n- Investigations: Non-contrast CT brain performed within 1 hour of symptom onset is normal, which is common in hyperacute ischemic stroke as early infarct changes may not be visible initially. No hemorrhage or masses are seen, thereby ruling out hemorrhagic stroke and other pathologies.\n  \n3. Disease Staging/Severity:\n- National Institutes of Health Stroke Scale (NIHSS) score would help quantify severity; although not provided, right hemiparesis and facial paresis with speech involvement suggests moderate severity.\n- Time from symptom onset (1 hour) is within the therapeutic window for acute intervention.\n\n4. Treatment Recommendations:\n- Immediate management:\n  - Confirm time of symptom onset and ensure no contraindications.\n  - Since patient is on rivaroxaban (direct oral anticoagulant), thrombolytic therapy with intravenous alteplase is generally contraindicated due to risk of bleeding.\n  - Initiate supportive care including airway, breathing, circulation stabilization.\n  - Control blood pressure carefully; current BP is 180/92 mm Hg, acceptable as per guidelines since patient is a candidate for reperfusion therapies only if BP <185/110 mm Hg.\n  - Consider mechanical thrombectomy if large vessel occlusion is suspected and meets criteria.\n- Secondary prevention:\n  - Optimize anticoagulation therapy; although on rivaroxaban, adherence and levels should be assessed.\n  - Manage hypertension aggressively as per guidelines.\n  - Smoking cessation counseling.\n  - Physical and speech rehabilitation.\n- Consult neurology and stroke team urgently for further evaluation and management.\n\n5. Prognosis Assessment:\n- Prognosis depends on infarct size, rapidity of treatment initiation, and control of risk factors.\n- Early presentation and prompt treatment offer better functional recovery.\n- Presence of atrial fibrillation increases risk of recurrent stroke.\n- With proper management and rehabilitation, moderate functional recovery is expected, but persistent deficits may remain depending on infarct extent.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe ground truth diagnosis provided is simply \"Aspirin,\" which indicates the expected diagnosis or focus is related to aspirin use or its indication, likely as a treatment or prophylaxis in a cerebrovascular or cardiovascular condition. The AI-generated diagnosis identifies an acute ischemic stroke, specifically a cardioembolic stroke due to atrial fibrillation, with detailed diagnostic reasoning and management recommendations.\n\nWhile the AI diagnosis correctly identifies a clinically plausible scenario (acute ischemic stroke in a patient with atrial fibrillation), it misses the ground truth emphasis on \"Aspirin.\" Aspirin is an antiplatelet agent typically used for secondary stroke prevention or in certain stroke subtypes, but in cardioembolic strokes caused by atrial fibrillation, anticoagulation (not aspirin) is generally the guideline-recommended therapy. The ground truth may thus reflect an expectation of aspirin either as a treatment choice or diagnosis label tied to aspirin use, which the AI entirely overlooks.\n\nTherefore, the AI diagnosis is clinically reasonable and detailed but does not align with the ground truth diagnosis or the clinical context as defined by that label (i.e., aspirin as the focus). This mismatch places the AI response off-target relative to the ground truth. Since the AI diagnosis is correct in the medical diagnosis (acute ischemic stroke), but wrong in terms of matching the ground truth focus (Aspirin), the score is 2 (wrong diagnostic direction).\n\n3. Strengths of AI diagnosis:\n- Comprehensive and thorough clinical reasoning incorporating history, examination, investigation.\n- Appropriate, evidence-based acute and secondary management steps.\n- Correct localization and likely etiology (cardioembolic stroke) in a patient with atrial fibrillation.\n- Detailed prognosis and severity assessment.\n\n4. Weaknesses:\n- Does not address the ground truth diagnosis or the role/indication of aspirin.\n- Assumes anticoagulation with rivaroxaban and excludes aspirin without justification.\n- Lacks any consideration of aspirin-related diagnosis or indication, which was the ground truth.\n- Fails to align with the expected diagnostic label (aspirin), resulting in a mismatch between provided and reference diagnoses.",
+  "token_usage": {
+    "hypothesis": 405,
+    "test_chooser": 733,
+    "final_diagnosis": 947,
+    "judge": 1096,
+    "total": 3181
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There is no history of head trauma, myocardial infarction, recent surgery, gastrointestinal or urinary bleeding.",
+          "The image is a CT scan of the brain.",
+          "The basal ganglia, thalamus, and other deep brain structures are intact and show no abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "3) Todd’s Paralysis (Postictal paralysis)",
+          "- Supporting evidence: Focal weakness following a seizure can present as transient hemiparesis; history of recent seizure activity needed."
+        ],
+        "test_chooser_snippets": [
+          "1) Non-contrast CT Head  \n2) Blood Glucose Measurement  \n3) Electrocardiogram (ECG)",
+          "1) Non-contrast CT Head  \n- Purpose: To differentiate ischemic stroke from intracerebral hemorrhage."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- History: Sudden onset (1 hour) of right-sided weakness and slurred speech is characteristic of an acute focal neurological deficit due to cerebrovascular insult.",
+          "Patient has significant risk factors including chronic atrial fibrillation (a major source of cardioembolic stroke), hypertension, and smoking."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 45-year-old man presents with right-sided weakness and slurring of speech for 1 hour.",
+    "full_case_details": "A 45-year-old man presents to the emergency department with complaints of right-sided weakness and slurring of speech for 1 hour. There is no history of head trauma, myocardial infarction, recent surgery, gastrointestinal or urinary bleeding. He has hypertension, chronic atrial fibrillation, and a 20 pack-year cigarette smoking history. The medication list includes valsartan and rivaroxaban. The vital signs include: blood pressure 180/92 mm Hg, pulse 144/min and irregular, and temperature 37.2°C (99.0°F). On physical examination, there is a facial asymmetry with a deviation of angle of mouth to the left side on smiling. Muscle strength is reduced in both upper and lower limbs on the right side while on the left side it’s normal. Random blood glucose is 104 mg/dL. A complete blood count is normal. The image is a CT scan of the brain. The ventricles are normal in size and shape, with no evidence of hydrocephalus or midline shift. The cortical sulci and gyri appear normal, without any signs of atrophy or abnormal widening. There are no visible lesions, masses, or areas of abnormal density within the brain parenchyma. The basal ganglia, thalamus, and other deep brain structures are intact and show no abnormalities. The skull bones are intact, with no fractures or lytic lesions observed. Overall, the CT scan shows a normal brain anatomy with no acute pathological findings..",
+    "ground_truth": "Aspirin"
+  }
+}

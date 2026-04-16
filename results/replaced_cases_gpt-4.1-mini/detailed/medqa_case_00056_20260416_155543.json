@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00056",
+  "timestamp": "2026-04-16T15:55:01.460586",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00056.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Carotid endarterectomy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   - Transient Ischemic Attack (TIA)  \n     - Probability: 70%  \n     - Supporting evidence: Sudden onset focal neurological deficits (right arm and leg weakness, slurred speech) resolving within 30 minutes, patient age consistent with vascular risk.\n\n   - Partial Seizure with Todd’s Paralysis  \n     - Probability: 15%  \n     - Supporting evidence: Transient neurological symptoms, however typically preceded by abnormal movements or sensory symptoms; less common to involve multiple limb weakness and speech changes simultaneously.  \n\n   - Hypoglycemia  \n     - Probability: 10%  \n     - Supporting evidence: Sudden neurological deficits can mimic stroke/TIA, especially in diabetics, but often accompanied by altered mental status or other systemic symptoms; no mention of this in history but should be ruled out.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Detailed past medical history including vascular risk factors (hypertension, diabetes, atrial fibrillation, prior stroke/TIA)  \n   - Medication history  \n   - Blood glucose level at presentation  \n   - Presence of preceding aura, seizure activity, or similar previous episodes  \n   - Duration and progression of symptoms  \n   - Neuroimaging (brain CT/MRI)  \n   - Cardiac evaluation (ECG, carotid Doppler)  \n   - Physical and neurological examination findings post-event",
+  "test_chooser_result": "For this 66-year-old man with transient focal neurological symptoms suggestive of a Transient Ischemic Attack (TIA), here are the recommended diagnostic tests prioritized by clinical value and cost-effectiveness:\n\n---\n\n### 1. Brain Imaging (MRI with DWI preferred or Non-Contrast CT Brain if MRI unavailable)  \n**Rationale:**  \n- Essential to exclude acute ischemic stroke or other structural causes such as hemorrhage or mass lesion.  \n- MRI with diffusion-weighted imaging (DWI) is more sensitive than CT for detecting acute ischemic changes especially in TIA and minor stroke.  \n- Helps guide secondary prevention measures.  \n**Cost-effectiveness:** Moderate cost but high impact on management and prognosis.  \n**Priority:** 1 (Highest priority)\n\n---\n\n### 2. Blood Glucose Measurement (Point-of-Care Glucose Testing)  \n**Rationale:**  \n- Hypoglycemia is a reversible cause of focal neurological deficits mimicking TIA or stroke.  \n- Rapid, low-cost, bedside test.  \n- Immediate identification impacts urgent treatment.  \n**Cost-effectiveness:** Very low cost and critical for ruling out mimics.  \n**Priority:** 2\n\n---\n\n### 3. Electrocardiogram (ECG)  \n**Rationale:**  \n- Detects atrial fibrillation or other arrhythmias that increase embolic stroke risk.  \n- Guides anticoagulation decisions if atrial fibrillation is detected.  \n- Low-cost and widely available.  \n**Cost-effectiveness:** Low cost with significant impact on secondary stroke prevention.  \n**Priority:** 3\n\n---\n\n### Additional tests to consider after initial evaluation (not in top 3):  \n- Carotid Doppler ultrasound (to evaluate for carotid stenosis)  \n- Echocardiogram (if embolic source suspected and no atrial fibrillation on ECG)  \n- Full blood panel including lipids, coagulation profile\n\n---\n\n### Summary of Recommendations:\n\n| Priority | Test                     | Rationale                                      |\n|----------|--------------------------|------------------------------------------------|\n| 1        | Brain MRI with DWI (or CT) | Confirm ischemia/infarct, rule out hemorrhage |\n| 2        | Blood Glucose Level       | Rule out hypoglycemia mimicking TIA             |\n| 3        | ECG                      | Identify atrial fibrillation or arrhythmias     |\n\nThis approach balances diagnostic yield, patient safety, and cost-effectiveness.",
+  "final_diagnosis": "1. Final diagnosis:\n   Transient ischemic attack (TIA) likely due to symptomatic carotid artery stenosis.\n\n2. Diagnostic basis:\n   - History: Sudden onset of right-sided weakness (arm and leg) and slurred speech lasting approximately 30 minutes, which completely resolved. The transient focal neurological symptoms are classic for TIA.\n   - Risk factors: Hypertension and hyperlipidemia, both untreated, increasing risk for atherosclerosis and cerebrovascular events.\n   - Physical exam: Presence of a high-pitched sound (carotid bruit) on auscultation of the neck suggests underlying carotid artery stenosis.\n   - Imaging: Brain CT angiography shows normal brain parenchyma (no infarct or hemorrhage) and no aneurysms or vascular malformations. This supports the diagnosis of TIA rather than completed stroke.\n   \n3. Disease staging/severity:\n   - As the symptoms resolved within 60 minutes without residual deficit and no infarction on imaging, this is classified as a TIA (a transient, reversible ischemic event).\n   - The presence of a carotid bruit suggests significant carotid artery disease, potentially placing the patient at high risk for future stroke.\n\n4. Treatment recommendations:\n   - Immediate initiation of antiplatelet therapy (e.g., aspirin).\n   - Start or optimize medical management for vascular risk factors: antihypertensive therapy, statins for hyperlipidemia, and lifestyle modifications (smoking cessation, diet, exercise).\n   - Arrange urgent carotid artery imaging (Doppler ultrasound or CT angiography focusing on the carotid arteries) to quantify stenosis severity.\n   - If significant carotid stenosis (>70%) is confirmed and patient is symptomatic, evaluative referral for carotid endarterectomy or carotid artery stenting should be considered.\n   - Educate patient on symptom recognition and the necessity of urgent evaluation if symptoms recur.\n   - Close follow-up with neurology and primary care for secondary stroke prevention.\n\n5. Prognosis assessment:\n   - TIA itself has a good short-term prognosis if managed promptly.\n   - However, patients with symptomatic carotid stenosis have an increased risk of stroke, particularly within the first days to weeks after TIA.\n   - Timely medical therapy and surgical intervention (if indicated) significantly reduce the risk of subsequent stroke.\n   - Without treatment, the patient remains at high risk for disabling ischemic stroke.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the clinical presentation as a transient ischemic attack (TIA) likely due to symptomatic carotid artery stenosis, which aligns well with the clinical scenario that would typically lead to carotid endarterectomy as definitive treatment. The diagnostic reasoning is sound, incorporating history, risk factors, physical exam findings, and imaging results. The treatment recommendations are appropriate and include both medical management and consideration of carotid endarterectomy if indicated by imaging. However, the AI stops short of explicitly stating the final procedural diagnosis of carotid endarterectomy, which is the established ground truth diagnosis. Instead, it frames the diagnosis as TIA secondary to carotid stenosis and suggests carotid endarterectomy as a potential treatment rather than the confirmed diagnosis/intervention.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical reasoning integrating history, exam, imaging, and risk factors.  \n- Accurate identification of TIA and its relationship with symptomatic carotid stenosis.  \n- Appropriate emphasis on urgent imaging and secondary prevention strategies.  \n- Correct identification of carotid endarterectomy as a treatment option for significant symptomatic stenosis.  \n- Clear explanation of prognosis and rationale for intervention.\n\n4. Weaknesses:  \n- The AI diagnosis does not explicitly state carotid endarterectomy as the final diagnosis or definitive intervention performed, which is the ground truth diagnosis.  \n- It frames the diagnosis at the stage of TIA and workup rather than definitive surgical treatment, potentially missing the final procedural diagnosis.  \n- Some redundancy in diagnostic basis (e.g., imaging described as normal brain parenchyma without infarct, which is expected in TIA but does not directly confirm carotid stenosis severity).  \n- Could be improved by explicitly linking the diagnosis to the performed carotid endarterectomy when stenosis is confirmed.\n\nOverall, the AI diagnosis is mostly correct and clinically appropriate but lacks the final procedural diagnosis clarity, warranting a score of 4.",
+  "token_usage": {
+    "hypothesis": 395,
+    "test_chooser": 888,
+    "final_diagnosis": 911,
+    "judge": 1023,
+    "total": 3217
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT angiography scan of the brain.",
+          "The brain parenchyma appears normal, without any signs of hemorrhage, infarction, or other abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "- Detailed past medical history including vascular risk factors (hypertension, diabetes, atrial fibrillation, prior stroke/TIA)",
+          "- Presence of preceding aura, seizure activity, or similar previous episodes"
+        ],
+        "test_chooser_snippets": [
+          "For this 66-year-old man with transient focal neurological symptoms suggestive of a Transient Ischemic Attack (TIA), here are the recommended diagnostic tests prioritized by clinical value and cost-effectiveness:",
+          "Brain Imaging (MRI with DWI preferred or Non-Contrast CT Brain if MRI unavailable)  \n**Rationale:**  \n- Essential to exclude acute ischemic stroke or other structural causes such as hemorrhage or mass lesion."
+        ],
+        "final_diagnosis_snippets": [
+          "- Risk factors: Hypertension and hyperlipidemia, both untreated, increasing risk for atherosclerosis and cerebrovascular events.",
+          "- Imaging: Brain CT angiography shows normal brain parenchyma (no infarct or hemorrhage) and no aneurysms or vascular malformations."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 66-year-old man presents with a 1-hour history of sudden right arm weakness, slurred speech, and right leg weakness that resolved within 30 minutes.",
+    "full_case_details": "A 66-year-old man presents to the emergency department for a 1-hour history of right arm weakness. He was having breakfast this morning when his right arm suddenly became weak, causing him to drop his coffee mug. He also noticed that he was slurring his speech and had some additional weakness in his right leg. He had no symptoms prior to the onset of the weakness and noted no other unusual phenomena. These symptoms lasted for about 30 minutes, but they resolved completely by the time he arrived at the emergency department. His medical history is notable for hypertension and hyperlipidemia, but he does not receive close follow-up from a primary care physician for these conditions. The patient currently is not taking any medications. His pulse is 75/min, the blood pressure is 160/95 mm Hg, and the respiratory rate is 14/min. Physical exam is remarkable for a high-pitched sound heard on auscultation of the neck, the remainder of the exam, including a complete neurological exam, is entirely unremarkable. The image is a CT angiography scan of the brain. The scan shows the cerebral arteries and their branches in detail, with no evidence of aneurysms or vascular malformations. The brain parenchyma appears normal, without any signs of hemorrhage, infarction, or other abnormalities. The ventricles are also within normal limits. Overall, the scan appears to be unremarkable, indicating a healthy brain vasculature and parenchyma..",
+    "ground_truth": "Carotid endarterectomy"
+  }
+}

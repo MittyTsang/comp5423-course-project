@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00227",
+  "timestamp": "2026-04-16T15:57:32.128315",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00227.json",
+  "model": "gpt-4o",
+  "ground_truth": "Pancreatic adenocarcinoma (associated with CA 19-9 marker)",
+  "hypothesis_result": "**Differential Diagnoses:**\n\n1. **Pancreatic Cancer**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** The patient's age, jaundice, weight loss, and upper abdominal pain are classic symptoms of pancreatic cancer, particularly if the tumor is located in the head of the pancreas, causing bile duct obstruction.\n\n2. **Cholangiocarcinoma**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The combination of jaundice, abdominal pain, and weight loss are consistent with cholangiocarcinoma. Biliary obstruction due to a tumor in the bile duct can lead to these symptoms; the age of the patient also aligns with common presentation.\n\n3. **Chronic Pancreatitis**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Recurrent upper abdominal pain, weight loss, and possibly jaundice (due to bile duct compression) are features of chronic pancreatitis. The patient's history and risk factors like alcohol use need consideration.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed history of alcohol use and smoking.\n- Family history of pancreatic or biliary diseases.\n- Laboratory tests: Complete blood count, liver function tests, and CA 19-9 tumor marker.\n- Imaging studies: Abdominal ultrasound or CT scan for structural assessment.\n- Endoscopic ultrasound or MRCP for detailed biliary and pancreatic duct visualization.",
+  "test_chooser_result": "For assessing the patient's condition given the differential diagnoses, the following diagnostic tests are recommended:\n\n1. **CT Scan of the Abdomen**\n   - **Rationale:** A CT scan is highly effective for initial evaluation of upper abdominal masses, particularly pancreatic tumor. It can provide information on tumor size, location, and potential involvement of nearby structures. This test is generally considered cost-effective for its diagnostic yield in pancreatic cancer, which has the highest probability estimate in the differential.\n   - **Priority:** 1\n\n2. **Magnetic Resonance Cholangiopancreatography (MRCP)**\n   - **Rationale:** MRCP is a non-invasive imaging technique that provides detailed visualization of the biliary and pancreatic ducts without the use of ionizing radiation. It can help differentiate between pancreatic cancer and cholangiocarcinoma by showing ductal obstruction or anatomical anomalies. This is crucial for narrowing down the differential as it offers precise information about biliary structures involved.\n   - **Priority:** 2\n\n3. **CA 19-9 Tumor Marker**\n   - **Rationale:** CA 19-9 is a serum tumor marker that is often elevated in pancreatic cancer and can also rise in cholangiocarcinoma, making it useful for supporting the presence of malignancy. While not specific, it can serve as a supplementary test to suggest likelihood of malignancy when interpreted along with imaging studies.\n   - **Priority:** 3\n\nThese tests provide a comprehensive approach to distinguishing between the differential diagnoses, with CT scan and MRCP offering critical imaging data, and CA 19-9 aiding in the clinical assessment of malignancy. Cost-effectiveness is considered with methods that give maximal diagnostic data relative to the probability and implications of each condition.",
+  "final_diagnosis": "**Final Diagnosis:**\nConsidering the patient's presentation and test results, the most likely diagnosis is a malignant obstruction of the biliary tract due to pancreatic cancer, specifically in the head of the pancreas.\n\n**Diagnostic Basis:**\n\n- **History:** \n  - Jaundice: Yellowing of the skin indicates elevated bilirubin levels.\n  - Upper abdominal pain: Common in pancreatic conditions.\n  - Weight loss: Indicative of a potential malignancy.\n  - Type 2 diabetes mellitus and a 40-pack-year smoking history enhance the risk of pancreatic cancer.\n  \n- **Physical Exam:** \n  - Mild jaundice: Correlates with elevated bilirubin levels.\n  - Palpable gallbladder (Courvoisier's sign): Suggests an obstruction due to malignancy rather than gallstones.\n\n- **Investigations:**\n  - Laboratory Findings: \n    - Elevated total bilirubin (13 mg/dL) and direct bilirubin (10 mg/dL) suggest cholestatic jaundice.\n    - Elevated alkaline phosphatase (560 IU/L) is indicative of biliary obstruction.\n  - Imaging (CT scan of the abdomen):\n    - Absence of masses in the liver, spleen, or kidneys.\n    - The lack of free air or abnormal fluid collection rules out gastrointestinal perforation.\n    - Imagining may not always detect pancreatic masses, especially small lesions.\n\n**Disease Staging/Severity:**\nPancreatic cancer staging would require additional imaging, such as an MRI or Endoscopic Ultrasound (EUS), and possible biopsy for histological confirmation. Staging typically follows the TNM classification: Tumor size and local invasion, Node involvement, Metastasis presence.\n\n**Treatment Recommendations:**\n1. **Surgical Consultation:** For evaluation of resectability, consider Whipple procedure if localized and operable, especially given no visible metastasis in the CT scan.\n2. **Oncology Referral:** For consideration of chemotherapy or radiation therapy if non-resectable, based upon staging outcomes.\n3. **Palliative Care:** Management focused on symptom relief (pain control), nutritional support, and addressing jaundice via stenting if necessary.\n\n**Prognosis Assessment:**\nThe prognosis for pancreatic cancer can be poor, depending on the stage at diagnosis. Early-stage, resectable tumors have a better prognosis compared to advanced or metastatic cases. However, due to the typical late presentation and aggressive nature, overall survival rates remain low. Treatment can sometimes improve quality of life and extend survival, but the focus often remains on palliative care.",
+  "judge_evaluation": "1. **Score:** 4 - Mostly correct, minor details differ\n\n2. **Justification:**\n   The AI-generated diagnosis aligns closely with the ground truth diagnosis of pancreatic adenocarcinoma associated with the CA 19-9 marker. The AI correctly identifies the classic symptoms, risk factors, and imaging findings consistent with pancreatic cancer, especially involving the head of the pancreas. The diagnosis of a malignant obstruction due to pancreatic cancer is appropriate given the patient's clinical presentation and laboratory findings. Minor details that could enhance precision include explicit mention of elevated CA 19-9 levels, which are typically used as a tumor marker in pancreatic cancer, if they were part of the diagnostic consideration.\n\n3. **Strengths of AI Diagnosis:**\n   - **Symptom Correlation:** Correctly associates symptoms like jaundice, abdominal pain, and weight loss with pancreatic malignancy.\n   - **Risk Factor Analysis:** Appropriately notes the risk increase due to smoking and type 2 diabetes mellitus.\n   - **Physical Exam and Imaging:** Insightfully correlates Courvoisier's sign and laboratory results with the likelihood of a malignant cause for biliary obstruction.\n   - **Treatment and Prognosis:** Provides a thorough and reasonable plan for treatment consideration, including surgical and oncological consultations, and appropriately mentions the prognosis.\n\n4. **Weaknesses:**\n   - **CA 19-9 Marker:** The specific mention of this tumor marker could have strengthened the connection to pancreatic adenocarcinoma since the ground truth diagnosis included it.\n   - **Additional Diagnostic Steps:** While the AI mentions CT's limitations, the emphasis could be stronger on obtaining CA 19-9 levels and further imaging (e.g., MRI or EUS) as crucial for confirming the diagnosis and staging.\n   - **Detailed Staging Insight:** Although the need for further staging is acknowledged, providing more detailed insights on staging implications based on potential findings rather than just listing the TNM parameters could be beneficial.",
+  "token_usage": {
+    "hypothesis": 386,
+    "test_chooser": 733,
+    "final_diagnosis": 871,
+    "judge": 1045,
+    "total": 3035
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Laboratory findings are significant for the following: Total bilirubin 13 mg/dL, Direct bilirubin: 10 mg/dL, Alkaline phosphatase (ALP): 560 IU/L.",
+          "The image is a CT scan of the abdomen.",
+          "The bowel loops show no signs of obstruction or abnormal distension."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The patient's age, jaundice, weight loss, and upper abdominal pain are classic symptoms of pancreatic cancer, particularly if the tumor is located in the head of the pancreas, causing bile duct obstruction.",
+          "Biliary obstruction due to a tumor in the bile duct can lead to these symptoms; the age of the patient also aligns with common presentation."
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Abdomen**",
+          "- **Rationale:** A CT scan is highly effective for initial evaluation of upper abdominal masses, particularly pancreatic tumor."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:**\nConsidering the patient's presentation and test results, the most likely diagnosis is a malignant obstruction of the biliary tract due to pancreatic cancer, specifically in the head of the pancreas.",
+          "- Palpable gallbladder (Courvoisier's sign): Suggests an obstruction due to malignancy rather than gallstones."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 62-year-old man presents with jaundice, intermittent upper abdominal pain, and weight loss over several months.",
+    "full_case_details": "A 62-year-old man presents with “yellowing” of the skin. He says he has been having intermittent upper abdominal pain, which is relieved by Tylenol. He also recalls that he has lost some weight over the past several months but can not quantify the amount. His past medical history is significant for type 2 diabetes mellitus. He reports a 40-pack-year smoking history. The patient is afebrile and vital signs are within normal limits. Physical examination reveals mild jaundice and a palpable gallbladder. Laboratory findings are significant for the following: Total bilirubin 13 mg/dL, Direct bilirubin: 10 mg/dL, Alkaline phosphatase (ALP): 560 IU/L. The image is a CT scan of the abdomen. The liver, spleen, and kidneys are visible with normal radiodensity. No abnormal masses or lesions are observed in these organs. The abdominal aorta and inferior vena cava appear normal without any signs of aneurysm or thrombosis. The bowel loops show no signs of obstruction or abnormal distension. There is no evidence of free air or fluid in the peritoneal cavity. The vertebral column appears intact with no fractures or deformities..",
+    "ground_truth": "Pancreatic adenocarcinoma (associated with CA 19-9 marker)"
+  }
+}

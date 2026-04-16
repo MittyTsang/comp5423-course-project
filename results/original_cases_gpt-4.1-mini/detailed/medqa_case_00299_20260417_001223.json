@@ -1,0 +1,69 @@
+{
+  "case_id": "medqa_case_00299",
+  "timestamp": "2026-04-17T00:11:49.676460",
+  "source_case_file": "cases\\original_cases\\medqa_case_00299.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "使用含 oxaliplatin/fluorouracil/leucovorin 的處方進行輔助性化學治療",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Colorectal adenocarcinoma  \n- Probability: 70%  \n- Supporting evidence: Age 60, presence of anemia indicating possible chronic blood loss, identification of tumor in ascending colon on colonoscopy which is the common site for colorectal carcinoma.\n\n2) Colonic lymphoma  \n- Probability: 15%  \n- Supporting evidence: Tumor in colon may represent primary or secondary lymphoma; however, less common than adenocarcinoma; anemia may result from tumor infiltration.\n\n3) Benign colonic polyp with secondary bleeding (e.g., tubulovillous adenoma with high-grade dysplasia)  \n- Probability: 10%  \n- Supporting evidence: Polyps can cause occult bleeding leading to anemia; may appear as mass-like lesion, though less likely large tumor in ascending colon causing significant anemia.\n\n2. Key Information Needed for Further Evaluation  \n- Histopathological biopsy results of the tumor  \n- Complete blood count including iron studies to assess anemia type  \n- Imaging studies (CT abdomen/pelvis) to evaluate local invasion and metastasis  \n- Tumor markers (e.g., CEA)  \n- Patient’s symptoms: weight loss, bowel habit changes, melena or hematochezia  \n- Past medical and family history of colorectal cancer or polyps",
+  "test_chooser_result": "Based on the case and differential diagnoses, here are the recommended diagnostic tests prioritized by clinical value and cost-effectiveness:\n\n---\n\n### 1. Tumor Biopsy with Histopathological Examination  \n**Rationale:**  \n- Definitive diagnosis relies on tissue pathology; distinguishes adenocarcinoma, lymphoma, or benign polyp.  \n- Morphology and immunohistochemistry can classify tumor type and grade, guiding treatment.\n\n**Priority:** #1 (Most critical for diagnosis and treatment planning)\n\n---\n\n### 2. Complete Blood Count (CBC) including Iron Studies  \n**Rationale:**  \n- Confirms anemia type (iron deficiency from chronic bleeding vs. anemia of chronic disease).  \n- Helps assess severity and guides supportive care.\n\n**Priority:** #2 (Inexpensive, informative about systemic impact)\n\n---\n\n### 3. Contrast-enhanced CT Scan of Abdomen and Pelvis  \n**Rationale:**  \n- Evaluates local tumor extension, lymph node involvement, and distant metastasis.  \n- Essential for staging colorectal cancer or other malignancies.  \n- Influences surgical and oncologic management decisions.\n\n**Priority:** #3 (Critical for staging but more costly; done after tissue diagnosis)\n\n---\n\n### Other tests like tumor markers (CEA) or colonoscopy facts already known may be adjunctive but are less critical before biopsy and imaging.\n\n---\n\n### Summary Priority Ranking:  \n1. Tumor biopsy/histopathology  \n2. CBC with iron studies  \n3. CT abdomen/pelvis\n\n---\n\nThis ensures definitive diagnosis, assessment of anemia severity, and staging efficiently and cost-effectively.",
+  "final_diagnosis": "1. 最終診斷：\n右側結腸腺癌 (Ascending colon adenocarcinoma)，病理分期為 T3N2M0。\n\n2. 診斷依據：\n- 病史：60 歲男性，臨床表現為貧血，提示慢性失血或腫瘤相關貧血。\n- 影像學及內視鏡檢查：大腸鏡發現右側結腸（升結腸）有腫塊，切片病理證實為腺癌。\n- 影像學評估：電腦斷層掃描(CT)無遠端轉移證據，排除遠處轉移（M0）。\n- 手術病理：右半結腸切除標本顯示腫瘤侵入至結腸周圍脂肪組織（T3），腸繫膜淋巴結共檢出5顆癌細胞轉移淋巴結（N2）。\n\n3. 疾病分期：\n根據AJCC第8版結腸癌TNM分期：\n- T3：腫瘤侵潤至腸壁肌肉外層及周圍脂肪組織\n- N2：腸繫膜淋巴結轉移數目多於4顆（本案5顆）\n- M0：無遠端轉移\n整體分期為：IIIC期（晚期局部進展腸癌）\n\n4. 治療建議：\n- 已接受右半結腸切除手術為主要治療。\n- 鑒於N2及T3分期，建議術後輔助化學治療（adjuvant chemotherapy），常用方案包括FOLFOX（5-FU、leucovorin、Oxaliplatin）或CAPOX（Capecitabine + Oxaliplatin）以降低復發風險。\n- 定期追蹤檢查，包括腫瘤標記物（CEA）、影像學檢查及結腸鏡隨訪。\n\n5. 預後評估：\n- 由於淋巴結大量轉移，屬高風險群，預後較早期病患差。\n- 依據文獻，IIIC期患者術後5年存活率約40-50%，輔助化療可改善存活率。\n- 預後佳壞取決於治療反應、病理侵襲程度及是否有遠端轉移。\n\n總結：本案為局部晚期右側結腸腺癌，已行根治性手術，建議立即啟動術後系統性輔助化療，並定期長期追蹤，以減少復發死亡風險。",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis is thorough, clearly structured, and aligns precisely with the provided ground truth. It accurately identifies the primary disease (right ascending colon adenocarcinoma), specifies TNM staging consistent with the pathological findings (T3N2M0), and correlates these with the appropriate AJCC stage IIIC. The diagnosis includes a comprehensive rationale encompassing clinical presentation, imaging, pathology, and staging. Importantly, the treatment plan matches the ground truth precisely: recommending adjuvant chemotherapy containing oxaliplatin, fluorouracil, and leucovorin (FOLFOX), which is the standard of care for this particular staging. Follow-up and prognostic considerations are appropriately detailed, reflecting current clinical guidelines and evidence.\n\n3. Strengths of AI diagnosis:  \n- Complete and detailed clinical and pathological description supporting the diagnosis.  \n- Accurate and up-to-date staging using AJCC 8th edition criteria.  \n- Correct and evidence-based treatment recommendation for adjuvant chemotherapy regimen.  \n- Inclusion of prognosis and follow-up strategies consistent with current standards.  \n- Clear logical flow from clinical findings through diagnosis, staging, treatment, and prognosis.\n\n4. Weaknesses (if any):  \n- Minor: The report could mention alternative chemotherapy regimens or clinical trial options, but this is not a deficiency given the clarity of the main recommendation.  \n- No significant inaccuracies or omissions noted.\n\nOverall, the AI diagnosis is precise, clinically appropriate, and fully consistent with the ground truth.",
+  "token_usage": {
+    "hypothesis": 372,
+    "test_chooser": 689,
+    "final_diagnosis": 892,
+    "judge": 1106,
+    "total": 3059
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "1) Colorectal adenocarcinoma  \n- Probability: 70%  \n- Supporting evidence: Age 60, presence of anemia indicating possible chronic blood loss, identification of tumor in ascending colon on colonoscopy which is the common site for colorectal carcinoma.",
+          "Key Information Needed for Further Evaluation  \n- Histopathological biopsy results of the tumor  \n- Complete blood count including iron studies to assess anemia type  \n- Imaging studies (CT abdomen/pelvis) to evaluate local invasion and metastasis  \n- Tumor markers (e.g., CEA)  \n- Patient’s symptoms: weight loss, bowel habit changes, melena or hematochezia  \n- Past medical and family history of colorectal cancer or polyps"
+        ],
+        "test_chooser_snippets": [
+          "Based on the case and differential diagnoses, here are the recommended diagnostic tests prioritized by clinical value and cost-effectiveness:",
+          "**Priority:** #2 (Inexpensive, informative about systemic impact)"
+        ],
+        "final_diagnosis_snippets": [
+          "診斷依據：\n- 病史：60 歲男性，臨床表現為貧血，提示慢性失血或腫瘤相關貧血。\n- 影像學及內視鏡檢查：大腸鏡發現右側結腸（升結腸）有腫塊，切片病理證實為腺癌。\n- 影像學評估：電腦斷層掃描(CT)無遠端轉移證據，排除遠處轉移（M0）。\n- 手術病理：右半結腸切除標本顯示腫瘤侵入至結腸周圍脂肪組織（T3），腸繫膜淋巴結共檢出5顆癌細胞轉移淋巴結（N2）。"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "60歲男性，因貧血就診，大腸鏡發現上升結腸腫瘤。",
+    "full_case_details": "一位 60 歲男性病人，因貧血就診，大腸鏡發現上升結腸有腫瘤，切片病理報告為腺癌，電腦斷層檢查顯示無遠端轉移，經右半結腸切除發現腫瘤吃穿右結腸至結腸周圍脂肪組織，腸繫膜淋巴結，顆中有 5 顆有癌細胞侵犯，故分期為 T3N2M0。",
+    "ground_truth": "使用含 oxaliplatin/fluorouracil/leucovorin 的處方進行輔助性化學治療"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00271",
+  "timestamp": "2026-04-15T16:21:40.160053",
+  "source_case_file": "cases\\original_cases\\medqa_case_00271.json",
+  "ground_truth": "骨巨大細胞瘤",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Ganglion Cyst**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The presence of a soft tissue mass along with localized swelling and pain in the wrist suggests a ganglion cyst, which is a common benign lesion in this area.\n\n2. **Tendinitis (e.g., De Quervain's Tenosynovitis)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The patient's age and location of pain, combined with swelling, could indicate inflammation of the tendons around the wrist, commonly seen in repetitive motion activities.\n\n3. **Wrist Sprain or Ligament Injury**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Chronic wrist pain and swelling may result from a previous injury that was not adequately treated, leading to persistent symptoms.\n\n### Key Information Needed for Further Evaluation\n- Detailed history of wrist injury or trauma, including activities that may have led to the condition.\n- Physical examination findings, including range of motion, tenderness, and any specific deformities.\n- Imaging studies (e.g., X-ray, MRI) to assess for bony injuries, soft tissue lesions, or any structural abnormalities.\n- Laboratory tests if inflammatory or infectious processes are suspected (e.g., inflammatory markers, joint fluid analysis if indicated).",
+  "test_chooser_result": "Based on the provided case information and differential diagnosis, the following diagnostic tests are recommended to further evaluate the patient's condition:\n\n### Recommended Diagnostic Tests\n\n1. **Ultrasound of the Wrist**\n   - **Rationale:** Ultrasound is a non-invasive, cost-effective imaging modality that can help visualize soft tissue masses, such as ganglion cysts, and assess for tendon inflammation or tears. It can also guide aspiration of a ganglion cyst if present. Given the high probability of a ganglion cyst in this case, ultrasound will provide immediate and valuable information regarding the nature of the soft tissue mass.\n   - **Priority Ranking:** 1\n\n2. **X-ray of the Wrist**\n   - **Rationale:** An X-ray is essential to rule out bony injuries or fractures, especially in cases where a sprain or ligament injury is considered. It is a low-cost, readily available test that can identify any significant bony abnormalities or signs of chronic injury.\n   - **Priority Ranking:** 2\n\n3. **Physical Examination and Assessment of Range of Motion**\n   - **Rationale:** A thorough physical examination is critical in assessing the specific areas of tenderness, swelling, and range of motion. This assessment can provide insight into the underlying condition (e.g., tendinitis vs. ganglion cyst) and help guide further management. While not a laboratory or imaging test, it is an essential part of the diagnostic process.\n   - **Priority Ranking:** 3\n\n### Summary of Recommendations\n1. **Ultrasound of the Wrist** - to visualize soft tissue structures and assess for ganglion cysts or tendon abnormalities.\n2. **X-ray of the Wrist** - to rule out bony injuries and assess for any chronic changes.\n3. **Physical Examination and Assessment of Range of Motion** - to evaluate the extent of symptoms and guide management.\n\nThese tests are prioritized based on their ability to provide crucial information about the most likely diagnoses while considering cost-effectiveness and the need for immediate evaluation.",
+  "final_diagnosis": "### Final Diagnosis:\nThe clinical presentation and imaging findings suggest a diagnosis of a benign bone lesion, likely an **osteochondroma** or possibly a **giant cell tumor of bone** (GCT) given the presence of the soft tissue mass and geographic pattern of bone destruction.\n\n### Diagnostic Basis:\n1. **History:**\n   - 30-year-old female with a 3-month history of left wrist pain, localized swelling, and tenderness.\n   - Presence of a soft tissue mass palpated on examination.\n\n2. **Physical Examination:**\n   - Localized swelling and tenderness over the left wrist.\n   - A palpable soft tissue mass adjacent to the affected area.\n\n3. **Investigations:**\n   - Imaging (presumably X-ray or MRI) reveals:\n     - Geographic pattern of bone destruction in the distal radius (epiphysis and metaphysis).\n     - Absence of periosteal reaction, which is more common in benign lesions but less so in aggressive malignancies.\n     - Soft tissue mass noted around the area of the bone lesion.\n\n### Disease Staging/Severity:\n- Given the findings, if this is a giant cell tumor of bone, it is typically classified as:\n  - **Campanacci Grade II (Aggressive but not metastatic)**: This indicates a locally aggressive tumor but without evidence of metastasis or significant surrounding soft tissue involvement.\n  \n- If it is an osteochondroma, it is generally not staged, as it is a benign entity.\n\n### Treatment Recommendations:\n1. **Surgical Intervention:**\n   - For a giant cell tumor:\n     - Curettage and local adjuvant therapy (e.g., phenol or liquid nitrogen) may be considered to reduce recurrence.\n     - Possible bone grafting if significant bone loss occurs.\n   - For osteochondroma:\n     - Surgical excision may be recommended if symptomatic or if there is concern for malignant transformation.\n\n2. **Follow-Up:**\n   - Regular follow-up with imaging to monitor for recurrence (especially for giant cell tumors).\n\n### Prognosis Assessment:\n- For **giant cell tumors**, prognosis is generally favorable with proper surgical management, but there is a risk of local recurrence (approximately 20-30%).\n- For **osteochondromas**, the prognosis is excellent, with a low risk of malignant transformation, particularly in younger patients.\n- Overall, early diagnosis and appropriate treatment lead to good outcomes in both cases. Regular follow-up is essential for monitoring any potential complications or recurrences.",
+  "judge_evaluation": "1. **Score:** 3\n\n2. **Justification:** The AI-generated diagnosis presents a partially correct assessment. While it correctly identifies the possibility of a giant cell tumor of bone (GCT) based on the clinical presentation and imaging findings, it also suggests osteochondroma as a differential diagnosis. The presence of a soft tissue mass and the geographic pattern of bone destruction are more indicative of a giant cell tumor rather than an osteochondroma. However, the AI's consideration of both conditions reflects a reasonable differential diagnostic approach, but it ultimately does not firmly establish the correct diagnosis of **giant cell tumor of bone** as the primary finding.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI accurately captures the clinical history and physical examination findings, including the localized swelling, tenderness, and presence of a soft tissue mass.\n   - It appropriately mentions the geographic pattern of bone destruction, which is characteristic of a giant cell tumor.\n   - The diagnostic basis includes relevant considerations for treatment and follow-up, which are essential in managing these conditions.\n\n4. **Weaknesses (if any):**\n   - The AI diagnosis presents an unnecessary differential of osteochondroma, which is less likely given the clinical findings and imaging description.\n   - It does not clearly emphasize that the findings strongly favor a giant cell tumor of bone over other benign lesions.\n   - The staging and treatment recommendations are somewhat vague and could be more explicitly tailored to the confirmed diagnosis of giant cell tumor rather than including osteochondroma.",
+  "token_usage": {
+    "hypothesis": 385,
+    "test_chooser": 784,
+    "final_diagnosis": 735,
+    "judge": 930,
+    "total": 2834
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "30歲女性，左手腕疼痛3個月，局部腫脹壓痛並伴有軟組織腫塊。\n一位 30 歲女性抱怨左手腕處疼痛 3 個月，求診時局部腫脹，觸診時明顯壓痛，同時可摸到軟組織腫塊。左橈骨遠端骨骺（epiphysis）及幹骺（metaphysis）有一地圖樣式（geographic pattern）破壞的病灶，無骨膜反應（periosteal reaction）"
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The patient's age and location of pain, combined with swelling, could indicate inflammation of the tendons around the wrist, commonly seen in repetitive motion activities.",
+          "### Key Information Needed for Further Evaluation\n- Detailed history of wrist injury or trauma, including activities that may have led to the condition."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** Ultrasound is a non-invasive, cost-effective imaging modality that can help visualize soft tissue masses, such as ganglion cysts, and assess for tendon inflammation or tears.",
+          "- **Rationale:** An X-ray is essential to rule out bony injuries or fractures, especially in cases where a sprain or ligament injury is considered."
+        ],
+        "final_diagnosis_snippets": [
+          "### Final Diagnosis:\nThe clinical presentation and imaging findings suggest a diagnosis of a benign bone lesion, likely an **osteochondroma** or possibly a **giant cell tumor of bone** (GCT) given the presence of the soft tissue mass and geographic pattern of bone destruction.",
+          "- A palpable soft tissue mass adjacent to the affected area."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Imaging studies (e.g., X-ray, MRI) to assess for bony injuries, soft tissue lesions, or any structural abnormalities."
+        ],
+        "test_chooser_snippets": [
+          "**X-ray of the Wrist**",
+          "- **Rationale:** An X-ray is essential to rule out bony injuries or fractures, especially in cases where a sprain or ligament injury is considered."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging (presumably X-ray or MRI) reveals:"
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "30歲女性，左手腕疼痛3個月，局部腫脹壓痛並伴有軟組織腫塊。",
+    "full_case_details": "一位 30 歲女性抱怨左手腕處疼痛 3 個月，求診時局部腫脹，觸診時明顯壓痛，同時可摸到軟組織腫塊。左橈骨遠端骨骺（epiphysis）及幹骺（metaphysis）有一地圖樣式（geographic pattern）破壞的病灶，無骨膜反應（periosteal reaction）",
+    "ground_truth": "骨巨大細胞瘤"
+  }
+}

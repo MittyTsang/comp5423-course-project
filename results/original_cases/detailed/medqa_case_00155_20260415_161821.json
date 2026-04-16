@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00155",
+  "timestamp": "2026-04-15T16:18:01.524174",
+  "source_case_file": "cases\\original_cases\\medqa_case_00155.json",
+  "ground_truth": "Malingering",
+  "hypothesis_result": "**Differential Diagnosis List**\n\n1. **Acute Pancreatitis**  \n   - **Probability Estimate:** 40%  \n   - **Supporting Evidence:** The severe abdominal pain is a classic presentation of pancreatitis. Although nausea and vomiting are common, their absence does not rule out this condition. Risk factors such as alcohol use or gallstones should be evaluated.\n\n2. **Acute Appendicitis**  \n   - **Probability Estimate:** 30%  \n   - **Supporting Evidence:** Intractable abdominal pain can be indicative of appendicitis, especially if localized to the right lower quadrant. The absence of nausea and vomiting is atypical but not definitive against this diagnosis.\n\n3. **Mesenteric Ischemia**  \n   - **Probability Estimate:** 20%  \n   - **Supporting Evidence:** Severe abdominal pain out of proportion to physical examination findings can suggest mesenteric ischemia, especially in younger patients with risk factors (e.g., thrombophilia, arrhythmias). The absence of gastrointestinal symptoms may be consistent with this diagnosis.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed history, including onset and location of pain, associated symptoms, medical history, and medication use.\n- Physical examination findings, particularly abdominal tenderness, guarding, or rebound.\n- Laboratory tests: complete blood count (CBC), liver function tests, amylase/lipase levels.\n- Imaging studies: abdominal ultrasound or CT scan to assess for pancreatitis, appendicitis, or vascular issues.",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis provided, the following diagnostic tests are recommended:\n\n### 1. **Abdominal Ultrasound**\n   - **Rationale:** An abdominal ultrasound is a non-invasive imaging study that can help evaluate for acute pancreatitis (by assessing for gallstones and pancreatic inflammation) and appendicitis (by visualizing the appendix). It is particularly useful due to its lack of radiation exposure, making it ideal for younger patients. Furthermore, it can also assess for other abdominal pathologies such as mesenteric ischemia by evaluating blood flow in the mesenteric vessels.\n   - **Priority Ranking:** 1\n\n### 2. **Serum Amylase and Lipase Levels**\n   - **Rationale:** These laboratory tests are critical in diagnosing acute pancreatitis. Elevated levels of amylase and/or lipase are highly indicative of pancreatic inflammation. Given the high probability estimate for this condition (40%), these tests are essential for ruling in or out pancreatitis as the cause of the patient's symptoms.\n   - **Priority Ranking:** 2\n\n### 3. **CT Abdomen with Contrast (if indicated)**\n   - **Rationale:** If the ultrasound is inconclusive or if there is a high suspicion for mesenteric ischemia or other intra-abdominal pathologies, a CT scan of the abdomen with contrast is the gold standard for detailed evaluation. It can provide comprehensive information about the presence of appendicitis, pancreatitis, ischemia, or other potential abdominal causes of the patient's pain. However, due to the radiation exposure and cost, it should be reserved for cases where ultrasound findings are ambiguous or when a more definitive diagnosis is necessary.\n   - **Priority Ranking:** 3\n\n### Summary of Recommended Tests:\n1. **Abdominal Ultrasound** - First priority due to its non-invasive nature and ability to assess multiple conditions.\n2. **Serum Amylase and Lipase Levels** - Second priority to confirm or rule out acute pancreatitis.\n3. **CT Abdomen with Contrast** - Third priority, used as a follow-up if initial tests are inconclusive.\n\nThese tests will provide a comprehensive assessment of the patient’s condition while considering cost-effectiveness and patient safety.",
+  "final_diagnosis": "### 1. Final Diagnosis\nSomatic Symptom Disorder (SSD) with predominant pain.\n\n### 2. Diagnostic Basis\n- **History**: The patient has a history of recurrent severe abdominal pain without clear organic cause, as evidenced by unremarkable CT findings. His previous psychiatric evaluation indicates a long-standing history of migraines, depression, and antisocial personality disorder traits. This suggests a potential psychological component to his pain.\n  \n- **Physical Exam**: The examination did not reveal any acute abdominal pathology, which supports the idea that the pain may be psychosomatic rather than due to a physical ailment.\n  \n- **Investigations**: The CT scan of the abdomen was unremarkable, ruling out common organic causes of abdominal pain. The absence of nausea or vomiting further decreases the likelihood of gastrointestinal pathology.\n\n### 3. Disease Staging/Severity\nIn this case, the severity of the somatic symptom disorder can be considered high due to the intensity of pain reported (10/10) and its impact on the patient's quality of life and functioning. However, formal staging is not typically applied to SSD.\n\n### 4. Treatment Recommendations\n- **Psychological Intervention**: Referral for cognitive-behavioral therapy (CBT) to address underlying psychological factors contributing to pain.\n  \n- **Pain Management**: A careful, structured approach to pain management, possibly involving a multidisciplinary team, including a pain specialist, to explore non-narcotic analgesics or alternative therapies (e.g., physical therapy, acupuncture).\n  \n- **Medication**: Consideration of antidepressants such as SSRIs or SNRIs, which may help in managing both the depressive symptoms and somatic complaints.\n  \n- **Education**: Providing education about the nature of somatic symptom disorder and the importance of psychological well-being in pain management.\n\n### 5. Prognosis Assessment\nThe prognosis for somatic symptom disorder varies depending on several factors, including the patient's willingness to engage in therapy and the presence of comorbid psychiatric conditions. With appropriate intervention, including psychotherapy and pain management strategies, many patients can experience significant improvement in their symptoms and quality of life. However, there may be challenges due to the patient's history of antisocial personality traits, which could complicate treatment adherence and engagement. Regular follow-up is crucial to monitor progress and adjust the treatment plan as necessary.",
+  "judge_evaluation": "1. **Score**: 2 - Wrong diagnostic direction\n\n2. **Justification**: The AI-generated diagnosis of Somatic Symptom Disorder (SSD) with predominant pain does not align with the ground truth diagnosis of malingering. Malingering is characterized by the intentional production or exaggeration of symptoms for external incentives (e.g., financial gain, avoidance of responsibilities), while SSD is typically not associated with conscious intent to deceive. The AI diagnosis fails to consider the possibility that the patient's symptoms may be intentionally fabricated or exaggerated, which is central to malingering. \n\n3. **Strengths of AI Diagnosis**:\n   - The AI correctly identifies the patient's history of recurrent abdominal pain and acknowledges the absence of organic findings, which is relevant to the evaluation of somatic symptoms.\n   - The recommendation for psychological intervention and pain management reflects an understanding of the complexities involved in chronic pain conditions and the importance of a multidisciplinary approach.\n   - The emphasis on the patient's quality of life and functional impact demonstrates a compassionate approach to treatment.\n\n4. **Weaknesses**:\n   - The AI diagnosis does not address the possibility of malingering, which is crucial given the context of the patient's presentation and history. This oversight significantly alters the diagnostic direction.\n   - There is no consideration of the patient's potential motivations for symptom exaggeration or fabrication, which is essential for accurately diagnosing malingering.\n   - The AI fails to differentiate between SSD and malingering, leading to potentially inappropriate treatment recommendations that do not address the underlying motivations for the patient's symptoms.",
+  "token_usage": {
+    "hypothesis": 402,
+    "test_chooser": 847,
+    "final_diagnosis": 680,
+    "judge": 900,
+    "total": 2829
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 26-year-old man presents with intractable 10/10 abdominal pain without nausea or vomiting.",
+          "A 26-year-old man presents to the emergency department with complaints of intractable, 10/10 abdominal pain without nausea or vomiting.",
+          "His CT is unremarkable, and other aspects of his history and physical examination suggest that his complaints may not be organic in etiology."
+        ],
+        "hypothesis_snippets": [
+          "Risk factors such as alcohol use or gallstones should be evaluated.",
+          "- **Supporting Evidence:** Intractable abdominal pain can be indicative of appendicitis, especially if localized to the right lower quadrant."
+        ],
+        "test_chooser_snippets": [
+          "**CT Abdomen with Contrast (if indicated)**",
+          "- **Rationale:** If the ultrasound is inconclusive or if there is a high suspicion for mesenteric ischemia or other intra-abdominal pathologies, a CT scan of the abdomen with contrast is the gold standard for detailed evaluation."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis\n- **History**: The patient has a history of recurrent severe abdominal pain without clear organic cause, as evidenced by unremarkable CT findings.",
+          "- **Investigations**: The CT scan of the abdomen was unremarkable, ruling out common organic causes of abdominal pain."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 26-year-old man presents with intractable 10/10 abdominal pain without nausea or vomiting.",
+    "full_case_details": "A 26-year-old man presents to the emergency department with complaints of intractable, 10/10 abdominal pain without nausea or vomiting. His CT is unremarkable, and other aspects of his history and physical examination suggest that his complaints may not be organic in etiology. His medical record is notable for previous ED visits with similar complaints that had resolved on one occasion with narcotic agents. A previous psychiatric evaluation reports a long history of migraines, depression, and characteristics of antisocial personality disorder.",
+    "ground_truth": "Malingering"
+  }
+}

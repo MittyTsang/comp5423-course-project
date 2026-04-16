@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00142",
+  "timestamp": "2026-04-17T00:07:25.484527",
+  "source_case_file": "cases\\original_cases\\medqa_case_00142.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Reduce the dosage of anti-seizure medication",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a. **Ischemic Stroke (brainstem or cerebellar)**\n      - Probability: 60%\n      - Supporting evidence: Acute onset of slurred speech (dysarthria), diplopia, and dizziness in an elderly patient with prior cerebrovascular accident (CVA) history suggests possible recurrent or new ischemic event affecting posterior circulation.\n\n   b. **Transient Ischemic Attack (TIA)**\n      - Probability: 20%\n      - Supporting evidence: Symptoms of slurred speech, diplopia, and dizziness lasting eight hours could represent a prolonged TIA, especially given vascular risk factors (age, prior CVA).\n\n   c. **Vestibular Neuritis or Labyrinthitis**\n      - Probability: 10%\n      - Supporting evidence: Dizziness and diplopia could be from vestibular dysfunction; however, presence of slurred speech and prior stroke history make central causes more likely.\n\n2. Key Information Needed for Further Evaluation:\n   - Detailed neurological examination (cranial nerves, cerebellar signs, motor/sensory deficits)\n   - Onset pattern and progression of symptoms\n   - Blood pressure and cardiovascular status\n   - Head CT or MRI brain (to rule out ischemic or hemorrhagic stroke)\n   - Cardiac evaluation (ECG, echocardiogram) to identify embolic sources\n   - Laboratory tests including coagulation profile and glucose\n   - History of current medications and compliance\n   - Presence of other neurological symptoms (weakness, numbness, headache)",
+  "test_chooser_result": "**Recommended Diagnostic Tests:**\n\n1. **Brain MRI with Diffusion-Weighted Imaging (DWI)**\n   - **Rationale:** MRI with DWI is the most sensitive and specific test for detecting acute ischemic stroke, especially in the posterior circulation (brainstem and cerebellum), which is suspected here. It can differentiate ischemic stroke from TIA (which would show no permanent infarction) and from vestibular causes. MRI also helps exclude hemorrhage if CT is non-diagnostic.\n   - **Priority:** 1 (highest priority)\n   - **Cost-effectiveness:** MRI is costlier than CT but provides critical diagnostic clarity, preventing unnecessary treatments and guiding urgent management.\n\n2. **Head CT scan (Non-contrast)**\n   - **Rationale:** Rapid, widely available, and essential to rule out hemorrhagic stroke before initiating antithrombotic therapy. Although less sensitive than MRI for ischemia, it is often first line in acute stroke protocols.\n   - **Priority:** 2 (urgent initial imaging if MRI not immediately available)\n   - **Cost-effectiveness:** Lower cost and faster availability, critical for early triage.\n\n3. **12-lead Electrocardiogram (ECG)**\n   - **Rationale:** Cardiac arrhythmias like atrial fibrillation are common embolic sources leading to ischemic stroke. ECG can quickly identify arrhythmias or ischemic changes warranting further cardiac monitoring or anticoagulation.\n   - **Priority:** 3\n   - **Cost-effectiveness:** Low cost and non-invasive; provides valuable etiological information influencing secondary prevention.\n\n---\n\n**Summary Priority Order:**\n\n| Rank | Test                          | Purpose                             | Notes                            |\n|-------|-------------------------------|------------------------------------|---------------------------------|\n| 1     | Brain MRI with DWI             | Confirm ischemic stroke; rule out TIA and other causes| Gold standard for ischemia diagnosis|\n| 2     | Non-contrast Head CT           | Exclude intracranial hemorrhage   | Rapid screening before MRI if needed|\n| 3     | 12-lead ECG                   | Detect cardiac embolic sources    | Guides secondary prevention and stroke workup|\n\n---\n\n**Additional tests like echocardiography and labs (coagulation, glucose) are important but can be performed after initial imaging confirms or excludes stroke.**",
+  "final_diagnosis": "1. Final diagnosis:\nWernicke's Encephalopathy (WE) in a malnourished elderly patient, likely precipitated or exacerbated by nutritional deficiency and possible drug interactions.\n\n2. Diagnostic basis:\n\n- History:\n  - Elderly patient with prior cerebrovascular accident (CVA), with chronic depression and poor nutrition, which are risk factors for vitamin deficiencies.\n  - Recent increase in paroxetine dose (an SSRI), which may contribute to reduced appetite or nutritional intake.\n  - Anti-seizure prophylaxis use, which can interact with nutritional absorption or metabolism (some anticonvulsants can cause vitamin deficiencies).\n  - Symptom onset over eight hours: slurred speech, diplopia, dizziness.\n  \n- Physical examination:\n  - Confusion (altered mental status)\n  - Nystagmus (ocular motor abnormalities)\n  - Ataxic gait\n  - Frail appearance\n  These findings constitute the classic triad of Wernicke's Encephalopathy: encephalopathy (confusion), ocular motor dysfunction (nystagmus, diplopia), and gait ataxia.\n  \n- Investigations:\n  - CT scan shows old infarct, no acute stroke, ruling out new ischemic event.\n  - Normal vital signs, no evidence of infection or acute systemic illness.\n  - No acute hemorrhage on imaging.\n  - Laboratory diagnosis (not provided but should be considered): thiamine (Vitamin B1) levels, CBC, metabolic panel.\n  \n3. Disease staging/severity:\n- Wernicke's Encephalopathy is an acute neurological emergency.\n- This patient demonstrates full clinical triad and frank confusion, representing a moderate to severe stage.\n- Early intervention is critical to prevent progression to Korsakoff syndrome (irreversible chronic memory disorder).\n\n4. Treatment recommendations:\n\n- Immediate empirical administration of high-dose parenteral thiamine:\n  - Typically 500 mg IV three times daily for 2-3 days, then 250 mg daily for 3-5 days.\n- Correction of nutritional deficiencies with multivitamin supplementation.\n- Monitor and support hydration and electrolytes.\n- Evaluate and optimize medication regimen to avoid further nutritional compromise.\n- Supportive care, including physical therapy for ataxia.\n- Avoid glucose administration before thiamine supplementation to prevent exacerbation.\n\n5. Prognosis assessment:\n\n- Prompt treatment can reverse many of the symptoms; however, delays increase the risk of permanent neurological deficits.\n- Given her age, frailty, and comorbidities, prognosis is guarded.\n- If thiamine replacement is timely, significant clinical improvement is expected.\n- Without treatment, risk of progression to Korsakoff’s syndrome with severe memory impairment and chronic disability is high.\n- Close follow-up is essential to monitor neurological recovery and prevent recurrence.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe ground truth diagnosis clearly indicates the need to reduce the dosage of anti-seizure medication, implying concerns related to the medication itself, possibly adverse effects or toxicity. The AI-generated diagnosis centers entirely on Wernicke's Encephalopathy secondary to nutritional deficiency and drug interactions without directly addressing the management of anti-seizure medications or their dosage issues. While the AI diagnostic reasoning is thorough for Wernicke’s Encephalopathy, it diverges from the confirmed clinical focus on anti-seizure medication adjustment. Consequently, the AI misses the primary management directive evidenced by the ground truth, resulting in a wrong diagnostic direction.\n\n3. Strengths of AI diagnosis:\n- Comprehensive history and physical exam correlation emphasizing classical WE signs.\n- Appropriate inclusion of contributing factors such as malnutrition and medication effects.\n- Sound understanding of emergency treatment protocols for WE.\n- Detailed staging and prognosis evaluation.\n\n4. Weaknesses:\n- Failure to align diagnosis with the specified ground truth regarding anti-seizure medication dosage.\n- Neglects to consider or recommend adjusting the anti-seizure medication, which is the critical clinical action.\n- Diagnostic focus overly narrowed on nutritional encephalopathy without integration of the primary medication management issue.\n- No direct mention or evaluation of possible anti-seizure drug toxicity or dosage-related adverse effects.\n\nOverall, despite the accurate description of Wernicke’s Encephalopathy, the AI diagnosis lacks relevance to the ground truth and intended clinical priority, leading to a low score.",
+  "token_usage": {
+    "hypothesis": 423,
+    "test_chooser": 898,
+    "final_diagnosis": 818,
+    "judge": 1006,
+    "total": 3145
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT scan reveals an old infarct with no acute pathology."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Acute onset of slurred speech (dysarthria), diplopia, and dizziness in an elderly patient with prior cerebrovascular accident (CVA) history suggests possible recurrent or new ischemic event affecting posterior circulation.",
+          "- Supporting evidence: Symptoms of slurred speech, diplopia, and dizziness lasting eight hours could represent a prolonged TIA, especially given vascular risk factors (age, prior CVA)."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** MRI with DWI is the most sensitive and specific test for detecting acute ischemic stroke, especially in the posterior circulation (brainstem and cerebellum), which is suspected here.",
+          "It can differentiate ischemic stroke from TIA (which would show no permanent infarction) and from vestibular causes."
+        ],
+        "final_diagnosis_snippets": [
+          "Final diagnosis:\nWernicke's Encephalopathy (WE) in a malnourished elderly patient, likely precipitated or exacerbated by nutritional deficiency and possible drug interactions.",
+          "- Elderly patient with prior cerebrovascular accident (CVA), with chronic depression and poor nutrition, which are risk factors for vitamin deficiencies."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old woman with a history of CVA presents with slurred speech, diplopia, and dizziness for eight hours.",
+    "full_case_details": "A 78-year-old woman with a history of cerebrovascular accident (CVA) presents to the emergency department with slurred speech, diplopia and dizziness that has persisted for eight hours. Upon further questioning you find that since her CVA one year ago, she has struggled with depression and poor nutrition. Her dose of paroxetine has been recently increased. Additionally, she is on anti-seizure prophylaxis due to sequelae from her CVA. CT scan reveals an old infarct with no acute pathology. Vital signs are within normal limits. On physical exam you find the patient appears frail. She is confused and has nystagmus and an ataxic gait.",
+    "ground_truth": "Reduce the dosage of anti-seizure medication"
+  }
+}

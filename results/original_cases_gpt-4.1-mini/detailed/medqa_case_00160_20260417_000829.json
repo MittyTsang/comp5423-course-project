@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00160",
+  "timestamp": "2026-04-17T00:07:55.374259",
+  "source_case_file": "cases\\original_cases\\medqa_case_00160.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Cancel the surgery",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n1) Acute Peptic Ulcer Disease Complication (e.g., perforation or bleeding)  \n- Probability: 50%  \n- Supporting Evidence: History of episodic epigastric pain relieved by antacids suggests peptic ulcer disease; sudden severe abdominal pain and vomiting may indicate acute complication such as perforation or bleeding.\n\n2) Acute Pancreatitis  \n- Probability: 25%  \n- Supporting Evidence: Severe abdominal pain and vomiting are classic features; age group fits typical presentation; history of episodic pain may correspond to previous mild pancreatitis or biliary colic.\n\n3) Bowel Obstruction (e.g., small bowel obstruction)  \n- Probability: 15%  \n- Supporting Evidence: Vomiting and severe abdominal pain suggest obstruction; episodic pain episodes may correlate with intermittent partial obstruction.\n\n2. Key Information Needed for Further Evaluation:  \n- Exact pain location, character, radiation, and any peritoneal signs  \n- Associated symptoms: fever, jaundice, change in bowel habits, hematemesis or melena  \n- Past medical history: known ulcers, gallstones, previous abdominal surgeries  \n- Medication use (NSAIDs, anticoagulants)  \n- Vital signs and physical exam findings  \n- Laboratory tests: CBC, amylase/lipase, liver function tests, electrolytes  \n- Imaging: abdominal X-ray, ultrasound or CT scan if indicated",
+  "test_chooser_result": "Given the clinical presentation and differential diagnoses, the most valuable diagnostic tests should help rapidly distinguish among acute peptic ulcer complication, pancreatitis, and bowel obstruction, directing appropriate management.\n\n**1. Serum Amylase and Lipase (Pancreatic Enzymes)**  \n- **Rationale:** Elevated amylase and lipase are highly sensitive and specific markers for acute pancreatitis. Since 25% probability is attributed to pancreatitis and symptoms fit typical presentation, this test can confirm or exclude pancreatitis rapidly.  \n- **Cost & Accessibility:** Relatively low cost, widely available, rapid turnaround.  \n- **Priority:** 1st priority test.\n\n**2. Upright Abdominal X-ray (Chest X-ray in case of suspicion too)**  \n- **Rationale:** An upright abdominal (and optionally chest) X-ray can detect free air under the diaphragm, strongly indicating perforated peptic ulcer — a surgical emergency. It can also show signs of bowel obstruction (air-fluid levels, dilated loops). This is a quick, inexpensive imaging that helps identify complications like perforation or obstruction.  \n- **Cost & Accessibility:** Low cost, easily available.  \n- **Priority:** 2nd priority test.\n\n**3. Complete Blood Count (CBC) with differential**  \n- **Rationale:** Helps evaluate for leukocytosis indicating infection/inflammation (e.g., pancreatitis or perforation), anemia suggesting bleeding (from ulcer complication), or other systemic clues. This is basic and useful supportive information.  \n- **Cost & Accessibility:** Low cost, widely available.  \n- **Priority:** 3rd priority test.\n\n---\n\n### Summary Priority Ranking of Tests:\n\n| Priority | Diagnostic Test            | Reason                                        |\n|----------|---------------------------|-----------------------------------------------|\n| 1        | Serum Amylase/Lipase      | Confirm/exclude acute pancreatitis             |\n| 2        | Upright Abdominal X-ray   | Detect free air (perforation) or obstruction   |\n| 3        | Complete Blood Count (CBC)| Detect infection, anemia, or systemic involvement |\n\n---\n\nAdditional tests such as liver function tests and more advanced imaging (ultrasound, CT) can be considered after initial results if diagnosis remains unclear. But the above three tests balance cost-effectiveness and immediate clinical utility best in this scenario.",
+  "final_diagnosis": "1. **Final diagnosis**:  \nPerforated viscus—most likely a perforated peptic ulcer leading to generalized peritonitis.\n\n2. **Diagnostic basis**:  \n- **History**:  \n  - Severe acute onset abdominal pain and vomiting for 3 hours.  \n  - Previous episodic abdominal pain relieved by antacids, consistent with peptic ulcer disease.  \n- **Physical examination**:  \n  - Tachycardia (pulse 134/min), hypotension (BP 90/70 mm Hg) suggestive of systemic inflammatory response and early shock.  \n  - Rigid, diffusely tender abdomen with guarding and rebound tenderness consistent with peritonitis.  \n  - Collapsed rectum on digital rectal exam, indicative of paralytic ileus or peritonitis affecting bowel motility.  \n- **Investigations**:  \n  - Abdominal CT scan showing intestinal perforation confirming diagnosis.  \n  - Clinical and imaging findings consistent with a ruptured peptic ulcer causing generalized peritonitis.\n\n3. **Disease staging/severity**:  \n- The patient has generalized (diffuse) peritonitis with hemodynamic instability (tachycardia and hypotension), representing a surgical emergency.  \n- This is a severe, life-threatening stage with risk of septic shock.\n\n4. **Treatment recommendations** (brief):  \n- Immediate resuscitation with intravenous fluids to stabilize hemodynamics.  \n- Broad-spectrum intravenous antibiotics covering gastrointestinal flora to prevent or treat sepsis.  \n- Emergent exploratory laparotomy to identify and repair the perforation, peritoneal lavage, and supportive care postoperatively.  \n- Close monitoring in an intensive care setting post-surgery due to risk of sepsis and multiorgan dysfunction.\n\n5. **Prognosis assessment**:  \n- Without surgical intervention, the prognosis is poor, with high risk of progression to septic shock, multi-organ failure, and death.  \n- With timely surgery and aggressive critical care, mortality decreases but is still significant in the setting of generalized peritonitis and hemodynamic instability.  \n- Delay or refusal of surgery substantially increases mortality risk.\n\n---\n\n**Summary**: This patient presents with a classic picture of a perforated peptic ulcer causing diffuse peritonitis and early shock. Emergent surgical repair is the standard of care and life-saving intervention. Her refusal of surgery poses a serious ethical and clinical challenge, as nonoperative management carries grim prognosis. The healthcare team should ensure thorough discussion of risks, document informed refusal, and provide supportive care as possible.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis aligns precisely with the clinical picture of a perforated peptic ulcer leading to generalized peritonitis and early septic shock. The history, examination findings, and imaging support the diagnosis well. The AI correctly identifies this condition as a surgical emergency and emphasizes the importance of prompt surgery for survival. The treatment plan and prognosis discussion are appropriate, consistent with current standards of care. Given that the ground truth is to cancel surgery, the AI still correctly prioritizes the diagnosis and management based on the clinical scenario rather than the planning constraints, reflecting an accurate medical assessment.\n\n3. Strengths of AI diagnosis:  \n- Accurate synthesis of clinical history and signs characteristic of perforated viscus.  \n- Logical interpretation of physical exam findings and imaging to confirm diagnosis.  \n- Appropriate recognition of hemodynamic instability and severity.  \n- Correct surgical emergency classification and treatment urgency.  \n- Comprehensive consideration of prognosis with and without surgery.  \n- Clear, structured, and professional presentation of the diagnosis and management.  \n\n4. Weaknesses (if any):  \n- While medically accurate, the diagnosis and recommendations do not address or incorporate the ground truth instruction \"Cancel the surgery,\" which may reflect an intended limitation or ethical directive rather than a diagnostic error.  \n- Lack of discussion on alternative management if surgery is declined beyond brief mention of supportive care.  \n- No acknowledgement of potential contraindications or palliative approaches if surgery is canceled.  \n\nOverall, from a pure diagnostic and clinical standard, the AI response is fully correct and thorough.",
+  "token_usage": {
+    "hypothesis": 395,
+    "test_chooser": 862,
+    "final_diagnosis": 860,
+    "judge": 956,
+    "total": 3073
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Rectal examination shows a collapsed rectum.",
+          "Infusion of 0.9% saline is begun and CT of the abdomen shows intestinal perforation."
+        ],
+        "hypothesis_snippets": [
+          "3) Bowel Obstruction (e.g., small bowel obstruction)  \n- Probability: 15%  \n- Supporting Evidence: Vomiting and severe abdominal pain suggest obstruction; episodic pain episodes may correlate with intermittent partial obstruction.",
+          "Key Information Needed for Further Evaluation:  \n- Exact pain location, character, radiation, and any peritoneal signs  \n- Associated symptoms: fever, jaundice, change in bowel habits, hematemesis or melena  \n- Past medical history: known ulcers, gallstones, previous abdominal surgeries  \n- Medication use (NSAIDs, anticoagulants)  \n- Vital signs and physical exam findings  \n- Laboratory tests: CBC, amylase/lipase, liver function tests, electrolytes  \n- Imaging: abdominal X-ray, ultrasound or CT scan if indicated"
+        ],
+        "test_chooser_snippets": [
+          "Given the clinical presentation and differential diagnoses, the most valuable diagnostic tests should help rapidly distinguish among acute peptic ulcer complication, pancreatitis, and bowel obstruction, directing appropriate management.",
+          "Upright Abdominal X-ray (Chest X-ray in case of suspicion too)**  \n- **Rationale:** An upright abdominal (and optionally chest) X-ray can detect free air under the diaphragm, strongly indicating perforated peptic ulcer — a surgical emergency."
+        ],
+        "final_diagnosis_snippets": [
+          "- Collapsed rectum on digital rectal exam, indicative of paralytic ileus or peritonitis affecting bowel motility.",
+          "- Abdominal CT scan showing intestinal perforation confirming diagnosis."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Exact pain location, character, radiation, and any peritoneal signs  \n- Associated symptoms: fever, jaundice, change in bowel habits, hematemesis or melena  \n- Past medical history: known ulcers, gallstones, previous abdominal surgeries  \n- Medication use (NSAIDs, anticoagulants)  \n- Vital signs and physical exam findings  \n- Laboratory tests: CBC, amylase/lipase, liver function tests, electrolytes  \n- Imaging: abdominal X-ray, ultrasound or CT scan if indicated"
+        ],
+        "test_chooser_snippets": [
+          "Upright Abdominal X-ray (Chest X-ray in case of suspicion too)**  \n- **Rationale:** An upright abdominal (and optionally chest) X-ray can detect free air under the diaphragm, strongly indicating perforated peptic ulcer — a surgical emergency.",
+          "| Priority | Diagnostic Test            | Reason                                        |\n|----------|---------------------------|-----------------------------------------------|\n| 1        | Serum Amylase/Lipase      | Confirm/exclude acute pancreatitis             |\n| 2        | Upright Abdominal X-ray   | Detect free air (perforation) or obstruction   |\n| 3        | Complete Blood Count (CBC)| Detect infection, anemia, or systemic involvement |"
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 63-year-old woman presents with severe abdominal pain and vomiting for 3 hours, with a history of episodic pain relieved by antacids.",
+    "full_case_details": "A 63-year-old woman is brought to the emergency department because of severe abdominal pain and vomiting for 3 hours. She had previous episodes of abdominal pain that lasted for 10–15 minutes and resolved with antacids. She lives with her daughter and grandchildren. She divorced her husband last year. She is alert and oriented. Her temperature is 37.3°C (99.1°F), pulse is 134/min, and blood pressure is 90/70 mm Hg. The abdomen is rigid and diffusely tender. Guarding and rebound tenderness are present. Rectal examination shows a collapsed rectum. Infusion of 0.9% saline is begun and CT of the abdomen shows intestinal perforation. The surgeon discusses the need for emergent exploratory laparotomy with the patient and she agrees to it. Written informed consent is obtained. While in the holding area awaiting emergent transport to the operating room, she calls for the surgeon and informs him that she no longer wants the surgery. He explains the risks of not performing the surgery to her and she indicates she understands but is adamant about not proceeding with surgery.",
+    "ground_truth": "Cancel the surgery"
+  }
+}

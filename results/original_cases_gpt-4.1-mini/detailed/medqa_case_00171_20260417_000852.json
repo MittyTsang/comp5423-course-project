@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00171",
+  "timestamp": "2026-04-17T00:08:14.926325",
+  "source_case_file": "cases\\original_cases\\medqa_case_00171.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Nimodipine",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1. Subarachnoid Hemorrhage (SAH)  \n   - Probability: 60%  \n   - Supporting evidence: Sudden-onset severe headache (\"thunderclap headache\"), photophobia, and neck stiffness suggest meningeal irritation which is classic for SAH.\n\n2. Meningitis (Bacterial or Viral)  \n   - Probability: 25%  \n   - Supporting evidence: Neck stiffness and photophobia indicate meningeal inflammation; sudden onset may occur in meningitis, though usually symptoms develop over hours.\n\n3. Migraine with Meningismus  \n   - Probability: 10%  \n   - Supporting evidence: Severe headache and photophobia are common in migraine; neck stiffness can occasionally accompany migraine but less commonly sudden onset as described.\n\n2. Key Information Needed for Further Evaluation  \n- Detailed neurological examination (focal deficits, altered mental status)  \n- Onset characteristics and any preceding events (e.g., exertion, trauma)  \n- Past medical history including hypertension, aneurysm, migraine history  \n- Vital signs and signs of systemic infection (fever)  \n- Fundoscopic examination for papilledema  \n- Urgent non-contrast head CT scan to identify hemorrhage  \n- Lumbar puncture if CT negative and suspicion persists (looking for xanthochromia, cell counts)  \n- Blood tests including CBC, coagulation profile, inflammatory markers  \n- Review medication and substance use history (e.g., anticoagulants)",
+  "test_chooser_result": "Recommended Diagnostic Tests:\n\n1. **Non-contrast Head CT Scan of the Head**  \n   - *Rationale*: The most rapid and cost-effective initial imaging to detect subarachnoid hemorrhage (SAH), which is the top differential diagnosis. A head CT within 6 hours of headache onset has very high sensitivity for SAH and can quickly confirm bleeding. Negative CT does not exclude SAH completely but provides crucial initial information.  \n   - *Priority*: 1 (Highest priority)\n\n2. **Lumbar Puncture (LP)** (if head CT is negative or inconclusive)  \n   - *Rationale*: To detect xanthochromia or elevated red blood cells that indicate SAH missed by CT, and to evaluate cerebrospinal fluid (CSF) cell counts and cultures to rule out meningitis. This test differentiates between hemorrhage and infectious causes of meningeal irritation.  \n   - *Priority*: 2 (Second priority)\n\n3. **Basic Blood Tests: CBC and Coagulation Profile**  \n   - *Rationale*: To assess for infection (elevated white cells), anemia, platelet count, and coagulation status before lumbar puncture or any intervention. These are cost-effective and provide supporting information for meningitis or bleeding risk.  \n   - *Priority*: 3 (Supports clinical management and risk assessment)\n\nSummary Priority Ranking:  \n1) Non-contrast Head CT scan  \n2) Lumbar puncture (if CT negative)  \n3) CBC and Coagulation studies\n\nThis stepwise approach efficiently focuses on ruling out life-threatening SAH first, while also allowing for meningitis evaluation, balancing cost, urgency, and diagnostic yield.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Subarachnoid hemorrhage (SAH) due to ruptured cerebral (likely saccular/berry) aneurysm complicated by delayed cerebral ischemia (likely due to vasospasm).\n\n2. **Diagnostic Basis:**\n\n   **History:**\n   - Sudden-onset severe headache (\"thunderclap headache\"), photophobia, and neck stiffness of very recent onset (30 minutes).\n   \n   **Physical Examination:**\n   - Initial meningeal signs (neck stiffness indicating meningeal irritation).\n   - One week after initial event, new-onset focal neurological deficit (right lower extremity weakness 3/5), indicating possible new ischemic insult.\n\n   **Investigations:**\n   - **CT head:** Hyperdensity between arachnoid and pia mater consistent with subarachnoid hemorrhage.\n   - **Endovascular procedure:** Implies prior coil embolization or intervention for ruptured aneurysm.\n   - **Neurological deficit one week later:** Suggests delayed cerebral ischemia secondary to vasospasm, a known complication of aneurysmal SAH, commonly arises 3-14 days post hemorrhage.\n\n3. **Disease Staging/Severity:**\n   - Hunt-Hess grading or WFNS scale is commonly used for SAH severity:\n     - Initial presentation suggests Hunt-Hess Grade II-III (due to neck stiffness and severe headache but no initial focal deficit).\n   - Delayed ischemic neurological deficit is a complication indicating progression.\n   - Modified Fisher scale based on CT can stratify vasospasm risk but CT details other than SAH hyperdensity are not provided.\n   \n4. **Treatment Recommendations:**\n   - **Acute management of SAH:**\n     - Securing aneurysm (already performed via endovascular coiling).\n     - Prevent rebleeding (blood pressure control, avoid anticoagulants).\n   - **Management of vasospasm and delayed cerebral ischemia:**\n     - Nimodipine (oral calcium channel blocker) to reduce risk of cerebral infarction.\n     - Hemodynamic augmentation (\"triple-H\" therapy: hypertension, hypervolemia, hemodilution) may be considered to improve cerebral perfusion.\n     - Repeat neuroimaging and possible angiographic evaluation if deterioration continues.\n     - Supportive care in neuro-ICU including management of intracranial pressure, seizures prophylaxis if needed.\n   - **Rehabilitation:**\n     - Physical and occupational therapy for neurological deficits.\n   \n5. **Prognosis Assessment:**\n   - Mortality for aneurysmal SAH is approximately 35-50%, with many survivors having significant morbidity.\n   - Early intervention with aneurysm securing improves prognosis.\n   - Development of delayed cerebral ischemia significantly worsens outcomes.\n   - Neurological deficit (right lower extremity weakness) indicates ischemic injury, which may partially improve depending on infarct size and timing of interventions.\n   - Long-term prognosis depends on extent of neurological injury, rehabilitation, and control of complications such as hydrocephalus or seizures.\n\n**Summary:**\nA 52-year-old woman presented with sudden severe headache, meningeal signs and CT-confirmed SAH due to ruptured cerebral aneurysm, treated with endovascular coiling. One week later, new focal weakness suggests delayed cerebral ischemia secondary to vasospasm, a significant complication. Management includes nimodipine, supportive care, and potentially hemodynamic therapy. Prognosis is guarded and depends on complications and rehabilitation outcomes.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis comprehensively and accurately identifies the clinical scenario of aneurysmal subarachnoid hemorrhage (SAH) with subsequent delayed cerebral ischemia due to vasospasm, which corresponds precisely to the indication for nimodipine use as the ground truth diagnosis. The diagnostic reasoning appropriately integrates history, physical findings, imaging, complications, and treatment guidelines consistent with established standards for managing ruptured cerebral aneurysm and its ischemic complications. The differential timing and clinical features are appropriately considered. Treatment recommendations, including nimodipine administration, hemodynamic management, and supportive care, are appropriately outlined. Prognostic considerations are accurate and concise.\n\n3. Strengths of AI diagnosis:\n- Accurate identification of primary pathology (SAH from ruptured cerebral aneurysm).\n- Correct recognition of the key complication (delayed cerebral ischemia due to vasospasm).\n- Integration of clinical presentation and imaging findings.\n- Application of relevant clinical grading scales and staging concepts.\n- Appropriate and evidence-based treatment recommendations, including nimodipine.\n- Clear, logical presentation and thorough explanation.\n- Inclusion of prognosis and potential outcomes, reflecting real-world clinical practice.\n\n4. Weaknesses:\n- No significant weaknesses identified.\n- Minor detail: While the diagnostic basis and disease severity staging mention commonly used scales (Hunt-Hess, WFNS, Modified Fisher), the AI correctly qualifies limited CT details; perhaps further elaboration on timing or imaging follow-up could add depth but is not necessary for correctness.\n- The phrase \"Endovascular procedure: Implies prior coil embolization or intervention\" could be more definite if clinical info confirmed it, but this is a minor semantic issue.\n\nOverall, the AI’s diagnosis is complete, precise, and clinically sound.",
+  "token_usage": {
+    "hypothesis": 410,
+    "test_chooser": 750,
+    "final_diagnosis": 933,
+    "judge": 1199,
+    "total": 3292
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the head shows hyperdensity between the arachnoid mater and the pia mater."
+        ],
+        "hypothesis_snippets": [
+          "Meningitis (Bacterial or Viral)",
+          "Key Information Needed for Further Evaluation  \n- Detailed neurological examination (focal deficits, altered mental status)  \n- Onset characteristics and any preceding events (e.g., exertion, trauma)  \n- Past medical history including hypertension, aneurysm, migraine history  \n- Vital signs and signs of systemic infection (fever)  \n- Fundoscopic examination for papilledema  \n- Urgent non-contrast head CT scan to identify hemorrhage  \n- Lumbar puncture if CT negative and suspicion persists (looking for xanthochromia, cell counts)  \n- Blood tests including CBC, coagulation profile, inflammatory markers  \n- Review medication and substance use history (e.g., anticoagulants)"
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT Scan of the Head**",
+          "- *Rationale*: The most rapid and cost-effective initial imaging to detect subarachnoid hemorrhage (SAH), which is the top differential diagnosis."
+        ],
+        "final_diagnosis_snippets": [
+          "- **CT head:** Hyperdensity between arachnoid and pia mater consistent with subarachnoid hemorrhage.",
+          "- Modified Fisher scale based on CT can stratify vasospasm risk but CT details other than SAH hyperdensity are not provided."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 52-year-old woman presents with sudden-onset severe headache, photophobia, and neck stiffness of 30 minutes duration.",
+    "full_case_details": "A 52-year-old woman is brought to the emergency department for a severe, sudden-onset headache, light-sensitivity, and neck stiffness that began 30 minutes ago. A CT scan of the head shows hyperdensity between the arachnoid mater and the pia mater. The patient undergoes an endovascular procedure. One week later, she falls as she is returning from the bathroom. Neurologic examination shows 3/5 strength in the right lower extremity and 5/5 in the left lower extremity.",
+    "ground_truth": "Nimodipine"
+  }
+}

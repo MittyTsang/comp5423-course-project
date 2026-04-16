@@ -1,0 +1,75 @@
+{
+  "case_id": "medqa_case_00181",
+  "timestamp": "2026-04-16T15:58:24.223443",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00181.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- Acute Coronary Syndrome (ACS) - Myocardial Infarction  \n  - Probability: 50%  \n  - Supporting evidence: Sudden-onset severe chest pain with migration to the left arm is classic for myocardial ischemia; associated shortness of breath supports cardiac involvement.\n\n- Aortic Dissection  \n  - Probability: 30%  \n  - Supporting evidence: Severe sudden chest pain radiating to the back is characteristic of aortic dissection; migration of pain also fits; respiratory symptoms may occur if complicated.\n\n- Pulmonary Embolism (PE)  \n  - Probability: 15%  \n  - Supporting evidence: Sudden chest pain and shortness of breath suggest pulmonary embolism; pain radiation less typical but possible; severe presentation warrants consideration.\n\n2. Key information needed for further evaluation:  \n- Detailed pain characteristics (quality, exact radiation, onset, duration)  \n- Vital signs (blood pressure in both arms, pulse discrepancies)  \n- ECG and cardiac enzymes (troponins)  \n- Chest X-ray and possible CT angiography (to assess for aortic dissection and PE)  \n- Past medical history including risk factors for coronary artery disease, thrombosis, or connective tissue disorder  \n- Physical exam findings (murmurs, pulse deficits, signs of heart failure or deep vein thrombosis)  \n- D-dimer level if PE suspected and low probability for immediate imaging decisions",
+  "test_chooser_result": "1. **Electrocardiogram (ECG)**  \n   - **Rationale:** Rapid, non-invasive, and cost-effective test to identify ischemic changes or arrhythmias associated with Acute Coronary Syndrome (ACS), the most probable diagnosis (50%). Early identification of myocardial infarction guides urgent management (e.g., reperfusion therapy).  \n   - **Priority:** 1 (highest priority)\n\n2. **Cardiac Troponin Measurement**  \n   - **Rationale:** Specific biomarker for myocardial injury. Elevated levels confirm or support diagnosis of ACS. Serial measurements improve diagnostic accuracy. Relatively low cost and quick turnaround.  \n   - **Priority:** 2\n\n3. **Chest Computed Tomography Angiography (CTA)**  \n   - **Rationale:** High sensitivity and specificity for detecting both aortic dissection and pulmonary embolism, the two other important diagnoses (30% and 15% probabilities). Aortic dissection is life-threatening and requires prompt diagnosis and surgical consultation. CTA also evaluates lung vasculature for PE. Although more expensive, its diagnostic yield justifies use if ECG/troponin do not confirm ACS or if clinical suspicion remains high.  \n   - **Priority:** 3\n\n---\n\n### Summary of Priority Ranking:\n1. ECG — immediate and critical for ACS evaluation  \n2. Cardiac Troponins — confirm myocardial injury to support ACS diagnosis  \n3. Chest CTA — evaluate for aortic dissection and PE if ACS not confirmed or clinical suspicion persists  \n\nThis strategy balances rapid, cost-effective initial testing for the most common and life-threatening cause (ACS) with targeted imaging for other serious diagnoses.",
+  "final_diagnosis": "1. **Final diagnosis:**\nAcute aortic dissection, likely Stanford type A (involving ascending aorta).\n\n2. **Diagnostic basis:**\n\n- **History:**\n  - Sudden-onset severe chest pain with migration to left arm and back, classic for aortic dissection.\n  - Hypertension is a major risk factor.\n  - Smoking history contributes to vascular disease.\n\n- **Physical examination:**\n  - Severe distress, tachycardia (HR 105/min), elevated blood pressure (170/90 mm Hg).\n  - No mention of pulse deficits or new murmurs, but these may develop or be subtle.\n  \n- **Investigations:**\n  - ECG: Sinus tachycardia and LV hypertrophy, consistent with longstanding hypertension, no acute ischemic changes.\n  - CT chest (reported as normal lungs, heart, and great vessel size/shape): However, the clinical suspicion remains extremely high given symptoms and risk factors. It would be important to confirm that the CT performed includes a contrast-enhanced CT angiogram specifically aimed at the aorta. If this is a standard non-contrast CT, it may miss aortic dissection.\n  - Absence of pulmonary pathology reduces likelihood of pulmonary embolism, pneumothorax.\n  \nGiven the clinical presentation and risk factors, acute aortic dissection remains the most likely and critical diagnosis, potentially type A given the pain pattern.\n\n3. **Disease staging/severity:**\n- Stanford type A (involving ascending aorta) if ascending aorta involved; this is a surgical emergency.\n- If only descending aorta (Stanford type B), treatment may be initially medical.\n- Severity is acute and life-threatening given pain and hemodynamics.\n\n4. **Treatment recommendations:**\n\n- Immediate blood pressure and heart rate control to reduce shear forces on the aortic wall. Preferred agents:\n  - Intravenous beta-blockers (e.g., esmolol).\n  - If needed, vasodilators (e.g., sodium nitroprusside) after beta-blockade.\n\n- Emergent cardiothoracic surgery consultation for ascending aortic dissection.\n\n- Avoid anticoagulation or thrombolysis (contraindicated).\n\n- Intensive monitoring in ICU setting.\n\n5. **Prognosis assessment:**\n\n- Acute type A aortic dissection carries high mortality without surgery—death rates increase by 1-2% per hour after symptom onset.\n\n- With prompt diagnosis and surgical intervention, survival improves substantially.\n\n- Prognosis depends on extent of dissection, organ ischemia, and rapidity of treatment initiation.\n\n**Summary:**\n\nThis 48-year-old hypertensive smoker presents with classic sudden chest pain radiating to back and arm, vital signs showing tachycardia and hypertension, and ECG showing LV hypertrophy. These findings raise strong suspicion for acute aortic dissection. Despite initial CT scan findings, a dedicated contrast-enhanced CT angiogram of the aorta should be urgently obtained. Immediate blood pressure control and surgical consultation are key to improve survival.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies acute aortic dissection as the primary concern based on the history and clinical presentation, which is appropriate and critical given the symptomatology. It correctly emphasizes the need for urgent contrast-enhanced imaging and the importance of intravenous beta-blocker therapy to manage hemodynamics, in line with the ground truth focus on intravenous beta-blocker therapy (e.g., labetalol). The AI also appropriately outlines disease staging, treatment recommendations including the surgical emergency, and prognosis considerations.\n\nHowever, there is a minor deviation from the ground truth in that the AI concentrates more on the diagnosis (acute aortic dissection), while the ground truth diagnosis specifically highlights intravenous beta-blocker therapy as the therapeutic intervention. The AI implicitly addresses this but does not explicitly frame the diagnosis as “Intravenous beta-blocker therapy” as the main focus. The AI also notes an ECG with LV hypertrophy and a non-diagnostic CT, suggesting additional imaging, which is clinically reasonable but not part of the stated ground truth diagnosis. Thus, while the clinical reasoning and final clinical diagnosis are accurate and well supported, the answer differs slightly in emphasis.\n\n3. Strengths of AI diagnosis:  \n- Accurate identification of acute aortic dissection based on history, exam, and risk factors.  \n- Appropriate consideration of imaging limitations and recommendations for contrast-enhanced CT angiography.  \n- Clear and detailed treatment plan aligning with best practice (including intravenous beta-blockade as first-line).  \n- Recognition of urgency and surgical consult necessity.  \n- Comprehensive and clinically relevant explanation of prognosis and disease staging.\n\n4. Weaknesses:  \n- The AI diagnosis centers on the disease rather than focusing on the specific therapy (intravenous beta-blocker therapy) as the named “diagnosis” as in the ground truth.  \n- Slightly less emphasis on the therapeutic intervention as the “final diagnosis” or main actionable diagnosis, which is relevant given the ground truth.  \n- Could clarify that labetalol (as an example) is the preferred intravenous beta-blocker to align directly with ground truth.  \n- Assumes normal CT imaging of lungs and great vessels without definitive confirmation, which introduces some ambiguity.\n\nOverall, the AI diagnosis demonstrates excellent clinical reasoning with minor differences in focus relative to the ground truth but is predominantly correct and appropriate.",
+  "token_usage": {
+    "hypothesis": 401,
+    "test_chooser": 732,
+    "final_diagnosis": 920,
+    "judge": 1227,
+    "total": 3280
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the chest.",
+          "The bony structures, including the ribs and vertebrae, show no signs of fractures or lesions.."
+        ],
+        "hypothesis_snippets": [
+          "- Acute Coronary Syndrome (ACS) - Myocardial Infarction",
+          "- Aortic Dissection"
+        ],
+        "test_chooser_snippets": [
+          "**Electrocardiogram (ECG)**",
+          "- **Rationale:** Rapid, non-invasive, and cost-effective test to identify ischemic changes or arrhythmias associated with Acute Coronary Syndrome (ACS), the most probable diagnosis (50%)."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final diagnosis:**\nAcute aortic dissection, likely Stanford type A (involving ascending aorta).",
+          "- Sudden-onset severe chest pain with migration to left arm and back, classic for aortic dissection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key information needed for further evaluation:  \n- Detailed pain characteristics (quality, exact radiation, onset, duration)  \n- Vital signs (blood pressure in both arms, pulse discrepancies)  \n- ECG and cardiac enzymes (troponins)  \n- Chest X-ray and possible CT angiography (to assess for aortic dissection and PE)  \n- Past medical history including risk factors for coronary artery disease, thrombosis, or connective tissue disorder  \n- Physical exam findings (murmurs, pulse deficits, signs of heart failure or deep vein thrombosis)  \n- D-dimer level if PE suspected and low probability for immediate imaging decisions"
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 48-year-old man presents with sudden-onset severe chest pain migrating to the left arm and back, associated with shortness of breath.",
+    "full_case_details": "A 48-year-old man is brought to the emergency department 1 hour after the sudden onset of chest pain and shortness of breath. He describes the pain as severe and occasionally migrating to his left arm and back. He has hypertension treated with hydrochlorothiazide and lisinopril. He has smoked one pack of cigarettes daily for 30 years. On exam, he is in severe distress. His pulse is 105/min, respirations are 22/min, and blood pressure is 170/90 mm Hg. An ECG shows sinus tachycardia and left ventricular hypertrophy. The image is a CT scan of the chest. The lungs are clear, with no visible masses or nodules. The heart and great vessels appear normal in size and shape. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and vertebrae, show no signs of fractures or lesions..",
+    "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)"
+  }
+}

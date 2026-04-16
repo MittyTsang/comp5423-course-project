@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00266",
+  "timestamp": "2026-04-16T16:00:37.077613",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00266.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Cancel the surgery",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a) Acute Peptic Ulcer Disease with possible perforation or bleeding  \n      - Probability: 40%  \n      - Supporting evidence: History of episodic abdominal pain relieved by antacids suggests peptic ulcer disease; sudden severe abdominal pain and vomiting may indicate ulcer complication (perforation or hemorrhage).\n\n   b) Acute Pancreatitis  \n      - Probability: 30%  \n      - Supporting evidence: Severe abdominal pain and vomiting are common presentations; though history not classic, need to rule out given severity and acute onset.\n\n   c) Acute Mesenteric Ischemia  \n      - Probability: 15%  \n      - Supporting evidence: Severe abdominal pain out of proportion to exam, commonly in older patients; vomiting may occur; important to consider in older adults with sudden severe pain.\n\n2. Key Information Needed for Further Evaluation:\n   - Detailed pain characterization (location, radiation, quality) and physical exam findings (peritoneal signs, guarding)\n   - Vital signs and hemodynamic stability\n   - Laboratory studies: CBC, serum lipase/amylase, liver function tests, amylase, blood gases\n   - Imaging: abdominal X-ray (look for free air), abdominal ultrasound, or CT abdomen with contrast\n   - History of NSAID use, alcohol intake, prior gastrointestinal disease\n   - Presence of melena or hematemesis\n   - Cardiovascular risk factors and arrhythmias (for mesenteric ischemia risk)",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnosis, here is the recommendation:\n\n---\n\n### 1. Most Valuable Diagnostic Tests\n\n**a) Contrast-enhanced CT scan of the abdomen and pelvis**  \n**b) Serum lipase and amylase levels**  \n**c) Upright abdominal and chest X-ray**\n\n---\n\n### 2. Rationale for Each Test\n\n**a) Contrast-enhanced CT Abdomen/Pelvis**  \n- **Why:** This is the most informative imaging modality that can detect signs of peptic ulcer perforation (free air, localized inflammation), pancreatitis (pancreatic enlargement, edema, inflammation), and mesenteric ischemia (bowel wall thickening, pneumatosis, mesenteric vessel occlusion).  \n- **Value:** High sensitivity and specificity for diagnoses under consideration; guides urgent management decisions.  \n- **Cost-effectiveness:** Given severity and broad differential, this single imaging test covers multiple potential diagnoses efficiently.\n\n**b) Serum Lipase and Amylase**  \n- **Why:** Elevated lipase/amylase levels support acute pancreatitis diagnosis; normal values help exclude it and thus refine differential.  \n- **Value:** Rapid, inexpensive blood tests; critical initial screening for pancreatitis.\n\n**c) Upright Abdominal and Chest X-ray**  \n- **Why:** Quick, inexpensive test to look for free intraperitoneal air indicating perforated ulcer; may show signs of ileus or obstruction.  \n- **Value:** High yield in detecting pneumoperitoneum, which is a surgical emergency.\n\n---\n\n### 3. Priority Ranking\n\n| Rank | Test                              | Reason                                              |\n|-------|----------------------------------|-----------------------------------------------------|\n| 1     | Contrast-enhanced CT abdomen/pelvis | Best overall diagnostic accuracy for all considered diagnoses; guides urgent management |\n| 2     | Serum lipase and amylase          | Important to confirm or exclude pancreatitis quickly and inexpensively |\n| 3     | Upright chest and abdominal X-ray| Rapid bedside test for perforation; low cost and high specificity |\n\n---\n\n**Additional Notes:**  \n- CBC, liver function tests, and coagulation studies can be drawn concurrently but have less immediate diagnostic yield and are supportive rather than definitive.  \n- Detailed history and physical exam remain vital but do not replace targeted diagnostic testing in this acute setting.\n\n---\n\n### Summary  \nStart with contrast-enhanced CT abdomen/pelvis to identify or exclude perforation, pancreatitis, or ischemia. Concurrently obtain serum pancreatic enzymes to verify pancreatitis. Use upright abdominal/chest X-ray as a fast low-cost screen specifically for perforation. This approach balances diagnostic yield, cost, and timeliness.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nPerforated peptic ulcer with generalized peritonitis leading to septic shock.\n\n2. **Diagnostic Basis:**  \n- **History:**  \n  - Severe acute abdominal pain and vomiting for 3 hours.  \n  - Previous episodic abdominal pain relieved by antacids suggests peptic ulcer disease.  \n- **Physical examination:**  \n  - Tachycardia (pulse 134/min), hypotension (90/70 mmHg) indicating hemodynamic instability, likely shock.  \n  - Rigid abdomen with diffuse tenderness, guarding, and rebound tenderness consistent with peritonitis.  \n  - Collapsed rectum implying peritoneal irritation or bowel emptying from peritonitis.  \n  - Normal temperature does not exclude sepsis, especially early or in elderly.  \n- **Imaging:**  \n  - CT scan shows no free air or fluid in the peritoneal cavity, which can occasionally occur if the perforation is very recent or sealed. However, clinical signs dominate and support diagnosis of perforation with peritonitis.\n\n3. **Disease Staging/Severity:**  \n- The patient is in severe sepsis / septic shock as evidenced by hypotension and tachycardia despite fluid resuscitation, with generalized peritonitis. This is a surgical emergency (perforated ulcer classification: acute perforation with diffuse peritonitis, severe).\n\n4. **Treatment Recommendations:**  \n- Emergent exploratory laparotomy with repair of the perforated ulcer is the standard of care.  \n- Aggressive fluid resuscitation and hemodynamic support with vasopressors if needed.  \n- Broad-spectrum intravenous antibiotics targeting gut flora (e.g., coverage for gram-negative and anaerobic organisms).  \n- Nasogastric decompression and supportive care including analgesia and proton pump inhibitors.  \n- Postoperative care in an intensive care setting given the severity and shock state.\n\n5. **Prognosis Assessment:**  \n- Without surgery, the prognosis is poor to fatal due to ongoing peritonitis, sepsis, multiorgan failure, and shock.  \n- Early surgical intervention significantly improves survival rates. Delay or refusal of surgery markedly increases mortality risk.  \n- Mortality in patients with perforated peptic ulcers complicated by septic shock ranges from 20% to 50%, depending on the promptness of treatment and comorbidity status.\n\n---\n\n**Summary:** This patient has an acute surgical abdomen caused by a perforated peptic ulcer with generalized peritonitis and septic shock. Immediate surgery and intensive medical management are critical to survival. Refusal of surgery carries a grave prognosis.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI-generated diagnosis identifies a perforated peptic ulcer with generalized peritonitis and septic shock, recommending emergent surgery as standard of care. This diagnosis is clinically plausible based on the presented signs and symptoms. However, it directly contradicts the provided ground truth diagnosis which explicitly states to \"Cancel the surgery.\" The discrepancy suggests that either the AI failed to integrate key contraindications to surgery present in the clinical context (such as advanced comorbidities, patient refusal, or futility), or the ground truth is based on additional clinical considerations not detailed here. Given that the ground truth diagnosis is authoritative in this evaluation, recommending emergent surgery when the indicated action is to cancel surgery results in a significant clinical and management error.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical reasoning with appropriate consideration of clinical signs consistent with perforated ulcer and peritonitis.  \n- Accurate identification of severe sepsis/septic shock physiology.  \n- Correct description of typical management and prognosis for perforated peptic ulcer with generalized peritonitis.\n\n4. Weaknesses:  \n- Failure to reconcile or incorporate critical contraindications or nuanced factors leading to cancellation of surgery per ground truth.  \n- Lack of consideration for extreme surgical risk, patient preferences, or alternative diagnoses that may warrant nonsurgical management.  \n- Overemphasis on classical management without contextual adaptation to the full clinical picture as per ground truth directive.\n\nIn summary, while the AI diagnosis is pathophysiologically sound and typical for perforated ulcer, it is clinically inappropriate in this case given opposing ground truth and thus represents a wrong diagnostic and management direction.",
+  "token_usage": {
+    "hypothesis": 416,
+    "test_chooser": 956,
+    "final_diagnosis": 973,
+    "judge": 985,
+    "total": 3330
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The rectal examination shows a collapsed rectum.",
+          "Infusion of 0.9% saline is begun, and The image is a CT scan of the abdomen.",
+          "The abdominal aorta and inferior vena cava are clearly seen without any signs of aneurysm or dissection."
+        ],
+        "hypothesis_snippets": [
+          "- Detailed pain characterization (location, radiation, quality) and physical exam findings (peritoneal signs, guarding)",
+          "- Laboratory studies: CBC, serum lipase/amylase, liver function tests, amylase, blood gases"
+        ],
+        "test_chooser_snippets": [
+          "**a) Contrast-enhanced CT scan of the abdomen and pelvis**  \n**b) Serum lipase and amylase levels**  \n**c) Upright abdominal and chest X-ray**",
+          "**a) Contrast-enhanced CT Abdomen/Pelvis**  \n- **Why:** This is the most informative imaging modality that can detect signs of peptic ulcer perforation (free air, localized inflammation), pancreatitis (pancreatic enlargement, edema, inflammation), and mesenteric ischemia (bowel wall thickening, pneumatosis, mesenteric vessel occlusion)."
+        ],
+        "final_diagnosis_snippets": [
+          "- Collapsed rectum implying peritoneal irritation or bowel emptying from peritonitis.",
+          "- CT scan shows no free air or fluid in the peritoneal cavity, which can occasionally occur if the perforation is very recent or sealed."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Imaging: abdominal X-ray (look for free air), abdominal ultrasound, or CT abdomen with contrast"
+        ],
+        "test_chooser_snippets": [
+          "**a) Contrast-enhanced CT scan of the abdomen and pelvis**  \n**b) Serum lipase and amylase levels**  \n**c) Upright abdominal and chest X-ray**",
+          "**c) Upright Abdominal and Chest X-ray**  \n- **Why:** Quick, inexpensive test to look for free intraperitoneal air indicating perforated ulcer; may show signs of ileus or obstruction."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 63-year-old woman presents with severe abdominal pain and vomiting for 3 hours, with a history of episodic abdominal pain relieved by antacids.",
+    "full_case_details": "A 63-year-old woman is brought to the emergency department because of severe abdominal pain and vomiting for the past 3 hours. She reports previous episodes of abdominal pain that lasted for 10–15 minutes and resolved with antacids. She lives with her daughter and grandchildren. She divorced her husband last year. She is alert and oriented. Her temperature is 37.3°C (99.1°F), the pulse is 134/min, and the blood pressure is 90/70 mm Hg. The abdomen is rigid and diffusely tender. Guarding and rebound tenderness is present. The rectal examination shows a collapsed rectum. Infusion of 0.9% saline is begun, and The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and density. No abnormal masses or lesions are visible within these organs. The abdominal aorta and inferior vena cava are clearly seen without any signs of aneurysm or dissection. The bowel loops do not show any signs of obstruction or abnormal dilation. There is no evidence of free air or fluid in the peritoneal cavity. The vertebral column appears intact with no fractures or deformities.. The surgeon discusses with the patient the need for emergent exploratory laparotomy and she agrees to the surgery. Written informed consent is obtained. While in the holding area awaiting emergent transport to the operating room, she calls for the surgeon and informs him that she no longer wants the surgery. He explains to her the risks of not performing the surgery and she indicates that she understands, but is adamant about not proceeding with surgery.",
+    "ground_truth": "Cancel the surgery"
+  }
+}

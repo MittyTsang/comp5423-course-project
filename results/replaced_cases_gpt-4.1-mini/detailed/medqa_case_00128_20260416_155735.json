@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00128",
+  "timestamp": "2026-04-16T15:56:59.469730",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00128.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Allocate sufficient time and ensure a private, uninterrupted environment when delivering bad news to the patient.",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- Cholangiocarcinoma  \n  - Probability: 45%  \n  - Supporting Evidence: Chronic progressive jaundice and weight loss suggest a malignant biliary obstruction; age group is typical; fatigue common in malignancy.\n\n- Pancreatic head carcinoma  \n  - Probability: 35%  \n  - Supporting Evidence: Causes obstructive jaundice with weight loss and fatigue; common in older adults; insidious onset over months.\n\n- Chronic viral hepatitis with progression to cirrhosis  \n  - Probability: 15%  \n  - Supporting Evidence: Fatigue, weight loss, and jaundice may indicate chronic liver disease; jaundice could be from hepatocellular dysfunction rather than obstruction.\n\n2. Key Information Needed for Further Evaluation:\n\n- Detailed history: Alcohol use, viral hepatitis risk factors, family history of malignancy, pruritus  \n- Physical examination: Hepatomegaly, abdominal masses, lymphadenopathy, stigmata of chronic liver disease  \n- Laboratory tests: Liver function tests (AST, ALT, ALP, GGT, bilirubin fractionation), viral hepatitis serologies, CA 19-9, CEA  \n- Imaging studies: Abdominal ultrasound followed by contrast-enhanced CT or MRI to evaluate biliary tree and pancreas  \n- Possible tissue diagnosis: ERCP with biopsy or brush cytology if obstructive lesion identified",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, the 2-3 most valuable diagnostic tests are:\n\n1. **Abdominal Ultrasound**  \n   - **Rationale:**  \n     - Non-invasive, cost-effective initial imaging to evaluate liver parenchyma, biliary tree dilation or obstruction, gallbladder abnormalities, and pancreatic head mass.  \n     - Can differentiate between intrahepatic vs extrahepatic causes of jaundice.  \n     - Helps identify obstruction suggesting cholangiocarcinoma or pancreatic cancer versus diffuse liver disease (supporting chronic hepatitis/cirrhosis).  \n   - **Priority:** 1 (First-line test)\n\n2. **Liver Function Tests (LFTs) including bilirubin fractionation**  \n   - **Rationale:**  \n     - Determines cholestatic (elevated ALP, GGT, conjugated bilirubin) vs hepatocellular (elevated AST, ALT) pattern.  \n     - Helps differentiate obstructive causes (consistent with cholangiocarcinoma or pancreatic cancer) from hepatocellular causes (chronic hepatitis/cirrhosis).  \n   - **Priority:** 2 (Essential basic evaluation)\n\n3. **Contrast-enhanced CT scan of the abdomen or MRI/MRCP**  \n   - **Rationale:**  \n     - Provides detailed anatomical imaging to characterize lesions detected on ultrasound or to clarify equivocal findings.  \n     - Detects mass lesions in pancreas or bile ducts, extent of disease, vascular involvement, metastasis.  \n     - Guides biopsy or therapeutic interventions such as ERCP.  \n   - **Priority:** 3 (Second-line imaging following ultrasound and LFTs)\n\nAdditional tests like viral hepatitis serologies and tumor markers (CA 19-9, CEA) are important but should follow initial imaging and liver tests based on initial findings to optimize cost-effectiveness.\n\n---\n\n**Summary Priority Ranking for Diagnostic Tests:**\n\n| Rank | Test                         | Rationale                                       |\n|-------|-----------------------------|------------------------------------------------|\n| 1     | Abdominal Ultrasound         | Initial, non-invasive screening for obstruction or masses |\n| 2     | Liver Function Tests         | Clarify liver injury pattern; supports differential diagnoses |\n| 3     | Contrast-enhanced CT or MRI  | Detailed characterization of lesions; staging; biopsy planning |\n\nThis sequence ensures a cost-effective, stepwise evaluation targeting the most probable diagnoses.",
+  "final_diagnosis": "1. Final Diagnosis:\nPancreatic adenocarcinoma located in the head of the pancreas.\n\n2. Diagnostic Basis:\n- History: The patient presents with a 6-month history of fatigue, significant weight loss, and jaundice. These constitutional symptoms combined with painless jaundice are classic presentations suggestive of a pancreatic head malignancy causing biliary obstruction.\n- Physical Examination: Visible jaundice without scleral icterus may indicate early or mild hyperbilirubinemia. Abdominal exam is unremarkable, consistent with deep visceral pathology rather than superficial organ enlargement or peritoneal involvement at this stage.\n- Imaging: Abdominal CT scan reveals a large (6.5 x 5.5 cm), heterogeneous mass in the pancreatic head with irregular margins and internal necrotic or cystic areas. Lack of invasive features into adjacent organs or major vessels suggests a locally advanced but potentially resectable tumor. Absence of metastatic lesions on imaging supports localized disease confined to the pancreas.\n\n3. Disease Staging/Severity:\nBased on imaging and clinical data, this likely represents a Stage II or III pancreatic adenocarcinoma:\n- Tumor size >4 cm (T3),\n- No evidence of major vascular invasion from imaging,\n- No clinical or radiological signs of distant metastases (M0).\nLymph node involvement cannot be confirmed or excluded without further investigation (e.g., EUS-guided biopsy or surgical staging).\n\n4. Treatment Recommendations:\n- Multidisciplinary evaluation including gastroenterology, surgical oncology, medical oncology, and radiation oncology is essential.\n- Tissue diagnosis via endoscopic ultrasound (EUS)-guided fine-needle aspiration is indicated before treatment initiation.\n- If resectable: Pancreaticoduodenectomy (Whipple procedure) combined with adjuvant chemotherapy (e.g., FOLFIRINOX or gemcitabine-based).\n- If borderline resectable due to vascular involvement or doubtful margins, consider neoadjuvant chemotherapy +/- radiation to downstage the tumor.\n- For unresectable disease, palliative chemotherapy and supportive care including biliary stenting to relieve obstruction.\n\n5. Prognosis Assessment:\nPancreatic adenocarcinoma generally carries a poor prognosis. Factors affecting prognosis include tumor size, nodal involvement, margin status, and response to therapy.\n- Resectable tumors have a 5-year survival ranging from 15-25% with surgery and adjuvant therapy.\n- Larger size and presence of necrosis suggest aggressive biology.\n- Delay in diagnosis and presentation with jaundice indicate somewhat advanced disease but absence of distant metastases is favorable.\nEarly diagnosis and aggressive multidisciplinary treatment offer the best chance for improved survival, though overall prognosis remains guarded.",
+  "judge_evaluation": "1. Score: 1\n\n2. Justification:  \nThe ground truth diagnosis emphasizes the importance of communication skills and environment when delivering bad news to a patient, focusing on a process and approach rather than a clinical disease diagnosis. The AI-generated diagnosis, however, provides an extensive clinical assessment and management plan for pancreatic adenocarcinoma—a detailed oncologic diagnosis completely unrelated to the ground truth. While the AI diagnosis is medically thorough and accurate within its clinical context, it is irrelevant and does not address the core issue of delivering bad news effectively.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and detailed clinical reasoning based on history, exam, imaging, and staging criteria for pancreatic adenocarcinoma.  \n- Appropriate multidisciplinary treatment and prognosis considerations are outlined clearly and accurately.  \n- Demonstrates strong medical knowledge and diagnostic reasoning in oncology.\n\n4. Weaknesses:  \n- Does not address the ground truth topic, which is patient communication and delivering bad news in a private, uninterrupted setting.  \n- Confuses or misinterprets the task by providing a clinical diagnosis rather than evaluating or supporting communication and patient care process principles.  \n- Shows lack of alignment with the evaluation criteria related to patient-centered care or communication skills.  \n\nOverall, while the AI's medical diagnosis is well constructed for a pancreatic cancer case, it is entirely off-target given the ground truth diagnosis focused on the communication environment for delivering bad news.",
+  "token_usage": {
+    "hypothesis": 382,
+    "test_chooser": 864,
+    "final_diagnosis": 868,
+    "judge": 962,
+    "total": 3076
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 64-year-old woman presents to the physician’s office to find out the results of her recent abdominal CT.",
+          "On physical examination, her skin shows slight jaundice, but no scleral icterus is present.",
+          "The image is a CT scan of the abdomen."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Chronic progressive jaundice and weight loss suggest a malignant biliary obstruction; age group is typical; fatigue common in malignancy.",
+          "- Supporting Evidence: Causes obstructive jaundice with weight loss and fatigue; common in older adults; insidious onset over months."
+        ],
+        "test_chooser_snippets": [
+          "- Non-invasive, cost-effective initial imaging to evaluate liver parenchyma, biliary tree dilation or obstruction, gallbladder abnormalities, and pancreatic head mass.",
+          "- Helps identify obstruction suggesting cholangiocarcinoma or pancreatic cancer versus diffuse liver disease (supporting chronic hepatitis/cirrhosis)."
+        ],
+        "final_diagnosis_snippets": [
+          "These constitutional symptoms combined with painless jaundice are classic presentations suggestive of a pancreatic head malignancy causing biliary obstruction.",
+          "- Physical Examination: Visible jaundice without scleral icterus may indicate early or mild hyperbilirubinemia."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 64-year-old woman presents with fatigue, weight loss, and jaundice for 6 months.",
+    "full_case_details": "A 64-year-old woman presents to the physician’s office to find out the results of her recent abdominal CT. She had been complaining of fatigue, weight loss, and jaundice for 6 months prior to seeing the physician. The patient has a significant medical history of hypothyroidism, generalized anxiety disorder, and hyperlipidemia. She takes levothyroxine, sertraline, and atorvastatin. The vital signs are stable today. On physical examination, her skin shows slight jaundice, but no scleral icterus is present. The palpation of the abdomen reveals no tenderness, guarding, or masses. The image is a CT scan of the abdomen. A large, heterogeneous mass is observed in the head of the pancreas, measuring approximately 6.5 cm by 5.5 cm. The mass has irregular borders and varying densities within it, suggesting possible necrosis or cystic changes. There is no clear evidence of invasion into adjacent structures such as the liver, kidneys, or major blood vessels. The surrounding organs appear normal with no signs of secondary involvement.",
+    "ground_truth": "Allocate sufficient time and ensure a private, uninterrupted environment when delivering bad news to the patient."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "case_id": "medqa_case_00090",
+  "timestamp": "2026-04-17T00:06:00.438652",
+  "source_case_file": "cases\\original_cases\\medqa_case_00090.json",
+  "model": "gpt-4.1",
+  "ground_truth": "Small cell lung cancer",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n---\n\n**1. Lung cancer (obstructing endobronchial tumor)**\n- Probability Estimate: 60%\n- Supporting Evidence: Elderly male with significant smoking history, recurrent right lower lobe pneumonia (suggesting local airway obstruction), new onset of difficulty breathing.\n\n---\n\n**2. Bronchiectasis (localized to right lower lobe)**\n- Probability Estimate: 20%\n- Supporting Evidence: Recurrent pneumonia in the same lobe, potential from post-infectious or obstructive process, but less commonly presents acutely with new breathing difficulty unless complicated by infection or obstruction.\n\n---\n\n**3. Foreign body aspiration**\n- Probability Estimate: 10%\n- Supporting Evidence: Less common in adults but possible, particularly in older patients; can cause localized, recurrent pneumonia and new respiratory symptoms if aspiration was recent or unrecognized.\n\n---\n\n2. Key Information Needed for Further Evaluation\n\n- Recent imaging findings (chest X-ray or CT scan)\n- Presence of hemoptysis, weight loss, fever, or night sweats\n- History of dysphagia, altered mental status, or recent choking episodes\n- Physical examination findings (lung auscultation, clubbing, lymphadenopathy)\n- Sputum culture results and previous microbiology\n- Pulmonary function test results, if available",
+  "test_chooser_result": "Certainly.\n\n**Most Valuable Diagnostic Tests & Rationale**\n\n---\n\n### 1. **Chest CT (High-Resolution/Contrast-Enhanced if possible)**\n- **Rationale:** Far superior to chest X-ray in detecting endobronchial tumors, bronchiectasis, and airway obstruction. It can delineate:\n    - Mass lesions causing post-obstructive pneumonia (suggestive of cancer)\n    - Features of bronchiectasis (airway dilatation, wall thickening)\n    - Foreign body or other obstructions\n  Will guide further interventions (e.g., need for bronchoscopy).\n- **Priority:** **#1 (Highest priority)**\n- **Cost-effectiveness:** While more expensive than X-ray, it is highly diagnostic and prevents unnecessary further testing or delays.\n\n---\n\n### 2. **Flexible Bronchoscopy**\n- **Rationale:** Provides direct visualization of the airways. Allows for biopsy of suspicious lesions (diagnostic for cancer), removal of foreign body if present, and assessment of airway anatomy (may help diagnose focal bronchiectasis and source of bleeding if present).\n- **Priority:** **#2 (Second priority, after CT)**\n- **Cost-effectiveness:** Moderate to high; however, targeted by CT findings so less likely to be unnecessary.\n\n---\n\n### 3. **Sputum Cytology and Cultures**\n- **Rationale:** Non-invasive, can help in initial work-up. Cytology can occasionally detect malignant cells in central tumors. Cultures (including AFB and fungal, if risk factors) help rule in/out infection and guide antibiotics—but unlikely to explain focal, recurrent process without finding obstructing pathology.\n- **Priority:** **#3 (Useful adjunct, lower cost, less diagnostic power than above)**\n- **Cost-effectiveness:** High, as these are low-cost, low-risk, but less likely to establish obstructing etiology.\n\n---\n\n## **Priority Ranking**\n\n1. **Chest CT**\n2. **Flexible Bronchoscopy** (if CT suggests airway lesion or obstruction, or if recurrent pneumonia unexplained)\n3. **Sputum Cytology and Cultures**\n\n---\n\n**Summary:**  \n**Chest CT** is the most valuable initial test for this scenario, as it directly addresses the most likely and urgent causes (especially cancer and obstruction), efficiently guides further management, and is cost-effective for high pretest probability. **Bronchoscopy** follows for diagnostic confirmation, intervention, or if CT is inconclusive. **Sputum tests** can be adjunctive but offer less diagnostic value for structural causes in this context.",
+  "final_diagnosis": "**1. Final Diagnosis:**  \nNon-small cell lung cancer (NSCLC), likely bronchogenic carcinoma, presenting with malignant pleural effusion (Stage IV disease).\n\n---\n\n**2. Diagnostic Basis:**\n\n- **History:**\n  - Older age (68 years)\n  - Significant smoking history (35-pack-year)\n  - Recurrent right lower lobe pneumonia (suggests possible local obstruction)\n  - Recent onset of dyspnea\n\n- **Physical Examination:**\n  - Decreased breath sounds and dullness to percussion at right lung base (consistent with pleural effusion)\n\n- **Investigations:**\n  - **Chest X-ray:** Large right-sided pleural effusion.\n  - **CT scan:** Large mass near the right lung hilum.\n  - **Pleural fluid cytology:** Evidence of malignancy (confirms malignant pleural effusion).\n\n---\n\n**3. Disease Staging/Severity:**\n\n- The presence of a malignant pleural effusion in lung cancer indicates **Stage IV (M1a) disease** per the TNM classification.\n- Imaging shows a large hilar mass, which is likely the primary tumor and source of local complications (recurrent pneumonia).\n\n---\n\n**4. Treatment Recommendations:**\n\n- **Primary modalities:**\n  - **Systemic therapy:** Palliative chemotherapy and/or immunotherapy; targeted therapy if actionable mutations (EGFR, ALK, PD-L1) are identified.\n  - **Management of pleural effusion:** Therapeutic thoracentesis for symptom relief, possible pleurodesis or indwelling pleural catheter if recurrent effusions.\n- **Supportive care:** Pulmonary rehabilitation, supplemental oxygen (if hypoxemic), pain management, and psychosocial support.\n- **Further work-up:** Molecular testing for driver mutations (EGFR, ALK, ROS1, PD-L1) to guide therapy.\n- **Multidisciplinary approach:** Involve oncology, pulmonology, and palliative care.\n\n---\n\n**5. Prognosis Assessment:**\n\n- **Prognosis is poor** due to advanced-stage disease (Stage IV) with malignant pleural effusion.\n- Median overall survival is typically less than 1 year from diagnosis in traditional chemotherapeutic approaches, but may be improved with newer immunotherapy or targeted therapies if indicated.\n- Goals of care should be discussed, focusing on quality of life and symptom management.\n\n---\n\n**Summary:**  \nThis patient has advanced NSCLC with malignant pleural effusion and a large hilar mass causing recurrent pneumonia. Treatment is palliative and aimed at controlling symptoms and extending survival with systemic therapies, recognizing the limited prognosis. Early referral to oncology and a focus on supportive care are essential.",
+  "judge_evaluation": "**1. Score:** 2 – Wrong diagnostic direction\n\n---\n\n**2. Justification:**\n\nThe AI-generated diagnosis is “Non-small cell lung cancer (NSCLC), likely bronchogenic carcinoma,” whereas the ground truth diagnosis is **small cell lung cancer (SCLC)**. NSCLC and SCLC are fundamentally different in terms of biology, clinical management, staging, and prognosis. The AI diagnosis misclassifies the histological subtype, which is a crucial distinction in lung cancer, especially as SCLC often presents with central/hilar masses, recurrent pneumonia, and malignant pleural effusion, as described in this case. While the AI’s work-up and management recommendations may overlap in the setting of advanced disease, this answer misses the critical differentiation between NSCLC and SCLC.\n\n---\n\n**3. Strengths of AI diagnosis:**\n\n- Good clinical synthesis: Presents a coherent summary integrating history, imaging, and cytology.\n- Appropriate staging of advanced lung cancer (Stage IV due to malignant pleural effusion).\n- Accurate identification and recommendations for palliative and supportive care.\n- Inclusion of relevant diagnostic steps (molecular testing, oncology consult).\n- Comprehensive discussion of prognosis and goals of care.\n\n---\n\n**4. Weaknesses:**\n\n- **Critical error: Incorrect histological diagnosis.** The distinction between SCLC and NSCLC is seminal, affecting treatment (e.g., chemotherapy regimen, role of radiation, non-utility of targeted agents in SCLC).\n- **Missed classic SCLC clues:** Central/hilar mass, heavy smoking history, rapid progression, and paraneoplastic potential are more characteristic of SCLC. The AI did not discuss these differentiators.\n- **Misplaced emphasis on molecular profiling:** Standard molecular/targeted therapy strategies are generally not used in SCLC, as tested mutations are uncommon in this subtype.\n- **Potentially misleading treatment recommendations:** The AI emphasizes targeted therapy, which is not typically indicated for SCLC.\n- As treatment protocols for SCLC (platinum-etoposide chemotherapy + immunotherapy) differ from those for NSCLC (which may involve surgery, targeted therapy, etc. depending on stage/molecular markers), the error could lead to inappropriate therapy selection.\n\n---\n\n**Summary Judgment:**  \nWhile the AI-generated diagnosis accurately recognizes advanced malignant lung cancer (with appropriate staging and palliative strategies), it **fails in the essential distinction** between small cell and non-small cell lung cancer—a difference that fundamentally guides management and prognosis. **Score: 2 (Wrong diagnostic direction)**.",
+  "token_usage": {
+    "hypothesis": 388,
+    "test_chooser": 908,
+    "final_diagnosis": 813,
+    "judge": 1170,
+    "total": 3279
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He has had recurrent episodes of bacterial pneumonia in the right lower lobe during the last 6 months.",
+          "Chest X-ray reveals a large right-sided pleural effusion, and Chest CT scan shows a large mass near the hilum of the right lung."
+        ],
+        "hypothesis_snippets": [
+          "Lung cancer (obstructing endobronchial tumor)**\n- Probability Estimate: 60%\n- Supporting Evidence: Elderly male with significant smoking history, recurrent right lower lobe pneumonia (suggesting local airway obstruction), new onset of difficulty breathing.",
+          "Bronchiectasis (localized to right lower lobe)**\n- Probability Estimate: 20%\n- Supporting Evidence: Recurrent pneumonia in the same lobe, potential from post-infectious or obstructive process, but less commonly presents acutely with new breathing difficulty unless complicated by infection or obstruction."
+        ],
+        "test_chooser_snippets": [
+          "**Chest CT (High-Resolution/Contrast-Enhanced if possible)**\n- **Rationale:** Far superior to chest X-ray in detecting endobronchial tumors, bronchiectasis, and airway obstruction.",
+          "- Mass lesions causing post-obstructive pneumonia (suggestive of cancer)"
+        ],
+        "final_diagnosis_snippets": [
+          "- Recurrent right lower lobe pneumonia (suggests possible local obstruction)",
+          "- **CT scan:** Large mass near the right lung hilum."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Chest X-ray reveals a large right-sided pleural effusion, and Chest CT scan shows a large mass near the hilum of the right lung."
+        ],
+        "hypothesis_snippets": [
+          "- Recent imaging findings (chest X-ray or CT scan)\n- Presence of hemoptysis, weight loss, fever, or night sweats\n- History of dysphagia, altered mental status, or recent choking episodes\n- Physical examination findings (lung auscultation, clubbing, lymphadenopathy)\n- Sputum culture results and previous microbiology\n- Pulmonary function test results, if available"
+        ],
+        "test_chooser_snippets": [
+          "**Chest CT (High-Resolution/Contrast-Enhanced if possible)**\n- **Rationale:** Far superior to chest X-ray in detecting endobronchial tumors, bronchiectasis, and airway obstruction.",
+          "- **Priority:** **#1 (Highest priority)**\n- **Cost-effectiveness:** While more expensive than X-ray, it is highly diagnostic and prevents unnecessary further testing or delays."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Chest X-ray:** Large right-sided pleural effusion."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 68-year-old man with a 35-pack-year smoking history presents with difficulty in breathing for 2 days and recurrent right lower lobe pneumonia over the last 6 months.",
+    "full_case_details": "A 68-year-old man presents to the emergency department complaining of difficulty in breathing for the past 2 days. He has had recurrent episodes of bacterial pneumonia in the right lower lobe during the last 6 months. His last episode of pneumonia started 7 days ago for which he is being treated with antibiotics. He has a 35-pack-year smoking history. Past medical history is significant for hypertension for which he takes lisinopril. Physical examination reveals decreased breath sounds and dullness to percussion in the right lung base. Chest X-ray reveals a large right-sided pleural effusion, and Chest CT scan shows a large mass near the hilum of the right lung. Cytologic examination of pleural fluid shows evidence of malignancy.",
+    "ground_truth": "Small cell lung cancer"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00160",
+  "timestamp": "2026-04-17T00:06:25.335183",
+  "source_case_file": "cases\\original_cases\\medqa_case_00160.json",
+  "model": "gpt-4o",
+  "ground_truth": "Cancel the surgery",
+  "hypothesis_result": "1. **Peptic Ulcer Disease**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient's history of episodic pain relieved by antacids suggests an acid-related disorder. Peptic ulcers can lead to severe abdominal pain, particularly if there is perforation or bleeding. The acute nature of this episode may indicate a complication such as perforation, leading to peritonitis and vomiting.\n\n2. **Acute Cholecystitis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The severe abdominal pain, potentially focused in the right upper quadrant, and vomiting can be indicative of acute cholecystitis, especially in the presence of gallstones. Although relief by antacids is atypical, misattribution of pain relief is possible, and some patients may describe atypical symptom relief from cholelithiasis or cholecystitis. \n\n3. **Pancreatitis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The combination of severe abdominal pain and vomiting suggests pancreatitis, particularly in cases where antacids provided symptomatic relief, potentially due to concomitant peptic ulcer disease or gastroesophageal reflux associated with lifestyle factors contributing to both conditions.\n\n**Key Information Needed for Further Evaluation:**\n- **Pain Location and Nature:** Precise location, radiation, and characteristic of the abdominal pain to help differentiate between biliary, gastric, and pancreatic origins.\n- **Physical Examination Findings:** Presence of guarding, rebound tenderness, or rigidity which may suggest perforation or acute abdomen.\n- **History of Gallstones or Pancreatitis:** Previous episodes or known gallstone history.\n- **Laboratory and Imaging Studies:** Serum amylase and lipase levels, liver function tests, abdominal ultrasound, and potentially an abdominal CT scan to identify structural anomalies or complications such as perforation or inflammation.\n- **Medication and Lifestyle History:** Use of NSAIDs, smoking or alcohol use, dietary habits to assess potential risk factors.",
+  "test_chooser_result": "For this case, selecting diagnostic tests aims to confirm the suspected conditions given their probabilities and potential complications. Here's the prioritized list based on clinical relevance and cost-effectiveness:\n\n1. **Abdominal Ultrasound**\n   - **Rationale:** This non-invasive imaging test is highly effective in evaluating the biliary system for gallstones, signs of cholecystitis, and potentially any pancreatic abnormalities. It can rule out acute cholecystitis, which is a leading possibility in this differential. Ultrasound is also useful as an initial screening tool that avoids radiation exposure.\n   - **Priority Ranking:** 1\n\n2. **Serum Amylase and Lipase Levels**\n   - **Rationale:** Pancreatitis is a critical condition to diagnose due to its associated complications, and elevated amylase and lipase are key markers for pancreatitis. These tests are cost-effective and provide rapid results to rule in or out pancreatitis effectively.\n   - **Priority Ranking:** 2\n\n3. **Complete Blood Count (CBC) and Basic Metabolic Panel**\n   - **Rationale:** A CBC is essential for detecting signs of infection, anemia, or inflammation (such as an elevated white blood cell count, which could indicate cholecystitis or perforation with peritonitis). A basic metabolic panel provides insights into electrolyte imbalances, kidney function, and hydration status, which are important in guiding symptomatic treatment in this acute setting.\n   - **Priority Ranking:** 3\n\nThese tests are chosen to cover the most probable conditions while being mindful of cost, invasiveness, and diagnostic yield. Depending on these results, further tests like an abdominal CT (if perforation or other acute complications are suspected based on these preliminary findings) can be conducted for more detailed imaging if necessary.",
+  "final_diagnosis": "Certainly. Let's systematically address each point for the case presented:\n\n1. **Final Diagnosis:**\n   - Perforated peptic ulcer.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient presented with severe abdominal pain and vomiting lasting for 3 hours.\n     - Historical episodic abdominal pain relieved by antacids suggests peptic ulcer disease.\n     - Recent life stressors, such as her divorce, may have contributed to ulcer development or exacerbation.\n   - **Physical Exam:**\n     - The patient exhibits signs of an acute abdomen: rigid and diffusely tender abdomen with guarding and rebound tenderness.\n     - Rectal exam shows a collapsed rectal vault, consistent with significant intra-abdominal pathology.\n     - Vital signs indicate hemodynamic instability (tachycardia and hypotension), suggesting possible septic physiology or significant intra-abdominal complication.\n   - **Investigations:**\n     - Abdominal CT scan confirms intestinal perforation.\n\n3. **Disease Staging/Severity:**\n   - Given the presence of perforation, the condition is acute and represents a surgical emergency. The abdominal rigidity and the CT findings suggest a perforated viscus, necessitating urgent intervention to prevent further complications such as peritonitis or sepsis.\n\n4. **Treatment Recommendations:**\n   - Emergent exploratory laparotomy is indicated for managing the perforation, addressing any peritoneal contamination, and repairing the site of perforation.\n   - Should surgical intervention be delayed or declined, close monitoring, intravenous fluids, broad-spectrum antibiotics, and consideration of non-operative management should be administered, though this approach carries significant risk.\n\n5. **Prognosis Assessment:**\n   - Without surgical intervention, the prognosis is poor due to the high risk of developing peritonitis, sepsis, and possibly death from a perforated peptic ulcer.\n   - With timely surgical intervention, the prognosis improves significantly, although prompt surgical and postoperative care is crucial for successful recovery, especially given her current hemodynamic instability.\n\nIn summary, this patient requires urgent surgical intervention for optimal outcomes. However, she has expressed a desire to refuse surgery despite understanding the risks. Continuing to explore her reasons, reaffirming the critical nature of the condition, and involving family or patient support systems might be beneficial. Ultimately, respecting the patient’s autonomy while attempting to provide the best medical advice is paramount.",
+  "judge_evaluation": "1. **Score:** 4 - Mostly correct, minor details differ.\n\n2. **Justification:**\n   - The AI-generated diagnosis is predominantly accurate with the identification of a perforated peptic ulcer, which aligns with the symptoms and findings described. This condition indeed warrants urgent surgical intervention due to risks associated with peritonitis and sepsis. However, it seems there was an initial decision to cancel the surgery, possibly in consideration of the patient's autonomy or other unstated factors. Given the medical evidence provided, the need for surgery is strongly supported but may have been reassessed based on additional clinical judgment or patient circumstances not elaborated on in the AI's report.\n\n3. **Strengths of AI Diagnosis:**\n   - Thorough analysis of the history, physical examination, and investigative findings leading to the conclusion of a perforated peptic ulcer.\n   - Correct identification of the urgent need for surgery to manage potential life-threatening complications.\n   - Detailed explanation of the prognosis, emphasizing the importance of prompt surgical treatment.\n   - Consideration of patient autonomy and the importance of respecting their decision-making, with a suggestion to engage patient support systems.\n\n4. **Weaknesses:**\n   - The AI's assessment does not adequately address why surgery should be canceled, as the ground truth diagnosis suggests. Relevant details that might justify this decision are not included, such as severe patient comorbidities, alternative management strategies, or other reasons for the patient's refusal of surgery despite understanding the risks.\n   - The analysis could provide more insight into potential reasons the ground truth diagnosis opted for non-surgical management and could have offered assessments of patient conditions that might influence this decision, such as patient psychological state, or ethical considerations beyond autonomy.",
+  "token_usage": {
+    "hypothesis": 515,
+    "test_chooser": 870,
+    "final_diagnosis": 819,
+    "judge": 941,
+    "total": 3145
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Rectal examination shows a collapsed rectum.",
+          "Infusion of 0.9% saline is begun and CT of the abdomen shows intestinal perforation."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The combination of severe abdominal pain and vomiting suggests pancreatitis, particularly in cases where antacids provided symptomatic relief, potentially due to concomitant peptic ulcer disease or gastroesophageal reflux associated with lifestyle factors contributing to both conditions.",
+          "**Key Information Needed for Further Evaluation:**\n- **Pain Location and Nature:** Precise location, radiation, and characteristic of the abdominal pain to help differentiate between biliary, gastric, and pancreatic origins."
+        ],
+        "test_chooser_snippets": [
+          "For this case, selecting diagnostic tests aims to confirm the suspected conditions given their probabilities and potential complications.",
+          "Here's the prioritized list based on clinical relevance and cost-effectiveness:"
+        ],
+        "final_diagnosis_snippets": [
+          "- Rectal exam shows a collapsed rectal vault, consistent with significant intra-abdominal pathology.",
+          "- Abdominal CT scan confirms intestinal perforation."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 63-year-old woman presents with severe abdominal pain and vomiting for 3 hours, with a history of episodic pain relieved by antacids.",
+    "full_case_details": "A 63-year-old woman is brought to the emergency department because of severe abdominal pain and vomiting for 3 hours. She had previous episodes of abdominal pain that lasted for 10–15 minutes and resolved with antacids. She lives with her daughter and grandchildren. She divorced her husband last year. She is alert and oriented. Her temperature is 37.3°C (99.1°F), pulse is 134/min, and blood pressure is 90/70 mm Hg. The abdomen is rigid and diffusely tender. Guarding and rebound tenderness are present. Rectal examination shows a collapsed rectum. Infusion of 0.9% saline is begun and CT of the abdomen shows intestinal perforation. The surgeon discusses the need for emergent exploratory laparotomy with the patient and she agrees to it. Written informed consent is obtained. While in the holding area awaiting emergent transport to the operating room, she calls for the surgeon and informs him that she no longer wants the surgery. He explains the risks of not performing the surgery to her and she indicates she understands but is adamant about not proceeding with surgery.",
+    "ground_truth": "Cancel the surgery"
+  }
+}

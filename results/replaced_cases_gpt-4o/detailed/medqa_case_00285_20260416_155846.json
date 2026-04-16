@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00285",
+  "timestamp": "2026-04-16T15:58:23.148376",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00285.json",
+  "model": "gpt-4o",
+  "ground_truth": "急性腎小管壞死",
+  "hypothesis_result": "Based on the provided information, the patient's symptoms of edema, oliguria, and hemoptysis suggest a renal or systemic condition. Here are the top three differential diagnoses:\n\n1. **Goodpasture Syndrome (Anti-GBM Disease)**\n   - **Probability Estimate:** 35%\n   - **Supporting Evidence:** The combination of renal involvement (edema, oliguria) and lung symptoms (hemoptysis) point towards Goodpasture Syndrome, characterized by the presence of anti-glomerular basement membrane antibodies. Common in younger adults and presents with rapidly progressing kidney failure and lung hemorrhage.\n\n2. **IgA Nephropathy**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** IgA nephropathy can present with hematuria (causing hemoptysis) and renal impairment (oliguria, edema). While typically presenting with gross hematuria following upper respiratory infections, kidney dysfunction in younger adults aligns with IgA nephropathy.\n\n3. **Wegener's Granulomatosis (Granulomatosis with Polyangiitis)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** This is a form of vasculitis that can cause renal failure (edema, oliguria) and pulmonary involvement (hemoptysis). Although complete systemic symptoms like nasal ulcers and sinusitis are common, lung and kidney involvement should be considered.\n\n**Key Information Needed for Further Evaluation:**\n- Serological tests: Anti-GBM antibodies, ANCA (antineutrophil cytoplasmic antibodies), and IgA levels.\n- Urinalysis: To assess the presence of blood, protein, and any unusual casts.\n- Renal ultrasound: To evaluate kidney structure and potential obstructions.\n- Chest imaging: Chest X-ray or CT scan to check for pulmonary nodules or infiltrates.\n- Complete blood count and metabolic panel: To examine general health and organ function.",
+  "test_chooser_result": "Given the clinical presentation and the differential diagnoses provided, selecting the right diagnostic tests is crucial to pinpoint the exact underlying condition. Here are the recommended tests, prioritized based on their diagnostic value and cost-effectiveness:\n\n1. **Serological test for Anti-GBM antibodies**\n   - **Rationale:** Detecting anti-glomerular basement membrane antibodies directly supports the diagnosis of Goodpasture Syndrome, which is the top differential diagnosis with a probability of 35%. This test is specific for the condition and is cost-effective in ruling in or ruling out Goodpasture Syndrome.\n   - **Priority Ranking:** 1\n\n2. **ANCA (Antineutrophil Cytoplasmic Antibodies) testing**\n   - **Rationale:** ANCA tests are crucial for diagnosing Wegener's Granulomatosis (Granulomatosis with Polyangiitis). Specifically, c-ANCA (PR3-ANCA) positivity is highly indicative of this condition. Given its nature as a form of vasculitis affecting both renal and pulmonary systems, ruling this condition out is essential.\n   - **Priority Ranking:** 2\n\n3. **Urinalysis**\n   - **Rationale:** A comprehensive urinalysis will provide information about the presence of hematuria, proteinuria, and potentially dysmorphic red blood cells, all of which are indicative of glomerular disease. This non-invasive and cost-effective test can support the possible diagnosis of IgA nephropathy and help assess the extent of renal dysfunction.\n   - **Priority Ranking:** 3\n\nThese tests target the specific markers needed to confirm or rule out the suspected conditions, are minimally invasive, and offer a high yield in terms of diagnostic clarity. This strategic choice balances diagnostic effectiveness with cost considerations, ensuring an efficient workup of the patient’s condition.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Goodpasture's syndrome (Anti-glomerular basement membrane disease).\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - 32-year-old male with sudden onset of edema, oliguria (decreased urine output), and hemoptysis (coughing up blood) over the past three weeks.\n\n   - **Physical Examination:**\n     - Not explicitly detailed but consistent with generalized edema and elevated blood pressure (140/100 mmHg compared to the usual 120/80 mmHg).\n\n   - **Investigations:**\n     - **Laboratory Results:**\n       - Hemoglobin of 8.0 g/dL indicates anemia.\n       - Serum creatinine increased from 1.0 mg/dL to 2.0 mg/dL, suggesting acute renal impairment.\n       - Urinalysis shows 20-30 RBCs/HPF, RBC casts, and trace proteinuria, indicating glomerulonephritis.\n     - **Imaging:**\n       - Chest X-ray presents bilateral patchy opacities, which, along with hemoptysis, is consistent with pulmonary involvement typical of Goodpasture's syndrome.\n\n3. **Disease Staging/Severity:**\n   - The patient presents with both renal and pulmonary involvement characterized by moderate acute renal failure and active alveolar hemorrhage. The disease severity is significant given the pulmonary and renal manifestations together with anemia.\n\n4. **Treatment Recommendations:**\n   - Initiate high-dose corticosteroids to reduce inflammation and immune response.\n   - Begin plasmapheresis to remove circulating anti-GBM antibodies.\n   - Administer immunosuppressants such as cyclophosphamide to decrease antibody production.\n   - Supportive care for symptoms and renal protection including possible dialysis if indicated by renal function deterioration.\n   - Close monitoring of renal function, hemoglobin levels, and respiratory status.\n\n5. **Prognosis Assessment:**\n   - Prognosis depends on the rapidity of treatment initiation. Early intervention can potentially stabilize the condition and reduce progression to chronic kidney disease. However, the presence of anemia and significant renal impairment may indicate severe disease with potential for lasting damage if not promptly treated.\n   - Risk of long-term renal impairment or progression to end-stage renal disease if untreated or inadequately treated.\n   - Pulmonary symptoms often respond well to treatment, but careful monitoring is still necessary.\n\nIn conclusion, immediate and aggressive treatment is crucial for this patient to improve outcomes and limit disease progression. Close ongoing monitoring is essential to assess the treatment response and adjust as necessary.",
+  "judge_evaluation": "1. **Score:** 2 - Wrong diagnostic direction\n\n2. **Justification:**\n   - The AI-generated diagnosis of Goodpasture's syndrome focuses on the presence of hemoptysis, renal impairment, and anemia, which can indeed suggest this condition. However, the ground truth diagnosis is acute tubular necrosis (ATN), which has not been considered by the AI. The findings in the history and investigations do not strongly point away from ATN. The sudden renal impairment, increased serum creatinine, and oliguria could suggest ATN, especially if there are plausible predisposing factors (e.g., ischemic or toxic injury).\n   - AI fails to adequately exclude other causes of acute renal failure, particularly those leading to ATN, before concluding Goodpasture's syndrome, which requires the combination of pulmonary symptoms and specific serological markers for anti-GBM antibodies.\n\n3. **Strengths of AI diagnosis:**\n   - The AI's consideration of pulmonary involvement with renal symptoms alongside the suggestion of Goodpasture's syndrome is logical given overlapping clinical features.\n   - Comprehensive treatment recommendations are provided for the AI’s proposed diagnosis, including immunosuppressive therapy and supportive measures.\n\n4. **Weaknesses:**\n   - The AI did not appropriately differentiate between the differential diagnoses of acute renal failure given the clinical presentation.\n   - There is no discussion or exclusion of acute tubular necrosis or other potential causes of acute renal impairment, which should have been considered given the current case details.\n   - A specific confirmation of Goodpasture's syndrome, such as serological markers (anti-GBM antibodies) or renal biopsy, is not mentioned, which weakens the proposed diagnosis.\n   - The lack of a detailed physical examination or consideration of the potential causes of ATN (e.g., ischemia, nephrotoxins) which may contribute to renal impairment, limits the comprehensiveness of the evaluation.",
+  "token_usage": {
+    "hypothesis": 499,
+    "test_chooser": 864,
+    "final_diagnosis": 871,
+    "judge": 1036,
+    "total": 3270
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "These opacities are irregular and vary in size, suggesting possible multifocal pneumonia or other infectious processes.",
+          "The heart size appears normal, and there are no visible abnormalities in the bony structures of the thoracic spine and ribs.。"
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The combination of renal involvement (edema, oliguria) and lung symptoms (hemoptysis) point towards Goodpasture Syndrome, characterized by the presence of anti-glomerular basement membrane antibodies.",
+          "While typically presenting with gross hematuria following upper respiratory infections, kidney dysfunction in younger adults aligns with IgA nephropathy."
+        ],
+        "test_chooser_snippets": [
+          "Given the clinical presentation and the differential diagnoses provided, selecting the right diagnostic tests is crucial to pinpoint the exact underlying condition.",
+          "Here are the recommended tests, prioritized based on their diagnostic value and cost-effectiveness:"
+        ],
+        "final_diagnosis_snippets": [
+          "- The patient presents with both renal and pulmonary involvement characterized by moderate acute renal failure and active alveolar hemorrhage.",
+          "- Administer immunosuppressants such as cyclophosphamide to decrease antibody production."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "32歲男性，3週前開始出現水腫、少尿與咳血。\n32 歲男性病人，最近數年內都沒有吃藥，平常體重 60 kg，血壓 120/80 mmHg，血液肌酸酐 1.0 mg/dL。 3 週前開始出現水腫、少尿與咳血。目前體重 65 kg，血壓 140/100 mmHg，血色素 8.0 g/dL，血液肌酸酐 2.0 mg/dL，尿液紅血球 20～30/HPF，紅血球圓柱體（RBC cast）+，蛋白質 trace，胸部 X 光有The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- Chest imaging: Chest X-ray or CT scan to check for pulmonary nodules or infiltrates."
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray presents bilateral patchy opacities, which, along with hemoptysis, is consistent with pulmonary involvement typical of Goodpasture's syndrome."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "32歲男性，3週前開始出現水腫、少尿與咳血。",
+    "full_case_details": "32 歲男性病人，最近數年內都沒有吃藥，平常體重 60 kg，血壓 120/80 mmHg，血液肌酸酐 1.0 mg/dL。 3 週前開始出現水腫、少尿與咳血。目前體重 65 kg，血壓 140/100 mmHg，血色素 8.0 g/dL，血液肌酸酐 2.0 mg/dL，尿液紅血球 20～30/HPF，紅血球圓柱體（RBC cast）+，蛋白質 trace，胸部 X 光有The image is a chest X-ray. The lungs show bilateral patchy opacities, predominantly in the mid to lower zones. These opacities are irregular and vary in size, suggesting possible multifocal pneumonia or other infectious processes. There is no evidence of pleural effusion or pneumothorax. The heart size appears normal, and there are no visible abnormalities in the bony structures of the thoracic spine and ribs.。",
+    "ground_truth": "急性腎小管壞死"
+  }
+}

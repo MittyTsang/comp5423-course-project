@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00137",
+  "timestamp": "2026-04-17T00:07:17.860653",
+  "source_case_file": "cases\\original_cases\\medqa_case_00137.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Primary tuberculosis",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Pulmonary Tuberculosis (TB)  \n- Probability estimate: 40%  \n- Supporting evidence: Chronic cough, constitutional symptoms including weight loss, fever, night sweats; history consistent with risk factors (age, prior smoking); insidious onset over 3 months.\n\nb) Lung Cancer (likely bronchogenic carcinoma)  \n- Probability estimate: 35%  \n- Supporting evidence: Older male former smoker; weight loss, cough, systemic symptoms; common presentation includes these B symptoms.\n\nc) Chronic Infectious or Inflammatory Disease (e.g., fungal infection or lymphoma)  \n- Probability estimate: 15%  \n- Supporting evidence: Similar constitutional and respiratory symptoms; less common but possible in elderly with immunosenescence.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed smoking history and occupational exposures  \n- Physical examination findings (lymphadenopathy, chest auscultation)  \n- Chest imaging (X-ray/CT scan)  \n- Sputum analysis for acid-fast bacilli and cytology  \n- Laboratory workup including CBC, inflammatory markers, and possibly tumor markers  \n- History of travel or exposure to endemic fungi  \n- HIV and immunocompetence status",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, here are the recommended diagnostic tests prioritized by their expected diagnostic yield, cost-effectiveness, and ability to narrow down the diagnosis efficiently:\n\n---\n\n### 1. Chest X-ray (CXR)\n**Rationale:**  \n- A relatively low-cost, first-line imaging modality to detect lung abnormalities such as infiltrates, cavitary lesions (typical of TB), masses or nodules (suggestive of lung cancer), or lymphadenopathy.  \n- CXR findings can significantly guide further testing and help differentiate between infection (e.g., TB) and malignancy.\n\n---\n\n### 2. Sputum Analysis for Acid-Fast Bacilli (AFB) and Cytology  \n**Rationale:**  \n- Sputum AFB smear and culture are critical for diagnosing pulmonary TB. Multiple samples increase sensitivity.  \n- Sputum cytology helps detect malignant cells, supporting diagnosis of lung cancer in a non-invasive way before considering biopsy.  \n- Enables simultaneous detection of infectious and neoplastic causes based on clinical probability.\n\n---\n\n### 3. Chest CT Scan (if chest X-ray inconclusive or suspicious)  \n**Rationale:**  \n- Provides a more detailed view of the lung parenchyma, mediastinum, and hilar lymph nodes.  \n- Can better characterize lesions seen on CXR and help in staging malignancy or identifying typical features of infectious/inflammatory diseases.  \n- Generally more costly but valuable if CXR is nondiagnostic or shows abnormal findings.\n\n---\n\n### Priority Ranking:\n1. **Chest X-ray** — inexpensive, widely available, first step.  \n2. **Sputum AFB + Cytology** — addresses the top two differentials (TB and lung cancer) with a relatively low cost and non-invasive method.  \n3. **Chest CT scan** — reserved for situations where CXR is abnormal or equivocal; adds diagnostic precision.\n\n---\n\nSupplementary considerations (not first-line tests but may be needed after the above):  \n- CBC and inflammatory markers (ESR/CRP) for systemic inflammation  \n- HIV testing, if immunosuppression suspected  \n- Occupational/environmental exposure history and possibly fungal serology if non-TB infections suspected\n\n---\n\n**Summary:**  \n- Start with Chest X-ray → guides sputum testing and necessity for CT.  \n- Sputum analysis targets both TB and cancer diagnosis non-invasively.  \n- CT scan refines diagnosis when needed.\n\nThis approach balances diagnostic effectiveness with cost considerations and patient burden.",
+  "final_diagnosis": "1. Final Diagnosis:\nPulmonary tuberculosis (active pulmonary TB) with a left lower lobe lung lesion.\n\n2. Diagnostic Basis:\n- History: The patient is a 78-year-old former smoker presenting with constitutional symptoms (weight loss, fever, fatigue, night sweats) and respiratory symptoms (cough) lasting 3 months, which is highly suggestive of a chronic infectious or malignant process.\n- Physical examination: While not detailed in the case, typical findings in pulmonary TB might include signs of chronic lung disease.\n- Investigations:\n   - CT chest: Shows a 3 cm lesion in the left lower lobe, which could represent a tuberculoma or cavitary lesion; calcification around the left lung hilus suggests prior granulomatous disease or healed TB.\n   - Sputum smear positive for acid-fast bacilli (AFB): This is diagnostic for mycobacterial infection, most commonly Mycobacterium tuberculosis.\n   - Negative HIV test: Rules out HIV co-infection, which is important as it affects management and prognosis.\n\n3. Disease Staging/Severity:\n- Pulmonary tuberculosis is generally classified as either latent or active, and localized vs. disseminated. This patient has active pulmonary TB with localized disease (single lung lesion).\n- No evidence provided of extrapulmonary involvement; therefore, disease is limited to the lungs.\n- The size of the lesion (3 cm) is moderate, and presence of systemic symptoms suggests significant disease burden.\n\n4. Treatment Recommendations:\n- Initiate standard anti-tuberculous therapy (ATT) per guidelines:\n   - Intensive phase (first 2 months): Isoniazid, Rifampin, Pyrazinamide, and Ethambutol daily.\n   - Continuation phase (next 4 months): Isoniazid and Rifampin daily.\n- Monitor liver function and other laboratory parameters during therapy.\n- Directly observed therapy (DOT) is recommended for adherence.\n- Evaluate household contacts and screen for latent TB.\n- Ensure supportive care including nutritional support.\n\n5. Prognosis Assessment:\n- With appropriate and timely treatment, the prognosis of pulmonary TB in an immunocompetent individual is generally good, even in elderly patients.\n- Potential complications include lung scarring and chronic respiratory impairment.\n- Risk of mortality increases with delayed treatment, extensive disease, or comorbidities.\n- Given the patient’s advanced age and smoking history, comorbid pulmonary or systemic conditions should be evaluated to optimize outcomes.\n\nSummary:\nThis 78-year-old former smoker with constitutional symptoms and a lung lesion positive for acid-fast bacilli has active pulmonary tuberculosis. The diagnosis rests on clinical presentation and microbiological confirmation. Standard anti-tuberculous therapy should be started promptly, and prognosis is favorable with adherence to treatment.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis correctly identifies the condition as active pulmonary tuberculosis, specifically in the left lower lobe, which aligns with the ground truth diagnosis of primary tuberculosis. It provides a detailed diagnostic basis, including clinical presentation, radiological findings, and microbiological confirmation (sputum positive for AFB), which is definitive for active tuberculosis. The staging, treatment recommendations, and prognosis assessment are appropriate and reflect standard clinical practice guidelines for tuberculosis management. The AI carefully considers patient factors such as age and smoking history, addressing their impact on prognosis. There are no notable inaccuracies or omissions in the diagnosis or recommendations.\n\n3. Strengths of AI diagnosis:\n- Precise and comprehensive diagnostic identification consistent with the ground truth.\n- Clear, logical presentation of diagnostic basis integrating history, imaging, and microbiology.\n- Appropriate classification of disease severity and staging.\n- Evidence-based and guideline-concordant treatment recommendations, including DOT and contact screening.\n- Thoughtful assessment of prognosis with inclusion of patient-specific risk factors.\n- Well-structured and clinically relevant summary.\n\n4. Weaknesses (if any):\n- Minor: Physical examination findings are mentioned as typical but not detailed; however, this may reflect limitations of available information rather than AI omission.\n- No major weaknesses or inaccuracies were identified in the AI’s diagnostic reasoning or conclusions.",
+  "token_usage": {
+    "hypothesis": 356,
+    "test_chooser": 861,
+    "final_diagnosis": 761,
+    "judge": 952,
+    "total": 2930
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the chest reveals a 3 cm lesion in the lower lobe of the left lung and calcification around the left lung hilus."
+        ],
+        "hypothesis_snippets": [
+          "a) Pulmonary Tuberculosis (TB)  \n- Probability estimate: 40%  \n- Supporting evidence: Chronic cough, constitutional symptoms including weight loss, fever, night sweats; history consistent with risk factors (age, prior smoking); insidious onset over 3 months.",
+          "c) Chronic Infectious or Inflammatory Disease (e.g., fungal infection or lymphoma)  \n- Probability estimate: 15%  \n- Supporting evidence: Similar constitutional and respiratory symptoms; less common but possible in elderly with immunosenescence."
+        ],
+        "test_chooser_snippets": [
+          "Based on the clinical presentation and differential diagnosis, here are the recommended diagnostic tests prioritized by their expected diagnostic yield, cost-effectiveness, and ability to narrow down the diagnosis efficiently:",
+          "Chest X-ray (CXR)\n**Rationale:**  \n- A relatively low-cost, first-line imaging modality to detect lung abnormalities such as infiltrates, cavitary lesions (typical of TB), masses or nodules (suggestive of lung cancer), or lymphadenopathy."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nPulmonary tuberculosis (active pulmonary TB) with a left lower lobe lung lesion.",
+          "Diagnostic Basis:\n- History: The patient is a 78-year-old former smoker presenting with constitutional symptoms (weight loss, fever, fatigue, night sweats) and respiratory symptoms (cough) lasting 3 months, which is highly suggestive of a chronic infectious or malignant process."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Detailed smoking history and occupational exposures  \n- Physical examination findings (lymphadenopathy, chest auscultation)  \n- Chest imaging (X-ray/CT scan)  \n- Sputum analysis for acid-fast bacilli and cytology  \n- Laboratory workup including CBC, inflammatory markers, and possibly tumor markers  \n- History of travel or exposure to endemic fungi  \n- HIV and immunocompetence status"
+        ],
+        "test_chooser_snippets": [
+          "Chest X-ray (CXR)\n**Rationale:**  \n- A relatively low-cost, first-line imaging modality to detect lung abnormalities such as infiltrates, cavitary lesions (typical of TB), masses or nodules (suggestive of lung cancer), or lymphadenopathy.",
+          "Chest CT Scan (if chest X-ray inconclusive or suspicious)  \n**Rationale:**  \n- Provides a more detailed view of the lung parenchyma, mediastinum, and hilar lymph nodes."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old male former smoker presents with a 3-month history of weight loss, fever, fatigue, night sweats, and cough.",
+    "full_case_details": "A 78-year-old man presented to his primary physician with a 3-month history of weight loss, fever, fatigue, night sweats, and cough. He is a former smoker. A recent HIV test was negative. A CT scan of the chest reveals a 3 cm lesion in the lower lobe of the left lung and calcification around the left lung hilus. A sputum smear was positive for acid fast organisms.",
+    "ground_truth": "Primary tuberculosis"
+  }
+}

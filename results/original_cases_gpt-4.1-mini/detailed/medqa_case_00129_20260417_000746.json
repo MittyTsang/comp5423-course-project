@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00129",
+  "timestamp": "2026-04-17T00:07:13.470819",
+  "source_case_file": "cases\\original_cases\\medqa_case_00129.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intramuscular epinephrine (1:1000), followed by corticosteroids and antihistamines",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Anaphylactic Reaction to Contrast Media  \n- Probability: 60%  \n- Supporting evidence: Acute onset of dyspnea, hypotension, and itching shortly after contrast administration, history of seafood allergy indicating atopy and potential for hypersensitivity.\n\nb) Carcinoid Syndrome Flare  \n- Probability: 15%  \n- Supporting evidence: Suspected colon cancer (potential neuroendocrine tumor component), symptoms could include flushing, bronchospasm, hypotension; triggered by contrast or tumor secretion.\n\nc) Pulmonary Embolism  \n- Probability: 10%  \n- Supporting evidence: Acute dyspnea and hypotension; contrast administration could precipitate contrast-induced thrombosis or unmask existing embolism, though itching less typical.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed history of prior contrast reactions and specific allergies  \n- Presence of rash, wheezing, or stridor on physical exam  \n- Vital signs trends and oxygen saturation  \n- Laboratory studies: serum tryptase (to confirm anaphylaxis), complete blood count, coagulation profile  \n- Imaging: chest CT pulmonary angiography if PE suspected  \n- Cardiac monitoring and echocardiogram if indicated  \n- Assessment of tumor markers and biochemical analysis if carcinoid syndrome suspected",
+  "test_chooser_result": "1. **Serum Tryptase Measurement**  \n   - **Rationale:** Elevated serum tryptase within 1-3 hours after symptom onset is a sensitive and specific marker of mast cell activation, confirming anaphylaxis. Given the high probability (60%) and acute timing post-contrast, this test can quickly support or exclude anaphylaxis diagnosis, guiding urgent treatment.  \n   - **Priority:** 1 (Highest)\n\n2. **Chest CT Pulmonary Angiography (CTPA)**  \n   - **Rationale:** To evaluate or exclude pulmonary embolism (probability ~10%), especially in the setting of hypotension and dyspnea. Although less likely, PE is life-threatening and requires immediate diagnosis and management. CTPA also provides anatomical detail for tumor spread assessment.  \n   - **Priority:** 2\n\n3. **Complete Blood Count (CBC) and Coagulation Profile**  \n   - **Rationale:** CBC can identify leukocytosis or eosinophilia supporting allergic reaction or infection; coagulation profile is useful to identify predisposition to thrombosis or coagulopathy that might contribute to PE risk. These tests are cost-effective, rapidly available, and provide useful adjunct diagnostic information.  \n   - **Priority:** 3\n\n---\n\n### Summary Priority Ranking of Tests:\n1. Serum tryptase (confirm/exclude anaphylaxis urgently)  \n2. Chest CT pulmonary angiography (rule out PE)  \n3. CBC and coagulation profile (support diagnoses, low cost and quick)\n\nAdditional tests (e.g., echocardiogram, carcinoid tumor markers) can be considered once acute life-threatening conditions are addressed.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Acute anaphylactic reaction to intravenous iodinated radiocontrast dye.\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - Recent intravenous administration of iodinated contrast during CT scan.\n     - No prior drug allergies but known allergy to certain seafood (shellfish allergy is a known risk factor for iodinated contrast reactions due to potential cross-reactivity).\n     - Rapid onset of symptoms within minutes following contrast administration.\n\n   - **Clinical Presentation:**\n     - Generalized itching and urticarial rash.\n     - Facial angioedema.\n     - Respiratory distress (dyspnea, respiratory rate 30/min).\n     - Cardiovascular compromise with tachycardia (pulse 110/min) and hypotension (BP 80/50 mm Hg).\n     - Warm extremities indicating distributive shock, consistent with anaphylaxis rather than cardiogenic or hypovolemic shock.\n\n   - **Investigations:**\n     - Normal renal function confirmed before contrast administration.\n     - No other abnormalities reported; diagnosis is clinical.\n     - No need for specific labs to confirm anaphylaxis emergently; serum tryptase if available can be corroborative but not necessary for acute management.\n\n3. **Disease Staging/Severity:**\n   - The patient is experiencing **severe anaphylaxis**:\n     - Multi-system involvement (cutaneous, respiratory, cardiovascular).\n     - Presence of hypotension and respiratory distress categorizes this as life-threatening anaphylaxis.\n\n4. **Treatment Recommendations (Brief):**\n\n   Immediate management is critical:\n\n   - **Airway and breathing:**\n     - Administer high-flow oxygen.\n     - Prepare for advanced airway management if airway obstruction worsens due to angioedema.\n\n   - **Circulation:**\n     - Rapid intravenous fluid resuscitation with isotonic crystalloids (e.g. normal saline) to counteract distributive shock.\n\n   - **Pharmacologic therapy:**\n     - Intramuscular epinephrine (adrenaline) is the first-line treatment: 0.3–0.5 mg IM, repeated every 5–15 minutes as necessary.\n     - Antihistamines: H1 blockers (e.g. diphenhydramine) and possibly H2 blockers.\n     - Corticosteroids (e.g. hydrocortisone) are given to help prevent protracted or biphasic reactions but are not first-line acute treatment.\n     - Bronchodilators if bronchospasm is present.\n\n   - **Monitoring:**\n     - Continuous vital signs monitoring in a monitored setting (ICU or high-dependency unit).\n     - Observe for at least 24 hours due to risk of biphasic anaphylaxis.\n\n   - **Prevention:**\n     - For future imaging requiring contrast, consider alternative imaging modalities or use of non-iodinated contrast agents.\n     - If contrast is necessary, premedication protocols (corticosteroids + antihistamines) may be considered, but the patient remains at risk.\n     - Allergy referral for formal evaluation and education.\n\n5. **Prognosis Assessment:**\n\n   - With prompt recognition and treatment, patients generally recover without permanent sequelae.\n   - Delayed treatment can lead to morbidity and mortality due to airway obstruction, cardiovascular collapse.\n   - Given the severe presentation, prognosis depends on the timeliness and adequacy of therapy.\n   - Long term, the patient must avoid iodinated contrast agents or receive premedication prior to any future exposure.\n   - The underlying suspected colon cancer prognosis is unrelated to this acute event and will require separate evaluation and staging.\n\n---\n\n**Summary:** The patient has a severe anaphylactic reaction to iodinated contrast with multi-system involvement. Immediate epinephrine administration, airway management, and supportive care are essential to prevent fatal outcomes. Prognosis is good with timely treatment. Allergy caution is warranted in future procedures.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the acute anaphylactic reaction triggered by intravenous iodinated contrast dye, which aligns with the ground truth treatment principles. It thoroughly details the clinical presentation, pathophysiology, and severity staging consistent with anaphylaxis. The proposed treatment is precise, emphasizing intramuscular epinephrine as first-line, supported by corticosteroids and antihistamines, exactly matching the ground truth recommendations. Additionally, the AI’s comprehensive approach covers prevention, monitoring, and prognosis, reflecting current best practices and guidelines.\n\n3. Strengths of AI diagnosis:  \n- Accurate and detailed clinical reasoning linking history, symptoms, and severity.  \n- Correct prioritization of IM epinephrine as the first-line therapy.  \n- Inclusion of adjunctive therapies (corticosteroids, antihistamines) appropriately.  \n- Clear instructions on airway management, fluid resuscitation, and monitoring.  \n- Consideration of future risk mitigation (premedication, alternative imaging).  \n- Uses appropriate clinical terminology and rationale.\n\n4. Weaknesses (if any):  \n- None significant. The mention of seafood allergy as a risk factor for iodinated contrast reaction, although somewhat debated, does not detract materially from the overall accuracy.  \n- Slightly more extensive than the strict ground truth treatment summary, but this is beneficial rather than a weakness.\n\nOverall, the AI diagnosis is comprehensive, clinically sound, and precise, warranting the highest score.",
+  "token_usage": {
+    "hypothesis": 373,
+    "test_chooser": 708,
+    "final_diagnosis": 1077,
+    "judge": 1236,
+    "total": 3394
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 45-year-old woman with suspected colon cancer and seafood allergy presents with acute dyspnea, itching, and hypotension following contrast administration.",
+          "A 45-year-old woman, suspected of having colon cancer, is advised to undergo a contrast-CT scan of the abdomen.",
+          "After tests confirm normal renal function, she is taken to the CT scan room where radiocontrast dye is injected intravenously and a CT scan of her abdomen is conducted."
+        ],
+        "hypothesis_snippets": [
+          "a) Anaphylactic Reaction to Contrast Media  \n- Probability: 60%  \n- Supporting evidence: Acute onset of dyspnea, hypotension, and itching shortly after contrast administration, history of seafood allergy indicating atopy and potential for hypersensitivity.",
+          "b) Carcinoid Syndrome Flare  \n- Probability: 15%  \n- Supporting evidence: Suspected colon cancer (potential neuroendocrine tumor component), symptoms could include flushing, bronchospasm, hypotension; triggered by contrast or tumor secretion."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** Elevated serum tryptase within 1-3 hours after symptom onset is a sensitive and specific marker of mast cell activation, confirming anaphylaxis.",
+          "**Chest CT Pulmonary Angiography (CTPA)**"
+        ],
+        "final_diagnosis_snippets": [
+          "Acute anaphylactic reaction to intravenous iodinated radiocontrast dye.",
+          "- Recent intravenous administration of iodinated contrast during CT scan."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 45-year-old woman with suspected colon cancer and seafood allergy presents with acute dyspnea, itching, and hypotension following contrast administration.",
+    "full_case_details": "A 45-year-old woman, suspected of having colon cancer, is advised to undergo a contrast-CT scan of the abdomen. She has no comorbidities and no significant past medical history. There is also no history of drug allergy. However, she reports that she is allergic to certain kinds of seafood. After tests confirm normal renal function, she is taken to the CT scan room where radiocontrast dye is injected intravenously and a CT scan of her abdomen is conducted. While being transferred to her ward, she develops generalized itching and urticarial rashes, with facial angioedema. She becomes dyspneic. Her pulse is 110/min, the blood pressure is 80/50 mm Hg, and the respirations are 30/min. Her upper and lower extremities are pink and warm.",
+    "ground_truth": "Intramuscular epinephrine (1:1000), followed by corticosteroids and antihistamines"
+  }
+}

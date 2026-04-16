@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00222",
+  "timestamp": "2026-04-17T00:09:38.860753",
+  "source_case_file": "cases\\original_cases\\medqa_case_00222.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Discontinue heparin therapy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Pulmonary Embolism (PE)  \n- Probability: 50%  \n- Supporting evidence: Sudden onset pleuritic chest pain and dyspnea; history of lung cancer which is a strong risk factor for hypercoagulability and venous thromboembolism.\n\n2) Malignant Pleural Effusion  \n- Probability: 25%  \n- Supporting evidence: Lung cancer history; pleuritic chest pain may result from pleural involvement or effusion; dyspnea on exertion consistent with decreased lung capacity.\n\n3) Pneumothorax  \n- Probability: 15%  \n- Supporting evidence: Sudden pleuritic pain and dyspnea; lung cancer patients risk spontaneous pneumothorax due to tumor rupture or necrosis.\n\n2. Key Information Needed for Further Evaluation  \n- Vital signs including oxygen saturation and hemodynamic status  \n- Physical exam focusing on breath sounds, signs of effusion, or pneumothorax  \n- Imaging: Chest X-ray and/or CT pulmonary angiography  \n- D-dimer level if PE suspected and low to moderate clinical probability  \n- History of recent immobilization or surgery  \n- Laboratory studies including CBC, coagulation profile  \n- Assessment of cancer status (stage, recent treatments)",
+  "test_chooser_result": "Based on the clinical scenario—a 64-year-old man with lung cancer presenting with sudden pleuritic chest pain and dyspnea—the leading concern is Pulmonary Embolism (PE), but malignant pleural effusion and pneumothorax are also significant considerations.\n\n### Recommended Diagnostic Tests:\n\n| Rank | Test                             | Rationale                                                                                           |\n|-------|---------------------------------|----------------------------------------------------------------------------------------------------|\n| 1     | **Chest X-ray (CXR)**            | Quick, inexpensive, widely available. Can identify pneumothorax, pleural effusion, lung masses or infiltrates, and suggest alternative diagnoses. Helps guide further imaging.|\n| 2     | **CT Pulmonary Angiography (CTPA)** | Gold standard for detecting pulmonary embolism. Also provides detailed lung parenchyma and pleural visualization to detect effusions or masses. Highly sensitive and specific for PE.|\n| 3     | **D-dimer (only if clinical probability is low to moderate)** | Helps exclude PE in low-risk patients. Given high pretest probability (history of cancer + symptoms), a negative D-dimer can effectively rule out PE, avoiding unnecessary CTPA. If clinical suspicion is high, proceed directly to imaging.|\n\n---\n\n### Additional considerations:\n- Vital signs and oxygen saturation, while not a diagnostic test per se, are essential initial assessments.\n- CBC and coagulation studies are useful but less specific for acute diagnosis; can be done subsequently.\n- If pneumothorax suspected and CXR is inconclusive but clinical suspicion remains high, consider bedside ultrasound.\n\n---\n\n### Summary Priority Ranking:\n\n1. **Chest X-ray:** First-line to detect pneumothorax or pleural effusion. Cheap and fast.  \n2. **CT Pulmonary Angiogram:** Definitive test for PE, also evaluates other lung pathology.  \n3. **D-dimer:** Cost-effective rule-out test only if PE probability is low to moderate; usually less beneficial in cancer patients due to frequent elevation.\n\n---\n\n**In this patient with cancer and high suspicion for PE, directly proceed to chest X-ray followed by CTPA as the primary pathway.**",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nHeparin-induced thrombocytopenia (HIT) complicated by acute pulmonary embolism in a patient with underlying lung cancer.\n\n2. **Diagnostic Basis:**  \n- **History:** Sudden onset pleuritic chest pain and dyspnea on exertion in a patient with known lung cancer and recent chemotherapy.  \n- **Physical Exam:** Tachycardia (pulse 130/min), tachypnea (25/min), hypoxemia (oxygen saturation 90% on room air), signs consistent with pulmonary embolism.  \n- **Investigations:**  \n  - CT pulmonary angiogram: confirmed pulmonary embolism (PE) with blood clot in pulmonary vasculature.  \n  - Initial labs: moderate anemia (Hb 8.2 g/dL), normal leukocytes and platelets.  \n  - Follow-up labs after 6 days of heparin: severe thrombocytopenia (platelets 22,000/mm³) with stable anemia and leukocyte count.  \n  - Temporal relationship between heparin initiation and sudden thrombocytopenia strongly suggests HIT. Additional confirmatory tests (e.g., PF4 antibody ELISA, serotonin release assay) typically performed.\n\n3. **Disease Staging/Severity:**  \n- **Pulmonary embolism:** Acute, significant but patient currently hemodynamically stable (BP 111/64 mmHg).  \n- **HIT:** Severe thrombocytopenia (<50,000/mm³ is clinically significant; here 22,000/mm³ is severe). High-risk due to prothrombotic state and underlying malignancy.  \n- **Overall disease:** Life-threatening complication necessitating urgent management.\n\n4. **Treatment Recommendations:**  \n- Immediate discontinuation of all heparin products (including unfractionated heparin and low-molecular-weight heparins).  \n- Initiate alternative non-heparin anticoagulation such as a direct thrombin inhibitor (e.g., argatroban) or fondaparinux.  \n- Monitor platelet counts daily until recovery.  \n- Supportive care including oxygen supplementation if hypoxic.  \n- Careful management of underlying malignancy and anemia.  \n- Avoid platelet transfusions unless bleeding occurs.  \n- Consultation with hematology recommended.\n\n5. **Prognosis Assessment:**  \n- With prompt diagnosis and treatment, HIT has a good chance of platelet recovery and prevention of further thrombotic events.  \n- However, the patient’s prognosis is impacted by underlying lung cancer and chemotherapy.  \n- Pulmonary embolism carries significant mortality risk but can be reduced with appropriate anticoagulation.  \n- Risk of recurrent thrombosis is high in HIT if untreated or if heparin re-exposure occurs.  \n- Close follow-up and multi-disciplinary management are essential for optimal outcomes.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the key clinical issue—heparin-induced thrombocytopenia (HIT)—in the context of the patient’s clinical presentation and laboratory findings. It correctly relates the thrombocytopenia’s temporal association with heparin therapy, confirming the diagnosis based on clinical and laboratory data. The recognition of pulmonary embolism as a complication and the appropriate management step of discontinuing heparin, along with alternative anticoagulation and supportive care, aligns perfectly with established standards. The detailed staging, severity evaluation, treatment, and prognosis considerations demonstrate a thorough and precise diagnostic synthesis fully consistent with the ground truth directive.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and detailed final diagnosis integrating HIT and pulmonary embolism in a relevant clinical context.  \n- Logical and evidence-based diagnostic rationale including history, physical exam, and lab/imaging findings.  \n- Appropriate emphasis on the temporal relationship between heparin use and thrombocytopenia, strongly supporting HIT diagnosis.  \n- Accurate and guideline-concordant treatment recommendations including stopping heparin and starting alternative anticoagulation.  \n- Consideration of prognosis with recognition of underlying malignancy and thrombosis risks.  \n- Inclusion of recommendations for ongoing monitoring and specialist consultation.\n\n4. Weaknesses (if any):  \n- Minor: The AI mentions additional confirmatory tests like PF4 antibody ELISA or serotonin release assay as typically performed but does not state explicitly whether they were done or the results. However, this might reflect clinical realities where HIT is often diagnosed clinically and treatment initiated promptly to avoid delay.  \n- No other notable weaknesses; the AI’s diagnosis is precise, accurate, and clinically appropriate.",
+  "token_usage": {
+    "hypothesis": 371,
+    "test_chooser": 801,
+    "final_diagnosis": 901,
+    "judge": 1041,
+    "total": 3114
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT angiogram demonstrates a blood clot in the pulmonary vasculature."
+        ],
+        "hypothesis_snippets": [
+          "1) Pulmonary Embolism (PE)  \n- Probability: 50%  \n- Supporting evidence: Sudden onset pleuritic chest pain and dyspnea; history of lung cancer which is a strong risk factor for hypercoagulability and venous thromboembolism.",
+          "Key Information Needed for Further Evaluation  \n- Vital signs including oxygen saturation and hemodynamic status  \n- Physical exam focusing on breath sounds, signs of effusion, or pneumothorax  \n- Imaging: Chest X-ray and/or CT pulmonary angiography  \n- D-dimer level if PE suspected and low to moderate clinical probability  \n- History of recent immobilization or surgery  \n- Laboratory studies including CBC, coagulation profile  \n- Assessment of cancer status (stage, recent treatments)"
+        ],
+        "test_chooser_snippets": [
+          "Helps guide further imaging.|\n| 2     | **CT Pulmonary Angiography (CTPA)** | Gold standard for detecting pulmonary embolism.",
+          "Also provides detailed lung parenchyma and pleural visualization to detect effusions or masses."
+        ],
+        "final_diagnosis_snippets": [
+          "- CT pulmonary angiogram: confirmed pulmonary embolism (PE) with blood clot in pulmonary vasculature.",
+          "**Treatment Recommendations:**  \n- Immediate discontinuation of all heparin products (including unfractionated heparin and low-molecular-weight heparins)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation  \n- Vital signs including oxygen saturation and hemodynamic status  \n- Physical exam focusing on breath sounds, signs of effusion, or pneumothorax  \n- Imaging: Chest X-ray and/or CT pulmonary angiography  \n- D-dimer level if PE suspected and low to moderate clinical probability  \n- History of recent immobilization or surgery  \n- Laboratory studies including CBC, coagulation profile  \n- Assessment of cancer status (stage, recent treatments)"
+        ],
+        "test_chooser_snippets": [
+          "| Rank | Test                             | Rationale                                                                                           |\n|-------|---------------------------------|----------------------------------------------------------------------------------------------------|\n| 1     | **Chest X-ray (CXR)**            | Quick, inexpensive, widely available.",
+          "**Chest X-ray:** First-line to detect pneumothorax or pleural effusion."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 64-year-old man with a history of lung cancer presents with sudden onset of pleuritic chest pain and dyspnea on exertion.",
+    "full_case_details": "A 64-year-old man presents to the emergency department with sudden onset of pleuritic chest pain and dyspnea on exertion. He has a history of lung cancer and is currently being treated with outpatient chemotherapy. His temperature is 98.9°F (37.2°C), blood pressure is 111/64 mmHg, pulse is 130/min, respirations are 25/min, and oxygen saturation is 90% on room air. Initial laboratory values in the emergency department show Hemoglobin 8.2 g/dL, Hematocrit 26%, Leukocyte count 7,700/mm^3, and Platelet count 157,000/mm^3. A CT angiogram demonstrates a blood clot in the pulmonary vasculature. The patient is started on heparin and he is admitted to the ICU. Laboratory values 6 days later show Hemoglobin 8.0 g/dL, Hematocrit 25%, Leukocyte count 7,500/mm^3, and Platelet count 22,000/mm^3.",
+    "ground_truth": "Discontinue heparin therapy"
+  }
+}

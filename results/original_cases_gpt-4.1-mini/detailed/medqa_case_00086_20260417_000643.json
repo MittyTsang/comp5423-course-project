@@ -1,0 +1,82 @@
+{
+  "case_id": "medqa_case_00086",
+  "timestamp": "2026-04-17T00:06:07.424421",
+  "source_case_file": "cases\\original_cases\\medqa_case_00086.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Endotracheal intubation and mechanical ventilation",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1) Acute Asthma Exacerbation  \n      - Probability: 70%  \n      - Supporting evidence: Known history of asthma, acute onset respiratory distress following outdoor exposure (possible allergen or trigger), severe dyspnea consistent with asthma flare.\n\n   2) Foreign Body Aspiration  \n      - Probability: 15%  \n      - Supporting evidence: Acute onset respiratory distress, especially if playing outside where small objects are accessible; may present with sudden airway obstruction mimicking asthma symptoms.\n\n   3) Anaphylaxis with Respiratory Involvement  \n      - Probability: 10%  \n      - Supporting evidence: Acute severe dyspnea possibly due to allergic reaction to insect sting or environmental allergen; children with asthma are at higher risk for severe allergic reactions.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed history of symptom progression and any known exposure to allergens, irritants, or potential foreign bodies.  \n- Presence of associated symptoms: wheezing, cough, stridor, cyanosis, urticaria, angioedema.  \n- Physical examination focusing on airway sounds, use of accessory muscles, oxygen saturation.  \n- Response to bronchodilator therapy.  \n- Imaging studies if foreign body suspected (e.g., chest X-ray).  \n- Vital signs to assess for shock or anaphylaxis.",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnoses, the following diagnostic tests are recommended:\n\n1. **Pulse Oximetry (Oxygen Saturation Measurement)**\n   - **Rationale:** Non-invasive, immediate assessment of oxygenation status and severity of respiratory distress. Helps determine hypoxia which can guide urgency of treatment.\n   - **Priority:** 1 (highest priority for rapid assessment)\n\n2. **Chest X-Ray (PA and Lateral if possible)**\n   - **Rationale:** Useful to detect radiopaque foreign body, air trapping, atelectasis, or lung hyperinflation (supporting asthma exacerbation). Also helps rule out pneumonia or other structural causes of distress.\n   - **Priority:** 2 (important especially to evaluate foreign body aspiration suspicion)\n\n3. **Trial of Bronchodilator Therapy (with clinical monitoring)**\n   - **Rationale:** Not a diagnostic test per se but a diagnostic and therapeutic intervention. Improvement supports acute asthma exacerbation; lack of improvement points toward alternative diagnoses (e.g., foreign body or anaphylaxis).\n   - **Priority:** 3 (clinical test with diagnostic value)\n\nAdditional:\n- **Clinical monitoring of vital signs and assessment for anaphylaxis features.** Laboratory tests (like serum tryptase) are not cost-effective or immediately useful unless anaphylaxis is strongly suspected after initial assessment.\n\n---\n\n**Summary Priority Ranking:**\n\n| Rank | Test                             | Reason                                  |\n|-------|---------------------------------|-----------------------------------------|\n| 1     | Pulse Oximetry                  | Immediate assessment of oxygenation    |\n| 2     | Chest X-Ray                    | Rule out foreign body, assess lung status|\n| 3     | Bronchodilator trial with clinical evaluation | Diagnose response and guide treatment|\n\nThis approach balances rapid, cost-effective diagnostics targeting the most likely diagnoses.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute severe asthma exacerbation (status asthmaticus) in an 8-year-old child.\n\n2. Diagnostic Basis:\n- History: Known asthma diagnosed 1 year ago; sudden onset of severe dyspnea and respiratory distress following outdoor activity; poor response to her usual inhaler treatment.\n- Physical Examination: Severe respiratory distress with use of accessory muscles (intercostal retractions), tripod position, hyperresonant lungs on percussion, decreased bilateral air entry, inability to lie down.\n- Vital Signs: Mild tachycardia (pulse 110/min), respiratory rate 22/min (likely underestimated due to severe distress), normal blood pressure.\n- PEFR: 50% of predicted, indicating significant airflow limitation.\n- Arterial blood gas (ABG): Hypoxemia with PaO2 50 mm Hg, near-normal pH (7.38), mild hypercapnia (PaCO2 47 mm Hg), and normal bicarbonate indicating early or compensated respiratory failure.\n- Chest X-ray: Hyperinflated lungs with flattening of diaphragms consistent with air trapping; no pneumothorax or infiltrates to suggest other pathology.\n\n3. Disease Severity:\nThis represents a severe acute asthma exacerbation (status asthmaticus), based on:\n- Clinical signs of severe respiratory distress and exhaustion.\n- Significant hypoxemia (PaO2 50 mmHg).\n- PEFR less than 60% of predicted.\n- Evidence of respiratory muscle fatigue and impaired ventilation.\n\n4. Treatment Recommendations:\n- Immediate administration of high-flow oxygen to maintain SpO2 ≥ 92%.\n- Continuous nebulized short-acting beta-2 agonists (e.g., salbutamol) frequently, possibly combined with ipratropium bromide.\n- Systemic corticosteroids (oral or intravenous methylprednisolone/prednisolone) to reduce airway inflammation.\n- Careful monitoring for signs of fatigue and worsening ventilation; frequent reassessment including vital signs, mental status, and possibly repeat ABGs.\n- Prepare for escalation to non-invasive ventilation if hypercapnia and hypoxemia worsen.\n- Consider intravenous magnesium sulfate in severe cases unresponsive to initial therapy.\n- Hospital admission, ideally to a high-dependency or pediatric intensive care setting.\n- Avoid sedation and keep the child calm to prevent respiratory depression.\n\n5. Prognosis Assessment:\n- With prompt and appropriate treatment, the prognosis is generally good in children.\n- However, status asthmaticus is potentially life-threatening and can progress to respiratory failure if not managed adequately.\n- Close monitoring and rapid intervention reduce morbidity and mortality.\n- Long-term management improvement, including trigger avoidance and controller therapy adjustment, will be necessary after stabilization.\n\nSummary:\nThis patient is experiencing a severe asthma exacerbation characterized by hypoxemia and respiratory distress despite usual inhaler use. Immediate aggressive treatment with oxygen, repeated bronchodilators, and systemic corticosteroids is critical. The prognosis is favorable with timely management but requires close observation and possibly intensive care support.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe ground truth diagnosis is \"Endotracheal intubation and mechanical ventilation,\" indicating that the patient was managed with advanced airway support and ventilatory assistance. The AI-generated diagnosis centers entirely on \"acute severe asthma exacerbation (status asthmaticus)\" with detailed clinical features and treatment recommendations geared toward medical management and escalation up to non-invasive ventilation. However, it does not mention the actual use of intubation and mechanical ventilation or recognize that the clinical scenario progressed to respiratory failure necessitating invasive respiratory support. This is a significant discrepancy because the AI diagnosis stops short of the critical management step documented in the ground truth. Therefore, while the AI correctly identifies the underlying condition leading to the need for intubation (status asthmaticus), it fails to acknowledge the final diagnosis and intervention provided.\n\n3. Strengths of AI diagnosis:\n- Comprehensive and detailed description of the clinical presentation and diagnostic findings consistent with severe asthma exacerbation.\n- Appropriate interpretation of ABG, physical exam, and imaging findings.\n- Accurate evaluation of disease severity and management principles for acute severe asthma.\n- Thoughtful recommendations aligned with standard asthma exacerbation guidelines.\n\n4. Weaknesses:\n- Omission of the actual final diagnosis and management step described in the ground truth, i.e., endotracheal intubation and mechanical ventilation.\n- Lack of recognition that non-invasive ventilation was insufficient or contraindicated, leading to invasive ventilation.\n- Thus, the AI diagnosis represents an incomplete clinical assessment, missing the critical escalation in treatment and final diagnosis.",
+  "token_usage": {
+    "hypothesis": 386,
+    "test_chooser": 748,
+    "final_diagnosis": 996,
+    "judge": 1055,
+    "total": 3185
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "At present, she is sitting leaning forward with severe retractions of the intercostal muscles."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Acute onset respiratory distress, especially if playing outside where small objects are accessible; may present with sudden airway obstruction mimicking asthma symptoms.",
+          "- Supporting evidence: Acute severe dyspnea possibly due to allergic reaction to insect sting or environmental allergen; children with asthma are at higher risk for severe allergic reactions."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** Useful to detect radiopaque foreign body, air trapping, atelectasis, or lung hyperinflation (supporting asthma exacerbation).",
+          "Also helps rule out pneumonia or other structural causes of distress."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- History: Known asthma diagnosed 1 year ago; sudden onset of severe dyspnea and respiratory distress following outdoor activity; poor response to her usual inhaler treatment.",
+          "- Physical Examination: Severe respiratory distress with use of accessory muscles (intercostal retractions), tripod position, hyperresonant lungs on percussion, decreased bilateral air entry, inability to lie down."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Her blood is sent for evaluation and a chest X-ray is ordered.",
+          "Chest X-ray shows hyperexpansion of the lungs with flattening of the diaphragms and no evidence of pneumothorax or infiltrates Her arterial blood gas reports are as follows: PaO2 50 mm Hg, pH 7.38, PaCO2 47 mm Hg, HCO3 27 mEq/L."
+        ],
+        "hypothesis_snippets": [
+          "- Imaging studies if foreign body suspected (e.g., chest X-ray)."
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-Ray (PA and Lateral if possible)**",
+          "| Rank | Test                             | Reason                                  |\n|-------|---------------------------------|-----------------------------------------|\n| 1     | Pulse Oximetry                  | Immediate assessment of oxygenation    |\n| 2     | Chest X-Ray                    | Rule out foreign body, assess lung status|\n| 3     | Bronchodilator trial with clinical evaluation | Diagnose response and guide treatment|"
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray: Hyperinflated lungs with flattening of diaphragms consistent with air trapping; no pneumothorax or infiltrates to suggest other pathology."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "An 8-year-old girl with a history of asthma presents with acute severe dyspnea and respiratory distress for one hour after playing outside.",
+    "full_case_details": "An 8-year-old girl is brought to the emergency department by her parents with severe difficulty in breathing for an hour. She is struggling to breathe. She was playing outside with her friends, when she suddenly fell to the ground, out of breath. She was diagnosed with asthma one year before and has since been on treatment for it. At present, she is sitting leaning forward with severe retractions of the intercostal muscles. She is unable to lie down. Her parents mentioned that she has already taken several puffs of her inhaler since this episode began but without response. On physical examination, her lungs are hyperresonant to percussion and there is decreased air entry in both of her lungs. Her vital signs show: blood pressure 110/60 mm Hg, pulse 110/min, respirations 22/min, and a peak exploratory flow rate (PEFR) of 50%. She is having difficulty in communicating with the physician. Her blood is sent for evaluation and a chest X-ray is ordered. Chest X-ray shows hyperexpansion of the lungs with flattening of the diaphragms and no evidence of pneumothorax or infiltrates Her arterial blood gas reports are as follows: PaO2 50 mm Hg, pH 7.38, PaCO2 47 mm Hg, HCO3 27 mEq/L.",
+    "ground_truth": "Endotracheal intubation and mechanical ventilation"
+  }
+}

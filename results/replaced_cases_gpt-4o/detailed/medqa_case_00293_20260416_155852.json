@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00293",
+  "timestamp": "2026-04-16T15:58:34.529478",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00293.json",
+  "model": "gpt-4o",
+  "ground_truth": "良性攝護腺增生",
+  "hypothesis_result": "1. **Benign Prostatic Hyperplasia (BPH)**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient's age and gender, along with a history of dihydrotestosterone (DHT) use, suggest BPH. The symptoms of urinary difficulty, increased nocturia, and acute urinary retention after taking medication are consistent with BPH, as it is common in older males and can be exacerbated by medications.\n\n2. **Acute Prostatitis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Although less likely due to the chronic nature of symptoms, acute prostatitis can cause acute urinary retention. Symptoms often include perineal pain, fever, and dysuria, which might not be explicitly detailed here but are worth considering, especially if infection is suspected.\n\n3. **Medication-Induced Urinary Retention**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Certain medications, particularly those with anticholinergic properties often found in cold medications, can cause urinary retention. The temporal association with the onset of acute urinary retention following medication intake supports this diagnosis.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed medication history including any anticholinergic or sympathomimetic drugs taken recently.\n- Physical examination focusing on the abdominal and prostate exam.\n- Urinalysis and urine culture to check for infection.\n- Post-void residual volume measurement to assess the degree of urinary retention.\n- PSA levels to evaluate for prostate-related issues.\n- Symptom timeline to understand the progression and episodic nature of urinary difficulties.",
+  "test_chooser_result": "Considering the initial differential diagnoses and the provided clinical information, the diagnostic tests should be chosen to confirm the most probable condition (BPH) while also assessing for other potential causes such as infection and medication effects. Here are the recommended tests and their rationale:\n\n1. **Post-Void Residual Volume Measurement**  \n   **Rationale:** This test is non-invasive and helps assess the degree of urinary retention, which is crucial for diagnosing BPH. This measurement provides direct evidence of bladder emptying issues and is valuable in determining the severity of urinary retention, potentially caused by BPH or medication effects.  \n   **Priority Ranking:** 1\n\n2. **Urinalysis and Urine Culture**  \n   **Rationale:** This test is cost-effective and essential for ruling out acute prostatitis or other urinary tract infections that might contribute to urinary symptoms. It checks for signs of infection like leukocytes, nitrites, or bacteria, which would suggest acute prostatitis or another form of infection, and would influence treatment choices significantly.  \n   **Priority Ranking:** 2\n\n3. **Prostate-Specific Antigen (PSA) Level**  \n   **Rationale:** PSA testing is useful for evaluating prostate-related issues, particularly BPH and possible prostate cancer, which although less likely given the information, must be ruled out. Elevated PSA can support the diagnosis of BPH or indicate more serious prostate pathology. It's a relatively inexpensive test and provides valuable information about prostate health.  \n   **Priority Ranking:** 3\n\nThese tests are prioritized based on their ability to confirm or refute the most likely diagnosis while considering alternative diagnoses and the cost-effectiveness of the tests.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Benign Prostatic Hyperplasia (BPH) with acute urinary retention.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient is a 75-year-old male with a history of dihydrotestosterone (DHT) use. He has experienced urinary difficulty and increased nocturia over the past six months, suggestive of lower urinary tract symptoms (LUTS) commonly associated with BPH.\n     - Acute urinary retention developed following the use of over-the-counter cold medications, which likely contained sympathomimetic or anticholinergic agents exacerbating the condition.\n   \n   - **Physical Examination:**\n     - Bladder distension may have been noted, and possibly a digital rectal examination revealed an enlarged, non-tender prostate.\n   \n   - **Investigations:**\n     - The pelvic X-ray provided does not reveal any issues directly related to BPH; however, the imaging was likely to rule out calculi or other abnormalities. Imaging was normal in terms of bony structures, indicating no complications such as fractures.\n     - Pathological examination of prostate tissue obtained during surgery confirmed benign prostatic hyperplasia.\n\n3. **Disease Staging/Severity:**\n   - The disease was significant enough to cause acute urinary retention, suggesting a more advanced stage requiring surgical intervention. The occurrence of acute complications indicates severe BPH.\n\n4. **Treatment Recommendations (Brief):**\n   - Immediate management already included catheterization for acute urinary retention.\n   - Surgical intervention via transurethral resection of the prostate (TURP) has been conducted, addressing the underlying cause of obstruction.\n   - Post-operative, the patient should be monitored for potential complications such as bleeding or infection.\n   - If not contraindicated, considering discontinuation of DHT supplements or discuss with the patient the potential impact of DHT on prostate enlargement.\n   - Long-term management may include lifestyle modifications and regular follow-ups to assess urinary function.\n\n5. **Prognosis Assessment:**\n   - The prognosis post-TURP is generally favorable, with most patients experiencing significant relief from urinary symptoms.\n   - The risk of recurrence of urinary symptoms is low, but ongoing monitoring is needed to manage any potential complications.\n   - Quality of life is expected to improve markedly following surgical intervention and resolution of acute urinary retention.",
+  "judge_evaluation": "1. **Score (1-5):** 4\n\n2. **Justification:**\n   - The AI-generated diagnosis of \"Benign Prostatic Hyperplasia (BPH) with acute urinary retention\" aligns closely with the ground truth diagnosis of \"良性攝護腺增生\" (which translates to 'Benign Prostatic Hyperplasia' in English). The addition of acute urinary retention is a plausible complication given the provided details, but wasn't explicitly stated in the ground truth diagnosis.\n   - The AI correctly identifies the history of urinary symptoms and the probable exacerbation of acute urinary retention due to over-the-counter cold medication, a known factor that can worsen urinary retention.\n   - The AI appropriately addresses the management and treatment through catheterization and TURP, with comprehensive post-operative care and lifestyle recommendations.\n\n3. **Strengths of AI diagnosis:**\n   - Provides a detailed and logical explanation correlating clinical history with the diagnosis.\n   - Correctly suggests that the acute urinary retention was potentially linked to medication use, a common clinical insight.\n   - Thorough explanation of investigational findings and appropriate management plans, including the immediate relief provided by catheterization and surgical intervention for long-term resolution.\n   - Offers detailed treatment recommendations and prognosis assessment.\n\n4. **Weaknesses (if any):**\n   - The AI adds acute urinary retention as part of the diagnosis, which is a plausible complication but not included in the ground truth diagnosis.\n   - Could further detail the diagnostic process for stating acute urinary retention was present, possibly involving information that aligns with clinical symptoms or specific tests confirming retention.\n   - A more explicit mention of the lack of evidence in diagnostic tests leading directly to acute urinary retention could have been made clear.",
+  "token_usage": {
+    "hypothesis": 440,
+    "test_chooser": 770,
+    "final_diagnosis": 787,
+    "judge": 946,
+    "total": 2943
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bony structures, including the iliac crests, sacrum, and pubic symphysis, are clearly visible.",
+          "The hip joints appear normal with no signs of dislocation or fractures."
+        ],
+        "hypothesis_snippets": [
+          "The symptoms of urinary difficulty, increased nocturia, and acute urinary retention after taking medication are consistent with BPH, as it is common in older males and can be exacerbated by medications.",
+          "Symptoms often include perineal pain, fever, and dysuria, which might not be explicitly detailed here but are worth considering, especially if infection is suspected."
+        ],
+        "test_chooser_snippets": [
+          "Considering the initial differential diagnoses and the provided clinical information, the diagnostic tests should be chosen to confirm the most probable condition (BPH) while also assessing for other potential causes such as infection and medication effects.",
+          "This measurement provides direct evidence of bladder emptying issues and is valuable in determining the severity of urinary retention, potentially caused by BPH or medication effects."
+        ],
+        "final_diagnosis_snippets": [
+          "He has experienced urinary difficulty and increased nocturia over the past six months, suggestive of lower urinary tract symptoms (LUTS) commonly associated with BPH.",
+          "- Bladder distension may have been noted, and possibly a digital rectal examination revealed an enlarged, non-tender prostate."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "75歲男性，有DHT服用史，半年來小便困難、夜尿增加，感冒服藥後出現急性尿滯留。\n75 歲老先生有服用 dihydrotestosterone（DHT）習慣，半年來有小便困難、夜尿次數增加等情形，因感冒服用一些感冒成藥，隔天小便解不出來，急診就醫經導尿處理，病人接受攝護腺刮除術，病理檢查如 The image is an X-ray of the pelvis."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- The pelvic X-ray provided does not reveal any issues directly related to BPH; however, the imaging was likely to rule out calculi or other abnormalities."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "75歲男性，有DHT服用史，半年來小便困難、夜尿增加，感冒服藥後出現急性尿滯留。",
+    "full_case_details": "75 歲老先生有服用 dihydrotestosterone（DHT）習慣，半年來有小便困難、夜尿次數增加等情形，因感冒服用一些感冒成藥，隔天小便解不出來，急診就醫經導尿處理，病人接受攝護腺刮除術，病理檢查如 The image is an X-ray of the pelvis. The bony structures, including the iliac crests, sacrum, and pubic symphysis, are clearly visible. The hip joints appear normal with no signs of dislocation or fractures. The femoral heads are well-positioned within the acetabula. There are no visible abnormalities in the soft tissues surrounding the pelvic region. 所示。",
+    "ground_truth": "良性攝護腺增生"
+  }
+}

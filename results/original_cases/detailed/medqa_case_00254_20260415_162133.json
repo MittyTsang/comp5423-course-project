@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00254",
+  "timestamp": "2026-04-15T16:21:07.481458",
+  "source_case_file": "cases\\original_cases\\medqa_case_00254.json",
+  "ground_truth": "Intravenous fluids and electrolyte replacement",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Postoperative Ileus**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** Common after abdominal surgeries, especially cesarean sections; characterized by abdominal distention and nausea; typically painless; onset aligns with the timing post-surgery.\n\n2. **Bowel Obstruction**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Can occur postoperatively due to adhesions or strictures; presents with abdominal distention and nausea; may be painless initially; needs to be considered given surgical history.\n\n3. **Intra-abdominal Abscess**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Can develop postoperatively, may present with distention and nausea; typically causes pain but can be subtler in early stages; risk factors include infection and prior surgery.\n\n### Key Information Needed for Further Evaluation\n- Abdominal examination findings (e.g., tenderness, bowel sounds)\n- Imaging studies (e.g., abdominal X-ray or CT scan) to assess for obstruction or abscess\n- Laboratory tests (e.g., complete blood count, inflammatory markers) to check for signs of infection\n- Patient's bowel movement history since surgery (e.g., flatus, stool)",
+  "test_chooser_result": "Based on the case information and differential diagnoses provided, here are the recommended diagnostic tests, their rationale, and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **Abdominal X-ray**\n   - **Rationale:** An abdominal X-ray is a cost-effective initial imaging study that can help identify signs of bowel obstruction (e.g., dilated bowel loops, air-fluid levels) or free air indicative of perforation. Given the patient's symptoms and surgical history, this test can quickly provide valuable information regarding the presence of an obstruction, which has a relatively high probability in this case.\n   - **Priority Ranking:** 1\n\n2. **Complete Blood Count (CBC) with Differential**\n   - **Rationale:** A CBC can provide important information regarding the patient's overall health status and potential signs of infection (e.g., elevated white blood cell count). This test can help rule out or support the diagnosis of an intra-abdominal abscess or infection, which is important given the postoperative context. It is also a routine test that's low-cost and quick to obtain.\n   - **Priority Ranking:** 2\n\n3. **CT Scan of the Abdomen and Pelvis (with or without contrast)**\n   - **Rationale:** If the X-ray indicates possible obstruction or if there are persistent concerns about an intra-abdominal abscess despite normal findings, a CT scan would provide a more detailed evaluation. It can help confirm the diagnosis of bowel obstruction, visualize any complications such as abscess formation, and assess the anatomy after surgery. Although this test is more expensive than an X-ray or CBC, its utility in complex cases justifies its inclusion in the workup.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Ranking\n1. Abdominal X-ray\n2. Complete Blood Count (CBC) with Differential\n3. CT Scan of the Abdomen and Pelvis\n\nThis approach allows for a stepwise evaluation, beginning with the least invasive and cost-effective tests before moving to more complex imaging if indicated based on initial findings.",
+  "final_diagnosis": "### Final Diagnosis\nPostoperative ileus.\n\n### Diagnostic Basis\n1. **History**: The patient is 30 hours post-elective repeat cesarean section, presenting with painless abdominal distention and nausea, with only one stool passage since surgery. The absence of vomiting suggests that there is no significant obstruction or other gastrointestinal pathology.\n  \n2. **Physical Examination**: The examination reveals symmetric abdominal distention, a normal surgical scar, absent bowel sounds, and tympanic percussion without tenderness. The absence of bowel sounds is particularly indicative of ileus.\n\n3. **Investigations**: \n   - **Abdominal X-ray**: Shows diffuse bowel distention, which is characteristic of ileus.\n   - **Laboratory Studies**: The leukocyte count is slightly elevated (11,500/mm³), which may indicate mild stress or inflammation but is not significantly elevated; hemoglobin is normal, and renal function tests (urea nitrogen, creatinine) are within normal limits. The potassium level is low (3.2 mEq/L), suggesting possible electrolyte imbalance that can contribute to ileus.\n\n### Disease Staging/Severity\nPostoperative ileus is typically classified as a functional obstruction of the bowel without a mechanical cause. The severity in this case can be considered mild to moderate, given the absence of significant associated symptoms such as vomiting, severe pain, or fever.\n\n### Treatment Recommendations\n1. **Supportive Care**: \n   - Encourage ambulation to promote bowel motility.\n   - Maintain adequate hydration and electrolyte balance, especially correcting the hypokalemia (potassium level of 3.2 mEq/L).\n  \n2. **NPO Status**: Continue to keep the patient NPO (nothing by mouth) until bowel sounds return and the patient can tolerate oral intake.\n\n3. **Monitoring**: Closely observe for any changes in abdominal examination findings, bowel movements, and overall clinical status.\n\n4. **Medications**: Consider the use of prokinetic agents if the ileus persists beyond a few days and if clinically appropriate.\n\n### Prognosis Assessment\nThe prognosis for postoperative ileus is generally good, especially in the absence of underlying complications. Most patients recover within a few days with appropriate management. The resolution of symptoms and return of bowel function is expected, particularly with supportive care and ambulation. Monitoring for any signs of complications, such as bowel obstruction or perforation, will be essential, but the current clinical picture does not suggest these issues.",
+  "judge_evaluation": "### Score: 3\n\n### Justification:\nThe AI-generated diagnosis of postoperative ileus is partially correct based on the clinical presentation; however, it lacks the recognition of the necessity for intravenous fluids and electrolyte replacement, which is critical in the management of postoperative ileus, especially given the patient's low potassium level.\n\n### Strengths of AI Diagnosis:\n1. **Clinical Context**: The AI correctly identifies the postoperative setting and the relevant symptoms (abdominal distention, nausea, and limited bowel movements) that align with postoperative ileus.\n2. **Physical Examination Findings**: The absence of bowel sounds and the description of abdominal distention are accurately noted, supporting the diagnosis of ileus.\n3. **Diagnostic Investigations**: The mention of abdominal X-ray findings indicating diffuse bowel distention is appropriate and aligns with the diagnosis of ileus.\n4. **Monitoring and Supportive Care**: The recommendation for ambulation and monitoring is aligned with best practices for managing postoperative ileus.\n\n### Weaknesses:\n1. **Lack of Emphasis on Fluid and Electrolyte Management**: While the AI notes the low potassium level, it fails to prioritize intravenous fluids and electrolyte replacement as a primary treatment, which is essential to address the electrolyte imbalance and support bowel function.\n2. **Insufficient Detail on NPO Status**: Although the AI mentions keeping the patient NPO, it could elaborate on the importance of transitioning to oral intake once bowel sounds return.\n3. **Prokinetic Agents**: The suggestion to consider prokinetic agents is somewhat premature without first addressing the underlying electrolyte imbalance and hydration status, which are critical in the early management of postoperative ileus.\n\nIn summary, while the AI diagnosis is on the right track, it misses critical aspects of management that would be essential for the patient's recovery.",
+  "token_usage": {
+    "hypothesis": 361,
+    "test_chooser": 765,
+    "final_diagnosis": 838,
+    "judge": 987,
+    "total": 2951
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 32-year-old woman presents with painless abdominal distention and nausea 30 hours after an elective repeat cesarean section.",
+          "A 32-year-old woman has painless abdominal distention 30 hours after an elective repeat cesarean section."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Common after abdominal surgeries, especially cesarean sections; characterized by abdominal distention and nausea; typically painless; onset aligns with the timing post-surgery.",
+          "**Bowel Obstruction**"
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** An abdominal X-ray is a cost-effective initial imaging study that can help identify signs of bowel obstruction (e.g., dilated bowel loops, air-fluid levels) or free air indicative of perforation.",
+          "Given the patient's symptoms and surgical history, this test can quickly provide valuable information regarding the presence of an obstruction, which has a relatively high probability in this case."
+        ],
+        "final_diagnosis_snippets": [
+          "**History**: The patient is 30 hours post-elective repeat cesarean section, presenting with painless abdominal distention and nausea, with only one stool passage since surgery.",
+          "The absence of vomiting suggests that there is no significant obstruction or other gastrointestinal pathology."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "An abdominal X-ray reveals diffuse bowel distention."
+        ],
+        "hypothesis_snippets": [
+          "### Key Information Needed for Further Evaluation\n- Abdominal examination findings (e.g., tenderness, bowel sounds)\n- Imaging studies (e.g., abdominal X-ray or CT scan) to assess for obstruction or abscess\n- Laboratory tests (e.g., complete blood count, inflammatory markers) to check for signs of infection\n- Patient's bowel movement history since surgery (e.g., flatus, stool)"
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray**",
+          "- **Rationale:** An abdominal X-ray is a cost-effective initial imaging study that can help identify signs of bowel obstruction (e.g., dilated bowel loops, air-fluid levels) or free air indicative of perforation."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Abdominal X-ray**: Shows diffuse bowel distention, which is characteristic of ileus."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old woman presents with painless abdominal distention and nausea 30 hours after an elective repeat cesarean section.",
+    "full_case_details": "A 32-year-old woman has painless abdominal distention 30 hours after an elective repeat cesarean section. She has passed stool once. She has nausea, but no vomiting. Antibiotic prophylaxis was given prior to delivery. She is ambulating without difficulty. Her temperature is 36.7℃ (98.1℉), pulse is 95/min, respiratory rate is 17/min, and blood pressure is 100/70 mm Hg. The lungs are clear to auscultation. The abdominal examination shows symmetric distention, a normal surgical scar, absent bowel sounds, and tympanic percussion without tenderness. An abdominal X-ray reveals diffuse bowel distention. The laboratory studies show the following: Hemoglobin 13 g/dL, Leukocyte count 11500/mm3, Neutrophils 70%, Lymphocytes 24%, Serum Na+ 137 mEq/L, K+ 3.2 mEq/L, Cl− 104 mEq/L, HCO3− 23 mEq/L, Urea nitrogen 22 mg/dL, Creatinine 0.8 mg/dL.",
+    "ground_truth": "Intravenous fluids and electrolyte replacement"
+  }
+}

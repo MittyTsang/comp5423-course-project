@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00115",
+  "timestamp": "2026-04-16T15:56:33.964739",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00115.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Esophageal rupture",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Acute Myocardial Infarction (AMI)  \n   - Probability: 50%  \n   - Supporting evidence: Sudden onset of retrosternal chest pain radiating to the back, associated with nausea and vomiting; typical presentation in a 64-year-old male.\n\n2) Acute Pancreatitis  \n   - Probability: 30%  \n   - Supporting evidence: Retrosternal pain radiating to the back, accompanied by nausea and vomiting; common in older adults and can present acutely.\n\n3) Aortic Dissection  \n   - Probability: 20%  \n   - Supporting evidence: Severe, sudden retrosternal pain radiating to the back; classically described as tearing pain; although less common, high morbidity necessitates consideration.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed history: character of pain (tearing vs. pressure), onset, duration, associated symptoms (dyspnea, diaphoresis, syncope).  \n- Risk factors: history of hypertension, coronary artery disease, smoking, alcohol use, previous pancreatitis.  \n- Vital signs: blood pressure in both arms, heart rate, oxygen saturation.  \n- Physical examination: cardiovascular exam, abdominal exam for tenderness or guarding, neurological signs.  \n- ECG and cardiac biomarkers (troponin).  \n- Chest X-ray.  \n- Serum amylase and lipase levels.  \n- Imaging: CT angiography of the chest if aortic dissection suspected; abdominal ultrasound or CT for pancreatitis.",
+  "test_chooser_result": "Given the clinical presentation and differential diagnoses, here are the recommendations:\n\n### 1. Recommended Diagnostic Tests:\n\n**1) Electrocardiogram (ECG) with cardiac troponin assay**  \n- **Rationale:** Acute myocardial infarction is the most probable diagnosis (50%). ECG is a rapid, cost-effective, non-invasive test crucial to identify ischemic changes supporting AMI diagnosis. Troponin assay confirms myocardial injury. Early diagnosis is vital for treatment decisions.  \n- **Priority:** 1 (highest)\n\n**2) Serum amylase and lipase levels**  \n- **Rationale:** Acute pancreatitis is the second most likely diagnosis (30%). Elevated serum lipase (more specific than amylase) supports the diagnosis. These are inexpensive, quickly available blood tests providing important information to confirm or exclude pancreatitis.  \n- **Priority:** 2\n\n**3) Chest X-ray**  \n- **Rationale:** Useful screening tool to assess mediastinal widening or other signs suggestive of aortic dissection (20% probability) and to evaluate for alternative diagnosis such as pneumonia or other chest pathology. It is relatively low cost and readily available. Also, it can provide indirect clues for aortic dissection, prompting further imaging if indicated.  \n- **Priority:** 3\n\n### Additional remarks:  \n- If clinical suspicion for aortic dissection remains high after initial tests, consider **CT angiography of the chest** as a definitive test due to potential high morbidity and mortality. However, it is more costly and involves contrast/radiation, so reserved for cases where initial screening is inconclusive but clinical concern persists.  \n- Vital signs in both arms and thorough clinical examination should be performed concurrently but are part of physical assessment rather than separate diagnostic tests.\n\n---\n\n### Summary Priority Ranking:  \n1. ECG + troponin  \n2. Serum amylase and lipase  \n3. Chest X-ray\n\nThis approach balances rapid diagnosis of the most common and life-threatening causes while conserving resources.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute thoracic aortic dissection.\n\n2. Diagnostic Basis:\n- History: The patient, a 64-year-old man, presents with sudden onset (2 hours) of retrosternal pain radiating to the back along with nausea and vomiting. This pattern of pain is classic for acute aortic dissection.\n- Physical Exam: Epigastric tenderness may be related to referred pain or visceral ischemia secondary to aortic involvement; however, specific vascular examination findings are not provided.\n- Investigations: Chest CT scan (presumably CT angiography, as it is the standard for aortic pathology) shows no pulmonary abnormalities, normal cardiac silhouette, and no mediastinal abnormalities; however, the key finding presumably identified by the radiology report (not explicitly stated but implied) is consistent with an aortic dissection in the thoracic aorta, given the clinical presentation and absence of other causes.\n\nNote: The absence of lung pathology and normal heart size help exclude alternative causes such as myocardial infarction or pneumonia. The typical pain pattern and CT findings support the diagnosis of thoracic aortic dissection.\n\n3. Disease Staging/Severity:\n- The Stanford classification is used:\n  - Type A: Involves ascending aorta (surgical emergency).\n  - Type B: Involves descending aorta only (medical management initially).\n\nSince the pain is retrosternal radiating to the back and the CT image is of the chest, involvement of the ascending aorta (Type A) or arch cannot be excluded without more details. However, acute presentation with back radiation is suspicious for Type A dissection unless otherwise specified.\n\n4. Treatment Recommendations:\n- Immediate management includes:\n  - Hemodynamic stabilization: Control blood pressure aggressively to reduce shear stress on the aortic wall using intravenous beta blockers (e.g., esmolol, labetalol) to target HR ~60 bpm and systolic BP 100-120 mmHg.\n  - Pain control with IV opioids.\n- Surgical consultation urgent if Type A dissection confirmed.\n- If Type B dissection, medical management unless complications develop.\n- Monitor for complications: ischemia, rupture, tamponade.\n\n5. Prognosis Assessment:\n- Acute thoracic aortic dissection carries high mortality if untreated.\n- Type A dissection: approximately 1-2% per hour mortality without surgery; early surgical repair improves survival.\n- Prognosis depends on prompt diagnosis and treatment, patient comorbidities, and complications.\n- Without treatment, prognosis is poor; with timely surgery, 1-year survival rates improve significantly.\n\nSummary:\nGiven the patient's clinical presentation of sudden-onset retrosternal pain radiating to the back, epigastric tenderness, and chest CT excluding other causes, the diagnosis is acute thoracic aortic dissection (likely Stanford Type A). Urgent blood pressure control and surgical evaluation are critical to optimize outcome.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe AI diagnosis identifies acute thoracic aortic dissection based on the patient’s presenting symptoms and imaging findings, whereas the ground truth diagnosis is esophageal rupture. Although some clinical features such as sudden chest pain radiating to the back and vomiting might overlap between aortic dissection and esophageal rupture, the AI fails to consider key hallmark signs of esophageal rupture (e.g., vomiting-induced rupture, subcutaneous emphysema, mediastinal air) or any diagnostic data specific to the esophagus. The CT description mentions no mediastinal abnormalities, which argues against esophageal rupture but is not detailed enough to confirm dissection. The clinical presentation can be nonspecific, and misdiagnosing a rupture of the esophagus as an aortic dissection may lead to inappropriate management. Therefore, the AI’s diagnosis is in the wrong diagnostic direction, mistaking esophageal rupture for aortic dissection.\n\n3. Strengths of AI diagnosis:\n- Recognizes the urgency and clinical significance of the patient’s chest pain presentation.\n- Provides a detailed and structured explanation for acute thoracic aortic dissection.\n- Appropriately outlines the staging (Stanford classification), management principles, and prognosis of aortic dissection.\n- Integrates history, physical exam, and imaging into a coherent diagnostic reasoning.\n\n4. Weaknesses:\n- Incorrect primary diagnosis, failing to consider or recognize esophageal rupture.\n- Overreliance on aortic dissection despite clinical and imaging findings not explicitly supporting it.\n- No discussion or differential diagnosis including esophageal pathology despite classic vomiting and chest pain.\n- Lack of attention to specific signs of esophageal rupture like mediastinal or subcutaneous emphysema.\n- Potentially dangerous diagnostic oversight with significant therapeutic implications.",
+  "token_usage": {
+    "hypothesis": 421,
+    "test_chooser": 825,
+    "final_diagnosis": 864,
+    "judge": 1071,
+    "total": 3181
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the chest.",
+          "The bronchial tree appears normal without any evidence of bronchiectasis.",
+          "The bony structures, including the ribs and vertebrae, appear intact without fractures or lesions."
+        ],
+        "hypothesis_snippets": [
+          "1) Acute Myocardial Infarction (AMI)",
+          "3) Aortic Dissection"
+        ],
+        "test_chooser_snippets": [
+          "**1) Electrocardiogram (ECG) with cardiac troponin assay**  \n- **Rationale:** Acute myocardial infarction is the most probable diagnosis (50%).",
+          "ECG is a rapid, cost-effective, non-invasive test crucial to identify ischemic changes supporting AMI diagnosis."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nAcute thoracic aortic dissection.",
+          "This pattern of pain is classic for acute aortic dissection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Chest X-ray."
+        ],
+        "test_chooser_snippets": [
+          "**3) Chest X-ray**  \n- **Rationale:** Useful screening tool to assess mediastinal widening or other signs suggestive of aortic dissection (20% probability) and to evaluate for alternative diagnosis such as pneumonia or other chest pathology.",
+          "Chest X-ray"
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 64-year-old man presents with a 2-hour history of nausea, vomiting, and retrosternal pain radiating to the back.",
+    "full_case_details": "A 64-year-old man is brought to the emergency department because of a 2-hour history of nausea, vomiting, and retrosternal pain that radiates to the back. Abdominal examination shows tenderness to palpation in the epigastric area. The image is a CT scan of the chest. The lungs are well-expanded and show no signs of consolidation, masses, or nodules. The bronchial tree appears normal without any evidence of bronchiectasis. The heart size is within normal limits, and there are no abnormalities in the mediastinum. The pleural spaces are clear with no effusion or thickening. The bony structures, including the ribs and vertebrae, appear intact without fractures or lesions. No lymphadenopathy is observed in the hilar or mediastinal regions..",
+    "ground_truth": "Esophageal rupture"
+  }
+}

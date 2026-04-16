@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00032",
+  "timestamp": "2026-04-17T00:04:48.922326",
+  "source_case_file": "cases\\original_cases\\medqa_case_00032.json",
+  "model": "gpt-4.1",
+  "ground_truth": "Intravenous antibiotics and surgical debridement",
+  "hypothesis_result": "**Top 3 Differential Diagnoses**\n\n1. **Post-pericardiotomy syndrome (pericarditis)**\n   - **Probability:** 50%\n   - **Supporting evidence:** \n     - Recent cardiac surgery (aortic valve replacement)\n     - Onset of pleuritic and retrosternal chest pain on post-op day 5 (common timing)\n     - Classic presentation for post-pericardiotomy syndrome\n\n2. **Pulmonary embolism (PE)**\n   - **Probability:** 30%\n   - **Supporting evidence:** \n     - Post-operative state (increased risk for venous thromboembolism)\n     - Sudden onset pleuritic chest pain\n\n3. **Myocardial ischemia/infarction (MI)**\n   - **Probability:** 15%\n   - **Supporting evidence:** \n     - Recent cardiac surgery (risk of myocardial injury or graft occlusion)\n     - Retrosternal chest pain (plausible for MI post-operatively)\n\n**Key Information Needed for Further Evaluation**\n- Vital signs (especially hemodynamic stability and oxygenation)\n- Presence of fever, pericardial friction rub, or signs of pericardial effusion (tamponade)\n- ECG (for ST changes, pericarditis vs. MI)\n- Cardiac biomarkers (troponin)\n- D-dimer (if evaluating for PE)\n- Echocardiogram (for pericardial effusion, ventricular function)\n- CXR and/or CT chest (for PE, effusion, pneumonia)\n- Full review of symptoms (e.g., cough, leg swelling, hemoptysis)",
+  "test_chooser_result": "Here is a targeted test selection for your case, balancing yield with cost-effectiveness:\n\n---\n\n## 1. **Electrocardiogram (ECG)**\n   **Rationale:**  \n   - Rapid, non-invasive, inexpensive.\n   - Key to differentiating:\n     - **Pericarditis/post-pericardiotomy syndrome:** diffuse ST elevations, PR depressions.\n     - **MI:** ST elevations/depressions/localized changes or new Q waves.\n     - Can suggest PE (e.g., new RBBB, right heart strain), though not specific.\n   - May show arrhythmias that could cause chest pain or instability.\n\n   **Priority:** **#1**  \n   **Reason:** Immediate information to distinguish pericarditis, MI, and clues for PE.\n\n---\n\n## 2. **Transthoracic Echocardiogram (TTE)**\n   **Rationale:**  \n   - Bedside, no radiation, high diagnostic yield.\n   - Detects **pericardial effusion/tamponade** (post-pericardiotomy syndrome).\n   - Immediate assessment of **ventricular function/regional wall motion abnormalities** (MI).\n   - May show right heart strain (suggestive of PE).\n   - Rapidly identifies life-threatening complications.\n\n   **Priority:** **#2**  \n   **Reason:** High sensitivity for pericardial and cardiac complications after surgery.\n\n---\n\n## 3. **Cardiac Biomarkers (Troponin)**\n   **Rationale:**  \n   - Low cost, readily available.\n   - Elevated in MI, often also mildly elevated after surgery, but **dynamic change** is key.\n   - May be elevated in pericarditis but typically less pronounced than in MI.\n   - Complements ECG/echo findings to rule in/out MI.\n\n   **Priority:** **#3**  \n   **Reason:** Specific for myocardial injury; critical if ECG/echo raise concern for MI.\n\n---\n\n### **Summary Table**\n\n| Rank | Diagnostic Test    | Rationale                                                        | Targeted Diagnoses        |\n|------|-------------------|-------------------------------------------------------------------|---------------------------|\n| #1   | ECG               | Rapid, differentiates pericarditis vs MI vs possible PE changes   | All 3                     |\n| #2   | Echocardiogram    | Detects effusion, wall motion, function, tamponade, right strain  | Pericarditis, MI, PE      |\n| #3   | Troponin          | Sensitive for MI, elevated in dynamic injury                      | MI, sometimes pericarditis|\n\n---\n\n## **Secondary/Conditional Tests**\n- **D-dimer and/or CT angiogram (chest):** Only **if clinical suspicion for PE remains high** after initial tests. (Due to post-op state, CT may be higher yield if suspicion persists.)\n- **CXR:** May be useful adjunct for effusion or other causes, but less specific for these diagnoses.\n\n---\n\n## **Final Clinical Approach (Simplified)**\n\n1. **ECG**: Immediate and identify/rule out MI/pericarditis clues.\n2. **Echocardiogram**: Rapid bedside assessment for effusion/tamponade or wall motion.\n3. **Troponin**: Confirm/rule out MI, gauge acute cardiac injury.\n\n*If these are inconclusive and PE remains a strong suspicion, proceed with chest CT angiogram.*\n\n---\n\n**These three initial tests will likely clarify the diagnosis in a cost-effective, time-efficient manner.**",
+  "final_diagnosis": "Certainly. Here is an organized evaluation:\n\n---\n\n**1. Final Diagnosis**\n\n**Acute Postoperative Mediastinitis (Deep Sternal Wound Infection)**\n\n---\n\n**2. Diagnostic Basis**\n\n**History:**\n- Recent open aortic valve replacement (major cardiac surgery via sternotomy)\n- Postoperative day 5: now with chest pain (pleuritic, retrosternal), fever\n\n**Physical Exam:**\n- Fever (101.7°F / 38.7°C)\n- Tachycardia (104/min)\n- Tenderness over the sternum\n- Erythema (redness) around the sternal wound (incision)\n- No wound dehiscence\n\n**Investigations:**\n- **Chest X-ray:** Widened mediastinum, small left pleural effusion\n- **CT angiography:** Subcutaneous tissue stranding, fluid collection below the sternum (suggesting mediastinal inflammation and abscess/collection)\n\n**Key diagnostic criteria for mediastinitis met:**\n- Recent sternotomy\n- Systemic signs of infection (fever, tachycardia)\n- Local signs (sternal tenderness, erythema)\n- Radiologic evidence, especially on CT, of mediastinal fluid collection and inflammation\n\n---\n\n**3. Disease Staging / Severity**\n\nThere is no formal \"staging\" of mediastinitis as in cancer, but it is considered a **surgical emergency** due to:\n- Early postoperative course (within 2 weeks—acute mediastinitis)\n- Evidence of systemic toxicity (fever, tachycardia)\n- Imaging suggests deep sternal wound involvement with a localized fluid collection (abscess), but without description of sternal dehiscence or hemodynamic instability.\n\nSeverity: **Acute, severe, deep sternal wound infection with probable abscess formation.**\n\n---\n\n**4. Treatment Recommendations**\n\n- **Prompt surgical intervention**: Urgent **surgical debridement and drainage** of the mediastinum is essential. Remove necrotic tissue, evacuate the abscess if present, and obtain wound cultures intra-operatively.\n- **Broad-spectrum intravenous antibiotics**: Start empirically, covering Staphylococcus aureus (including MRSA), gram-negatives, and anaerobes; then tailor once cultures result. (E.g., vancomycin plus cefepime or piperacillin-tazobactam.)\n- **Wound management**: May require re-exploration, secondary closure, vacuum-assisted closure device (VAC), or plastic surgical intervention for sternal stabilization or reconstruction.\n- **Supportive care**: Monitor for systemic complications (sepsis, endocarditis, sternal instability).\n- **Consult Infectious Diseases and Cardiothoracic Surgery** teams.\n\n---\n\n**5. Prognosis Assessment**\n\n- **Mediastinitis is a serious, life-threatening postoperative complication** following open cardiac surgery, with mortality rates ranging from 15–30% depending on promptness of treatment and comorbidities.\n- Prognosis is **significantly improved** with early recognition, urgent surgical debridement and drainage, and appropriate antibiotics.\n- Delayed treatment is associated with high risk of sepsis, multi-organ failure, chronic osteomyelitis or sternal non-union, and increased mortality.\n- Given this patient’s age (78), recent major cardiac surgery, and current infection, the prognosis is **guarded** but can be favorable with rapid intervention.\n\n---\n\n**Summary**\n- **Final diagnosis:** Post-sternotomy mediastinitis (acute deep sternal wound infection, probable abscess)\n- **Basis:** Fever, chest pain, wound erythema/tenderness, CT evidence of mediastinal fluid/stranding\n- **Severity:** Severe, acute, surgical emergency\n- **Treatment:** Emergent surgical debridement/drainage, IV broad-spectrum antibiotics, wound management\n- **Prognosis:** Guarded but improved with prompt, aggressive management\n\nIf you need detailed antibiotic choices or specific surgical techniques, let me know.",
+  "judge_evaluation": "1. **Score:** 5 (Completely correct, precise diagnosis)\n\n2. **Justification:**\n- The AI provided a complete, precise, and well-organized diagnostic evaluation. It correctly identified acute postoperative mediastinitis (deep sternal wound infection) following sternotomy, based on the provided clinical findings and imaging.\n- The AI emphasized the correct emergent management strategy, which is the ground truth answer: **intravenous antibiotics and surgical debridement**.\n- The rationale for disease severity, emergent nature, and prognosis is accurate and in line with current clinical guidelines.\n\n3. **Strengths of AI Diagnosis:**\n- Clearly identified the correct diagnosis using all relevant history, physical exam, and imaging findings.\n- Recognized mediastinitis as a surgical emergency and discussed proper stepwise management: **prompt surgical debridement/drainage, broad-spectrum intravenous antibiotics, wound management, supportive care, and specialist consultation**.\n- Included practical considerations such as multidisciplinary involvement, need for cultures, and options for wound management.\n- Correctly outlined the need for empiric MRSA, gram-negative, and anaerobic coverage.\n- Appropriate emphasis on prognosis and urgency.\n\n4. **Weaknesses:**\n- Minor: The AI did not provide *specific antibiotic regimens* (though it offered examples); however, it explicitly invited the user to ask for such detail.\n- The AI’s answer included an expanded discussion (i.e., disease severity, staging), which, while thorough, could be streamlined if succinctness is critical for the intended use.\n\n**Overall**, this is a model diagnostic assessment: fully correct and with all critical treatment steps aligned with best clinical practice.",
+  "token_usage": {
+    "hypothesis": 456,
+    "test_chooser": 1171,
+    "final_diagnosis": 1179,
+    "judge": 1294,
+    "total": 4100
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Chest radiograph shows a widened mediastinum with a small pleural effusion on the left CT angiography shows stranding in the subcutaneous tissue and a fluid collection below the sternum"
+        ],
+        "hypothesis_snippets": [
+          "**Myocardial ischemia/infarction (MI)**",
+          "**Key Information Needed for Further Evaluation**\n- Vital signs (especially hemodynamic stability and oxygenation)\n- Presence of fever, pericardial friction rub, or signs of pericardial effusion (tamponade)\n- ECG (for ST changes, pericarditis vs."
+        ],
+        "test_chooser_snippets": [
+          "Here is a targeted test selection for your case, balancing yield with cost-effectiveness:",
+          "**Electrocardiogram (ECG)**"
+        ],
+        "final_diagnosis_snippets": [
+          "**Acute Postoperative Mediastinitis (Deep Sternal Wound Infection)**",
+          "**Investigations:**\n- **Chest X-ray:** Widened mediastinum, small left pleural effusion\n- **CT angiography:** Subcutaneous tissue stranding, fluid collection below the sternum (suggesting mediastinal inflammation and abscess/collection)"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Chest radiograph shows a widened mediastinum with a small pleural effusion on the left CT angiography shows stranding in the subcutaneous tissue and a fluid collection below the sternum"
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "**Investigations:**\n- **Chest X-ray:** Widened mediastinum, small left pleural effusion\n- **CT angiography:** Subcutaneous tissue stranding, fluid collection below the sternum (suggesting mediastinal inflammation and abscess/collection)"
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old male presents with syncope and is diagnosed with severe aortic stenosis; post-aortic valve replacement, he develops pleuritic and retrosternal chest pain on post-operative day five.",
+    "full_case_details": "A 78-year-old male presents to the emergency department after passing out. His wife reports that she and the patient were walking their dog when he suddenly lost consciousness. On physical exam, he has a loud crescendo-decrescendo systolic murmur and is subsequently diagnosed with severe aortic stenosis. The patient undergoes open aortic valve replacement and has an uncomplicated postoperative course. His sternal wound drain is pulled for low output on post-operative day three. On post-operative day five, the patient complains of pain during deep inspiration and retrosternal chest pain. His temperature is 101.7°F (38.7°C), blood pressure is 125/81 mmHg, pulse is 104/min, and respirations are 18/min. On physical exam, the patient is tender to palpation around his sternal wound, and there is erythema around the incision without dehiscence. Chest radiograph shows a widened mediastinum with a small pleural effusion on the left CT angiography shows stranding in the subcutaneous tissue and a fluid collection below the sternum",
+    "ground_truth": "Intravenous antibiotics and surgical debridement"
+  }
+}

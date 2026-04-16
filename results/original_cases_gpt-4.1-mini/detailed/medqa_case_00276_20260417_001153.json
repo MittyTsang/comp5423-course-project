@@ -1,0 +1,68 @@
+{
+  "case_id": "medqa_case_00276",
+  "timestamp": "2026-04-17T00:11:15.277068",
+  "source_case_file": "cases\\original_cases\\medqa_case_00276.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "肝細胞癌",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Alcoholic Liver Disease (e.g., alcoholic hepatitis or cirrhosis)  \n- Probability: 50%  \n- Supporting evidence: 長期酗酒史為重要危險因子；疲倦無力及食慾不佳為肝功能受損常見症狀。\n\n2) Nutritional Deficiency (e.g., vitamin B12 deficiency or folate deficiency)  \n- Probability: 20%  \n- Supporting evidence: 酗酒者常合併營養不良，導致乏力及全身不適。\n\n3) Alcohol-related Cardiomyopathy or Heart Failure  \n- Probability: 15%  \n- Supporting evidence: 酗酒可引起心肌病變，造成心功能不全，引發疲倦無力。\n\n2. Key Information Needed for Further Evaluation:  \n- 詳細肝功能檢查（AST, ALT, bilirubin, albumin, INR）  \n- 血液常規及維生素B12、葉酸濃度  \n- 病史中是否有黃疸、腹水、體重變化、胸悶呼吸困難等症狀  \n- 心電圖及心臟超音波評估心臟功能  \n- 生活狀態、飲食習慣及藥物使用史",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnoses, my recommendations for the most valuable diagnostic tests are:\n\n---\n\n### 1. Liver Function Tests (LFTs): AST, ALT, Bilirubin, Albumin, INR  \n**Rationale:**  \n- Liver enzymes (AST, ALT) and bilirubin assess hepatocyte injury and cholestasis, which are common in alcoholic liver disease.  \n- Albumin and INR reflect synthetic liver function and can indicate chronic damage or cirrhosis severity.  \n- Given the high probability (50%) of alcoholic liver disease, LFTs are essential and cost-effective as the initial step.  \n**Priority:** 1 (highest priority)\n\n---\n\n### 2. Complete Blood Count (CBC) + Vitamin B12 and Folate Levels  \n**Rationale:**  \n- CBC evaluates for anemia or macrocytosis, common in nutritional deficiency and chronic disease.  \n- Measuring vitamin B12 and folate helps identify deficiencies contributing to fatigue and general debility, especially in chronic alcohol users.  \n- Nutritional deficiency has a 20% probability and is treatable if identified.  \n- These tests are relatively low cost and informative.  \n**Priority:** 2\n\n---\n\n### 3. Electrocardiogram (ECG) and/or Echocardiogram (if feasible)  \n**Rationale:**  \n- To evaluate for alcohol-related cardiomyopathy or heart failure, which though less probable (15%), may coexist and contribute to symptoms of fatigue and weakness.  \n- ECG is inexpensive and can be done easily; echocardiogram is more costly but provides definitive assessment of cardiac function.  \n- If initial ECG or history suggest cardiac involvement (e.g., dyspnea, chest discomfort, palpitations), echo is warranted.  \n**Priority:** 3 (conditional based on clinical findings and resource availability)\n\n---\n\n### Summary of Priority Ranking:  \n1. Liver Function Tests (AST, ALT, bilirubin, albumin, INR)  \n2. CBC + Vitamin B12 and Folate Levels  \n3. ECG (and Echocardiogram if indicated)\n\n---\n\nThis testing strategy balances clinical suspicion, diagnostic value, and cost-effectiveness to efficiently clarify the causes of the patient’s symptoms.",
+  "final_diagnosis": "1. 最終診斷  \n慢性酒精性肝病併發肝硬化、脾腫大及腹水，合併肝細胞癌（Hepatocellular carcinoma, HCC），同時為慢性B型肝炎帶原（HBsAg陽性）。\n\n2. 診斷依據  \n- 病史：65歲男性，有多年酗酒習慣，表現疲倦無力、食慾不佳。  \n- 身體檢查：脾臟腫大及少量腹水，提示慢性肝病及門脈高壓徵象。  \n- 血液檢驗：  \n  - ALT 85 U/L、AST 60 U/L（肝細胞受損指標，輕度至中度肝炎活性）。  \n  - Albumin 3 g/dL（輕度低蛋白血症，反映肝合成功能下降）。  \n  - Total bilirubin 0.9 mg/dL（正常，肝臟排泄功能尚可）。  \n  - HBsAg (+)（慢性B型肝炎帶原）。  \n  - AFP 950 ng/mL（明顯升高，強烈提示肝細胞癌存在）。  \n- 影像學：肝臟CT及angiogram顯示肝臟病變，支持肝癌診斷。\n\n3. 疾病分期/嚴重度  \n- 慢性肝病已發展至肝硬化階段，伴門脈高壓（脾腫大、腹水）。  \n- 依BCLC (Barcelona Clinic Liver Cancer) 肝癌分期系統，肝硬化伴肝功能輕中度損害（albumin稍低，bilirubin正常），腫瘤大小及位置待影像細節評估，但AFP高度提示腫瘤負擔，可能屬中度至晚期肝癌。  \n- Child-Pugh肝功能評分：  \n  Albumin 3 g/dL (A=2分)、bilirubin正常(1分)、腹水有少量（需評估輕重分數，一般1分）、精神狀態正常(1分)、INR未提供，推估正常(1分)，估計B級肝功能（7分左右）。  \n\n4. 治療建議（簡述）  \n- 停止飲酒，避免肝損害加重。  \n- 肝癌治療選項依腫瘤大小、數量、肝功能而定：  \n  - 外科切除：肝功能較好且單一腫瘤者優先考慮。  \n  - 局部消融療法（如射頻燒灼）、肝動脈 chemoembolization (TACE) 適用中期肝癌患者。  \n  - 系統性治療（標靶藥物、免疫治療）考慮晚期肝癌或不可切除者。  \n  - 肝移植：考慮病人年齡與肝癌病灶大小/數量是否符合指標（如Milan criteria）。  \n- 慢性B型肝炎：評估是否需抗病毒治療以減緩疾病進展。  \n- 腹水治療：鹽限制、利尿劑。  \n\n5. 預後評估  \n- 肝硬化合併肝癌病人預後依肝功能及腫瘤負擔決定，一般肝癌AFP高且有臨床門脈高壓症狀者預後不佳。  \n- 若能及時接受有效治療（切除、局部治療或肝移植），生存機會改善。  \n- 持續酗酒將加劇肝功能衰退與病情惡化。  \n- 腹水出現表示肝臟代償能力降低，預後提示中度至重度肝病。  \n\n總結：此患者為慢性酒精及慢性B型肝炎雙重肝損害，已發展至肝硬化與門脈高壓，並合併肝細胞癌，需積極介入肝癌治療並輔以肝病支持治療。",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis fully aligns with the ground truth diagnosis of hepatocellular carcinoma (HCC). It provides a comprehensive clinical picture that appropriately integrates the patient's risk factors (chronic alcohol use and chronic hepatitis B infection), clinical findings (signs of chronic liver disease and portal hypertension), laboratory data (elevated AFP, liver function tests), and imaging findings supporting HCC. The staging and severity assessments are in line with accepted clinical standards (Child-Pugh score, BCLC staging considerations). The treatment recommendations and prognostic evaluation are well-founded based on current hepatology guidelines and reflect best clinical practices.\n\n3. Strengths of AI diagnosis:  \n- Holistic and detailed diagnostic approach incorporating history, physical exam, labs, and imaging.  \n- Accurate identification of comorbid chronic liver diseases contributing to HCC development (alcoholic liver disease, HBV).  \n- Appropriate use of clinical scoring systems (Child-Pugh, BCLC) to estimate disease severity and staging.  \n- Reasonable and guideline-concordant treatment suggestions that cover local, systemic, and supportive measures.  \n- Clear explanation of prognostic factors including AFP levels, liver function, and complications like ascites.  \n- Correct differential and confirmation of HCC based on elevated AFP and imaging correlation.  \n\n4. Weaknesses (if any):  \n- The report lacks explicit quantitative imaging details (tumor size, number) which are important for precise staging and treatment planning, though it notes this limitation.  \n- INR value was not provided, thus assumptions were made in Child-Pugh scoring; clarifying this could improve accuracy.  \n- No explicit mention of other tumor markers or alternative diagnoses, but this is minor given the strong evidence for HCC.\n\nOverall, the AI-generated diagnosis is precise, medically sound, and thoroughly justified, warranting a top score.",
+  "token_usage": {
+    "hypothesis": 404,
+    "test_chooser": 852,
+    "final_diagnosis": 1263,
+    "judge": 1509,
+    "total": 4028
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "65歲男性，有多年酗酒史，主訴疲倦無力、食慾不佳，病程近期。\n一位 65 歲病人，有多年酗酒習慣。近日他感覺疲倦無力、食慾不佳而到醫院求診。身體檢查發現脾臟腫大及有少量腹水。血液檢驗顯示 ALT 85 U/L、AST 60 U/L、albumin 3 g/dL、total bilirubin 0.9 mg/dL 、glucose 106 mg/dL、HBsAg (+)、AFP 950 ng/mL。CT 和 angiogram 影像顯示肝臟病變。"
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "Liver Function Tests (LFTs): AST, ALT, Bilirubin, Albumin, INR  \n**Rationale:**  \n- Liver enzymes (AST, ALT) and bilirubin assess hepatocyte injury and cholestasis, which are common in alcoholic liver disease.",
+          "- Albumin and INR reflect synthetic liver function and can indicate chronic damage or cirrhosis severity."
+        ],
+        "final_diagnosis_snippets": [
+          "- AFP 950 ng/mL（明顯升高，強烈提示肝細胞癌存在）。  \n- 影像學：肝臟CT及angiogram顯示肝臟病變，支持肝癌診斷。"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "65歲男性，有多年酗酒史，主訴疲倦無力、食慾不佳，病程近期。",
+    "full_case_details": "一位 65 歲病人，有多年酗酒習慣。近日他感覺疲倦無力、食慾不佳而到醫院求診。身體檢查發現脾臟腫大及有少量腹水。血液檢驗顯示 ALT 85 U/L、AST 60 U/L、albumin 3 g/dL、total bilirubin 0.9 mg/dL 、glucose 106 mg/dL、HBsAg (+)、AFP 950 ng/mL。CT 和 angiogram 影像顯示肝臟病變。",
+    "ground_truth": "肝細胞癌"
+  }
+}

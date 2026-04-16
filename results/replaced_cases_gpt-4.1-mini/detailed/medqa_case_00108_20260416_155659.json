@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00108",
+  "timestamp": "2026-04-16T15:56:25.174990",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00108.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous nitroprusside",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Hypertensive Crisis with Hypertensive Encephalopathy\n- Probability: 50%\n- Supporting evidence: Known hypertension with recent medication non-compliance; severe headache and blurry vision onset over hours—classic for acute elevated blood pressure causing cerebral edema.\n\nb) Acute Ischemic Stroke (Posterior Circulation)\n- Probability: 25%\n- Supporting evidence: Sudden severe headache and visual disturbances; risk factor hypertension; vision changes may indicate occipital lobe or brainstem involvement.\n\nc) Intracranial Hemorrhage (e.g., intracerebral or subarachnoid hemorrhage)\n- Probability: 15%\n- Supporting evidence: Sudden severe headache (“worst headache”), hypertension history, blurry vision; medication non-compliance may predispose to hemorrhagic stroke.\n\n2. Key Information Needed for Further Evaluation:\n- Vital signs including blood pressure\n- Neurological examination focusing on visual fields, cranial nerves, and motor/sensory deficits\n- Onset pattern and headache characteristics (e.g., “thunderclap”)\n- Fundoscopic exam (papilledema or retinal hemorrhages)\n- Imaging studies: urgent non-contrast CT head to exclude hemorrhage\n- Blood glucose and metabolic panel\n- Review medication adherence specifics and recent changes",
+  "test_chooser_result": "1. Most valuable diagnostic tests:\n\na) Non-contrast Head CT Scan  \nb) Blood Pressure Measurement (with continuous monitoring if possible)  \nc) Basic Laboratory Panel: Blood Glucose + Basic Metabolic Panel (BMP)\n\n2. Rationale:\n\na) Non-contrast Head CT Scan  \n- Priority #1  \n- Essential to rapidly rule out intracranial hemorrhage (intracerebral or subarachnoid), which is a life-threatening emergency requiring immediate intervention.  \n- Also helpful to identify any mass effect or ischemic changes.  \n- Quick, widely available, and cost-effective as first-line imaging; critical to differentiate hemorrhagic vs ischemic stroke vs hypertensive encephalopathy.\n\nb) Blood Pressure Measurement  \n- Priority #2  \n- Hypertensive crisis is a leading differential; precise measurement confirms severity and guides urgent management.  \n- Continuous or frequent monitoring needed to assess treatment response and correlate symptoms.  \n- Non-invasive, very low cost, immediate results.\n\nc) Blood Glucose and Basic Metabolic Panel  \n- Priority #3  \n- Hypoglycemia or metabolic disturbances can mimic or worsen neurological symptoms.  \n- Electrolyte imbalances and renal function impact treatment decisions (e.g., use of antihypertensives).  \n- Low cost, easy to obtain, and essential for comprehensive assessment.\n\n3. Priority Ranking Summary:\n\n1) Non-contrast Head CT (exclude hemorrhage)  \n2) Blood Pressure measurement (confirm hypertensive emergency)  \n3) Blood glucose + Basic Metabolic Panel (exclude metabolic causes, guide therapy)\n\nThis test selection offers a rapid, cost-effective approach to differentiate the critical diagnoses, enabling timely and appropriate treatment.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Hypertensive emergency with hypertensive encephalopathy.\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - Severe headache and blurry vision for 3 hours.\n     - Known history of hypertension with recent non-compliance to antihypertensive medication (hydrochlorothiazide) for 1 week.\n   \n   - **Physical Examination:**\n     - Blood pressure: 245/115 mm Hg (markedly elevated).\n     - Altered mental status: oriented only to time and person, indicating encephalopathy.\n     - Fundoscopy: bilateral retinal hemorrhages and exudates, consistent with hypertensive retinopathy (indicative of end-organ damage).\n     - Neurologic exam: no focal deficits, reducing the likelihood of a focal stroke.\n     - Cardiopulmonary exam: normal.\n   \n   - **Laboratory and Imaging:**\n     - Normal CBC, electrolytes, glucose, and creatinine argue against metabolic causes or acute kidney injury at this time.\n     - Brain CT normal: no hemorrhage, infarct, or mass lesion detected, supporting that symptoms are due to acute hypertensive encephalopathy, without intracranial hemorrhage or stroke.\n\n3. **Disease Staging/Severity:**\n\n   - This is a hypertensive emergency, defined by severe hypertension with evidence of acute target-organ damage—in this case, encephalopathy and retinal involvement.\n   - The patient's altered mental status and retinopathy denote moderate to severe hypertensive encephalopathy, requiring urgent management.\n\n4. **Treatment Recommendations:**\n\n   - **Immediate Blood Pressure Reduction:**\n     - Carefully lower blood pressure using intravenous antihypertensives (e.g., labetalol or nicardipine) to reduce MAP by no more than 20-25% within the first hour to avoid cerebral hypoperfusion.\n     - Subsequent gradual BP reduction over the next 24-48 hours to <160/100 mm Hg.\n   - **Supportive Care and Monitoring:**\n     - Admit to ICU for close neurological and hemodynamic monitoring.\n     - Monitor neurologic status frequently.\n     - Evaluate and treat potential precipitating factors.\n   - **Re-initiate long-term antihypertensive therapy** once stabilized, with medication adherence reinforced.\n   - **Ophthalmology consultation** for retinal assessment and follow-up.\n\n5. **Prognosis Assessment:**\n\n   - With prompt and appropriate management, hypertensive encephalopathy is generally reversible and prognosis is favorable.\n   - However, delayed or inadequate treatment can lead to permanent neurological damage, stroke, intracranial hemorrhage, or death.\n   - Patient adherence to antihypertensive therapy post-discharge is critical to prevent recurrence.\n   - Long-term prognosis depends on BP control and resolution of end-organ damage.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"Intravenous nitroprusside,\" which is a specific treatment, not a diagnosis. The AI-generated response provides a thorough clinical diagnosis of \"Hypertensive emergency with hypertensive encephalopathy,\" elaborating on history, physical exam, labs, staging, and management principles. While the clinical diagnosis aligns well with the likely underlying condition requiring intravenous antihypertensives such as nitroprusside, the AI's output is not a direct match to the ground truth diagnosis. The ground truth appears to refer to treatment choice rather than a diagnostic label. As a diagnosis should identify the condition rather than specify the treatment, the AI's approach—correctly diagnosing hypertensive emergency with encephalopathy—is clinically appropriate but mismatches the ground truth category and terminology.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical reasoning with detailed history, physical examination, and lab/imaging interpretation.  \n- Accurate identification of hypertensive emergency and target organ damage (encephalopathy and retinopathy).  \n- Appropriate staging of disease severity and rationale for management.  \n- Correct recommendations for blood pressure reduction strategies and monitoring in an ICU setting.  \n- Inclusion of prognosis and emphasis on patient adherence and follow-up.\n\n4. Weaknesses:  \n- The AI diagnosis does not address the exact wording or nature of the ground truth provided, which is a specific intravenous medication rather than a clinical diagnosis.  \n- It omits mention of nitroprusside, which may be implied as one treatment option but was not explicitly included in the recommended treatment list (which cited labetalol or nicardipine instead).  \n- There is a slight inconsistency because nitroprusside is a valid intravenous agent for hypertensive emergencies but is not currently first-line due to cyanide toxicity; the AI omitted nitroprusside explicitly, possibly reflecting current practice but diverging from the ground truth term.\n\nSummary: The AI's clinical diagnosis and management recommendations are appropriate and complete for a hypertensive emergency with encephalopathy. However, as the ground truth was a medication name rather than a diagnosis, the AI’s output cannot be fully reconciled with it in traditional terms, resulting in a lower score.",
+  "token_usage": {
+    "hypothesis": 379,
+    "test_chooser": 716,
+    "final_diagnosis": 975,
+    "judge": 1161,
+    "total": 3231
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A complete blood count and serum concentrations of electrolytes, glucose, and creatinine are within the reference range.",
+          "The image is a CT scan of the brain.",
+          "There is no midline shift, indicating that there is no significant mass effect."
+        ],
+        "hypothesis_snippets": [
+          "b) Acute Ischemic Stroke (Posterior Circulation)\n- Probability: 25%\n- Supporting evidence: Sudden severe headache and visual disturbances; risk factor hypertension; vision changes may indicate occipital lobe or brainstem involvement.",
+          "Key Information Needed for Further Evaluation:\n- Vital signs including blood pressure\n- Neurological examination focusing on visual fields, cranial nerves, and motor/sensory deficits\n- Onset pattern and headache characteristics (e.g., “thunderclap”)\n- Fundoscopic exam (papilledema or retinal hemorrhages)\n- Imaging studies: urgent non-contrast CT head to exclude hemorrhage\n- Blood glucose and metabolic panel\n- Review medication adherence specifics and recent changes"
+        ],
+        "test_chooser_snippets": [
+          "a) Non-contrast Head CT Scan  \nb) Blood Pressure Measurement (with continuous monitoring if possible)  \nc) Basic Laboratory Panel: Blood Glucose + Basic Metabolic Panel (BMP)",
+          "a) Non-contrast Head CT Scan  \n- Priority #1  \n- Essential to rapidly rule out intracranial hemorrhage (intracerebral or subarachnoid), which is a life-threatening emergency requiring immediate intervention."
+        ],
+        "final_diagnosis_snippets": [
+          "- Normal CBC, electrolytes, glucose, and creatinine argue against metabolic causes or acute kidney injury at this time.",
+          "- Brain CT normal: no hemorrhage, infarct, or mass lesion detected, supporting that symptoms are due to acute hypertensive encephalopathy, without intracranial hemorrhage or stroke."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 44-year-old man presents with severe headache and blurry vision for 3 hours, with a history of hypertension and recent medication non-compliance.",
+    "full_case_details": "A 44-year-old man comes to the emergency department because of a severe headache and blurry vision for the past 3 hours. He has hypertension treated with hydrochlorothiazide. He has missed taking his medication for the past week as he was traveling. He is only oriented to time and person. His temperature is 37.1°C (98.8°F), pulse is 92/min and regular, and blood pressure is 245/115 mm Hg. Cardiopulmonary examination shows no abnormalities. Fundoscopy shows bilateral retinal hemorrhages and exudates. Neurologic examination shows no focal findings. A complete blood count and serum concentrations of electrolytes, glucose, and creatinine are within the reference range. The image is a CT scan of the brain. The ventricles are normal in size and shape, with no evidence of hydrocephalus or other abnormalities. The cerebral cortex shows normal gyral and sulcal patterns without any signs of atrophy or abnormality. The basal ganglia and thalamus appear normal, with no visible lesions or masses. There is no midline shift, indicating that there is no significant mass effect. The white matter appears homogeneous, with no areas of hypodensity that might suggest ischemia or demyelination. The skull bones are intact, with no fractures or lytic lesions observed. Overall, the CT scan does not show any acute intracranial pathology..",
+    "ground_truth": "Intravenous nitroprusside"
+  }
+}

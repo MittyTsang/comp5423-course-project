@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00100",
+  "timestamp": "2026-04-17T00:05:39.297075",
+  "source_case_file": "cases\\original_cases\\medqa_case_00100.json",
+  "model": "gpt-4o",
+  "ground_truth": "Pylephlebitis",
+  "hypothesis_result": "**Differential Diagnosis List:**\n\n1. **Acute Appendicitis**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** The classic presentation of appendicitis includes initial periumbilical pain that migrates to the right lower quadrant, commonly observed in this age group. The acute onset and pain location shift are highly suggestive of appendicular inflammation or irritation.\n\n2. **Gastroenteritis**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** While less likely due to the pain localization, gastroenteritis can cause diffuse abdominal pain initially; however, isolated right lower quadrant pain is atypical. Viral or bacterial infections often present with additional symptoms like diarrhea or vomiting, not solely localized abdominal pain.\n\n3. **Mesenteric Adenitis**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Mesenteric adenitis might mimic appendicitis symptoms, particularly in younger individuals. It often follows a viral infection and involves the lymph nodes in the mesentery, which can cause similar pain patterns.\n\n**Key Information Needed for Further Evaluation:**\n\n1. **Presence of Associated Symptoms:** Inquiry into fever, nausea, vomiting, or diarrhea can help differentiate between gastrointestinal and appendicular causes.\n   \n2. **Physical Examination Findings:** Conducting an abdominal examination focusing on rebound tenderness, guarding, or McBurney's point tenderness can further assess appendicular involvement.\n\n3. **Laboratory Tests:** Leukocytosis may support the diagnosis of appendicitis, while stool studies might be more indicative of infectious gastroenteritis.\n\n4. **Imaging Studies:** An abdominal ultrasound or a CT scan can aid in visualizing inflamed appendix or mesenteric lymph nodes.",
+  "test_chooser_result": "To effectively evaluate this case, where acute appendicitis is the leading suspected diagnosis, I recommend the following diagnostic tests, prioritized based on their utility, cost-effectiveness, and ability to support or refute the differential diagnoses:\n\n1. **Abdominal Ultrasound**\n   - **Rationale:** Ultrasound is a non-invasive, cost-effective initial imaging modality that can help visualize the appendix and identify signs of appendiceal inflammation or enlargement, indicative of appendicitis. It can also detect other conditions, like mesenteric adenitis, and rule out potential complications such as an abscess.\n   - **Priority:** First-line due to no radiation exposure and ability to provide immediate imaging information, particularly suitable for younger patients.\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** This test is highly cost-effective and can be quickly conducted to assess for leukocytosis, which would support the diagnosis of an inflammatory condition like appendicitis. While not specific, the presence of elevated white blood cell count can provide supporting evidence for an appendiceal process over gastroenteritis, though significantly high values may also point towards infection.\n   - **Priority:** Second-line as it provides crucial inflammatory indicators at a low cost and aids in supporting clinical suspicion.\n\n3. **Abdominal CT Scan (with contrast if feasible)**\n   - **Rationale:** Although more expensive and involving radiation, a CT scan offers highly accurate visualization of the appendix and surrounding structures. It can definitively confirm or rule out appendicitis and identify any complications, such as perforation, abscess, or alternative diagnoses that might present similarly.\n   - **Priority:** Third-line due to cost and radiation concerns, reserved for cases where ultrasound results are inconclusive or clinical suspicion remains high despite negative initial findings.\n\nBy using this prioritized diagnostic strategy, we can efficiently address the strongest clinical suspicion (appendicitis) while considering alternative diagnoses and managing healthcare resources effectively.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   The diagnosis is likely perforated acute appendicitis complicated by hepatic abscess formation.\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - The patient is a 26-year-old man presenting with acute onset periumbilical pain, characteristic of appendicitis.\n     - Pain migrating to the right lower quadrant is classic for appendicitis.\n     - Fever (38.0°C or 100.4°F) and leukocytosis suggest infection.\n    \n   - **Physical Examination:**\n     - Right lower quadrant tenderness and rebound tenderness are typical for appendicitis.\n     - Positive Rovsing's sign (pain in the right lower quadrant upon palpation of the left lower quadrant) supports an appendiceal source of pain.\n\n   - **Investigations:**\n     - Leukocytosis with neutrophilia (15,000/mm³ leukocytes, 69% neutrophils) suggests an acute inflammatory or infectious process.\n     - CT findings of hepatic abscesses suggest a complication arising from a perforation that led to bacterial spread, a known risk with delayed or untreated appendicitis.\n\n3. **Disease Staging/Severity:**\n   - The disease has progressed from uncomplicated acute appendicitis to complicated appendicitis with perforation, resulting in secondary hepatic abscess formation.\n   - The presence of hepatic abscesses indicates a severe and advanced stage of the disease, suggesting systemic bacterial spread and significant inflammatory response.\n\n4. **Treatment Recommendations:**\n   - **Antibiotics:** Initiation of broad-spectrum intravenous antibiotics tailored to treat common enteric pathogens involved in appendicitis and potential liver abscess (e.g., piperacillin-tazobactam or ceftriaxone with metronidazole).\n   - **Intervention:** Surgical consultation is necessary for potential appendectomy and drainage of hepatic abscesses. Drainage can be percutaneous under radiological guidance or surgical, depending on the abscess size and location.\n   - **Supportive Care:** Maintain hydration and electrolyte balance; manage pain and monitor vital signs closely.\n\n5. **Prognosis Assessment:**\n   - The prognosis hinges on timely and effective intervention. The risk of morbidity increases with complications like hepatic abscess.\n   - Prognosis is generally favorable with appropriate surgical and medical management; however, delayed diagnosis or treatment can lead to increased risk of sepsis and other complications.\n   - Long-term outcomes are positive as long as complications are managed promptly, although recovery may take longer compared to an uncomplicated appendicitis. Regular follow-up is essential to monitor for potential complications or recurrence.",
+  "judge_evaluation": "1. **Score:** 2 - Wrong diagnostic direction\n\n2. **Justification:** The AI-generated diagnosis of perforated acute appendicitis with hepatic abscess formation does not align with the ground truth diagnosis of pylephlebitis. Pylephlebitis is a septic thrombophlebitis of the portal vein, commonly secondary to intra-abdominal infections such as diverticulitis or appendicitis, but it is distinct from hepatic abscess formation as a direct complication of appendicitis. The AI's focus on hepatic abscesses suggests a different pathway than what is typically seen in pylephlebitis, where portal vein thrombosis with subsequent septic complications is more central.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI correctly identifies key elements of appendicitis such as the classic presentation of periumbilical pain migrating to the right lower quadrant, fever, leukocytosis, and relevant physical examination findings like rebound tenderness and Rovsing's sign.\n   - The AI provides an appropriate treatment plan for the scenario it diagnosed, recommending antibiotics and surgical consultation.\n\n4. **Weaknesses:**\n   - The AI fails to identify pylephlebitis, which is the septic thrombophlebitis of the portal vein, and incorrectly assumes hepatic abscess formation directly due to appendiceal perforation.\n   - It overlooks the connection between portal vein involvement with intra-abdominal infections and subsequent systemic complications, focusing instead on hepatic abscesses as a primary complication.\n   - Its diagnostic reasoning does not incorporate the possibility of portal vein thrombosis or that septicemia from such thrombosis might lead to secondary complications beyond local abscess formation. \n\nOverall, while focusing correctly on appendiceal infection, the AI missed distinguishing the diagnostic nuance of pylephlebitis, leading it toward a wrong diagnostic direction.",
+  "token_usage": {
+    "hypothesis": 452,
+    "test_chooser": 838,
+    "final_diagnosis": 918,
+    "judge": 1031,
+    "total": 3239
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Urgent computed tomography (CT) scan reveals new hepatic abscesses."
+        ],
+        "hypothesis_snippets": [
+          "Viral or bacterial infections often present with additional symptoms like diarrhea or vomiting, not solely localized abdominal pain.",
+          "It often follows a viral infection and involves the lymph nodes in the mesentery, which can cause similar pain patterns."
+        ],
+        "test_chooser_snippets": [
+          "To effectively evaluate this case, where acute appendicitis is the leading suspected diagnosis, I recommend the following diagnostic tests, prioritized based on their utility, cost-effectiveness, and ability to support or refute the differential diagnoses:",
+          "- **Rationale:** Ultrasound is a non-invasive, cost-effective initial imaging modality that can help visualize the appendix and identify signs of appendiceal inflammation or enlargement, indicative of appendicitis."
+        ],
+        "final_diagnosis_snippets": [
+          "- The patient is a 26-year-old man presenting with acute onset periumbilical pain, characteristic of appendicitis.",
+          "- Fever (38.0°C or 100.4°F) and leukocytosis suggest infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 26-year-old man with a 5-hour history of periumbilical pain shifting to the right lower quadrant.",
+    "full_case_details": "A 26-year-old man presents to the emergency room with a complaint of lower abdominal pain that started about 5 hours ago. The pain was initially located around the umbilicus but later shifted to the right lower abdomen. It is a continuous dull, aching pain that does not radiate. He rates the severity of his pain as 7/10. He denies any previous history of similar symptoms. The vital signs include heart rate 100/min, respiratory rate 20/min, temperature 38.0°C (100.4°F), and blood pressure 114/77 mm Hg. On physical examination, there is severe right lower quadrant tenderness on palpation. Deep palpation of the left lower quadrant produces pain in the right lower quadrant. Rebound tenderness is present. The decision is made to place the patient on antibiotics and defer surgery. Two days later, his abdominal pain has worsened. Urgent computed tomography (CT) scan reveals new hepatic abscesses. The complete blood count result is given below:\nHemoglobin 16.2 mg/dL\nHematocrit 48%\nLeukocyte count 15,000/mm³\nNeutrophils 69%\nBands 3%\nEosinophils 1%\nBasophils 0%\nLymphocytes 24%\nMonocytes 3%\nPlatelet count 380,000/mm³",
+    "ground_truth": "Pylephlebitis"
+  }
+}

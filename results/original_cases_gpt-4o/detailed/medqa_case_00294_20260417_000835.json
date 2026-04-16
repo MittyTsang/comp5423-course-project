@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00294",
+  "timestamp": "2026-04-17T00:08:20.358873",
+  "source_case_file": "cases\\original_cases\\medqa_case_00294.json",
+  "model": "gpt-4o",
+  "ground_truth": "肺心症",
+  "hypothesis_result": "**Differential Diagnosis List**\n\n1. **Acute Pulmonary Edema due to Heart Failure**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient's history of hypertension and diabetes are risk factors for coronary artery disease, leading to heart failure. Symptoms such as dyspnea, orthopnea (difficulty breathing when lying flat), and worsening chest discomfort with exertion suggest fluid accumulation in the lungs secondary to left ventricular dysfunction.\n  \n2. **Acute Coronary Syndrome (ACS)**\n   - **Probability Estimate:** 35%\n   - **Supporting Evidence:** The presence of activity-induced chest pain and a history of cardiovascular risk factors (hypertension, diabetes) strongly suggest a cardiac ischemic event. ACS can lead to heart failure if not addressed promptly.\n  \n3. **Pulmonary Embolism (PE)**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Acute onset of dyspnea and chest discomfort raises suspicion of a thromboembolic event in the lungs. Although less likely given the supporting cardiac issues, PE remains a critical differential due to the acute presentation.\n\n**Key Information Needed for Further Evaluation**\n- **Electrocardiogram (ECG):** Identifies ischemic changes, arrhythmias, or evidence of heart strain.\n- **Chest X-ray:** Evaluates for signs of pulmonary edema or other thoracic pathology.\n- **Troponin Level:** Assesses for myocardial injury suggestive of ACS.\n- **Echocardiogram:** Provides information on cardiac function, wall motion abnormalities, and structural heart changes.\n- **D-Dimer Level:** Useful in the context of suspected PE; however, elevated levels require subsequent confirmatory imaging (e.g., CT pulmonary angiography).\n- **Medical History Details:** More information on recent changes in medication, previous cardiac events, or symptoms might help refine the diagnosis.",
+  "test_chooser_result": "Based on the provided case details and the differential diagnosis, the following diagnostic tests are recommended:\n\n1. **Electrocardiogram (ECG)**\n   - **Rationale:** An ECG is crucial for identifying ischemic changes or arrhythmias that can differentiate between acute coronary syndrome, heart failure exacerbation, and potential indirect signs of pulmonary embolism. Given the patient's chest pain and cardiovascular risk factors, an ECG can provide immediate information that is vital in acute cardiac conditions.\n   - **Priority Ranking:** 1\n   - **Cost-Effectiveness:** ECG is a relatively low-cost, non-invasive test that is readily available in most emergency settings and provides quick results.\n\n2. **Chest X-ray**\n   - **Rationale:** A chest X-ray is valuable for assessing signs of pulmonary edema, which supports the diagnosis of heart failure. It can indicate cardiomegaly and vascular congestion, helping distinguish between pulmonary and cardiac causes of dyspnea.\n   - **Priority Ranking:** 2\n   - **Cost-Effectiveness:** A chest X-ray is affordable and provides fast imaging of the thorax, essential for initial assessment of respiratory and cardiac conditions.\n\n3. **Troponin Level**\n   - **Rationale:** Measuring troponin levels is imperative in evaluating for myocardial injury, particularly relevant to acute coronary syndrome which is a significant consideration in this patient given his risk factors and presentation. Elevated or rising troponin levels can confirm myocardial involvement.\n   - **Priority Ranking:** 3\n   - **Cost-Effectiveness:** This test is a critical component in diagnosing acute coronary syndrome, moderately priced, and provides rapid results on myocardial injury status.\n\nThese tests should be prioritized in the given order based on their ability to quickly differentiate between the most likely diagnoses and their utility to guide immediate management decisions. If further evaluation is needed after these tests, an echocardiogram and D-dimer testing can be considered, but the top three are essential for initial diagnosis and management.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Acute decompensated heart failure due to underlying ischemic heart disease, exacerbated by hypertension and diabetes mellitus.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - 60-year-old male with history of hypertension and diabetes.\n     - Recent development of dyspnea on minimal exertion and orthopnea, indicating heart failure.\n     - Increased frequency of exertional chest pain suggestive of myocardial ischemia.\n   - **Physical Exam:**\n     - Elevated BP: 160/90 mmHg; heart rate: 130 bpm; respiratory rate: 25/min.\n     - Jugular vein engorgement indicating elevated central venous pressure.\n     - Presence of an S3 gallop and Grade II/VI systolic murmur at the apex suggest left ventricular dysfunction.\n     - Bilateral rales indicating pulmonary congestion.\n     - Peripheral edema in lower limbs supporting the diagnosis of heart failure.\n   - **Investigations:**\n     - Low blood oxygen saturation (88%) without supplemental oxygen suggesting impaired oxygen exchange due to pulmonary congestion.\n     - ECG: Sinus tachycardia with ST depression in leads V4-V6 suggestive of subendocardial ischemia.\n     - Chest X-ray: Cardiomegaly and pulmonary edema further support heart failure diagnosis.\n\n3. **Disease Staging/Severity:**\n   - Based on the clinical presentation and investigations, Mr. Zhang is experiencing NYHA Class III-IV heart failure symptoms, indicating severe heart failure with marked limitation in physical activity.\n\n4. **Treatment Recommendations:**\n   - **Acute Management:**\n     - Admission to the hospital for close monitoring and initiation of treatment.\n     - Diuretics (e.g., furosemide) to manage fluid overload.\n     - Oxygen supplementation to improve blood oxygen levels and respiratory distress.\n     - Vasodilators (e.g., nitrates) and possibly ACE inhibitors to reduce preload and afterload, improving cardiac output.\n     - Beta-blockers may be considered to manage tachycardia after stabilization.\n   - **Chronic Management:**\n     - Optimization of heart failure regimen including ACE inhibitors, beta-blockers, and aldosterone antagonists.\n     - Strict control of hypertension and diabetes.\n     - Lifestyle modifications such as dietary salt restriction and monitored physical activity.\n     - Regular follow-up with cardiology.\n\n5. **Prognosis Assessment:**\n   - Prognosis varies based on treatment adherence, underlying cardiac function, and management of comorbidities.\n   - If effectively managed, Mr. Zhang can achieve stabilization of his symptoms and improved quality of life.\n   - However, the presence of significant cardiac pathology and multiple risk factors indicates a high risk for future cardiovascular events. Regular follow-up and close monitoring are essential for prognosis improvement.",
+  "judge_evaluation": "1. **Score (1-5):** 2\n\n2. **Justification:**\n   - The AI-generated diagnosis primarily focuses on heart failure exacerbated by coronary artery disease, hypertension, and diabetes mellitus, but misses the specific diagnosis of 肺心症 (pulmonary heart disease or cor pulmonale). 肺心症 is characterized by pulmonary hypertension leading to right ventricular dysfunction secondary to diseases of the lung or pulmonary vasculature. The AI diagnosis focuses more on left ventricular dysfunction leading to congestive heart failure, which differs in etiology and pathophysiology from cor pulmonale's right heart failure often associated with chronic lung diseases.\n\n3. **Strengths of AI diagnosis:**\n   - Detailed history and physical examination capturing the severity of cardiac symptoms.\n   - Appropriate identification of potential heart failure clinicial features such as jugular vein distention, presence of S3 gallop, pulmonary congestion, and peripheral edema.\n   - Correct interpretation of ECG findings and chest X-ray, supportive of heart failure.\n   - Logical treatment recommendations for heart failure management including acute and chronic therapies.\n\n4. **Weaknesses (if any):**\n   - Misses the focus on right ventricular strain or dysfunction, characteristic of 肺心症, which may require examination of pulmonary function tests, echocardiography focusing on the right side of the heart, or assessment of pulmonary hypertension.\n   - Lack of engagement with the underlying pulmonary pathology that might lead to cor pulmonale, such as chronic obstructive pulmonary disease or interstitial lung disease.\n   - Incorrect identification of ischemic heart disease as the primary etiology when the diagnosis specifies 肺心症, which typically results from pulmonary challenges rather than coronary artery disease.\n   - Insufficient integration of pulmonary causes or investigations that could lead to right-sided heart failure.",
+  "token_usage": {
+    "hypothesis": 499,
+    "test_chooser": 896,
+    "final_diagnosis": 1001,
+    "judge": 1052,
+    "total": 3448
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The patient's history of hypertension and diabetes are risk factors for coronary artery disease, leading to heart failure.",
+          "Symptoms such as dyspnea, orthopnea (difficulty breathing when lying flat), and worsening chest discomfort with exertion suggest fluid accumulation in the lungs secondary to left ventricular dysfunction."
+        ],
+        "test_chooser_snippets": [
+          "**Electrocardiogram (ECG)**",
+          "- **Rationale:** An ECG is crucial for identifying ischemic changes or arrhythmias that can differentiate between acute coronary syndrome, heart failure exacerbation, and potential indirect signs of pulmonary embolism."
+        ],
+        "final_diagnosis_snippets": [
+          "- Presence of an S3 gallop and Grade II/VI systolic murmur at the apex suggest left ventricular dysfunction.",
+          "Zhang is experiencing NYHA Class III-IV heart failure symptoms, indicating severe heart failure with marked limitation in physical activity."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Chest X-ray:** Evaluates for signs of pulmonary edema or other thoracic pathology."
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "- **Rationale:** A chest X-ray is valuable for assessing signs of pulmonary edema, which supports the diagnosis of heart failure."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray: Cardiomegaly and pulmonary edema further support heart failure diagnosis."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "60歲男性，有高血壓及糖尿病史，主訴近2天呼吸急促、端坐呼吸及活動性胸悶痛加劇。",
+    "full_case_details": "張先生 60 歲，因罹患高血壓、糖尿病長期規律服藥，最近 2 天，走幾步路就會呼吸急促，睡覺時無法平躺，坐著呼吸才比較舒服，另外走路時胸口悶痛，坐著休息時胸悶就比較緩解，最近胸痛的頻率也比以前增加。張先生到急診求診，血壓 160/90 毫米汞柱，心跳每分鐘 130 下，體溫攝氏 37 度，呼吸每分鐘 25 次，在無使用氧氣之下的血氧濃度 88%，身體診查呈現如下，頸靜脈怒張（jugular vein engorgement），於心尖處有第 2 度（Grade II/VI）心收縮雜音，S3 奔跑音（S3 gallop），雙側均有肺囉音（rales），雙下肢水腫，心電圖呈現竇性心搏過速（sinus tachycardia）與 V4-V6 有 ST 段下降，胸部 X 光片呈現心臟肥大與肺水腫。",
+    "ground_truth": "肺心症"
+  }
+}

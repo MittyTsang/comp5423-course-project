@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00247",
+  "timestamp": "2026-04-16T16:00:02.680838",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00247.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Alteplase",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1) Acute Ischemic Stroke  \n      - Probability: 70%  \n      - Supporting Evidence: Sudden onset of focal neurological deficits (speech difficulties, right-sided hemiparesis), typical age group, symptom duration consistent with acute vascular event.\n\n   2) Intracerebral Hemorrhage  \n      - Probability: 15%  \n      - Supporting Evidence: Sudden neurological deficits similar to ischemic stroke; common in elderly; bleeding can cause rapid onset of focal symptoms.\n\n   3) Transient Ischemic Attack (TIA)  \n      - Probability: 10%  \n      - Supporting Evidence: Sudden onset of focal deficits, although persistence for 30 minutes suggests evolving event rather than transient; still possible early reversible ischemia.\n\n2. Key Information Needed for Further Evaluation:  \n   - Vital signs (BP, heart rate) and glucose level  \n   - Time of symptom onset (exact)  \n   - Past medical history (atrial fibrillation, hypertension, prior stroke)  \n   - Medication history (anticoagulants, antiplatelets)  \n   - Head CT or MRI to differentiate ischemic vs hemorrhagic stroke  \n   - Neurological examination to detail deficits  \n   - Cardiac evaluation (ECG, echocardiogram)  \n   - Laboratory studies (CBC, coagulation profile, electrolytes)",
+  "test_chooser_result": "1. **Non-contrast Head CT scan**  \n   - *Rationale:* This is the most critical and time-sensitive test to differentiate ischemic stroke from intracerebral hemorrhage. It is rapid, widely available, and cost-effective. Identifying hemorrhage immediately alters management (avoids thrombolytics).  \n   - *Priority:* 1 (highest priority)\n\n2. **Blood Glucose Level**  \n   - *Rationale:* Hypoglycemia or hyperglycemia can mimic stroke symptoms and influence treatment decisions. It is a rapid, low-cost bedside test essential in the acute setting.  \n   - *Priority:* 2\n\n3. **12-lead Electrocardiogram (ECG)**  \n   - *Rationale:* Atrial fibrillation or other arrhythmias are common stroke risk factors that also influence acute and secondary management. ECG is inexpensive and quickly performed.  \n   - *Priority:* 3\n\n**Summary:**  \n- **Priority 1:** Non-contrast head CT to exclude hemorrhage and confirm ischemia.  \n- **Priority 2:** Blood glucose to exclude metabolic mimics and guide immediate care.  \n- **Priority 3:** ECG to detect cardiac sources of embolism affecting management and secondary prevention.\n\nAdditional tests like coagulation studies and echocardiography can follow based on initial findings and clinical stability. This approach balances rapid diagnosis, patient safety, and cost-effectiveness.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute left temporal intracerebral hemorrhage (ICH) causing transient right-sided hemiparesis and dysarthria.\n\n2. Diagnostic Basis:\n- History:\n  - Sudden onset of speech difficulties and right-sided weakness (arm and leg) 30 minutes prior to presentation.\n  - Age 78, which is a risk factor for cerebrovascular events.\n\n- Physical Examination:\n  - Right-sided hemiplegia and hypoesthesia.\n  - Positive Babinski sign on the right side indicating upper motor neuron lesion.\n  - Slurred speech consistent with involvement of language or motor speech area.\n\n- Investigations:\n  - CT brain scan shows:\n    - Hyperdense 1.5 cm lesion in left temporal lobe consistent with acute intracerebral hemorrhage.\n    - Surrounding hypodensity possibly representing edema or early ischemic changes.\n    - No significant mass effect, no midline shift.\n    - Normal ventricular system and sulci, indicating no raised intracranial pressure at this time.\n\n3. Disease Staging/Severity:\n- Intracerebral hemorrhage is localized, relatively small (1.5 cm diameter), with no mass effect or midline shift.\n- Neurologic symptoms are initially significant but fully resolved rapidly with pharmacologic treatment.\n- This suggests a mild to moderate severity ICH with good clinical recovery.\n\n4. Treatment Recommendations:\n- Acute management:\n  - Blood pressure control to prevent hematoma expansion (target systolic BP <140-160 mmHg).\n  - Supportive care including airway protection if needed, oxygenation, and hydration.\n  - Avoid anticoagulants or antiplatelet agents until further assessment.\n  - Pharmacotherapy as initiated (likely antihypertensive agents, possibly agents to reduce cerebral edema).\n- Monitor:\n  - Repeat neuroimaging to assess hematoma size and edema progression.\n  - Neurologic status for any deterioration.\n- Secondary prevention:\n  - Address underlying risk factors such as hypertension.\n  - Evaluate for coagulopathy and manage accordingly.\n  - Consider rehabilitation if neurologic deficits persist.\n\n5. Prognosis Assessment:\n- Favorable prognosis due to:\n  - Small hematoma size.\n  - No significant mass effect or midline shift.\n  - Complete resolution of neurologic deficits shortly after treatment.\n- Age is a risk factor for poorer outcomes generally, but this patient’s rapid recovery is encouraging.\n- Close follow-up is essential to monitor for rebleeding or delayed complications.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI-generated diagnosis identifies an acute left temporal intracerebral hemorrhage (ICH) causing neurological symptoms, which is fundamentally a different pathology from the indicated ground truth diagnosis of \"Alteplase.\" Alteplase is a thrombolytic medication used primarily for ischemic stroke management, not a diagnosis itself. Typically, patients receiving alteplase have an ischemic stroke rather than an intracerebral hemorrhage at presentation or development. The AI’s diagnosis describes an ICH scenario, which usually is a contraindication for alteplase use, suggesting a completely different clinical situation. Therefore, the AI has provided a diagnosis discordant with the documented treatment focus (alteplase), indicating a wrong diagnostic direction rather than a diagnosis related to the therapeutic intervention.\n\n3. Strengths of AI diagnosis:  \n- The AI’s diagnostic formulation is thorough and well-structured, covering history, examination, imaging findings, staging, treatment, and prognosis.  \n- The diagnostic reasoning aligns with typical features of ICH on CT imaging and clinical presentation, demonstrating strong clinical analysis skills for hemorrhagic stroke cases.  \n- The management recommendations and prognosis assessment are appropriate for a small, localized intracerebral hemorrhage.\n\n4. Weaknesses:  \n- The AI failed to correlate the diagnosis with the ground truth \"Alteplase\" treatment, which is more consistent with ischemic stroke rather than hemorrhage.  \n- It overlooked the fact that the presence of ICH would contraindicate or rule out alteplase administration.  \n- The AI’s diagnosis does not explain the rationale or context for alteplase usage, leading to a fundamental mismatch between diagnosis and treatment.  \n- The terminology \"Final Diagnosis: Acute left temporal intracerebral hemorrhage\" is inconsistent with the ground truth clinical scenario implied by the use of alteplase.  \n\nIn summary, while the AI presented a competent and detailed diagnosis for intracerebral hemorrhage, it diverged from the ground truth treatment context (alteplase), resulting in a wrong diagnostic direction score.",
+  "token_usage": {
+    "hypothesis": 388,
+    "test_chooser": 672,
+    "final_diagnosis": 768,
+    "judge": 1043,
+    "total": 2871
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The ventricles and sulci are normal in size, indicating no significant mass effect or midline shift."
+        ],
+        "hypothesis_snippets": [
+          "- Time of symptom onset (exact)",
+          "- Head CT or MRI to differentiate ischemic vs hemorrhagic stroke"
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT scan**",
+          "It is rapid, widely available, and cost-effective."
+        ],
+        "final_diagnosis_snippets": [
+          "- Age 78, which is a risk factor for cerebrovascular events.",
+          "- CT brain scan shows:"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old man presents with sudden onset of speech difficulties and right-sided arm and leg weakness for 30 minutes.",
+    "full_case_details": "A 78-year-old man is brought to the emergency department by ambulance 30 minutes after the sudden onset of speech difficulties and right-sided arm and leg weakness. Examination shows paralysis and hypoesthesia on the right side, positive Babinski sign on the right, and slurred speech. The image is a CT scan of the brain. There is a hyperdense area in the left temporal lobe, measuring approximately 1.5 cm in diameter, consistent with an acute intracerebral hemorrhage. Surrounding this hemorrhage is a region of hypodensity that may represent edema or ischemic changes. The ventricles and sulci are normal in size, indicating no significant mass effect or midline shift. The patient's symptoms improve rapidly after pharmacotherapy is initiated and his weakness completely resolves.",
+    "ground_truth": "Alteplase"
+  }
+}

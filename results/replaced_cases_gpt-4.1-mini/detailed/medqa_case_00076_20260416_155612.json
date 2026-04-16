@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00076",
+  "timestamp": "2026-04-16T15:55:40.772721",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00076.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Explore the family's reasons for withholding information and assess the patient's preference for disclosure",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a) Pancreatic adenocarcinoma  \n      - Probability: 50%  \n      - Supporting evidence: Age >70, painless jaundice, weight loss, common cause of obstructive jaundice in elderly.\n\n   b) Cholangiocarcinoma (bile duct cancer)  \n      - Probability: 25%  \n      - Supporting evidence: Jaundice due to bile duct obstruction, weight loss, typically presents in older adults.\n\n   c) Hepatocellular carcinoma (HCC) with biliary obstruction  \n      - Probability: 15%  \n      - Supporting evidence: Jaundice and weight loss, possible underlying liver disease, less common but should be considered.\n\n2. Key information needed for further evaluation:  \n   - Detailed history: onset and duration of symptoms, pain, pruritus, alcohol use, hepatitis risk factors  \n   - Physical examination: hepatomegaly, palpable gallbladder (Courvoisier sign), lymphadenopathy  \n   - Laboratory tests: liver function tests (including bilirubin fractions), CA 19-9, AFP, viral hepatitis serologies  \n   - Imaging studies: abdominal ultrasound, contrast-enhanced CT or MRI of abdomen  \n   - Possible tissue diagnosis: ERCP with brush cytology or biopsy if indicated",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, I recommend the following diagnostic tests prioritized by their value and cost-effectiveness:\n\n1. **Abdominal Ultrasound**  \n   - **Rationale:** Non-invasive, widely available, and cost-effective initial imaging to assess for biliary dilation, gallbladder abnormalities (e.g., Courvoisier sign), liver masses, and pancreatic head enlargement. It helps differentiate between intrahepatic and extrahepatic obstruction and guides further imaging.  \n   - **Priority:** 1 (first-line imaging)\n\n2. **Contrast-enhanced CT scan of the abdomen (pancreas protocol if available)**  \n   - **Rationale:** Provides detailed cross-sectional imaging to localize and characterize masses in the pancreas, bile ducts, and liver. It helps stage potential malignancies and assess vascular involvement, which is crucial for surgical planning. CT is more sensitive and specific than ultrasound for pancreatic adenocarcinoma and cholangiocarcinoma.  \n   - **Priority:** 2 (essential for diagnosis and staging after ultrasound)\n\n3. **Serum tumor markers: CA 19-9 and AFP**  \n   - **Rationale:** CA 19-9 is elevated in most pancreatic adenocarcinomas and cholangiocarcinomas, aiding in diagnosis and monitoring. AFP is useful to evaluate for hepatocellular carcinoma. These tests are relatively low cost and add diagnostic specificity when interpreted with imaging.  \n   - **Priority:** 3 (adjunct to imaging and clinical evaluation)\n\n**Summary of priority ranking:**  \n1. Abdominal Ultrasound  \n2. Contrast-enhanced CT Abdomen  \n3. Serum CA 19-9 and AFP\n\nIf imaging identifies a mass amenable to biopsy, further tissue diagnosis via ERCP with brush cytology or EUS-guided biopsy can be pursued. However, these invasive tests should follow initial imaging and tumor marker assessment.",
+  "final_diagnosis": "1. Final diagnosis:\nThe patient has a pancreatic mass most consistent with pancreatic adenocarcinoma causing obstructive jaundice.\n\n2. Diagnostic basis:\n- History: 73-year-old man presenting with jaundice and weight loss, both classic symptoms of pancreatic malignancy.\n- Physical examination: Evidence of jaundice (yellowing of skin and sclera), possibly cachexia due to weight loss.\n- Imaging: CT scan of the abdomen shows a large (6 cm), heterogeneous mass in the pancreas with irregular borders and internal necrosis/hemorrhage features. The surrounding pancreatic tissue is compressed but not infiltrated, and no evidence of metastasis, lymphadenopathy, or ascites seen.\n\nThese findings strongly favor a diagnosis of pancreatic adenocarcinoma. The absence of visible metastases or enlarged lymph nodes suggests locally advanced disease without obvious distant spread.\n\n3. Disease staging/severity:\nUsing typical staging for pancreatic cancer:\n- Tumor size > 4 cm\n- No evidence of distant metastasis (M0)\n- No enlarged regional lymph nodes visible on imaging (N0, though lymph node involvement can be microscopic)\n- The mass is compressing but not clearly invading adjacent structures, suggesting at least T3 disease.\n\nThis likely corresponds to stage IIB or III pancreatic cancer, indicating locally advanced disease without distant metastasis.\n\n4. Treatment recommendations:\n- Multidisciplinary approach including oncology, gastroenterology, and surgery.\n- Tissue diagnosis by endoscopic ultrasound-guided fine needle biopsy if not already obtained.\n- If medically fit and tumor is potentially resectable (depending on vascular involvement assessment), surgical resection (Whipple procedure) may be considered.\n- Given size and potential local invasion, neoadjuvant chemotherapy (e.g., FOLFIRINOX or gemcitabine-based regimen) might be recommended.\n- If unresectable, palliative chemotherapy and supportive care to relieve symptoms (e.g., biliary stenting for obstructive jaundice).\n- Pain management and nutritional support are crucial.\n\n5. Prognosis assessment:\n- Pancreatic adenocarcinoma carries a poor prognosis overall.\n- 5-year survival rates remain low (<10%) even with treatment.\n- This patient's advanced tumor size and symptomatology suggest a guarded prognosis.\n- Without intervention, survival is measured in months.\n- Early intervention can improve quality of life and moderately extend survival.\n\nAdditional note regarding disclosure:\nThe patient's family has requested non-disclosure of the diagnosis and prognosis. While respecting patient autonomy and cultural values is important, it is also critical to ensure the patient is informed appropriately to make decisions about his care unless there is a formal advance directive or he lacks decisional capacity. Careful, culturally sensitive communication and involvement of hospital ethics or palliative care teams may be helpful to navigate this situation.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the pancreatic mass and its most likely etiology as pancreatic adenocarcinoma, supported by relevant history, physical exam findings, and imaging data. The staging and treatment recommendations align with current clinical guidelines for pancreatic cancer management. The prognosis assessment is appropriately cautious and realistic. The key shortcoming is that the AI’s diagnosis does not address the ground truth diagnosis focus regarding the family’s withholding of information and assessment of the patient’s preferences for disclosure. While it correctly notes the issue of non-disclosure and offers some ethical considerations, it stops short of exploring or integrating the family dynamics and patient autonomy considerations as the ground truth diagnosis requires.\n\n3. Strengths of AI diagnosis:  \n- Correct clinical identification of pancreatic adenocarcinoma based on symptoms and imaging.  \n- Clear, structured presentation of diagnostic reasoning and staging.  \n- Appropriate and comprehensive treatment recommendations including multidisciplinary approach, biopsy, surgery, chemotherapy, and palliative care.  \n- Realistic prognosis discussion reflecting disease severity.  \n- Recognition of ethical challenges in disclosure and mention of involving appropriate care teams.\n\n4. Weaknesses:  \n- Fails to explicitly explore the reasons behind the family withholding information or the patient’s own preferences for disclosure, which is the primary ground truth diagnostic focus.  \n- Does not present a plan or strategy for addressing the family’s concerns or assessing the patient’s decisional capacity and wishes beyond cursory mention.  \n- The diagnosis is clinically comprehensive but incomplete in addressing the psychosocial and ethical dimensions emphasized in the ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 360,
+    "test_chooser": 742,
+    "final_diagnosis": 849,
+    "judge": 1014,
+    "total": 2965
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the abdomen."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Age >70, painless jaundice, weight loss, common cause of obstructive jaundice in elderly.",
+          "b) Cholangiocarcinoma (bile duct cancer)"
+        ],
+        "test_chooser_snippets": [
+          "Based on the clinical presentation and differential diagnosis, I recommend the following diagnostic tests prioritized by their value and cost-effectiveness:",
+          "- **Rationale:** Non-invasive, widely available, and cost-effective initial imaging to assess for biliary dilation, gallbladder abnormalities (e.g., Courvoisier sign), liver masses, and pancreatic head enlargement."
+        ],
+        "final_diagnosis_snippets": [
+          "Final diagnosis:\nThe patient has a pancreatic mass most consistent with pancreatic adenocarcinoma causing obstructive jaundice.",
+          "- Imaging: CT scan of the abdomen shows a large (6 cm), heterogeneous mass in the pancreas with irregular borders and internal necrosis/hemorrhage features."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 73-year-old man presents with jaundice and weight loss.",
+    "full_case_details": "A 73-year-old man is admitted to the hospital for jaundice and weight loss. He is an immigrant from the Dominican Republic and speaks little English. The image is a CT scan of the abdomen. A large, heterogeneous mass is visible in the region of the pancreas, measuring approximately 6 cm in diameter. The mass has irregular borders and varying densities within it, suggesting possible necrosis or hemorrhage. The surrounding pancreatic tissue appears compressed but not infiltrated by the mass. The liver, spleen, kidneys, and other abdominal organs are visible and appear normal without any obvious abnormalities. There is no evidence of enlarged lymph nodes or ascites in the abdominal cavity.. When you enter the room to discuss these results with the patient, his daughter and son ask to speak with you outside of the patient's room. They express their desire to keep these results from their father, who is \"happy\" and would prefer not to know his poor prognosis.",
+    "ground_truth": "Explore the family's reasons for withholding information and assess the patient's preference for disclosure"
+  }
+}

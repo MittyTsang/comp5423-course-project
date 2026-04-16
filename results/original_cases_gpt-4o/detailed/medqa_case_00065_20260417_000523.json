@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00065",
+  "timestamp": "2026-04-17T00:05:05.095811",
+  "source_case_file": "cases\\original_cases\\medqa_case_00065.json",
+  "model": "gpt-4o",
+  "ground_truth": "Laparotomy",
+  "hypothesis_result": "**Differential Diagnoses:**\n\n1. **Postoperative Ileus**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** The timing of the symptoms aligns with recent major surgery, particularly an abdominal surgery like coronary artery bypass graft, where postoperative ileus is common. Symptoms such as abdominal fullness, bloating, and inability to pass stool or flatus are characteristic of ileus. Lack of bowel movement after surgery is typically caused by temporary cessation of normal peristalsis.\n\n2. **Mechanical Bowel Obstruction**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Though less likely, mechanical obstruction must be considered due to the presence of inability to pass stool or flatus, which can be indicative of a physical barrier in the intestines. Adhesions from previous surgery can occasionally cause obstructions.\n\n3. **Acute Colonic Pseudo-Obstruction (Ogilvie's syndrome)**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** The patient’s age and recent surgery increase the risk of Ogilvie's syndrome, where there is massive colonic dilation due to an autonomic imbalance. Symptoms like abdominal distention may fit this diagnosis, although the absence of flatus is less typical unless advanced.\n\n**Key Information Needed for Further Evaluation:**\n- **Recent Intake:** Details on oral intake and any changes in diet post-surgery.\n- **Auscultation Findings:** Insights into bowel sounds (e.g., hypoactive or absent).\n- **Imaging Results:** Abdominal X-rays or CT scans to differentiate between ileus, obstruction, or pseudo-obstruction by revealing gas patterns and potential blockages.\n- **Evaluation of Pain:** Presence or severity of abdominal pain to differentiate between functional and structural causes.\n- **Medication History:** Review current medication for drugs known to affect bowel motility (e.g., opioids) and any alterations in medication.\n- **Physical Examination:** Full abdominal exam to assess for signs of peritonitis or palpable masses.",
+  "test_chooser_result": "To effectively differentiate among postoperative ileus, mechanical bowel obstruction, and acute colonic pseudo-obstruction (Ogilvie's syndrome), I recommend the following diagnostic tests, prioritized based on their ability to provide the most relevant information, cost-effectiveness, and initial accessibility:\n\n1. **Abdominal X-ray**\n   - **Rationale:** An abdominal X-ray is a quick and cost-effective initial test that can provide valuable information about the presence of bowel obstruction, air-fluid levels, and dilation of bowel loops. It can help distinguish between an ileus (typically diffuse bowel dilation) and mechanical obstruction (significant air-fluid levels, evidence of localized dilation).\n   - **Priority Ranking:** 1\n   - **Cost-Effectiveness:** This test is relatively inexpensive and widely available, making it a first-line choice for evaluating abdominal distention and lack of bowel movement.\n\n2. **CT Scan of the Abdomen and Pelvis**\n   - **Rationale:** In cases where the diagnosis remains uncertain after an X-ray, a CT scan offers more detailed visualization of the bowel and can identify mechanical obstruction, including any transition points caused by adhesions, masses, or other abnormalities. It can also assess colonic dilation for signs of Ogilvie's syndrome.\n   - **Priority Ranking:** 2\n   - **Cost-Effectiveness:** Though more expensive than X-ray, the information gained from CT imaging is crucial for accurate diagnosis in complex cases, especially if surgical intervention is considered.\n\n3. **Physical Examination and Medication Review**\n   - **Rationale:** Conducting a thorough physical examination and reviewing the patient's medication history are essential steps that can be performed simultaneously with minimal cost. Examining for bowel sounds can help identify ileus (typically hypoactive or absent sounds), while reviewing medications can pinpoint potential pharmacological contributors like opioids.\n   - **Priority Ranking:** 3\n   - **Cost-Effectiveness:** These assessments are cost-free in terms of equipment and can guide the interpretation of imaging results and overall management.\n\nThese tests, ranked by priority and rationale, are cost-effective and crucial in aiding diagnosis while considering postoperative changes and possible complications.",
+  "final_diagnosis": "**Final Diagnosis:**\nAcute colonic pseudo-obstruction, also known as Ogilvie's syndrome.\n\n**Diagnostic Basis:**\n\n1. **History:**\n   - Recent coronary artery bypass graft surgery.\n   - Complaints of abdominal fullness and bloating with no bowel movement or passage of flatus for four days postoperatively.\n   - Fever and tachycardia without nausea or vomiting.\n   - Normal bowel movements before surgery.\n   - Pre-existing conditions: coronary artery disease, bipolar disorder, hypertension.\n   - Medications: aspirin, atorvastatin, chlorpromazine, amlodipine, heparin.\n\n2. **Physical Examination:**\n   - Distended, tympanic abdomen with guarding and rebound tenderness.\n   - Hypoactive bowel sounds.\n   - Fever (39°C) and tachycardia (pulse 110/min).\n\n3. **Investigations:**\n   - Abdominal X-ray: Diffuse distention of colon loops.\n   - CT scan with contrast: Confirmed diffuse colonic distention and notable cecal dilation (14 cm), with no mechanical obstruction evident.\n\n**Disease Staging/Severity:**\n- Severe colonic dilation with risk for perforation due to significant cecal dilation (>12 cm suggests high risk for perforation).\n- Presence of abdominal guarding and rebound tenderness suggests risk for complications like perforation or ischemia.\n\n**Treatment Recommendations:**\n1. **Initial Management:**\n   - Discontinue chlorpromazine (neuroleptic medications can exacerbate colonic dysmotility).\n   - Initiate bowel rest (NPO), intravenous fluids, and electrolyte management.\n   - Nasogastric decompression if indicated for symptomatic relief.\n\n2. **Pharmacological:**\n   - Neostigmine administration may be indicated for decompression (under careful monitoring due to potential cholinergic side effects).\n   \n3. **Surgical Interventions:**\n   - Consider endoscopic decompression if pharmacological measures fail or signs of impending perforation or ischemia.\n   - Surgical intervention (e.g., cecostomy) may be required if conservative measures fail and complications arise.\n\n**Prognosis Assessment:**\n- Prompt treatment often results in favorable outcomes with resolution of symptoms.\n- High risk for complications such as perforation if not appropriately managed, especially given the significant cecal dilation.\n- Monitoring and follow-up are essential to prevent recurrence, especially in patients with underlying conditions that predispose to colonic dysmotility (e.g., major surgeries, psychiatric medication use).\n\nEnsure a multidisciplinary approach, including surgery consultation, if conservative management is ineffective or deterioration is noted. Communication with the patient's psychiatric team may be needed for medication adjustments.",
+  "judge_evaluation": "1. **Score:** 3 - Partially correct\n\n2. **Justification:** The AI-generated diagnosis identifies acute colonic pseudo-obstruction (Ogilvie's syndrome), which can indeed mimic the symptoms observed in the patient. The symptomatology and radiologic findings are consistent with Ogilvie's syndrome; however, the ground truth diagnosis is laparotomy, indicating that surgical exploration was directly involved in the patient's management, potentially due to concerns about perforation or ischemia in the context of significant distention seen on imaging.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI correctly considered the postoperative setting and the significant colonic distention found on imaging, aligning with the clinical presentation of Ogilvie's syndrome.\n   - The diagnostic basis also appreciates the risk associated with severe cecal dilation and offers a structured management plan, including discontinuing potentially aggravating medication like chlorpromazine.\n   - It provides a well-rounded approach to the management of colonic pseudo-obstruction, considering both non-invasive and invasive interventions.\n\n4. **Weaknesses:**\n   - The AI's diagnosis does not reconcile with the ground truth diagnosis involving laparotomy, possibly overlooking the critical nature of the clinical presentation that necessitated surgical intervention.\n   - The AI overlooks potential complications such as perforation that typically warrant surgical exploration, and which might have been identified or anticipated, leading to the decision for a laparotomy.\n   - While comprehensive, the AI's discussion on pharmacological and conservative management might have downplayed urgency compared to recognizing signs that would warrant immediate surgical evaluation.",
+  "token_usage": {
+    "hypothesis": 519,
+    "test_chooser": 945,
+    "final_diagnosis": 863,
+    "judge": 984,
+    "total": 3311
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin.",
+          "Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive.",
+          "Abdominal x-ray shows diffuse distention of the colon loops CT scan with contrast confirms the x-ray findings and shows a cecal dilation of 14 cm"
+        ],
+        "hypothesis_snippets": [
+          "Symptoms such as abdominal fullness, bloating, and inability to pass stool or flatus are characteristic of ileus.",
+          "**Mechanical Bowel Obstruction**"
+        ],
+        "test_chooser_snippets": [
+          "To effectively differentiate among postoperative ileus, mechanical bowel obstruction, and acute colonic pseudo-obstruction (Ogilvie's syndrome), I recommend the following diagnostic tests, prioritized based on their ability to provide the most relevant information, cost-effectiveness, and initial accessibility:",
+          "- **Rationale:** An abdominal X-ray is a quick and cost-effective initial test that can provide valuable information about the presence of bowel obstruction, air-fluid levels, and dilation of bowel loops."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:**\nAcute colonic pseudo-obstruction, also known as Ogilvie's syndrome.",
+          "- Hypoactive bowel sounds."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Abdominal x-ray shows diffuse distention of the colon loops CT scan with contrast confirms the x-ray findings and shows a cecal dilation of 14 cm"
+        ],
+        "hypothesis_snippets": [
+          "- **Imaging Results:** Abdominal X-rays or CT scans to differentiate between ileus, obstruction, or pseudo-obstruction by revealing gas patterns and potential blockages."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray**",
+          "- **Rationale:** An abdominal X-ray is a quick and cost-effective initial test that can provide valuable information about the presence of bowel obstruction, air-fluid levels, and dilation of bowel loops."
+        ],
+        "final_diagnosis_snippets": [
+          "- Abdominal X-ray: Diffuse distention of colon loops."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 60-year-old man presents with abdominal fullness, bloating, and inability to pass stool or flatus for four days following a coronary artery bypass graft.",
+    "full_case_details": "Four days after undergoing a coronary artery bypass graft for coronary artery disease, a 60-year-old man complains of abdominal fullness and bloating. Since his surgery, he has not had a bowel movement and is unable to pass flatus. He has no nausea or vomiting. Prior to the operation, the patient had daily bowel movements without abnormalities. He has a history of bipolar disorder and hypertension. His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin. His temperature is 39°C (102.2°F), pulse is 110/min, and blood pressure is 120/80 mm Hg. Cardiopulmonary examination shows no abnormalities. Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive. Abdominal x-ray shows diffuse distention of the colon loops CT scan with contrast confirms the x-ray findings and shows a cecal dilation of 14 cm",
+    "ground_truth": "Laparotomy"
+  }
+}

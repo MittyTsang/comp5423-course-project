@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00097",
+  "timestamp": "2026-04-17T00:06:17.862990",
+  "source_case_file": "cases\\original_cases\\medqa_case_00097.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Ciprofloxacin",
+  "hypothesis_result": "1. Differential Diagnoses:\n\na) Community-acquired Pneumonia (likely bacterial, possible anaerobic due to alcohol use)\n- Probability: 50%\n- Supporting evidence: Fever, productive cough with dark brown sputum (suggestive of possible blood or necrotic debris), alcohol history (risk for aspiration pneumonia), homelessness (increased exposure to pathogens)\n\nb) Pulmonary Tuberculosis\n- Probability: 30%\n- Supporting evidence: Chronic cough with sputum possibly containing blood, fever, homelessness (risk factor for TB), systemic symptoms and possible dizziness from anemia or systemic illness\n\nc) Lung Abscess\n- Probability: 15%\n- Supporting evidence: Fever and productive cough with dark, foul-smelling sputum indicating necrosis, history of alcohol abuse (risk of aspiration), chronic infection signs\n\n2. Key Information Needed for Further Evaluation:\n- Duration of cough and symptoms\n- Presence of hemoptysis, night sweats, weight loss\n- Vital signs including oxygen saturation and blood pressure\n- Chest imaging (X-ray or CT scan)\n- Sputum Gram stain, culture, and acid-fast bacilli testing\n- HIV status and other immunosuppression evaluations\n- Complete blood count and inflammatory markers\n- Assessment of alcohol intake and nutritional status",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Chest X-ray  \nb) Sputum studies: Gram stain, culture, and Acid-Fast Bacilli (AFB) smear and culture  \nc) Complete Blood Count (CBC) with differential and inflammatory markers (e.g., CRP or ESR)\n\n2. Rationale:\n\na) Chest X-ray:  \n- Essential first-line imaging to evaluate for pneumonia, lung abscess, or cavitary pulmonary tuberculosis.  \n- Identifies consolidation, cavitation, abscess formation, or other parenchymal abnormalities guiding diagnosis and management.  \n- Cost-effective and widely available.\n\nb) Sputum studies (Gram stain, culture, AFB smear and culture):  \n- Gram stain and bacterial culture will identify common bacterial pathogens causing pneumonia or abscess, including anaerobic flora if appropriate culture methods used.  \n- AFB smears and culture (three early morning samples ideally) are essential due to the significant probability of tuberculosis in a homeless alcoholic patient with relevant clinical features.  \n- These tests distinguish bacterial from mycobacterial causes and guide antimicrobial therapy.\n\nc) Complete Blood Count and inflammatory markers:  \n- CBC can evaluate for leukocytosis (bacterial infection) or anemia (which may explain dizziness or suggest chronic disease).  \n- Inflammatory markers support assessment of systemic inflammatory response.  \n- Cost-effective baseline lab test to guide clinical severity and monitor.\n\n3. Priority Ranking:\n\n1) Chest X-ray – urgent to characterize pulmonary pathology and direct subsequent testing.  \n2) Sputum studies (Gram stain, culture, AFB smear and culture) – critical to identify infectious agents; perform simultaneous with imaging but results take longer.  \n3) CBC with inflammatory markers – important baseline labs but generally less urgent than imaging or pathogen identification.\n\nThis approach balances diagnostic yield with cost-effectiveness and clinical urgency, targeting the most probable and treatable causes first.",
+  "final_diagnosis": "1. Final Diagnosis\nPulmonary tuberculosis (TB), likely active and cavitary, involving the left upper lobe.\n\n2. Diagnostic Basis\n- History:\n  - Homelessness and chronic alcohol abuse: significant risk factors for tuberculosis due to poor living conditions, malnutrition, and immunosuppression.\n  - Persistent cough producing dark brown sputum: the color suggests old blood or necrotic material typical of cavitary TB.\n  - Fever and dizziness: systemic symptoms common in active tuberculosis.\n- Physical Examination:\n  - Frailty and severe fatigue reinforce chronic illness.\n  - Crackles localized to the left upper lobe correspond to the site of infection.\n- Investigations:\n  - Chest X-ray showing infiltrate localized to the left upper lobe, a hallmark site for reactivation TB.\n  - Sputum sample (likely smear and culture pending) that is critical for acid-fast bacilli staining and molecular testing (e.g., GeneXpert MTB/RIF) to confirm Mycobacterium tuberculosis and assess drug sensitivity.\n\n3. Disease Staging/Severity\n- Active pulmonary tuberculosis, likely cavitary given the sputum description and upper lobe involvement.\n- No signs of acute respiratory distress or significant hypoxia; vital signs relatively stable except for mild hypotension.\n- No evidence (yet) of disseminated disease; further workup is needed to rule out extrapulmonary involvement.\n\n4. Treatment Recommendations\n- Initiate standard anti-tuberculous therapy immediately:\n  - Intensive phase (2 months): Isoniazid, Rifampin, Pyrazinamide, and Ethambutol, adjusting for sulfa allergy is not required as the first-line drugs do not contain sulfa.\n- Address adherence challenges due to homelessness; involve social services and TB public health programs.\n- Monitor liver function tests given the risk of hepatotoxicity and history of alcohol abuse.\n- Supportive care with nutritional support and symptom management.\n- Isolation precautions to prevent spread until infectiousness is reduced.\n\n5. Prognosis Assessment\n- Prognosis depends on adherence to therapy, underlying nutritional and immune status, and control of alcohol use.\n- With timely and complete treatment, prognosis is generally good.\n- Risks include treatment default, development of drug-resistant TB, and complications like extensive lung destruction or dissemination.\n- Close follow-up and multidisciplinary management are essential for successful outcomes.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"Ciprofloxacin,\" which is an antibiotic medication, not a disease diagnosis. The AI-generated diagnosis identifies a complex clinical diagnosis of active pulmonary tuberculosis with cavitary disease and provides a detailed rationale and management plan accordingly. Since the ground truth is a medication name and the AI output is a disease diagnosis unrelated to the medication name alone, the AI’s response does not address or match the ground truth provided. Therefore, from a strict diagnostic concordance perspective, the AI diagnosis is not aligned with the ground truth, indicating the wrong diagnostic direction.\n\n3. Strengths of AI diagnosis:  \n- Thorough clinical reasoning incorporating history, physical exam, radiographic findings, and potential lab investigations.  \n- Accurate identification of risk factors and clinical presentation correlating with pulmonary TB.  \n- Appropriately detailed staging and severity assessment.  \n- Evidence-based treatment recommendations consistent with current guidelines.  \n- Consideration of social determinants of health and need for public health involvement.  \n- Comprehensive prognosis assessment including adherence and complication risks.\n\n4. Weaknesses (if any):  \n- The AI failed to acknowledge or clarify the actual \"diagnosis\" in ground truth which is a medication name rather than a disease.  \n- Did not consider the possibility that \"Ciprofloxacin\" might be indicating previous treatment or antimicrobial usage rather than a diagnosis.  \n- Absence of commentary on differential diagnosis or how Ciprofloxacin relates to the clinical scenario or the AI diagnosis.  \n- No direct attempt to reconcile the discrepancy between provided ground truth and clinical diagnosis.\n\nOverall, while the AI’s clinical diagnosis is sound by itself, it does not correspond to or justify the ground truth given, hence the low score.",
+  "token_usage": {
+    "hypothesis": 366,
+    "test_chooser": 745,
+    "final_diagnosis": 777,
+    "judge": 951,
+    "total": 2839
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "a) Community-acquired Pneumonia (likely bacterial, possible anaerobic due to alcohol use)\n- Probability: 50%\n- Supporting evidence: Fever, productive cough with dark brown sputum (suggestive of possible blood or necrotic debris), alcohol history (risk for aspiration pneumonia), homelessness (increased exposure to pathogens)",
+          "b) Pulmonary Tuberculosis\n- Probability: 30%\n- Supporting evidence: Chronic cough with sputum possibly containing blood, fever, homelessness (risk factor for TB), systemic symptoms and possible dizziness from anemia or systemic illness"
+        ],
+        "test_chooser_snippets": [
+          "- Cost-effective and widely available.",
+          "b) Sputum studies (Gram stain, culture, AFB smear and culture):  \n- Gram stain and bacterial culture will identify common bacterial pathogens causing pneumonia or abscess, including anaerobic flora if appropriate culture methods used."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis\nPulmonary tuberculosis (TB), likely active and cavitary, involving the left upper lobe.",
+          "- Homelessness and chronic alcohol abuse: significant risk factors for tuberculosis due to poor living conditions, malnutrition, and immunosuppression."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Auscultation reveals crackles in the left upper lobe and chest X-ray reveals an infiltrate in the left upper lobe."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:\n- Duration of cough and symptoms\n- Presence of hemoptysis, night sweats, weight loss\n- Vital signs including oxygen saturation and blood pressure\n- Chest imaging (X-ray or CT scan)\n- Sputum Gram stain, culture, and acid-fast bacilli testing\n- HIV status and other immunosuppression evaluations\n- Complete blood count and inflammatory markers\n- Assessment of alcohol intake and nutritional status"
+        ],
+        "test_chooser_snippets": [
+          "a) Chest X-ray  \nb) Sputum studies: Gram stain, culture, and Acid-Fast Bacilli (AFB) smear and culture  \nc) Complete Blood Count (CBC) with differential and inflammatory markers (e.g., CRP or ESR)",
+          "a) Chest X-ray:  \n- Essential first-line imaging to evaluate for pneumonia, lung abscess, or cavitary pulmonary tuberculosis."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray showing infiltrate localized to the left upper lobe, a hallmark site for reactivation TB."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 41-year-old homeless man with a history of alcohol abuse presents with severe fever, dizziness, and a persistent cough producing dark brown sputum.",
+    "full_case_details": "A 41-year-old homeless man is brought to the emergency department complaining of severe fever, dizziness, and a persistent cough. The patient has a history of long-standing alcohol abuse and has frequently presented to the emergency department with acute alcohol intoxication. The patient states that his cough produces ‘dark brown stuff’ and he provided a sample for evaluation upon request. The patient denies having any other underlying medical conditions and states that he has no other symptoms. He denies taking any medications, although he states that he knows he has a sulfa allergy. On observation, the patient looks frail and severely fatigued. The vital signs include: blood pressure 102/72 mm Hg, pulse 98/min, respiratory rate 15/min, and temperature 37.1°C (98.8°F). Auscultation reveals crackles in the left upper lobe and chest X-ray reveals an infiltrate in the left upper lobe.",
+    "ground_truth": "Ciprofloxacin"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00100",
+  "timestamp": "2026-04-17T00:06:31.080072",
+  "source_case_file": "cases\\original_cases\\medqa_case_00100.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Pylephlebitis",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- Acute Appendicitis  \n  - Probability: 70%  \n  - Supporting Evidence: Typical presentation of periumbilical pain migrating to the right lower quadrant within hours is classic for appendicitis; age group is typical; acute onset.\n\n- Mesenteric Adenitis  \n  - Probability: 15%  \n  - Supporting Evidence: Can mimic appendicitis with right lower quadrant pain, especially in young adults; often follows viral illness; less severe systemic signs.\n\n- Gastroenteritis (early stage, localized pain)  \n  - Probability: 10%  \n  - Supporting Evidence: Can present with abdominal pain localized to RLQ; may be associated with nausea, vomiting, or diarrhea; usually diffuse pain first but can localize.\n\n2. Key Information Needed for Further Evaluation:\n\n- Detailed symptom review: presence of anorexia, nausea, vomiting, fever  \n- Physical examination: localized tenderness, rebound, guarding, Rovsing’s sign  \n- Laboratory tests: white blood cell count, inflammatory markers (CRP)  \n- Imaging studies: abdominal ultrasound or CT scan to evaluate appendix and other causes  \n- History of recent infections or other systemic symptoms",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\n1) Complete Blood Count (CBC) with Differential  \n2) C-Reactive Protein (CRP)  \n3) Abdominal Ultrasound (focused on right lower quadrant)  \n\n---\n\n2. Rationale:\n\n1) **CBC with Differential**  \n- Detects leukocytosis and neutrophilia, which support acute appendicitis and infectious/inflammatory causes.  \n- Inexpensive, readily available, provides rapid information on inflammatory status.  \n- Helps differentiate between appendicitis (often elevated WBC with left shift) and less severe causes like mesenteric adenitis or gastroenteritis.\n\n2) **C-Reactive Protein (CRP)**  \n- An acute phase reactant that helps assess the severity and presence of inflammation.  \n- Elevated CRP supports acute inflammatory or infectious process such as appendicitis.  \n- Adds value when combined with CBC to improve diagnostic accuracy.\n\n3) **Abdominal Ultrasound**  \n- Non-invasive, no radiation exposure, relatively cost-effective initial imaging modality.  \n- Can visualize an inflamed appendix in many cases or identify alternative diagnoses (mesenteric lymphadenitis, gynecologic pathologies if applicable).  \n- Helpful especially in younger patients to avoid radiation from CT; however, limited by operator dependence and patient body habitus.\n\n---\n\n3. Priority Ranking:\n\n1) CBC with Differential – Quick, low cost, high yield initial test to support or refute inflammation.  \n2) Abdominal Ultrasound – Imaging is critical to confirm diagnosis and guide management; performed early after labs.  \n3) CRP – Adjunctive inflammatory marker to complement CBC, ordered alongside or after CBC.\n\n---\n\nSummary:  \nStart with CBC and CRP to assess systemic inflammation. Proceed promptly to abdominal ultrasound to confirm appendicitis or alternative diagnosis. This approach balances diagnostic value with cost-effectiveness and minimizes radiation exposure. If ultrasound is inconclusive, consider CT imaging next.",
+  "final_diagnosis": "1. Final diagnosis:\nAcute appendicitis complicated by hepatic abscess formation.\n\n2. Diagnostic basis:\n- History: Acute onset of periumbilical pain shifting to right lower quadrant within 5 hours, typical of early appendicitis.\n- Physical examination: Right lower quadrant tenderness, rebound tenderness, and Rovsing’s sign (pain in RLQ upon left lower quadrant palpation) consistent with appendicitis.\n- Vital signs: Mild fever (38.0°C) and tachycardia (HR 100/min) indicating systemic inflammatory response.\n- Laboratory investigations: Leukocytosis (WBC 15,000/mm³) with neutrophilic predominance, consistent with bacterial infection.\n- Imaging: Urgent CT scan done two days later showing hepatic abscesses indicates progression with intra-abdominal sepsis and hematogenous spread or portal venous spread of infection from the appendix.\n\n3. Disease staging/severity:\n- Complicated appendicitis with intra-abdominal sepsis and formation of secondary hepatic abscesses; this represents a severe infection beyond localized appendicitis.\n- Presence of hepatic abscesses reflects systemic dissemination and a more advanced disease process.\n\n4. Treatment recommendations:\n- Immediate intravenous broad-spectrum antibiotics targeting gram-negative and anaerobic organisms (e.g., piperacillin-tazobactam or combination of a third-generation cephalosporin plus metronidazole).\n- Percutaneous drainage of hepatic abscesses guided by interventional radiology.\n- Delayed appendectomy after clinical stabilization or once abscesses are controlled; alternatively, interval appendectomy can be considered if initial conservative management was chosen.\n- Supportive care including fluid resuscitation, analgesia, and monitoring for sepsis or complications.\n- Close clinical monitoring in hospital.\n\n5. Prognosis assessment:\n- With timely and appropriate antimicrobial therapy and drainage, prognosis is generally good.\n- Delayed or inadequate treatment can lead to worsening sepsis, multi-organ failure, and increased mortality risk.\n- Young age and absence of significant comorbidities favor favorable outcome, but the complication of hepatic abscess indicates a potentially serious course requiring aggressive management.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI-generated diagnosis centers on acute appendicitis complicated by hepatic abscess formation, which, although plausible as a clinical scenario, does not accurately identify the underlying primary pathology—pylephlebitis. Pylephlebitis is septic thrombophlebitis of the portal vein, often secondary to intra-abdominal infections such as appendicitis or diverticulitis, and can lead to hepatic abscesses. The AI fails to recognize or mention pylephlebitis as the central diagnosis and does not explicitly incorporate the pathognomonic portal vein thrombosis or septic thrombophlebitis aspect. This is critical because management and prognosis hinge upon identification of pylephlebitis, which carries higher morbidity and requires extended anticoagulation considerations beyond typical abscess drainage and antibiotics.\n\n3. Strengths of AI diagnosis:  \n- Correctly identified acute appendicitis as the probable initial infectious focus.  \n- Recognized hepatic abscess formation as a complication, consistent with systemic dissemination.  \n- Provided appropriate treatment recommendations including broad-spectrum antibiotics, abscess drainage, and supportive care.  \n- Detailed clinical features and lab findings consistent with acute abdomen and systemic infection were well described.\n\n4. Weaknesses:  \n- Did not identify or prioritize the diagnosis of pylephlebitis itself, missing the pathognomonic portal vein septic thrombosis hallmark.  \n- Treatment recommendations omitted consideration for anticoagulation therapy, which is often indicated in pylephlebitis to prevent thrombus progression.  \n- Overemphasis on appendicitis alone without emphasizing the vascular complication distorts the clinical significance and may delay comprehensive treatment.  \n- Did not mention diagnostic imaging findings related to portal vein thrombosis, which is crucial for diagnosing pylephlebitis.  \n\nIn summary, while the AI diagnosis partially captures some elements of the clinical picture, it lacks recognition of the core diagnosis—pylephlebitis—leading to an incomplete and potentially misleading clinical assessment.",
+  "token_usage": {
+    "hypothesis": 345,
+    "test_chooser": 733,
+    "final_diagnosis": 821,
+    "judge": 973,
+    "total": 2872
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Urgent computed tomography (CT) scan reveals new hepatic abscesses."
+        ],
+        "hypothesis_snippets": [
+          "- Detailed symptom review: presence of anorexia, nausea, vomiting, fever  \n- Physical examination: localized tenderness, rebound, guarding, Rovsing’s sign  \n- Laboratory tests: white blood cell count, inflammatory markers (CRP)  \n- Imaging studies: abdominal ultrasound or CT scan to evaluate appendix and other causes  \n- History of recent infections or other systemic symptoms"
+        ],
+        "test_chooser_snippets": [
+          "1) Complete Blood Count (CBC) with Differential  \n2) C-Reactive Protein (CRP)  \n3) Abdominal Ultrasound (focused on right lower quadrant)",
+          "1) **CBC with Differential**  \n- Detects leukocytosis and neutrophilia, which support acute appendicitis and infectious/inflammatory causes."
+        ],
+        "final_diagnosis_snippets": [
+          "- Laboratory investigations: Leukocytosis (WBC 15,000/mm³) with neutrophilic predominance, consistent with bacterial infection.",
+          "- Imaging: Urgent CT scan done two days later showing hepatic abscesses indicates progression with intra-abdominal sepsis and hematogenous spread or portal venous spread of infection from the appendix."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 26-year-old man with a 5-hour history of periumbilical pain shifting to the right lower quadrant.",
+    "full_case_details": "A 26-year-old man presents to the emergency room with a complaint of lower abdominal pain that started about 5 hours ago. The pain was initially located around the umbilicus but later shifted to the right lower abdomen. It is a continuous dull, aching pain that does not radiate. He rates the severity of his pain as 7/10. He denies any previous history of similar symptoms. The vital signs include heart rate 100/min, respiratory rate 20/min, temperature 38.0°C (100.4°F), and blood pressure 114/77 mm Hg. On physical examination, there is severe right lower quadrant tenderness on palpation. Deep palpation of the left lower quadrant produces pain in the right lower quadrant. Rebound tenderness is present. The decision is made to place the patient on antibiotics and defer surgery. Two days later, his abdominal pain has worsened. Urgent computed tomography (CT) scan reveals new hepatic abscesses. The complete blood count result is given below:\nHemoglobin 16.2 mg/dL\nHematocrit 48%\nLeukocyte count 15,000/mm³\nNeutrophils 69%\nBands 3%\nEosinophils 1%\nBasophils 0%\nLymphocytes 24%\nMonocytes 3%\nPlatelet count 380,000/mm³",
+    "ground_truth": "Pylephlebitis"
+  }
+}

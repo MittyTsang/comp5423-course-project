@@ -1,0 +1,70 @@
+{
+  "case_id": "medqa_case_00284",
+  "timestamp": "2026-04-17T00:11:22.253387",
+  "source_case_file": "cases\\original_cases\\medqa_case_00284.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "針對影像異常發現立即與主刀醫師討論並確認手術適當性",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Pulmonary metastasis from gastric cancer  \n- Probability: 60%  \n- Supporting evidence: Known primary gastric adenocarcinoma with suspected lung lesions detected preoperatively; lung is a common site for hematogenous metastasis from gastric cancer.\n\n2) Primary lung malignancy (e.g., lung adenocarcinoma)  \n- Probability: 25%  \n- Supporting evidence: Patient’s age and smoking history (if present) increase risk; lung nodules could represent independent primary lung cancer rather than metastases.\n\n3) Benign pulmonary nodules (e.g., granulomas, infectious/inflammatory lesions)  \n- Probability: 15%  \n- Supporting evidence: Nodules may represent infectious or inflammatory etiology especially in endemic areas for granulomatous diseases; not all lung nodules in cancer patients are metastases.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed imaging characteristics (CT chest with contrast, PET-CT if available) to assess number, size, morphology, metabolic activity of lung lesions  \n- Smoking history and occupational/environmental exposures  \n- Symptoms suggestive of lung infection or inflammation  \n- Laboratory tests: tumor markers, inflammatory markers, sputum studies if infection suspected  \n- Histopathological confirmation via biopsy (bronchoscopy, CT-guided needle biopsy) if feasible  \n- Staging workup results including other metastatic sites",
+  "test_chooser_result": "Based on the clinical background—a 58-year-old male with confirmed gastric cancer planned for surgery, with incidental detection of suspected lung lesions pre-anesthesia—the key clinical question is to differentiate whether the lung lesions represent metastases, a primary lung cancer, or benign lesions. This distinction directly impacts surgical candidacy, prognosis, and treatment approach.\n\n---\n\n### Recommended Diagnostic Tests\n\n**1. Chest Contrast-Enhanced CT Scan (High-Resolution)**\n- **Rationale:**  \n  Provides detailed morphology of lung nodules (size, number, margin characteristics, cavitation), mediastinal lymphadenopathy, and other thoracic pathology. CT features can sometimes help differentiate benign vs malignant nodules and distinguish metastasis patterns from primary lung tumors. It is widely accessible and cost-effective.\n- **Priority:** #1 (essential baseline imaging)\n\n**2. PET-CT Scan**\n- **Rationale:**  \n  PET-CT assesses metabolic activity (18F-FDG uptake) of the lung lesions and evaluates the whole body for other occult metastases or synchronous malignancies. High standardized uptake values (SUV) support malignancy but do not specify primary versus metastasis. It also helps in staging and surgical planning.\n- **Priority:** #2 (high diagnostic yield for staging and lesion characterization)\n\n**3. Tissue Biopsy (CT-guided percutaneous needle biopsy or bronchoscopy-guided biopsy)**\n- **Rationale:**  \n  Histopathological confirmation remains the gold standard. Immunohistochemistry can help differentiate gastric metastasis (e.g., CK7/20, CDX2 positivity) from primary lung adenocarcinoma. This informs definitive management. However, it is more invasive and carries risks.\n- **Priority:** #3 (performed after imaging suggests malignancy and feasibility is confirmed)\n\n---\n\n### Additional Considerations\n\n- **Smoking and Exposure History:** Important for risk stratification but does not directly confirm diagnosis; obtained from clinical history.\n- **Laboratory Tests:** Limited diagnostic yield for differentiating lung lesion etiology but useful adjuncts for infection or inflammation suspicion.\n- **Sputum Studies:** If infection or granulomatous disease suspected, mainly to rule out infectious causes.\n\n---\n\n### Summary Priority List\n\n| Priority | Test                     | Purpose                                | Notes                         |\n|----------|--------------------------|--------------------------------------|-------------------------------|\n| 1        | Chest Contrast-Enhanced CT| Detailed imaging of lung lesions     | Cost-effective, essential base |\n| 2        | PET-CT Scan              | Metabolic activity & whole-body staging | Guides staging and management  |\n| 3        | Lung Lesion Biopsy       | Definitive histologic diagnosis      | Invasive; confirms type of lesion|\n\n---\n\n**In clinical practice, start with contrast-enhanced chest CT to characterize the lesions. If findings are suspicious and patient is a surgical candidate, proceed with PET-CT for staging. If results are ambiguous or will affect treatment choice, obtain tissue biopsy for pathological confirmation.**",
+  "final_diagnosis": "患者基本資料：\n58歲男性，診斷為胃癌，擬行胃癌切除手術，術前麻醉時發現左肺下方疑似2個約0.5公分肺部病灶，懷疑肺部轉移。\n\n---\n\n1. **最終診斷（Final Diagnosis）：**  \n局部胃癌（胃癌確診），左肺下方疑似肺部轉移性病灶，待進一步確定。\n\n2. **診斷依據（Diagnostic Basis）：**  \n- **病史：**  \n  患者已確診胃癌，無明顯肺部症狀（未提及是否有咳嗽、呼吸困難等）。  \n- **理學檢查：**  \n  無特別肺部異常體徵描述。  \n- **輔助檢查：**  \n  術前胸部X光發現左肺下方兩處約0.5公分病灶，無法明確判定為轉移灶。  \n  建議進一步做胸部高解析胸部電腦斷層（CT）掃描以明確界定病灶性質，必要時以影像導引進行肺部病灶活檢。  \n\n3. **疾病分期 / 嚴重度（Disease Staging/Severity）：**  \n胃癌分期依TNM系統，肺部轉移一旦確認，屬遠處轉移（M1）即期為晚期（IV期），手術治療意義須重新評估。  \n目前階段因肺部病灶未確定，分期建議暫定：  \n- T:\\[依胃癌原發腫瘤大小浸潤深度確定\\]  \n- N:\\[淋巴結狀況，待影像或病理確認\\]  \n- M: 疑似轉移（待進一步檢查確認）  \n因肺病灶不明須盡快明確診斷以決定。\n\n4. **治療建議（Treatment Recommendations）：**  \n- 若肺部病灶非轉移（良性或炎症性病變），可繼續原計劃胃癌切除手術。  \n- 若確診肺部轉移（遠處轉移，晚期癌），則考慮非手術治療為主：  \n  - 全身化療或標靶治療／免疫治療（視腫瘤分子標誌及病理狀況）  \n  - 緩和性治療  \n- 建議多專科團隊會診（胃腸外科、胸腔外科、腫瘤科、胸腔內科）共同決定治療方針。  \n- 同時進行病患告知和心理支持，避免不當說法造成患者恐慌或誤解。\n\n5. **預後評估（Prognosis Assessment）：**  \n- 若無肺部轉移，局限性胃癌手術切除後有可能達治癒，5年存活率較佳（視腫瘤分期而定）。  \n- 若肺部轉移確立，屬晚期胃癌，整體預後較差，治療以延長生命及提高生活品質為主，5年存活率大幅下降。  \n- 預後和治療反應與患者年齡、全身狀況及分子標誌相關。\n\n---\n\n**臨床建議**：必須盡快安排胸部高解析CT評估肺部病灶，並與患者及家屬充分溝通診斷狀況與治療選項，避免術前溝通失誤造成誤解或不安。麻醉科醫師言語失當需坦誠道歉，並由主要醫師或多科團隊共同向患者說明完整資訊。",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis is comprehensive, precise, and aligns well with the ground truth directive of immediately discussing imaging abnormalities with the primary surgeon to confirm surgical appropriateness. It correctly identifies the key findings (suspected pulmonary metastases in a gastric cancer patient), outlines necessary diagnostic steps (high-resolution chest CT, possible biopsy), emphasizes the impact on staging and treatment decisions, and stresses multidisciplinary communication and patient counseling. All critical clinical and management elements are covered thoroughly.\n\n3. Strengths of AI diagnosis:  \n- Detailed and structured final diagnosis with rationale.  \n- Clear explanation of staging implications and treatment alterations based on pulmonary lesion status.  \n- Emphasis on multidisciplinary approach and patient communication, matching best clinical practice.  \n- Reflects appropriate caution by recommending further evaluation before proceeding with surgery.  \n- Addresses prognostic implications comprehensively.\n\n4. Weaknesses (if any):  \n- The diagnosis text is lengthy and could be more concise but maintains clinical thoroughness.  \n- Minor language and formatting improvements could enhance readability but do not detract from accuracy.\n\nOverall, the AI-generated diagnosis is accurate, clinically appropriate, and meets the standard of care expected for this scenario.",
+  "token_usage": {
+    "hypothesis": 398,
+    "test_chooser": 996,
+    "final_diagnosis": 1220,
+    "judge": 1286,
+    "total": 3900
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "1) Pulmonary metastasis from gastric cancer  \n- Probability: 60%  \n- Supporting evidence: Known primary gastric adenocarcinoma with suspected lung lesions detected preoperatively; lung is a common site for hematogenous metastasis from gastric cancer.",
+          "3) Benign pulmonary nodules (e.g., granulomas, infectious/inflammatory lesions)  \n- Probability: 15%  \n- Supporting evidence: Nodules may represent infectious or inflammatory etiology especially in endemic areas for granulomatous diseases; not all lung nodules in cancer patients are metastases."
+        ],
+        "test_chooser_snippets": [
+          "Based on the clinical background—a 58-year-old male with confirmed gastric cancer planned for surgery, with incidental detection of suspected lung lesions pre-anesthesia—the key clinical question is to differentiate whether the lung lesions represent metastases, a primary lung cancer, or benign lesions.",
+          "This distinction directly impacts surgical candidacy, prognosis, and treatment approach."
+        ],
+        "final_diagnosis_snippets": [
+          "建議進一步做胸部高解析胸部電腦斷層（CT）掃描以明確界定病灶性質，必要時以影像導引進行肺部病灶活檢。",
+          "**臨床建議**：必須盡快安排胸部高解析CT評估肺部病灶，並與患者及家屬充分溝通診斷狀況與治療選項，避免術前溝通失誤造成誤解或不安。麻醉科醫師言語失當需坦誠道歉，並由主要醫師或多科團隊共同向患者說明完整資訊。"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "58歲男性，診斷為胃癌擬進行切除手術，術前麻醉時發現肺部疑似轉移病灶。",
+    "full_case_details": "羅醫師要為 58 歲的李先生進行胃癌切除手術，在上麻醉前麻醉科張醫師猛然發現 胸部 X 光片上左肺下方隱約有兩個約 0.5 公分的病灶，無法確認是否為肺部轉移。張醫師忍不住喃喃自語：「唉！肺部已有轉移，還能開嗎？」躺在一旁仍然清醒的李先生立即回應：「什麼？羅醫師說可以開刀的，你是說他誤診了嗎？」這一情景張醫師顯然在言語上有些疏失，張醫師除了坦承失言並道歉外。",
+    "ground_truth": "針對影像異常發現立即與主刀醫師討論並確認手術適當性"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00221",
+  "timestamp": "2026-04-16T13:05:23.785649",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00221.json",
+  "ground_truth": "Corticosteroid therapy",
+  "hypothesis_result": "### Differential Diagnosis\n\n1. **Facial Nerve Palsy (Bell's Palsy or Trauma-related)**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** Acute onset of left-sided facial drooping and difficulty chewing following a head injury are consistent with facial nerve damage. The proximity of the head injury may indicate trauma-induced palsy, particularly affecting the left side due to right-sided impact or injury.\n\n2. **Subdural Hematoma**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The history of a head injury increases the likelihood of intracranial bleeding, especially in a young male. The acute presentation of neurological deficits, including unilateral facial drooping, aligns with potential pressure effects from a hematoma.\n\n3. **Stroke (Ischemic or Hemorrhagic)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Acute facial drooping combined with difficulty chewing may raise concern for a cerebrovascular event. The age of the patient makes it less likely, but acute neurological deficits following trauma still warrant consideration.\n\n### Key Information Needed for Further Evaluation\n- Detailed neurological examination to assess motor function, sensation, and reflexes.\n- Imaging studies, such as a CT scan or MRI of the head, to evaluate for hemorrhage, edema, or structural abnormalities.\n- History of any additional symptoms, such as headache, dizziness, loss of consciousness, or prior medical history (e.g., vascular risk factors).\n- Evidence of any accompanying auditory or taste disturbances which could support a diagnosis of facial nerve injury or stroke.",
+  "test_chooser_result": "Based on the presented case information, here are my recommendations for the most valuable diagnostic tests, along with the rationale for each test and their priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **CT Scan of the Head**\n   - **Rationale:** A CT scan is the first-line imaging modality in evaluating acute head injuries and can quickly identify the presence of a subdural hematoma, intracranial hemorrhage, or other structural abnormalities. Given the patient's history of head injury and the acute onset of neurological symptoms (facial drooping and difficulty chewing), this test is critical to ruling out intracranial bleeding and other serious conditions.\n   - **Priority:** **1st** (highest priority)\n\n2. **Neurological Examination (Structured Assessment)**\n   - **Rationale:** A thorough neurological examination to assess the extent of facial weakness and other neurological deficits, including cranial nerve function, is essential for establishing a clinical diagnosis. This assessment will help clarify the nature of the facial drooping (e.g., differentiating between central versus peripheral causes) and evaluate other possible deficits related to stroke or brain injury.\n   - **Priority:** **2nd**\n\n3. **MRI of the Head (if CT results are inconclusive)**\n   - **Rationale:** If the CT scan shows no acute findings or if neurological examination raises suspicion for a stroke (especially given the history of acute neurological deficits), an MRI is warranted. An MRI provides a more detailed view of soft tissue and may help identify subtle hemorrhagic strokes, brain edema, or other structural lesions that a CT might miss.\n   - **Priority:** **3rd** (deferred pending CT results)\n\n### Summary\n1. **CT Scan of the Head** - High urgency to rule out acute changes post-head injury.\n2. **Neurological Examination** - Essential for clinical diagnosis and management decisions.\n3. **MRI of the Head** - Follow-up if CT does not provide conclusive findings, particularly if further neurological deficits are observed.\n\nThis testing strategy balances urgency, utility, and cost-effectiveness, prioritizing immediate imaging while ensuring comprehensive neurological assessment.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Left-sided facial nerve (cranial nerve VII) palsy, likely due to contusion or trauma from the head injury.\n\n2. **Diagnostic Basis (history + physical exam + investigations):**\n   - **History:** The patient is a 31-year-old man who experienced a head injury from a fall the day before presenting with acute left-sided facial drooping and difficulty chewing.\n   - **Physical Examination:**\n     - Assessment reveals left-sided facial drooping, flattened left nasolabial fold, inability to completely close the left eye, and absence of forehead wrinkles on the left side. These findings are characteristic of lower motor neuron lesions affecting the facial nerve.\n   - **Investigations:** \n     - CT scan of the brain appears normal, showing no abnormalities, hemorrhage, edema, or mass effect, which helps to rule out intracranial structures or significant trauma. \n\n3. **Disease Staging/Severity (if applicable):**\n   - The severity can be classified as acute facial nerve palsy (Bells Palsy was initially considered, but the trauma history points to post-traumatic causes). The involvement is unilateral (left side), and it follows an acute onset related to recent trauma.\n\n4. **Treatment Recommendations (brief):**\n   - Observational monitoring: Since the CT scan is normal and presents without signs of significant intracranial injury, immediate intervention like surgery is unlikely needed.\n   - Corticosteroids: Prednisone may be considered to reduce inflammation and promote recovery.\n   - Eye care: To protect the left eye, the application of artificial tears and possibly an eye patch to prevent corneal abrasions due to inability to completely close the eye.\n   - Referral to a neurologist may be indicated for further evaluation and management.\n\n5. **Prognosis Assessment:**\n   - The prognosis for recovery from traumatic facial nerve palsy commonly depends on the extent of the nerve injury and time from onset to treatment initiation. Most individuals can expect significant improvement within weeks to months; however, some may experience residual deficits. Continuous monitoring and follow-up are essential to assess recovery progress.",
+  "judge_evaluation": "1. **Score (1-5):** 4\n\n2. **Justification:** The AI-generated diagnosis is mostly correct but includes discrepancies in the diagnostic identification. The diagnosis correctly identifies left-sided facial nerve palsy due to the trauma; however, the specific recommendation of corticosteroid therapy as the main treatment may not necessarily align with all cases of traumatic facial nerve injury. Treatment is sometimes conservative, relying on time and observation rather than immediate steroid intervention.\n\n3. **Strengths of AI diagnosis:**\n   - The AI accurately correlates the patient's clinical presentation (facial drooping and inability to close the eye) with left-sided facial nerve palsy.\n   - The consideration of a traumatic cause due to a fall aligns with the history provided.\n   - The documentation of a normal CT scan as part of the diagnostic evaluations is appropriate, ruling out more serious intracranial conditions.\n   - Treatment recommendations, including eye care and monitoring, reflect standard care practices for managing facial nerve palsy.\n\n4. **Weaknesses (if any):**\n   - While corticosteroid therapy can be beneficial in cases of Bell's palsy, its application in post-traumatic facial nerve injury isn't universally accepted and may depend on the specific case severity.\n   - The AI diagnosis did not sufficiently explore alternative treatments or consider the potential need for further imaging or follow-up assessments to monitor nerve recovery comprehensibly.\n   - The predictive prognosis lacks specificity regarding factors that may influence recovery times in the context of trauma (severity of contusion, extent of nerve damage, etc.).",
+  "token_usage": {
+    "hypothesis": 428,
+    "test_chooser": 851,
+    "final_diagnosis": 747,
+    "judge": 862,
+    "total": 2888
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "There are no signs of hemorrhage, edema, or mass effect.",
+          "The pupils are equal and reactive to light."
+        ],
+        "hypothesis_snippets": [
+          "The proximity of the head injury may indicate trauma-induced palsy, particularly affecting the left side due to right-sided impact or injury.",
+          "The acute presentation of neurological deficits, including unilateral facial drooping, aligns with potential pressure effects from a hematoma."
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Head**",
+          "- **Rationale:** A CT scan is the first-line imaging modality in evaluating acute head injuries and can quickly identify the presence of a subdural hematoma, intracranial hemorrhage, or other structural abnormalities."
+        ],
+        "final_diagnosis_snippets": [
+          "These findings are characteristic of lower motor neuron lesions affecting the facial nerve.",
+          "- CT scan of the brain appears normal, showing no abnormalities, hemorrhage, edema, or mass effect, which helps to rule out intracranial structures or significant trauma."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 31-year-old man presents with acute left-sided facial drooping and difficulty chewing following a head injury from a fall the previous day.",
+    "full_case_details": "A 31-year-old man comes to the emergency department because of drooping of the left side of his face since awakening that morning. He had difficulty chewing his food at breakfast. He was treated the previous day at the hospital after sustaining a head injury from falling off a ladder while working on his roof. The image is a CT scan of the brain. The scan shows normal brain anatomy with no visible abnormalities or lesions. The ventricles, sulci, and gyri appear to be within normal limits. There are no signs of hemorrhage, edema, or mass effect. The overall appearance of the brain parenchyma is unremarkable.. He is in no apparent distress. His vital signs are within normal limits. The pupils are equal and reactive to light. There is drooping of the left corner of the mouth. The left nasolabial fold is flattened. When asked to close both eyes, the left eye remains partially open. There are no wrinkles on the left side of the forehead when the eyebrows are raised.",
+    "ground_truth": "Corticosteroid therapy"
+  }
+}

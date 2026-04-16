@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00244",
+  "timestamp": "2026-04-16T13:07:16.912939",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00244.json",
+  "ground_truth": "CT-guided percutaneous drainage",
+  "hypothesis_result": "**Top 3 Differential Diagnoses**\n\n1. **Acute Diverticulitis**  \n   - **Probability estimate:** 50%  \n   - **Supporting evidence:** The patient is middle-aged and male, has left lower abdominal pain, and a history of constipation. Diverticulitis commonly presents with fever, localized tenderness (often on the left), and changes in bowel habits.\n\n2. **Bowel Obstruction**  \n   - **Probability estimate:** 30%  \n   - **Supporting evidence:** The patient has an acute presentation of abdominal pain, absence of bowel movements for 3 days, and a history of constipation, suggesting a potential obstruction, which could be caused by impacted stool or an anatomical issue.\n\n3. **Colonic Cancer**  \n   - **Probability estimate:** 20%  \n   - **Supporting evidence:** The patient's age, history of constipation, and new onset of acute abdominal symptoms raise suspicion for malignancy, particularly if there is an associated change in bowel habits or weight loss, which was not specified but worth exploring further.\n\n**Key Information Needed for Further Evaluation**\n- A complete abdominal examination to check for tenderness, masses, and bowel sounds.\n- Imaging studies (e.g., abdominal ultrasound or CT scan) to evaluate for diverticulitis, bowel obstruction, or growths.\n- Laboratory tests, including a complete blood count (CBC) to assess for leukocytosis/infection and electrolyte levels.\n- A detailed history regarding changes in bowel habits, weight loss, and family history of gastrointestinal diseases.",
+  "test_chooser_result": "Based on the presented case and the differential diagnoses, the following diagnostic tests will provide valuable information to narrow down the diagnosis.\n\n### Recommended Tests:\n\n1. **CT Abdomen/Pelvis with Contrast**\n   - **Rationale:** A CT scan is the most sensitive and specific imaging modality for diagnosing conditions such as diverticulitis, bowel obstruction, and colonic cancer. It can identify inflamed diverticula, the presence of obstruction, and any masses that could indicate malignancy. Given the patient's symptoms and probability estimates, this test will provide critical information to guide management.\n   - **Priority:** 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC can assess for leukocytosis, which can indicate infection or inflammation. It is also useful in evaluating hemoglobin levels to rule out anemia due to potential chronic blood loss (e.g., from a malignancy). A CBC is a low-cost, quick test that can provide valuable initial insight into the patient’s inflammatory status.\n   - **Priority:** 2\n\n3. **Abdominal X-ray**\n   - **Rationale:** An X-ray can help identify signs of bowel obstruction or the presence of free air, which may suggest perforation. While less specific than a CT scan, it can serve as a cost-effective first-line imaging tool to assess for obstruction before proceeding to more expensive imaging. This is particularly important in the context of acute abdominal pain.\n   - **Priority:** 3\n\n### Summary:\n1. **CT Abdomen/Pelvis with Contrast** - Highest yield for diagnosing acute conditions.\n2. **Complete Blood Count (CBC)** - Quick and cost-effective assessment of infection/inflammation and anemia.\n3. **Abdominal X-ray** - Initial imaging to evaluate for obstruction or perforation, serving as a first-line tool before CT.\n\nThis prioritization ensures that the diagnostic approach is both cost-effective and directed towards identifying the most likely conditions based on the clinical presentation.",
+  "final_diagnosis": "### 1. Final Diagnosis\n**Acute Diverticulitis**\n\n### 2. Diagnostic Basis\n- **History**:\n  - The patient is a 56-year-old man with a previous history of constipation, presenting with a 3-day history of left lower abdominal pain, low-grade fever, and absence of bowel movements.\n  \n- **Physical Examination**:\n  - Abdominal exam revealed left lower quadrant tenderness without guarding or rebound tenderness, which argues against perforation or severe inflammation.\n\n- **Investigations**:\n  - CT scan of the abdomen shows gas within the intestines but no evidence of obstruction or abnormal dilation. The absence of free fluid or air suggests no perforation. Overall, the findings are consistent with diverticulitis, particularly given the left lower quadrant pain.\n\n### 3. Disease Staging/Severity\nThe diverticulitis can be classified using the Hinchey classification system:\n- **Hinchey I**: Confined pericolic abscess\n- **Hinchey II**: Pelvic abscess\n- **Hinchey III**: Purulent peritonitis\n- **Hinchey IV**: Fecal peritonitis\n\nGiven the absence of abscess formation or free air in this patient, it is most consistent with **Hinchey I diverticulitis**.\n\n### 4. Treatment Recommendations\n- Continue intravenous (IV) fluids and bowel rest.\n- Maintain IV pain management with morphine.\n- Continue antibiotics: ciprofloxacin and metronidazole as per protocol for uncomplicated diverticulitis.\n- Consideration for possible outpatient follow-up and transition to oral diet as tolerated once symptoms improve.\n\n### 5. Prognosis Assessment\nThe prognosis for uncomplicated diverticulitis, especially when treated promptly and effectively, is generally favorable. Most patients improve with medical management and can avoid surgical intervention. As this patient has no signs of complicated diverticulitis (no abscess, perforation, or significant obstruction), the likelihood of resolution with conservative management is high. Long-term, the patient may need lifestyle modifications, including dietary changes to prevent recurrence. Regular follow-up is recommended to monitor for any further episodes.",
+  "judge_evaluation": "1. **Score**: 4\n\n2. **Justification**: The AI-generated diagnosis of acute diverticulitis is mostly accurate based on the provided information. The clinical presentation of left lower abdominal pain, low-grade fever, and absence of bowel movements, coupled with the CT findings, supports the diagnosis of diverticulitis. The classification using the Hinchey classification system as Hinchey I is appropriate given the absence of abscess formation or free air. However, the reference to \"CT-guided percutaneous drainage\" in the ground truth diagnosis is unrelated to the diagnosis of simple, uncomplicated diverticulitis, which could lead to confusion about the treatment plan.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI accurately captures the patient's clinical history and physical examination findings.\n   - The assessment of CT scan results is well-articulated and aligns with the expected findings for uncomplicated diverticulitis.\n   - Recommendations for treatment are appropriate and align with clinical guidelines for managing this condition.\n\n4. **Weaknesses (if any)**:\n   - The potential confusion with \"CT-guided percutaneous drainage\" is a significant mismatch; typically, this intervention is reserved for complicated cases of diverticulitis with abscess formation, which the AI diagnosis correctly identifies as absent.\n   - While the staging and scoring are thorough, there could be additional consideration of patient education regarding lifestyle changes to prevent recurrence, which would enhance the total management plan.\n   - The treatment plan lacks explicit mention of monitoring for complications or indications for surgical intervention if the clinical picture were to change, which is critical in the management of diverticulitis.",
+  "token_usage": {
+    "hypothesis": 420,
+    "test_chooser": 814,
+    "final_diagnosis": 841,
+    "judge": 889,
+    "total": 2964
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He underwent a cholecystectomy at the age of 53 years.",
+          "The image is a CT scan of the abdomen.",
+          "The intestines show some gas accumulation but no signs of obstruction or abnormal dilation."
+        ],
+        "hypothesis_snippets": [
+          "**Bowel Obstruction**",
+          "- **Supporting evidence:** The patient has an acute presentation of abdominal pain, absence of bowel movements for 3 days, and a history of constipation, suggesting a potential obstruction, which could be caused by impacted stool or an anatomical issue."
+        ],
+        "test_chooser_snippets": [
+          "**CT Abdomen/Pelvis with Contrast**",
+          "- **Rationale:** A CT scan is the most sensitive and specific imaging modality for diagnosing conditions such as diverticulitis, bowel obstruction, and colonic cancer."
+        ],
+        "final_diagnosis_snippets": [
+          "- CT scan of the abdomen shows gas within the intestines but no evidence of obstruction or abnormal dilation.",
+          "Prognosis Assessment\nThe prognosis for uncomplicated diverticulitis, especially when treated promptly and effectively, is generally favorable."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray**",
+          "- **Rationale:** An X-ray can help identify signs of bowel obstruction or the presence of free air, which may suggest perforation."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 56-year-old man with a history of constipation presents with a 3-day history of left lower abdominal pain, low-grade fever, and absence of bowel movements.",
+    "full_case_details": "A 56-year-old man is brought to the emergency department for the evaluation of a 3-day history of left lower abdominal pain. During this period, the patient has also had a low-grade fever and has not had a bowel movement. He has a history of constipation. He underwent a cholecystectomy at the age of 53 years. He has smoked one pack of cigarettes daily for the last 30 years. His temperature is 38.8°C (101.8°F), pulse is 80/min, respirations are 18/min, and blood pressure is 130/84 mm Hg. Cardiopulmonary examination shows no abnormalities. Abdominal examination shows left lower quadrant tenderness with no guarding or rebound. There is no edema of his lower extremities. The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and shape. There are no visible abnormalities or lesions in these organs. The intestines show some gas accumulation but no signs of obstruction or abnormal dilation. The abdominal aorta and inferior vena cava are clearly visible with no apparent aneurysms or dissections. The vertebral column appears intact without any fractures or deformities. No free fluid or air is observed in the peritoneal cavity.. Intravenous fluids and bowel rest are started. Treatment with intravenous morphine, ciprofloxacin, and metronidazole is begun.",
+    "ground_truth": "CT-guided percutaneous drainage"
+  }
+}

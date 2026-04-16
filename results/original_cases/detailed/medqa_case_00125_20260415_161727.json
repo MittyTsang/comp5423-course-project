@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00125",
+  "timestamp": "2026-04-15T16:17:02.505692",
+  "source_case_file": "cases\\original_cases\\medqa_case_00125.json",
+  "ground_truth": "Pill-induced esophagitis",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Pericarditis**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient's history of systemic lupus erythematosus (SLE) increases the risk of pericarditis, a common complication associated with autoimmune diseases. Sudden-onset chest pain, which may be sharp and worsens with inspiration or coughing, is characteristic of pericarditis.\n\n2. **Pulmonary Embolism (PE)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Sudden-onset chest pain could indicate PE, particularly given the potential for venous thromboembolism in patients with SLE. If the pain is pleuritic and associated with dyspnea, it raises the suspicion further.\n\n3. **Myocardial Infarction (MI)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** While less common in young women, SLE can contribute to accelerated atherosclerosis. The sudden onset of constant chest pain may suggest ischemic heart disease, and risk factors need to be assessed.\n\n### Key Information Needed for Further Evaluation\n- **History and Symptoms:** Associated symptoms like dyspnea, cough, fever, or palpitations; family history of cardiovascular disease.\n- **Physical Examination:** Vital signs, heart sounds (e.g., pericardial rub), lung auscultation, and signs of DVT.\n- **Diagnostic Tests:** ECG, chest X-ray, D-dimer, troponin levels, and echocardiogram to evaluate for pericardial effusion.\n- **Laboratory Tests:** Complete blood count, inflammatory markers (e.g., CRP, ESR), and autoimmune panel to assess SLE activity.",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis for this 32-year-old woman with sudden-onset chest pain and a history of systemic lupus erythematosus, the following diagnostic tests are recommended:\n\n### Recommended Diagnostic Tests\n\n1. **Electrocardiogram (ECG)**\n   - **Rationale:** An ECG is crucial for evaluating the electrical activity of the heart and can help identify signs of pericarditis (e.g., ST elevation), myocardial infarction (e.g., ST segment changes, T wave inversions), and other cardiac conditions. Given the presentation of acute chest pain, this test is non-invasive, rapid, and provides immediate information regarding the cardiac status.\n   - **Priority Ranking:** 1\n\n2. **D-dimer**\n   - **Rationale:** A D-dimer test is useful in assessing the likelihood of pulmonary embolism (PE). Elevated D-dimer levels can indicate the presence of a thrombus, especially in a patient with risk factors such as SLE. While not definitive, a negative D-dimer can help rule out PE, thus guiding further testing and management.\n   - **Priority Ranking:** 2\n\n3. **Echocardiogram**\n   - **Rationale:** An echocardiogram can evaluate for pericardial effusion and assess cardiac function. In patients with SLE, pericarditis is a significant concern, and visualizing the pericardial space can help confirm or rule out this diagnosis. It is particularly valuable if there are signs of pericardial rub or if the ECG suggests pericarditis.\n   - **Priority Ranking:** 3\n\n### Summary of the Priority Ranking:\n1. **ECG** - Immediate cardiac assessment and diagnostic information.\n2. **D-dimer** - Helps evaluate for PE and is cost-effective for ruling out thromboembolic events.\n3. **Echocardiogram** - Important for evaluating potential pericardial effusion and confirming pericarditis in the context of SLE.\n\n### Additional Considerations:\n- Following these tests, further evaluation may include troponin levels and imaging studies based on the initial results.\n- The patient's clinical history and physical examination will also guide subsequent management.",
+  "final_diagnosis": "### Final Diagnosis:\n**Esophageal Eosinophilia (Eosinophilic Esophagitis)**\n\n### Diagnostic Basis:\n1. **History:**\n   - 32-year-old woman with sudden-onset constant chest pain.\n   - History of systemic lupus erythematosus (SLE) without major organ involvement.\n   - No previous episodes of similar chest pain.\n\n2. **Physical Examination:**\n   - Vital signs within normal limits (BP 120/75 mm Hg, pulse 85/min, respirations 19/min, temperature 36.5°C).\n   - Chest examination revealed no abnormalities, indicating that cardiac and pulmonary causes are less likely.\n\n3. **Investigations:**\n   - **Electrocardiogram (ECG):** No abnormalities, ruling out cardiac causes of chest pain.\n   - **CT scan of the chest:** Shows esophageal thickening near the mid-portion, suggestive of esophageal inflammation or eosinophilic infiltration.\n\n### Disease Staging/Severity:\n- **Severity:** The presence of esophageal thickening points towards a moderate to severe inflammatory process. Further endoscopy with biopsy would be required to quantify eosinophil counts and confirm the diagnosis of eosinophilic esophagitis.\n\n### Treatment Recommendations:\n1. **Dietary Modifications:** Elimination diet to identify potential food allergens (e.g., dairy, wheat).\n2. **Medical Management:**\n   - **Topical Corticosteroids:** Such as fluticasone or budesonide to reduce inflammation.\n   - **Proton Pump Inhibitors (PPIs):** To manage potential acid-related symptoms and reduce esophageal inflammation.\n3. **Follow-up:** Referral to a gastroenterologist for potential endoscopy and biopsy to confirm diagnosis and assess eosinophil count.\n\n### Prognosis Assessment:\n- **Short-term:** With appropriate management, many patients experience significant symptom relief and improvement in esophageal inflammation.\n- **Long-term:** Eosinophilic esophagitis can be a chronic condition requiring ongoing management. Regular follow-up and monitoring for complications, such as strictures, are necessary. The prognosis is generally favorable with adherence to treatment and dietary modifications, but individual responses may vary.\n\nThis structured approach ensures thorough care while addressing the complexities associated with the patient's systemic lupus erythematosus and the new presentation of esophageal symptoms.",
+  "judge_evaluation": "1. **Score: 2**\n\n2. **Justification:**\n   The AI-generated diagnosis of \"Esophageal Eosinophilia (Eosinophilic Esophagitis)\" is not aligned with the ground truth diagnosis of \"Pill-induced esophagitis.\" The clinical presentation, particularly the sudden-onset chest pain and the context of the patient's medical history (potentially related to medication use), suggests that the underlying cause is more likely related to medication ingestion rather than eosinophilic esophagitis. While the AI presents a plausible differential diagnosis, it fails to address the specific etiology of the symptoms, which is critical in this case.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI diagnosis is thorough in its evaluation, covering history, physical examination, investigations, and treatment recommendations.\n   - It recognizes the need for endoscopy and biopsy to confirm the diagnosis, which is a standard approach in evaluating esophageal conditions.\n   - The treatment recommendations, including dietary modifications and medical management, are appropriate for eosinophilic esophagitis.\n\n4. **Weaknesses (if any):**\n   - The AI fails to connect the symptoms and history to the more likely diagnosis of pill-induced esophagitis, which is critical given the context of the patient's symptoms and medical history.\n   - There is a lack of consideration for the potential role of medication as a causative factor, which is essential in this case, especially in patients with systemic lupus erythematosus who may be on multiple medications.\n   - The diagnostic basis does not adequately address the significance of the patient's medication history, which is crucial for accurate diagnosis in this scenario.",
+  "token_usage": {
+    "hypothesis": 470,
+    "test_chooser": 922,
+    "final_diagnosis": 769,
+    "judge": 946,
+    "total": 3107
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The electrocardiogram (ECG) shows no abnormalities.",
+          "Computed tomography (CT) scan of the chest shows esophageal thickening near the mid-portion"
+        ],
+        "hypothesis_snippets": [
+          "Sudden-onset chest pain, which may be sharp and worsens with inspiration or coughing, is characteristic of pericarditis.",
+          "**Myocardial Infarction (MI)**"
+        ],
+        "test_chooser_snippets": [
+          "**Electrocardiogram (ECG)**",
+          "- **Rationale:** An ECG is crucial for evaluating the electrical activity of the heart and can help identify signs of pericarditis (e.g., ST elevation), myocardial infarction (e.g., ST segment changes, T wave inversions), and other cardiac conditions."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Electrocardiogram (ECG):** No abnormalities, ruling out cardiac causes of chest pain.",
+          "- **CT scan of the chest:** Shows esophageal thickening near the mid-portion, suggestive of esophageal inflammation or eosinophilic infiltration."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Diagnostic Tests:** ECG, chest X-ray, D-dimer, troponin levels, and echocardiogram to evaluate for pericardial effusion."
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old woman presents with sudden-onset constant chest pain starting at 3 AM, with a history of systemic lupus erythematosus.",
+    "full_case_details": "A 32-year-old woman is brought into the emergency department at 5 AM because of chest pain that woke her up at 3 AM. The pain is constant and has not decreased in intensity during this time. She has no history of any similar episodes. She has systemic lupus erythematosus without major organ involvement. She takes prednisone, calcium, alendronate, and hydroxychloroquine. The blood pressure is 120/75 mm Hg, pulse is 85/min, respirations are 19/min, and the temperature is 36.5°C (97.7°F). An examination of the chest including the heart and lungs shows no abnormalities. The electrocardiogram (ECG) shows no abnormalities. Computed tomography (CT) scan of the chest shows esophageal thickening near the mid-portion",
+    "ground_truth": "Pill-induced esophagitis"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00006",
+  "timestamp": "2026-04-15T16:13:03.337094",
+  "source_case_file": "cases\\original_cases\\medqa_case_00006.json",
+  "ground_truth": "Rest and primary care follow-up",
+  "hypothesis_result": "### Differential Diagnosis\n\n1. **Concussion (Mild Traumatic Brain Injury)**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** The patient experienced a recent head injury and presents with common post-concussive symptoms such as headache, confusion, and difficulty focusing. Symptoms typically arise within days post-injury.\n\n2. **Subdural Hematoma**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The patient's symptoms occurring a few days post-injury raise suspicion for a chronic subdural hematoma, especially in the context of persistent headache and confusion. This condition can develop over time and may present with similar neurologic signs.\n\n3. **Cerebral Contusion**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** A contusion could result from the head injury and might explain the headache, confusion, and vertigo. The timeline of symptom development fits, but more severe symptoms are typically expected in the acute phase.\n\n### Key Information Needed for Further Evaluation\n- **Neurological Examination:** Assess for focal deficits, changes in consciousness, or signs of increased intracranial pressure.\n- **Imaging Studies:** A CT scan or MRI of the brain to evaluate for any intracranial hemorrhage, contusions, or swelling.\n- **History of Symptoms:** Detailed timeline of symptoms, any prior head injuries, and the mechanism of the initial head injury.\n- **Cognitive Assessment:** Screening for more specific cognitive deficits to determine the extent of confusion and focus issues.",
+  "test_chooser_result": "Based on the case information provided and the differential diagnoses, here are the 2-3 most valuable diagnostic tests recommended for further evaluation of this patient:\n\n### Recommended Diagnostic Tests\n\n1. **CT Scan of the Head**\n   - **Rationale:** A CT scan is the preferred initial imaging modality in acute head injury cases due to its rapid availability and ability to quickly identify any intracranial hemorrhages (such as subdural hematomas), contusions, or other acute changes that could be causing the patient's symptoms. Given the high suspicion for a subdural hematoma and the acute changes in mental status, this test is crucial.\n   - **Priority Ranking:** 1\n\n2. **Neurological Examination**\n   - **Rationale:** A thorough neurological examination is essential in assessing the patient's current neurological status. This examination will help identify any focal deficits, changes in consciousness, or signs of increased intracranial pressure, which are critical in determining the need for further intervention or imaging. It provides immediate insights into the seriousness of the condition.\n   - **Priority Ranking:** 2\n\n3. **Cognitive Assessment**\n   - **Rationale:** A focused cognitive assessment can help delineate the extent of confusion and difficulty focusing. This test can help in understanding the impact of the injury on cognitive function and guide further management or rehabilitation needs. Although it may not directly indicate structural issues, it provides valuable information about the functional impact of the injury.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Rankings\n1. **CT Scan of the Head** - Essential for ruling out intracranial hemorrhages and guiding urgent management.\n2. **Neurological Examination** - Important for assessing acute neurological status and guiding immediate care.\n3. **Cognitive Assessment** - Valuable for understanding the functional impact of the injury, though less urgent than the first two tests.\n\nThis approach balances the need for immediate and effective diagnosis with cost-effectiveness, as the CT scan is widely available and provides critical information quickly. The neurological examination is a low-cost, high-yield assessment, and the cognitive assessment, while important, can be prioritized after the more urgent evaluations.",
+  "final_diagnosis": "### 1. Final Diagnosis\nPost-Concussion Syndrome (PCS)\n\n### 2. Diagnostic Basis\n- **History**: The patient experienced a head injury while biking, which was followed by a normal head CT. Symptoms began 3 days after the injury, including persistent low-grade headache, trouble focusing, confusion, and vertigo. The presence of depression and sleep disturbances further supports the diagnosis.\n  \n- **Physical Exam**: Neurological examination was within normal limits, which is consistent with PCS, as it often does not present with overt neurological deficits.\n\n- **Investigations**: The initial head CT was normal, ruling out acute intracranial hemorrhage or structural injury. The timeline of symptom onset (3 days post-injury) aligns with PCS, which can manifest days to weeks after a concussion.\n\n### 3. Disease Staging/Severity\n- **Severity**: Mild to moderate, as the patient presents with cognitive and emotional symptoms (confusion, trouble focusing, depression) but does not exhibit severe neurological deficits or prolonged loss of consciousness.\n\n### 4. Treatment Recommendations\n- **Symptomatic Management**: \n  - Cognitive rest: Limit activities that require focus and concentration, such as studying for exams.\n  - Gradual return to normal activities as tolerated.\n  - Pain management: NSAIDs for headache relief, if appropriate.\n  \n- **Psychological Support**: Consider counseling or cognitive behavioral therapy (CBT) to address depressive symptoms and coping strategies.\n\n- **Follow-Up**: Schedule a follow-up appointment in 2-4 weeks to monitor symptoms and adjust treatment as necessary.\n\n### 5. Prognosis Assessment\nThe prognosis for post-concussion syndrome is generally favorable, with most individuals recovering within weeks to months. However, some may experience prolonged symptoms lasting several months or longer. Factors such as prior concussions, psychological health, and the severity of initial symptoms can influence recovery time. Regular follow-up and supportive care can significantly aid in the recovery process.",
+  "judge_evaluation": "1. **Score**: 4\n\n2. **Justification**: The AI-generated diagnosis of Post-Concussion Syndrome (PCS) is largely accurate based on the provided history and symptoms following a head injury. The timeline of symptom onset (3 days post-injury), the nature of the symptoms (headache, confusion, vertigo, and emotional disturbances), and the normal neurological examination align well with the characteristics of PCS. However, the recommendation for \"rest and primary care follow-up\" as the ground truth diagnosis suggests a broader approach that may include monitoring for other potential complications or conditions that could arise post-injury, which the AI diagnosis does not explicitly address.\n\n3. **Strengths of AI Diagnosis**:\n   - The diagnosis accurately identifies the symptoms and timeline consistent with PCS.\n   - It provides a clear rationale based on the history, physical examination, and investigation findings.\n   - Treatment recommendations are appropriate and focus on symptomatic management and psychological support, which are essential components of care for PCS.\n\n4. **Weaknesses**:\n   - The AI diagnosis does not explicitly mention the importance of monitoring for other potential complications or the need for a more comprehensive follow-up plan, which is suggested by the ground truth diagnosis.\n   - There is limited emphasis on the potential need for further evaluation if symptoms do not improve, which is critical in managing PCS to rule out other underlying issues.\n   - The AI could have also acknowledged the potential for prolonged recovery in some individuals, providing a more nuanced view of prognosis.",
+  "token_usage": {
+    "hypothesis": 419,
+    "test_chooser": 851,
+    "final_diagnosis": 723,
+    "judge": 825,
+    "total": 2818
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "His head CT at the time was normal, and the patient was sent home with follow up instructions.",
+          "Since the event, he has experienced trouble focusing on his school work and feels confused at times while listening to lectures.",
+          "He states that he can’t remember the lectures and also says he has experienced a sensation of vertigo at times."
+        ],
+        "hypothesis_snippets": [
+          "The timeline of symptom development fits, but more severe symptoms are typically expected in the acute phase.",
+          "- **Imaging Studies:** A CT scan or MRI of the brain to evaluate for any intracranial hemorrhage, contusions, or swelling."
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Head**",
+          "- **Rationale:** A CT scan is the preferred initial imaging modality in acute head injury cases due to its rapid availability and ability to quickly identify any intracranial hemorrhages (such as subdural hematomas), contusions, or other acute changes that could be causing the patient's symptoms."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis\n- **History**: The patient experienced a head injury while biking, which was followed by a normal head CT.",
+          "- **Investigations**: The initial head CT was normal, ruling out acute intracranial hemorrhage or structural injury."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 24-year-old man presents with persistent low-grade headache, trouble focusing, confusion, and vertigo 3 days after a head injury.",
+    "full_case_details": "A 24-year-old man presents to his primary care physician for a persistent and low grade headache as well as trouble focusing. The patient was seen in the emergency department 3 days ago after hitting his head on a branch while biking under the influence of alcohol. His head CT at the time was normal, and the patient was sent home with follow up instructions. Since the event, he has experienced trouble focusing on his school work and feels confused at times while listening to lectures. He states that he can’t remember the lectures and also says he has experienced a sensation of vertigo at times. On review of systems, he states that he has felt depressed lately and has had trouble sleeping, though he denies any suicidal or homicidal ideation. His temperature is 98.2°F (36.8°C), blood pressure is 122/65 mmHg, pulse is 70/min, respirations are 12/min, and oxygen saturation is 98% on room air. The patient’s neurological and cardiopulmonary exam are within normal limits.",
+    "ground_truth": "Rest and primary care follow-up"
+  }
+}

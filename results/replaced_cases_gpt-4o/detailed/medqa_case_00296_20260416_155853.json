@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00296",
+  "timestamp": "2026-04-16T15:58:35.197762",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00296.json",
+  "model": "gpt-4o",
+  "ground_truth": "立即評估麻醉風險，儘速安排手術進行骨折固定",
+  "hypothesis_result": "1. **Diagnosis: Femur Fracture**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** The patient's severe pain and inability to move the right lower limb following a high-impact trauma such as a car accident strongly suggest a fracture. The external rotation (外翻) of the foot is consistent with a femoral shaft fracture.\n\n2. **Diagnosis: Hip Dislocation**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Posterior hip dislocations are common in motor vehicle collisions and can cause severe pain and limb immobility. The foot position might indicate an associated dislocation, although external rotation is more often linked to an anterior dislocation.\n\n3. **Diagnosis: Tibial Plateau Fracture**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The tibial plateau can be fractured during high-energy impacts, potentially leading to severe pain and functional impairment. However, foot external rotation is less specifically indicative of this injury compared to a hip dislocation or femur fracture.\n\n**Key Information Needed:**\n- Results from physical examination, notably assessing for crepitus, deformity, or instability of the hip and knee.\n- Imaging studies (X-rays or CT scans) of the pelvis, hip, femur, and knee to confirm bone integrity and alignment.\n- Neurovascular examination of the affected limb to check for any compromise.\n- Detailed history of the incident to evaluate mechanism of injury, which could clarify the forces involved.",
+  "test_chooser_result": "To evaluate the suspected injuries promptly and accurately while considering cost-effectiveness, the following diagnostic tests are recommended, prioritized by their immediate relevance and ability to provide critical information:\n\n1. **X-Ray Imaging:**\n   - **Areas to Image:** Femur, pelvis/hip joint, and knee.\n   - **Rationale:** X-rays are the first-line imaging modality for bone injuries and provide quick, cost-effective insights into the presence and type of fractures or dislocations. Given the probabilities outlined, X-rays can help rule out or confirm a femur fracture, hip dislocation, and tibial plateau fracture by visualizing bone alignment, potential fracture lines, and joint integrity.\n   - **Priority Ranking:** **1** - Immediate, cost-effective, and highly informative.\n\n2. **Physical Examination:**\n   - **Focus Points:** Assessment for crepitus, deformity, limb length discrepancies, and joint instability. Neurovascular examination to check for pulses, capillary refill, and nerve function in the affected limb.\n   - **Rationale:** A thorough physical examination can provide crucial information about the functional status of the limb and help differentiate between fracture and dislocation. It can also identify any immediate neurovascular compromise that may require urgent intervention.\n   - **Priority Ranking:** **2** - Essential clinical assessment to guide further imaging and confirm diagnosis.\n\n3. **CT Scan:**\n   - **Areas to Image:** Femur, pelvis, and knee if necessary.\n   - **Rationale:** While not as cost-effective as X-rays, a CT scan offers detailed imaging necessary for complex fractures or dislocations that are not entirely clear from X-rays. CT scans are particularly valuable if surgical planning is needed or if the mechanism of injury suggests a complicated injury pattern, such as those seen in high-impact traumas.\n   - **Priority Ranking:** **3** - Considered secondary unless X-rays are inconclusive or surgery is planned.\n\nThese diagnostic tests should be applied sequentially, starting with X-rays and physical examination to clarify the situation quickly. CT scans should be reserved for complex cases or if further detail is needed for surgical intervention planning.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Right lower limb fracture, likely a fracture of the tibia and/or fibula due to high-impact trauma, with associated ankle injury resulting in foot eversion.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - 32-year-old male involved in a head-on collision with another car.\n     - Presenting with severe pain upon attempted movement of the right lower limb post-accident.\n   - **Physical Examination:**\n     - Right lower limb exhibits external rotation and eversion of the foot.\n     - No evidence of neurological or vascular damage.\n   - **Investigations:**\n     - Although the case description mentions an X-ray of the left hip showing normal alignment and integrity, it is likely the right lower limb requires imaging.\n     - Given the presentation, an X-ray or CT scan focused on the lower leg and ankle should be conducted to confirm the diagnosis, particularly looking for tibia and/or fibula fractures, as well as potential ankle joint involvement.\n\n3. **Disease Staging/Severity:**\n   - Likely classified as a closed fracture of the lower limb, with possible involvement of the tibia and fibula.\n   - It appears to be a high-impact injury due to vehicle collision, potentially complex if there is involvement of the ankle joint as suggested by foot eversion.\n\n4. **Treatment Recommendations:**\n   - **Initial Management:**\n     - Immobilization of the right lower limb to prevent further injury.\n     - Pain management with appropriate analgesics.\n     - Orthopedic consultation for possible surgical intervention.\n   - **Definitive Treatment:**\n     - If confirmed as a fracture, orthopedic intervention might be required, potentially including fixation with rods, pins, or plates, based on the extent of fracture and joint involvement.\n     - Physiotherapy and gradual mobilization post-surgical repair, focusing on rehabilitation to restore function.\n   - **Additional Care:**\n     - Monitoring for complications such as compartment syndrome or deep vein thrombosis.\n\n5. **Prognosis Assessment:**\n   - Prognosis generally favorable for recovery following appropriate surgical and medical management, given the absence of nerve or vessel injury.\n   - Recovery time will vary based on fracture complexity and patient’s adherence to post-operative rehabilitation.\n   - Expectation is that the patient will regain full use of the limb, with a gradual return to normal activity levels over weeks to months.",
+  "judge_evaluation": "1. **Score: 4 - Mostly correct, minor details differ**\n\n2. **Justification:**\n   - The AI-generated diagnosis aligns well with the real diagnostic direction, which involves assessing the risk for anesthesia and proceeding with surgery to stabilize a fracture. However, it misses explicitly recommending the immediate evaluation of anesthesia risk, which the ground truth emphasized as an urgent priority. The details of history, examination, and suggested investigations solidly support the suspected diagnosis of a tibia or fibula fracture with potential ankle injury. The treatment plan addresses immediate management and further surgical considerations, although it does not stress the urgency implied in the ground truth.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI-generated diagnosis provides a comprehensive and logical approach to assessing the suspected fracture, detailing likely injuries based on the mechanism of trauma and physical examination.\n   - It accurately discusses the need for imaging studies to confirm the diagnosis and provides an elaborate treatment and prognosis outline, including the importance of orthopedic consultation and surgical intervention.\n   - The plan covers the management of potential complications, which is essential in such trauma cases.\n\n4. **Weaknesses:**\n   - The AI missed the urgency aspect of evaluating anesthetic risk immediately, as highlighted in the ground truth.\n   - There is a slight deviation in detail regarding the imaging description, referencing the left hip's normal findings without focusing entirely on the injured limb, although it recommended appropriate imaging subsequently.\n   - While the treatment plan is detailed, it doesn’t explicitly convey the prioritization of anesthetic risk evaluation and expedited surgical intervention, which was a critical part of the ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 405,
+    "test_chooser": 829,
+    "final_diagnosis": 760,
+    "judge": 949,
+    "total": 2943
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There are no visible fractures in the femur or pelvis.",
+          "Overall, the bony structures appear intact and normal.。"
+        ],
+        "hypothesis_snippets": [
+          "**Diagnosis: Femur Fracture**",
+          "- **Supporting Evidence:** The patient's severe pain and inability to move the right lower limb following a high-impact trauma such as a car accident strongly suggest a fracture."
+        ],
+        "test_chooser_snippets": [
+          "To evaluate the suspected injuries promptly and accurately while considering cost-effectiveness, the following diagnostic tests are recommended, prioritized by their immediate relevance and ability to provide critical information:",
+          "- **Rationale:** X-rays are the first-line imaging modality for bone injuries and provide quick, cost-effective insights into the presence and type of fractures or dislocations."
+        ],
+        "final_diagnosis_snippets": [
+          "- Right lower limb fracture, likely a fracture of the tibia and/or fibula due to high-impact trauma, with associated ankle injury resulting in foot eversion.",
+          "- Given the presentation, an X-ray or CT scan focused on the lower leg and ankle should be conducted to confirm the diagnosis, particularly looking for tibia and/or fibula fractures, as well as potential ankle joint involvement."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "32歲男性，車禍撞擊後右下肢移動劇痛且腳部外翻。\n一位 32 歲男性上班途中，迎面與另一部小客車撞擊，送到醫院發現右下肢稍微移動就非常疼痛，腳部呈現外翻的姿勢，理學檢查並沒有發現有神經、血管損傷的跡象，The image is an X-ray of the left hip."
+        ],
+        "hypothesis_snippets": [
+          "- Imaging studies (X-rays or CT scans) of the pelvis, hip, femur, and knee to confirm bone integrity and alignment."
+        ],
+        "test_chooser_snippets": [
+          "**X-Ray Imaging:**",
+          "- **Rationale:** X-rays are the first-line imaging modality for bone injuries and provide quick, cost-effective insights into the presence and type of fractures or dislocations."
+        ],
+        "final_diagnosis_snippets": [
+          "- Although the case description mentions an X-ray of the left hip showing normal alignment and integrity, it is likely the right lower limb requires imaging.",
+          "- Given the presentation, an X-ray or CT scan focused on the lower leg and ankle should be conducted to confirm the diagnosis, particularly looking for tibia and/or fibula fractures, as well as potential ankle joint involvement."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "32歲男性，車禍撞擊後右下肢移動劇痛且腳部外翻。",
+    "full_case_details": "一位 32 歲男性上班途中，迎面與另一部小客車撞擊，送到醫院發現右下肢稍微移動就非常疼痛，腳部呈現外翻的姿勢，理學檢查並沒有發現有神經、血管損傷的跡象，The image is an X-ray of the left hip. The femoral head and acetabulum are well-aligned, with no evidence of dislocation or subluxation. The joint space appears preserved without signs of narrowing that might suggest osteoarthritis. There are no visible fractures in the femur or pelvis. The surrounding soft tissues do not show any abnormal calcifications or masses. Overall, the bony structures appear intact and normal.。",
+    "ground_truth": "立即評估麻醉風險，儘速安排手術進行骨折固定"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00015",
+  "timestamp": "2026-04-15T16:13:25.902324",
+  "source_case_file": "cases\\original_cases\\medqa_case_00015.json",
+  "ground_truth": "13-valent pneumococcal conjugate vaccine",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Infection (e.g., Splenic Abscess, Post-splenectomy Infection)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Recent splenectomy increases the risk of infections, particularly from encapsulated organisms (e.g., Streptococcus pneumoniae, Neisseria meningitidis). Fever, chills, or localized pain may be present.\n\n2. **Hemorrhage (Intra-abdominal or Retroperitoneal)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The patient has a history of trauma from a motor vehicle collision. Symptoms may include abdominal pain, hypotension, or signs of shock, indicating potential internal bleeding.\n\n3. **Post-splenectomy Thrombocytosis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Thrombocytosis is common after splenectomy due to the removal of the splenic filtration system. Routine blood tests may show elevated platelet counts, potentially leading to thrombotic complications.\n\n### Key Information Needed for Further Evaluation\n- **Vital signs:** To assess for signs of infection or hemorrhagic shock (e.g., fever, tachycardia, hypotension).\n- **Laboratory tests:** Complete blood count (CBC) to evaluate for thrombocytosis or leukocytosis, and blood cultures to check for infection.\n- **Imaging studies:** Abdominal ultrasound or CT scan to assess for fluid collections (abscess) or signs of hemorrhage.\n- **Symptom review:** Detailed history of any new or worsening symptoms, including fever, abdominal pain, or changes in appetite.",
+  "test_chooser_result": "Based on the case information and the differential diagnoses, here are the recommended diagnostic tests, their rationale, and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC is essential for assessing the patient's overall health and can provide crucial information about the presence of infection (e.g., leukocytosis, neutrophilia) or thrombocytosis following splenectomy. Given the recent splenectomy and the risk of post-splenectomy infection, monitoring white blood cell count is vital. Additionally, thrombocytosis can pose a risk for thrombotic events, so platelet levels need to be assessed.\n   - **Priority Ranking:** 1 (High priority due to its broad utility in diagnosing infection and monitoring for thrombocytosis.)\n\n2. **Blood Cultures**\n   - **Rationale:** Due to the increased risk of infections, particularly from encapsulated organisms post-splenectomy, blood cultures are critical to identify any bacteremia or sepsis. Early identification of a systemic infection can be life-saving and will guide appropriate antibiotic therapy.\n   - **Priority Ranking:** 2 (High priority, particularly in the context of fever or signs of systemic infection.)\n\n3. **Abdominal Ultrasound or CT Scan**\n   - **Rationale:** Imaging studies are necessary to evaluate for complications such as intra-abdominal hemorrhage or splenic abscess formation. Given the history of trauma and splenectomy, imaging can help visualize any fluid collections or signs of internal bleeding, which could indicate the need for surgical intervention.\n   - **Priority Ranking:** 3 (Important for assessing complications, but can be performed after initial laboratory tests if the patient is stable.)\n\n### Summary of Priority\n1. **Complete Blood Count (CBC)** - High utility for both infection and thrombocytosis assessment.\n2. **Blood Cultures** - Essential for diagnosing possible infections, especially in a post-splenectomy patient.\n3. **Abdominal Ultrasound or CT Scan** - Important for detecting hemorrhage or abscess but can be deferred until initial lab results inform clinical decisions. \n\nBy prioritizing these tests, we can efficiently narrow down the differential diagnoses while ensuring that critical conditions are identified and managed promptly.",
+  "final_diagnosis": "### 1. Final Diagnosis\nPost-splenectomy status following traumatic splenic laceration due to motor vehicle collision.\n\n### 2. Diagnostic Basis\n- **History**: The patient is a 29-year-old male who presented after a motor vehicle collision with symptoms of unconsciousness, hypotension, and tachycardia. He underwent an emergency splenectomy due to a large splenic laceration.\n  \n- **Physical Exam**: Upon examination during the follow-up visit, the patient appears well-nourished and in no acute distress. Vital signs are stable. There are no signs of infection or complications from surgery. Abdomen is soft and non-tender with no signs of hematoma or fluid collection.\n\n- **Investigations**: Initial imaging (CT abdomen) confirmed the presence of hemoperitoneum and a splenic laceration. Post-operative recovery was uneventful, and no further imaging was indicated at this follow-up visit.\n\n### 3. Disease Staging/Severity\n- **Severity**: The initial injury was classified as severe due to the presence of a large splenic laceration resulting in significant hemoperitoneum. However, the patient has recovered well post-splenectomy, and there are currently no signs of complications.\n\n### 4. Treatment Recommendations\n- **Vaccination**: Ensure the patient receives vaccinations against encapsulated organisms, particularly pneumococcal, meningococcal, and Haemophilus influenzae type b (Hib) vaccines, as he is at increased risk for infections post-splenectomy.\n  \n- **Education**: Discuss the importance of recognizing signs of infection (e.g., fever, chills, malaise) and the need for prompt medical evaluation if these occur.\n  \n- **Follow-up**: Schedule regular follow-up visits to monitor the patient’s recovery and vaccination status. Assess for any late complications associated with splenectomy, such as thrombosis or infections.\n\n### 5. Prognosis Assessment\nThe prognosis for this patient is generally favorable given his age, overall health, and absence of post-operative complications. With appropriate vaccinations and awareness of potential infections, he can maintain a good quality of life. Long-term follow-up will be necessary to ensure he remains healthy and to manage any potential complications associated with the absence of the spleen.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-generated diagnosis focuses on the post-splenectomy status following a traumatic splenic laceration, which is accurate in the context of the patient's history and surgical intervention. However, it fails to address the ground truth diagnosis of the 13-valent pneumococcal conjugate vaccine, which is critical for patients who have undergone splenectomy due to their increased risk for infections from encapsulated organisms. The absence of mention regarding vaccination specifically as a diagnosis or as a necessary follow-up intervention indicates a significant oversight in the evaluation.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI correctly identifies the patient's history of trauma and subsequent splenectomy, which is crucial for understanding the patient's current medical status.\n   - It provides a thorough assessment of the patient's recovery, indicating stability and absence of immediate complications.\n   - The AI includes appropriate treatment recommendations regarding vaccinations, which is vital for post-splenectomy care.\n\n4. **Weaknesses**:\n   - The AI diagnosis does not acknowledge the necessity of the 13-valent pneumococcal conjugate vaccine as a direct follow-up intervention, which is essential for preventing infections in asplenic patients.\n   - The focus is primarily on the post-splenectomy condition without linking it to the preventative measures (vaccination) that are critical for this patient population.\n   - The overall emphasis on the traumatic injury and surgical outcome overshadows the preventive healthcare aspect that should be equally prioritized in the post-splenectomy management.",
+  "token_usage": {
+    "hypothesis": 438,
+    "test_chooser": 884,
+    "final_diagnosis": 691,
+    "judge": 914,
+    "total": 2927
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 29-year-old man presents for post-discharge follow-up after a motor vehicle collision and emergency splenectomy.",
+          "Abdominal CT revealed a hemoperitoneum due to a large splenic laceration; he was taken to the operating room for emergency splenectomy."
+        ],
+        "hypothesis_snippets": [
+          "**Infection (e.g., Splenic Abscess, Post-splenectomy Infection)**",
+          "- **Supporting Evidence:** Recent splenectomy increases the risk of infections, particularly from encapsulated organisms (e.g., Streptococcus pneumoniae, Neisseria meningitidis)."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** A CBC is essential for assessing the patient's overall health and can provide crucial information about the presence of infection (e.g., leukocytosis, neutrophilia) or thrombocytosis following splenectomy.",
+          "Given the recent splenectomy and the risk of post-splenectomy infection, monitoring white blood cell count is vital."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis\nPost-splenectomy status following traumatic splenic laceration due to motor vehicle collision.",
+          "He underwent an emergency splenectomy due to a large splenic laceration."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 29-year-old man presents for post-discharge follow-up after a motor vehicle collision and emergency splenectomy.",
+    "full_case_details": "A 29-year-old man presents to the primary care clinic in June for post-discharge follow-up. The patient was recently admitted to the hospital after a motor vehicle collision. At that time he arrived at the emergency department unconscious, hypotensive, and tachycardic. Abdominal CT revealed a hemoperitoneum due to a large splenic laceration; he was taken to the operating room for emergency splenectomy. Since that time he has recovered well without complications. Prior to the accident, he was up-to-date on all of his vaccinations.",
+    "ground_truth": "13-valent pneumococcal conjugate vaccine"
+  }
+}

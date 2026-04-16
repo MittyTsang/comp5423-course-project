@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00067",
+  "timestamp": "2026-04-15T16:14:58.988076",
+  "source_case_file": "cases\\original_cases\\medqa_case_00067.json",
+  "ground_truth": "High-flow 100% oxygen",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Cluster Headaches**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** The description of severe, unilateral, stabbing headaches occurring multiple times a day fits the classic presentation of cluster headaches. The occurrence of these headaches in bouts and their intensity enhances the likelihood of this diagnosis.\n\n2. **Migraine (with Aura)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** While typically characterized by bilateral pain, migraines can present unilaterally and may have a stabbing quality. The frequency and severity described, along with potential associated symptoms (such as photophobia or aura), support this possibility.\n\n3. **Trigeminal Neuralgia**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** The presentation of severe, stabbing pain localized to the periorbital area could suggest trigeminal neuralgia, particularly if there are triggers or episodes of pain that can be evoked by light touch or other stimuli.\n\n### Key Information Needed for Further Evaluation\n- **Associated Symptoms:** Inquire about any accompanying symptoms such as nausea, photophobia, phonophobia, or aura characteristics.\n- **Triggers:** Identify any potential triggers or patterns in headache occurrence (e.g., time of day, physical activity, stress).\n- **Medical and Family History:** Assess for personal or family history of migraines, cluster headaches, or other neurological conditions.\n- **Neurological Examination:** A thorough neurological exam to rule out other neurological deficits or signs.\n- **Imaging Studies:** Consider obtaining a brain MRI to exclude structural causes, particularly if there are any atypical features or red flags in the history or examination.",
+  "test_chooser_result": "Based on the case information provided and the initial differential diagnosis, here are the recommended diagnostic tests, along with their rationale and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **Neurological Examination**\n   - **Rationale:** A thorough neurological examination is essential to assess for any signs of neurological deficits or other conditions that might present with headache. It can help rule out secondary causes of headaches, such as intracranial lesions or vascular abnormalities. This is a non-invasive and cost-effective first step in evaluating the patient.\n   - **Priority Ranking:** 1\n\n2. **Brain MRI**\n   - **Rationale:** An MRI of the brain is a critical imaging study to exclude structural causes of headaches (e.g., tumors, vascular malformations, or other intracranial pathology) that may mimic primary headache disorders. Given the patient's age and the unilateral nature of the headaches, obtaining an MRI is prudent, especially if atypical features arise during the history or examination. While it is more expensive than a neurological exam, it is justified to rule out serious conditions.\n   - **Priority Ranking:** 2\n\n3. **Headache Diary or Questionnaire**\n   - **Rationale:** While not a formal diagnostic test, maintaining a headache diary can provide valuable insights into the frequency, duration, intensity, associated symptoms, and potential triggers of the headaches. This information can help clarify the diagnosis and guide treatment options. It is a cost-effective tool that can be implemented easily and provides ongoing data for evaluation.\n   - **Priority Ranking:** 3\n\n### Summary of Priorities\n1. **Neurological Examination** - Essential for initial assessment and to rule out secondary causes.\n2. **Brain MRI** - Important for excluding structural causes, especially if there are concerning features.\n3. **Headache Diary/Questionnaire** - Useful for tracking headache patterns and associated symptoms, aiding in diagnosis.\n\nBy following this approach, we can ensure that we are gathering the most pertinent information while considering the cost-effectiveness of the diagnostic pathway.",
+  "final_diagnosis": "### 1. Final Diagnosis\n**Cluster Headache**\n\n### 2. Diagnostic Basis\n- **History**: The patient presents with a classic pattern of cluster headaches characterized by:\n  - Severe, unilateral, stabbing pain localized to the left periorbital region.\n  - Episodes occurring 3-4 times daily, primarily at night.\n  - Accompanying symptoms such as increased tear production (lacrimation), conjunctival injection (redness of the eye), and rhinorrhea (nasal discharge).\n  - A history of similar episodes 3 months prior, indicating a cyclical pattern consistent with cluster headaches.\n  \n- **Physical Exam**: The unremarkable physical examination supports the diagnosis by ruling out other neurological conditions.\n\n- **Investigations**: A noncontrast CT scan of the head was performed, which showed no abnormalities, helping to exclude secondary causes of headache.\n\n### 3. Disease Staging/Severity\nCluster headaches are typically categorized as episodic or chronic. Given the patient's history of a 3-week episode 3 months ago followed by a recent recurrence, this may suggest he is experiencing **episodic cluster headaches**. The severity can be considered high due to the intensity of the pain and frequency of attacks.\n\n### 4. Treatment Recommendations\n- **Acute Management**: \n  - Oxygen therapy (100% oxygen at 7-12 L/min for 15-20 minutes) is effective for aborting attacks.\n  - Sumatriptan (subcutaneous or intranasal) can also be used for acute relief.\n  \n- **Preventive Management**:\n  - Verapamil is the first-line preventive treatment for cluster headaches.\n  - Other options include corticosteroids (e.g., prednisone) for short-term prevention during the cluster period and lithium for chronic cases.\n\n### 5. Prognosis Assessment\nThe prognosis for cluster headaches varies:\n- **Episodic Cluster Headaches**: Often have periods of remission, with many patients experiencing complete cessation of headaches between clusters. However, some may have recurrent episodes over the years.\n- **Chronic Cluster Headaches**: May lead to more persistent symptoms and significant impairment in quality of life. \n\nWith appropriate management, most patients can achieve significant relief from symptoms and improve their quality of life. Regular follow-up is essential to adjust treatment plans based on the patient's response.",
+  "judge_evaluation": "1. **Score**: 1\n\n2. **Justification**: The AI-generated diagnosis of cluster headache does not align with the ground truth diagnosis of high-flow 100% oxygen. While the description of cluster headaches is accurate and well-supported by the provided history, physical exam findings, and investigations, the final diagnosis does not reflect the primary concern of the treatment indicated (high-flow 100% oxygen). High-flow oxygen is a treatment modality for cluster headaches, but it does not constitute a diagnosis. Therefore, the AI diagnosis is fundamentally flawed as it misidentifies the primary issue.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI presents a detailed and accurate account of the clinical features of cluster headaches, including the characteristic pain profile and associated symptoms.\n   - The diagnostic basis is well-structured, with a logical progression from history to physical exam and imaging findings.\n   - Treatment recommendations are appropriate and reflect current clinical guidelines for managing cluster headaches.\n\n4. **Weaknesses**:\n   - The primary weakness lies in the misinterpretation of the ground truth diagnosis; the AI fails to recognize that high-flow oxygen is a treatment rather than a diagnosis.\n   - The AI does not address the underlying reason for the need for high-flow oxygen, which could indicate a significant oversight in understanding the clinical context.\n   - There is a lack of consideration for potential differential diagnoses that could also require oxygen therapy, leading to a narrow focus on cluster headaches alone.",
+  "token_usage": {
+    "hypothesis": 452,
+    "test_chooser": 853,
+    "final_diagnosis": 833,
+    "judge": 899,
+    "total": 3037
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He says he frequently notes increased tear production and conjunctival injection in the left eye and rhinorrhea during these headaches.",
+          "A noncontrast computed tomography (CT) scan of the head is normal."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** While typically characterized by bilateral pain, migraines can present unilaterally and may have a stabbing quality.",
+          "### Key Information Needed for Further Evaluation\n- **Associated Symptoms:** Inquire about any accompanying symptoms such as nausea, photophobia, phonophobia, or aura characteristics."
+        ],
+        "test_chooser_snippets": [
+          "This is a non-invasive and cost-effective first step in evaluating the patient.",
+          "- **Rationale:** An MRI of the brain is a critical imaging study to exclude structural causes of headaches (e.g., tumors, vascular malformations, or other intracranial pathology) that may mimic primary headache disorders."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis\n- **History**: The patient presents with a classic pattern of cluster headaches characterized by:",
+          "- Accompanying symptoms such as increased tear production (lacrimation), conjunctival injection (redness of the eye), and rhinorrhea (nasal discharge)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 30-year-old man presents with a 1-month history of frequent intermittent, severe, stabbing, unilateral left periorbital headaches occurring 3-4 times daily.",
+    "full_case_details": "A 30-year-old man presents with a 1-month history of frequent intermittent headaches. He says the headaches typically occur between 3–4 times/day, mostly at night, each lasting minutes to 1–2 hours. He describes the pain as severe, stabbing, unilateral, and localized to the left periorbital region. He says he frequently notes increased tear production and conjunctival injection in the left eye and rhinorrhea during these headaches. He mentions that he had a similar 3-week episode of these same, frequent intermittent headaches 3 months ago which stopped completely until 1 month ago. He denies any seizures, loss of consciousness, nausea, vomiting, photophobia, or phonophobia. His past medical history is significant for stable angina secondary to coronary artery disease diagnosed on a stress echocardiogram 1 year ago. He reports occasional alcohol use, which he says precipitates the headaches, but denies any smoking or recreational drug use. The patient is afebrile, and his vital signs are within normal limits. A physical examination is unremarkable. A noncontrast computed tomography (CT) scan of the head is normal.",
+    "ground_truth": "High-flow 100% oxygen"
+  }
+}

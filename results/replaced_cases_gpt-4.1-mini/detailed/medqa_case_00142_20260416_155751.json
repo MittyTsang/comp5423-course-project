@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00142",
+  "timestamp": "2026-04-16T15:57:15.886371",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00142.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Reduce the dosage of anti-seizure medication",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Acute ischemic stroke (brainstem or cerebellar)\n- Probability: 50%\n- Supporting evidence: Sudden onset slurred speech, diplopia, dizziness in a patient with history of cerebrovascular accident (CVA) suggests possible recurrent stroke involving brainstem or cerebellum.\n\nb) Transient ischemic attack (TIA)\n- Probability: 25%\n- Supporting evidence: Similar neurological symptoms that may resolve or improve; symptoms lasting eight hours may be prolonged TIA or minor stroke; patient’s vascular risk factors increase likelihood.\n\nc) Posterior circulation intracranial hemorrhage\n- Probability: 15%\n- Supporting evidence: Acute neurologic deficits including cranial nerve involvement can occur due to hemorrhage; less common but important differential in acute vestibular and speech symptoms.\n\n2. Key Information Needed for Further Evaluation:\n- Detailed neurological examination including cranial nerve testing, motor and sensory function\n- Onset, progression, and duration of symptoms\n- History of anticoagulant or antiplatelet medication use\n- Blood pressure measurement\n- Head CT or MRI to differentiate ischemic versus hemorrhagic stroke\n- ECG and cardiac evaluation to assess for embolic sources\n- Laboratory studies including coagulation profile and glucose levels",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Non-contrast Head CT scan  \nb) ECG (Electrocardiogram)  \nc) Basic laboratory studies including blood glucose and coagulation profile (PT/INR, aPTT)\n\n2. Rationale for Each Test:  \n\na) Non-contrast Head CT scan  \n- Rationale: This is the gold standard initial imaging to rapidly differentiate ischemic stroke from intracranial hemorrhage. Given the acute onset of neurological deficits and past history of CVA, prompt neuroimaging is essential to guide urgent management decisions. CT is widely available, rapid, and cost-effective compared to MRI in the acute setting.  \n\nb) ECG  \n- Rationale: Evaluation for arrhythmias such as atrial fibrillation, a common embolic source contributing to ischemic stroke, is crucial in this patient with cerebrovascular history. This will help identify cardiac causes and influence secondary prevention strategies.  \n\nc) Basic laboratory studies (blood glucose, coagulation profile)  \n- Rationale: Hypoglycemia can mimic stroke-like symptoms and should be ruled out urgently. Assessing coagulation status is important particularly if anticoagulants are being used or contemplated, as it impacts treatment options such as thrombolysis. These labs are inexpensive and readily performed.  \n\n3. Priority Ranking:  \n\n1) Non-contrast Head CT scan — highest priority to exclude hemorrhage and confirm ischemic changes.  \n2) Blood glucose and coagulation profile — to rule out hypoglycemia and assess bleeding risk promptly.  \n3) ECG — to identify possible cardio-embolic source within the acute time window.  \n\nThese tests are highly cost-effective and critical to accurate diagnosis and safe management. Further investigations (brain MRI, cardiac imaging, vascular studies) can be considered after initial stabilization and results.",
+  "final_diagnosis": "1. Final Diagnosis:\nWernicke Encephalopathy (most likely due to thiamine deficiency in the context of malnutrition)\n\n2. Diagnostic Basis:\n- History:\n  - Elderly woman with prior cerebrovascular accident, resulting in frailty and chronic disability.\n  - Poor nutritional status and depression increase risk of vitamin deficiencies.\n  - Recent increase of paroxetine dose, which may mildly affect appetite/nutrition but less likely causal.\n  - Use of anti-seizure medication can be associated with altered metabolism or poor nutrition.\n- Symptoms:\n  - Neurological signs: slurred speech (dysarthria), diplopia (extraocular muscle involvement or nystagmus), dizziness, confusion, and ataxic gait.\n- Physical Exam:\n  - Confusion (encephalopathy)\n  - Nystagmus (ocular motor abnormalities)\n  - Ataxia (gait instability)\n- Imaging:\n  - CT brain shows old left temporal lobe infarct but no acute changes explaining current symptoms.\n  - No mass effect, no hemorrhage, no hydrocephalus.\n- Clinical Triad of Wernicke Encephalopathy:\n  - Encephalopathy\n  - Oculomotor dysfunction (nystagmus/diplopia)\n  - Gait ataxia\n- Supportive findings:\n  - Malnutrition secondary to poor dietary intake.\n  - Frailty increases risk of thiamine deficiency.\n  - No evidence of acute stroke on CT; symptoms unlikely due to recurrent stroke.\nAll findings are consistent with Wernicke Encephalopathy.\n\n3. Disease Staging/Severity:\n- This is an acute, life-threatening neurological emergency.\n- Patient is in the active/acute stage with established neurological deficits (encephalopathy, ocular findings, gait ataxia).\n- Severity is significant due to confusion and gait impairment, indicating involvement of multiple brain regions.\n- Untreated, can progress to Korsakoff syndrome (irreversible chronic memory disorder).\n\n4. Treatment Recommendations:\n- Immediate administration of high-dose intravenous thiamine (vitamin B1) without waiting for lab confirmation, to prevent progression.\n  - Typical dosing: 500 mg IV TID for 2-3 days, then 250 mg IV/IM daily for 5 days, followed by oral supplementation.\n- Correct nutritional deficiencies and ensure adequate caloric and vitamin intake.\n- Monitor electrolytes, glucose, and other supportive care.\n- Avoid glucose administration before thiamine repletion to prevent worsening.\n- Discontinue or review medications that may worsen nutritional status or neurological function.\n- Supportive care including physical therapy and close neurological monitoring.\n- Assess and treat depression concurrently.\n\n5. Prognosis Assessment:\n- Prognosis depends on promptness of treatment initiation.\n- Early treatment can lead to significant recovery, particularly of ocular signs and mental status.\n- Delay in thiamine replacement can result in permanent neurological sequelae, including Korsakoff psychosis (memory impairment and confabulation).\n- Given patient's age, frailty, and comorbidities, prognosis is guarded.\n- Ongoing nutritional support and rehabilitation will be critical for functional recovery.\n\nSummary:\nThe clinical presentation of encephalopathy with ocular findings and ataxia in a malnourished patient with no acute stroke on imaging strongly indicates Wernicke Encephalopathy. Urgent IV thiamine administration is essential to improve outcomes and prevent irreversible complications.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe AI-generated diagnosis focuses on Wernicke Encephalopathy (WE) as the primary diagnosis, supported by history, clinical signs, and imaging. While the presentation described (encephalopathy, ocular findings, ataxia) is classical for WE and the AI’s rationale is well-argued, the ground truth diagnosis explicitly recommends reducing the dosage of anti-seizure medication, not diagnosing WE. This suggests that the clinical scenario’s correct interpretation centers on adverse effects or toxicity from anti-seizure drugs rather than a primary nutritional deficiency or WE. The AI misdirected the diagnosis away from adjusting anti-seizure medication, thereby potentially delaying appropriate management. Therefore, although the AI’s diagnosis is medically plausible given the input signs, it does not align with the ground truth management focus, indicating a wrong diagnostic direction.\n\n3. Strengths of AI diagnosis:\n- Detailed and comprehensive clinical reasoning outlining the basis for Wernicke Encephalopathy.\n- Correctly identifies classical triad of WE symptoms and matches them with clinical and imaging findings.\n- Appropriately emphasizes urgency of thiamine supplementation and outlines treatment steps.\n- Considers nutritional status and risk factors relevant to WE development.\n\n4. Weaknesses:\n- Fails to incorporate the ground truth emphasis on anti-seizure medication dosage reduction as a key intervention.\n- Possibly overlooks the role of anti-seizure medication as a causative factor for the neurological symptoms, misattributing findings solely to nutritional deficiency.\n- Does not consider alternative or co-existing diagnoses related to medication side effects or toxicity.\n- Although the AI’s diagnosis is plausible clinically, it diverges from the actual required clinical action, reflecting incorrect diagnostic direction in the context of the case.",
+  "token_usage": {
+    "hypothesis": 365,
+    "test_chooser": 727,
+    "final_diagnosis": 1017,
+    "judge": 1180,
+    "total": 3289
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The scan shows a hypodense area in the left temporal lobe, which could be indicative of an old infarct or encephalomalacia.",
+          "There are no signs of acute hemorrhage or mass effect."
+        ],
+        "hypothesis_snippets": [
+          "b) Transient ischemic attack (TIA)\n- Probability: 25%\n- Supporting evidence: Similar neurological symptoms that may resolve or improve; symptoms lasting eight hours may be prolonged TIA or minor stroke; patient’s vascular risk factors increase likelihood.",
+          "Key Information Needed for Further Evaluation:\n- Detailed neurological examination including cranial nerve testing, motor and sensory function\n- Onset, progression, and duration of symptoms\n- History of anticoagulant or antiplatelet medication use\n- Blood pressure measurement\n- Head CT or MRI to differentiate ischemic versus hemorrhagic stroke\n- ECG and cardiac evaluation to assess for embolic sources\n- Laboratory studies including coagulation profile and glucose levels"
+        ],
+        "test_chooser_snippets": [
+          "a) Non-contrast Head CT scan  \nb) ECG (Electrocardiogram)  \nc) Basic laboratory studies including blood glucose and coagulation profile (PT/INR, aPTT)",
+          "a) Non-contrast Head CT scan  \n- Rationale: This is the gold standard initial imaging to rapidly differentiate ischemic stroke from intracranial hemorrhage."
+        ],
+        "final_diagnosis_snippets": [
+          "- Recent increase of paroxetine dose, which may mildly affect appetite/nutrition but less likely causal.",
+          "- CT brain shows old left temporal lobe infarct but no acute changes explaining current symptoms."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old woman with a history of CVA presents with slurred speech, diplopia, and dizziness for eight hours.",
+    "full_case_details": "A 78-year-old woman with a history of cerebrovascular accident (CVA) presents to the emergency department with slurred speech, diplopia and dizziness that has persisted for eight hours. Upon further questioning you find that since her CVA one year ago, she has struggled with depression and poor nutrition. Her dose of paroxetine has been recently increased. Additionally, she is on anti-seizure prophylaxis due to sequelae from her CVA. The image is a CT scan of the brain. The scan shows a hypodense area in the left temporal lobe, which could be indicative of an old infarct or encephalomalacia. There are no signs of acute hemorrhage or mass effect. The ventricles and sulci appear normal, suggesting there is no significant atrophy or hydrocephalus. The midline structures are intact without any shift.. Vital signs are within normal limits. On physical exam you find the patient appears frail. She is confused and has nystagmus and an ataxic gait.",
+    "ground_truth": "Reduce the dosage of anti-seizure medication"
+  }
+}

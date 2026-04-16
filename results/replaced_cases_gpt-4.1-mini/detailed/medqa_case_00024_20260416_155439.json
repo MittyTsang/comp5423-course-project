@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00024",
+  "timestamp": "2026-04-16T15:53:52.582941",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00024.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Immediate surgical intervention/transfer to the operating room",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Acute Left Ventricular Free Wall Rupture  \n- Probability: 40%  \n- Supporting Evidence: Recent STEMI (within 1 week), sudden chest pain, syncope, hypotension/shock likely, diaphoresis indicating sympathetic activation; high risk in elderly females with hypertension.\n\nb) Reinfarction or Extension of Myocardial Infarction  \n- Probability: 30%  \n- Supporting Evidence: Recent STEMI, recurrence of chest pain and shortness of breath, diaphoresis; possible new ischemic event or mechanical complication.\n\nc) Acute Pulmonary Embolism  \n- Probability: 20%  \n- Supporting Evidence: Sudden onset dyspnea, chest pain, syncope (suggestive of massive PE), diaphoresis; patient immobility or prothrombotic state post-MI could predispose.\n\n2. Key Information for Further Evaluation:  \n- Vital signs including blood pressure, heart rate, oxygen saturation  \n- Physical exam focusing on cardiac auscultation (new murmurs), signs of tamponade (jugular venous distension)  \n- 12-lead ECG for new ischemic changes or arrhythmias  \n- Cardiac biomarkers (troponin trends)  \n- Chest X-ray to evaluate for pulmonary edema or effusion  \n- Emergent transthoracic echocardiogram to assess for mechanical complications (free wall rupture, pericardial effusion, ventricular function)  \n- D-dimer and/or CT pulmonary angiography if PE suspected, depending on hemodynamic stability  \n- Review of medications and recent interventions (thrombolytics, anticoagulants)",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Emergent Transthoracic Echocardiogram (TTE)  \nb) 12-lead Electrocardiogram (ECG)  \nc) Cardiac Biomarkers (serial troponin)  \n\n2. Rationale:\n\na) Emergent Transthoracic Echocardiogram:  \n- Highest yield for detecting mechanical complications after recent STEMI, especially left ventricular free wall rupture and pericardial effusion with tamponade, which are life-threatening and require immediate intervention.  \n- Can assess ventricular function to identify reinfarction or extension.  \n- Non-invasive, rapid bedside test, critically important given presentation with syncope, hypotension (assumed from diaphoresis and syncope), and chest pain.\n\nb) 12-lead ECG:  \n- Useful for identifying reinfarction or new ischemic changes indicating extension of MI.  \n- Can detect arrhythmias or conduction abnormalities that may cause syncope.  \n- Low cost, quick, widely available.\n\nc) Cardiac Biomarkers (serial troponin):  \n- Help identify ongoing myocardial necrosis suggestive of reinfarction or extension.  \n- Trend over hours is important; initial measurement paired with repeat measurement in 3-6 hours.\n\n3. Priority Ranking:\n\n1) Emergent Transthoracic Echocardiogram  \n2) 12-lead ECG  \n3) Cardiac Biomarkers (serial troponin)\n\n**Additional notes:**  \n- If the patient is hemodynamically stable after initial evaluation and suspicion for PE remains (especially if TTE negative for rupture and extension), then D-dimer and CT pulmonary angiography can follow.  \n- Chest X-ray is lower priority initially but can be done simultaneously with ECG to evaluate for pulmonary edema or effusion.  \n- Given urgency and high mortality risk of rupture, echocardiogram should be first-line and highest priority.",
+  "final_diagnosis": "1. Final Diagnosis:\n   Left ventricular free wall rupture complicated by cardiac tamponade following acute ST-elevation myocardial infarction (STEMI).\n\n2. Diagnostic Basis:\n   - History:\n     -- Recent acute STEMI treated with angioplasty 6 days ago (high risk period for mechanical complications).\n     -- Sudden onset chest pain, shortness of breath, diaphoresis, and syncope suggesting acute cardiac event.\n   - Physical Examination:\n     -- Hypotension (BP 80/50 mm Hg), tachycardia (HR 125/min), pale and unresponsive state indicating shock.\n     -- Tachycardia with a new, loud holosystolic murmur best heard at the apex radiating to the back could suggest a mechanical complication.\n   - Investigations:\n     -- ECG showing persistent ST elevations in precordial leads (V2-V4) consistent with anterior wall injury.\n     -- Low voltage QRS complexes on ECG could indicate pericardial effusion.\n     -- Chest X-ray normal lung fields and heart size argue against pulmonary causes and gross cardiomegaly.\n     -- Echocardiography showing left ventricular wall motion abnormalities consistent with infarcted myocardium plus significant pericardial effusion supports cardiac tamponade.\n     \n   The clinical scenario and echo findings are indicative of left ventricular free wall rupture resulting in hemopericardium and tamponade.\n\n3. Disease Staging/Severity:\n   - Left ventricular free wall rupture is a catastrophic mechanical complication of MI.\n   - Presentation with cardiogenic shock and tamponade indicates severe, life-threatening stage.\n   - This is an emergency with high mortality if not surgically managed urgently.\n\n4. Treatment Recommendations:\n   - Immediate management focuses on hemodynamic stabilization:\n     -- Intubation and mechanical ventilation (already done).\n     -- Aggressive fluid resuscitation to support preload, while avoiding volume overload.\n     -- Urgent pericardiocentesis to relieve tamponade if patient deteriorates before surgery.\n   - Definitive treatment:\n     -- Emergency surgical repair of the left ventricular free wall rupture.\n     -- Involvement of cardiothoracic surgery team immediately.\n     -- Prepare for possible cardiopulmonary bypass and intensive postoperative care.\n   - Supportive measures:\n     -- Inotropic support cautiously if necessary.\n     -- Monitor continuous hemodynamics, coagulation status, and organ perfusion.\n\n5. Prognosis Assessment:\n   - Left ventricular free wall rupture after STEMI is associated with a very high mortality rate, especially if not promptly repaired.\n   - Early recognition and emergency surgery improve survival chances, but overall prognosis remains guarded.\n   - Presence of tamponade and shock further worsens prognosis.\n   - Postoperative recovery depends on extent of myocardial damage, comorbidities, and timing of intervention.\n\nSummary:\nThis patient's sudden cardiogenic shock and tamponade picture 6 days post-STEMI, with echocardiographic and clinical evidence, indicate a left ventricular free wall rupture requiring immediate surgical intervention for potential salvage.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately and comprehensively identifies the critical clinical problem of left ventricular free wall rupture complicated by cardiac tamponade following acute STEMI. It correctly integrates the relevant history, physical findings, ECG and echo data consistent with this severe mechanical complication. The staging and severity description reflect the life-threatening nature and urgency of the condition. Treatment recommendations align well with current medical standards emphasizing immediate surgical repair and supportive care. The prognosis assessment is appropriate and consistent with literature. Overall, the explanation is detailed, precise, and clinically sound, matching the ground truth diagnosis that mandates immediate surgical intervention.\n\n3. Strengths of AI diagnosis:\n- Provides a clear and definitive diagnosis aligned with clinical presentation and investigations.\n- Thorough synthesis of history, exam, ECG, imaging data supporting the diagnosis.\n- Explicit emphasis on urgency and treatment priorities including surgical repair.\n- Balanced discussion of prognosis with acknowledgement of high mortality and benefits of early surgery.\n- Comprehensive treatment advice covering stabilization to definitive care.\n\n4. Weaknesses (if any):\n- Minor: The detection of a new loud holosystolic murmur at the apex radiating to the back is not a classic sign of free wall rupture but can also indicate other mechanical complications such as ventricular septal defect or papillary muscle rupture; however, the AI appropriately weighs other data favoring free wall rupture.\n- Echocardiographic findings could be described with even more specificity (e.g., visualization of rupture site or color Doppler evidence), but the summary remains clinically appropriate.\n\nOverall, the AI diagnosis is precise, comprehensive, and fully aligned with the ground truth requirement for immediate surgical intervention.",
+  "token_usage": {
+    "hypothesis": 457,
+    "test_chooser": 843,
+    "final_diagnosis": 1031,
+    "judge": 1072,
+    "total": 3403
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 66-year-old female with hypertension and a recent history of acute ST-elevation myocardial infarction (STEMI) 6 days previous, treated with percutaneous transluminal angioplasty (PTA), presents with sudden onset chest pain, shortness of breath, diaphoresis, and syncope.",
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities.."
+        ],
+        "hypothesis_snippets": [
+          "a) Acute Left Ventricular Free Wall Rupture  \n- Probability: 40%  \n- Supporting Evidence: Recent STEMI (within 1 week), sudden chest pain, syncope, hypotension/shock likely, diaphoresis indicating sympathetic activation; high risk in elderly females with hypertension.",
+          "b) Reinfarction or Extension of Myocardial Infarction  \n- Probability: 30%  \n- Supporting Evidence: Recent STEMI, recurrence of chest pain and shortness of breath, diaphoresis; possible new ischemic event or mechanical complication."
+        ],
+        "test_chooser_snippets": [
+          "a) Emergent Transthoracic Echocardiogram (TTE)  \nb) 12-lead Electrocardiogram (ECG)  \nc) Cardiac Biomarkers (serial troponin)",
+          "a) Emergent Transthoracic Echocardiogram:  \n- Highest yield for detecting mechanical complications after recent STEMI, especially left ventricular free wall rupture and pericardial effusion with tamponade, which are life-threatening and require immediate intervention."
+        ],
+        "final_diagnosis_snippets": [
+          "Left ventricular free wall rupture complicated by cardiac tamponade following acute ST-elevation myocardial infarction (STEMI).",
+          "-- Echocardiography showing left ventricular wall motion abnormalities consistent with infarcted myocardium plus significant pericardial effusion supports cardiac tamponade."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "Key Information for Further Evaluation:  \n- Vital signs including blood pressure, heart rate, oxygen saturation  \n- Physical exam focusing on cardiac auscultation (new murmurs), signs of tamponade (jugular venous distension)  \n- 12-lead ECG for new ischemic changes or arrhythmias  \n- Cardiac biomarkers (troponin trends)  \n- Chest X-ray to evaluate for pulmonary edema or effusion  \n- Emergent transthoracic echocardiogram to assess for mechanical complications (free wall rupture, pericardial effusion, ventricular function)  \n- D-dimer and/or CT pulmonary angiography if PE suspected, depending on hemodynamic stability  \n- Review of medications and recent interventions (thrombolytics, anticoagulants)"
+        ],
+        "test_chooser_snippets": [
+          "- Chest X-ray is lower priority initially but can be done simultaneously with ECG to evaluate for pulmonary edema or effusion."
+        ],
+        "final_diagnosis_snippets": [
+          "-- Chest X-ray normal lung fields and heart size argue against pulmonary causes and gross cardiomegaly."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 66-year-old female with hypertension and recent STEMI (6 days ago) presents with sudden onset chest pain, shortness of breath, diaphoresis, and syncope.",
+    "full_case_details": "A 66-year-old female with hypertension and a recent history of acute ST-elevation myocardial infarction (STEMI) 6 days previous, treated with percutaneous transluminal angioplasty (PTA), presents with sudden onset chest pain, shortness of breath, diaphoresis, and syncope. Vitals are temperature 37°C (98.6°F), blood pressure 80/50 mm Hg, pulse 125/min, respirations 12/min, and oxygen saturation 92% on room air. On physical examination, the patient is pale and unresponsive. Cardiac exam reveals tachycardia and a pronounced holosystolic murmur loudest at the apex and radiates to the back. Lungs are clear to auscultation. The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size and shape appear normal. The diaphragm and costophrenic angles are sharp and well-defined. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no fractures or abnormalities.. ECG is significant for ST elevations in the precordial leads (V2-V4) and low-voltage QRS complexes. Emergency transthoracic echocardiography shows a left ventricular wall motion abnormality along with a significant pericardial effusion. The patient is intubated, and aggressive fluid resuscitation is initiated.",
+    "ground_truth": "Immediate surgical intervention/transfer to the operating room"
+  }
+}

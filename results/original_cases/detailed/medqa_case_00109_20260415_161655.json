@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00109",
+  "timestamp": "2026-04-15T16:16:24.802886",
+  "source_case_file": "cases\\original_cases\\medqa_case_00109.json",
+  "ground_truth": "Therapeutic phlebotomy",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Ischemic Stroke (Cerebrovascular Accident)**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** Acute onset of left hand weakness, which suggests potential right hemisphere involvement. Recent blurry vision and headaches may indicate transient ischemic attacks (TIAs) or a larger stroke event.\n\n2. **Intracerebral Hemorrhage**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** The acute presentation of neurological deficits and headaches may suggest a hemorrhagic event, especially if there are risk factors such as hypertension. Blurry vision may also indicate increased intracranial pressure.\n\n3. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Symptoms of weakness and visual disturbances occurring in a transient manner could indicate a TIA, which often presents with similar symptoms as a stroke but resolves quickly. However, the acute nature of the weakness lasting 3 hours makes this less likely.\n\n### Key Information Needed for Further Evaluation\n- **Neuroimaging:** CT or MRI of the brain to assess for ischemic or hemorrhagic stroke.\n- **History:** Detailed medical history including risk factors (hypertension, diabetes, smoking, etc.), family history of stroke, and any prior neurological events.\n- **Neurological Examination:** Comprehensive assessment of motor function, sensory perception, and cognitive status.\n- **Laboratory Tests:** CBC, coagulation profile, and glucose levels to evaluate for underlying causes.\n- **Cardiac Evaluation:** ECG and possibly echocardiogram to rule out embolic sources from the heart.",
+  "test_chooser_result": "Based on the presented case information, the following diagnostic tests are recommended:\n\n### Recommended Diagnostic Tests\n\n1. **CT Scan of the Head**\n   - **Rationale:** A non-contrast CT scan is the first-line imaging modality in acute stroke evaluation. It helps differentiate between ischemic stroke and intracerebral hemorrhage. Given the acute nature of the patient's symptoms, rapid identification of a hemorrhagic event is critical as it may necessitate immediate surgical intervention. Additionally, a CT scan can help rule out other possible causes of the symptoms.\n   - **Priority Ranking:** 1\n\n2. **Comprehensive Neurological Examination**\n   - **Rationale:** A thorough neurological examination can provide valuable information about the extent and nature of the neurological deficits. This assessment will help to confirm the clinical presentation and can guide further management. It can also identify other potential neurological issues that might not be immediately evident.\n   - **Priority Ranking:** 2\n\n3. **ECG (Electrocardiogram)**\n   - **Rationale:** An ECG is crucial for assessing potential cardiac sources of embolism, especially in the context of an ischemic stroke. Atrial fibrillation or other arrhythmias could contribute to the patient's stroke risk. Identifying such conditions is essential for long-term management and prevention of future strokes.\n   - **Priority Ranking:** 3\n\n### Summary\n1. **CT Scan of the Head** - High priority due to the need to quickly identify or rule out a hemorrhagic stroke.\n2. **Comprehensive Neurological Examination** - Important for assessing the patient's neurological status and guiding management.\n3. **ECG** - Essential for evaluating potential cardiac contributions to the stroke risk.\n\nThese tests balance the need for rapid diagnosis of potentially life-threatening conditions while considering cost-effectiveness. The CT scan and neurological examination provide immediate clinical information, while the ECG addresses long-term management considerations.",
+  "final_diagnosis": "### 1. Final Diagnosis\nThe final diagnosis is **cerebral venous sinus thrombosis (CVST)**, likely secondary to a hypercoagulable state due to the elevated hematocrit and thrombocytosis.\n\n### 2. Diagnostic Basis\n- **History**: The patient is a 59-year-old female with acute left hand weakness, recent blurry vision, and headaches. The acute onset of neurologic symptoms raises suspicion for a vascular event.\n- **Physical Examination**: The left hand weakness, mild dysmetria, and facial erythema suggest a possible neurologic deficit due to brain involvement. Erythema and scratch marks may indicate an underlying condition.\n- **Laboratory Investigations**: \n  - Hematocrit is elevated at 55%, and platelet count is also elevated at 690,000/mm³, which can lead to a hypercoagulable state.\n  - Decreased erythropoietin levels indicate that the elevated hematocrit is not due to primary erythrocytosis but could be secondary to dehydration or other causes.\n- **Imaging**: The CT scan shows two focal areas of hypo-attenuation in the right parietal lobe, which can be consistent with venous infarcts or hemorrhages associated with CVST.\n\n### 3. Disease Staging/Severity\n- **Severity**: The presence of acute neurological deficits and imaging findings suggest that the condition is acute and potentially severe if not treated promptly. The specific staging of CVST is not standardized, but the acute presentation indicates a critical need for intervention.\n\n### 4. Treatment Recommendations\n- **Anticoagulation**: Initiate anticoagulation therapy (e.g., heparin) to manage the thrombosis and prevent further clot formation.\n- **Supportive Care**: Monitor neurological status closely and manage any symptomatic headaches.\n- **Hydration**: Ensure adequate hydration to help reduce hematocrit levels and prevent further complications.\n- **Further Evaluation**: Consider additional imaging (e.g., MRI with MR venography) to assess for occluded veins and to evaluate the extent of the thrombotic process.\n\n### 5. Prognosis Assessment\n- The prognosis for CVST can vary. With timely diagnosis and appropriate anticoagulation, many patients experience significant recovery of neurological function. However, the presence of risk factors such as elevated hematocrit and thrombocytosis can complicate the condition. Long-term follow-up may be necessary to monitor for any residual effects or complications. Overall, early intervention is crucial for improving outcomes.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-generated diagnosis of cerebral venous sinus thrombosis (CVST) is incorrect given the ground truth diagnosis of therapeutic phlebotomy. While the AI diagnosis outlines a plausible scenario involving hypercoagulability and neurological symptoms, it fails to recognize that therapeutic phlebotomy is typically indicated for conditions such as polycythemia vera or other disorders leading to elevated hematocrit levels, rather than CVST. The AI misinterprets the clinical situation by focusing on a thrombosis-related diagnosis rather than addressing the underlying cause of the elevated hematocrit and the need for phlebotomy.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI provides a thorough and structured analysis of the patient's history, physical examination, and laboratory findings.\n   - It correctly identifies elevated hematocrit and thrombocytosis as potential contributors to a hypercoagulable state, which is relevant in the context of vascular events.\n   - The AI suggests appropriate treatment options, such as anticoagulation and supportive care, which are critical in managing patients with thrombotic events.\n\n4. **Weaknesses**:\n   - The primary weakness lies in the misdiagnosis; the AI does not correctly identify the need for therapeutic phlebotomy, which is essential for managing elevated hematocrit levels.\n   - The focus on CVST diverts attention from the actual clinical need, potentially leading to inappropriate management strategies.\n   - The AI's interpretation of the imaging findings and their relation to CVST lacks context regarding the underlying condition that necessitates phlebotomy, leading to a diagnostic direction that does not align with the ground truth.",
+  "token_usage": {
+    "hypothesis": 439,
+    "test_chooser": 818,
+    "final_diagnosis": 883,
+    "judge": 993,
+    "total": 3133
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT scan of the head without contrast shows two focal areas of hypo-attenuation in the right parietal lobe."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The acute presentation of neurological deficits and headaches may suggest a hemorrhagic event, especially if there are risk factors such as hypertension.",
+          "### Key Information Needed for Further Evaluation\n- **Neuroimaging:** CT or MRI of the brain to assess for ischemic or hemorrhagic stroke."
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Head**",
+          "- **Rationale:** A non-contrast CT scan is the first-line imaging modality in acute stroke evaluation."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Imaging**: The CT scan shows two focal areas of hypo-attenuation in the right parietal lobe, which can be consistent with venous infarcts or hemorrhages associated with CVST.",
+          "With timely diagnosis and appropriate anticoagulation, many patients experience significant recovery of neurological function."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 59-year-old female presents with acute onset of left hand weakness for 3 hours, preceded by recent blurry vision and headaches.",
+    "full_case_details": "A 59-year-old female is brought to the emergency department with an acute onset of weakness in her left hand that started 3 hours ago. She has not had numbness or tingling of the hand. Other than recent episodes of blurry vision and headaches, her medical history is unremarkable. She has one daughter who was diagnosed with multiple sclerosis at age 23. Her temperature is 36.7°C (98°F), pulse is 80/min, and blood pressure is 144/84 mm Hg. Examination shows facial erythema. There are mild scratch marks on her arms and torso. Left hand strength is slightly decreased and there is mild dysmetria of the left hand finger-to-nose testing. The remainder of the neurological examination shows no abnormalities. Her laboratory studies shows: Hematocrit 55%, Leukocyte count 14,500/mm3, Segmented neutrophils 61%, Eosinophils 3%, Lymphocytes 29%, Monocytes 7%, Platelet count 690,000/mm3. Her erythropoietin levels are decreased. CT scan of the head without contrast shows two focal areas of hypo-attenuation in the right parietal lobe.",
+    "ground_truth": "Therapeutic phlebotomy"
+  }
+}

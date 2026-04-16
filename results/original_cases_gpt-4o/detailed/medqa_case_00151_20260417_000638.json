@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00151",
+  "timestamp": "2026-04-17T00:06:22.002833",
+  "source_case_file": "cases\\original_cases\\medqa_case_00151.json",
+  "model": "gpt-4o",
+  "ground_truth": "Explain that due to intoxication he lacks medical decision-making capacity and proceed with the necessary CT scan.",
+  "hypothesis_result": "**Differential Diagnoses:**\n\n1. **Concussion**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient presents with headache and vomiting following a motor vehicle accident, which are classic symptoms of a concussion. Scalp bruising and facial lacerations suggest head trauma. Acute alcohol intoxication can exacerbate these symptoms and complicate assessment, potentially masking classic signs.\n\n2. **Intracranial Hemorrhage (e.g., Subdural Hematoma)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The mechanism of injury (motor vehicle accident) and presentation (headache, vomiting, scalp bruising) are concerning for potential intracranial bleeding. Additionally, acute alcohol intoxication increases the risk of falls and traumatic brain injury. The absence of neurological deficits cannot rule out minor hemorrhaging that requires imaging for confirmation.\n\n3. **Acute Alcohol Intoxication**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** The patient's symptoms may be partially or wholly attributable to acute alcohol intoxication, including headache and vomiting. Intoxication is confirmed upon presentation, indicating recent alcohol consumption as a contributing factor to symptom severity.\n\n**Key Information Needed for Further Evaluation:**\n\n- **Level of Consciousness and Neurological Exam:** Assess for signs of focal neurological deficits, altered mental status, or changes over time.\n- **CT Scan of Head:** Crucial for ruling in/out intracranial hemorrhage, such as subdural hematoma.\n- **Blood Alcohol Level:** Determine the extent of intoxication contributing to symptoms.\n- **History:** Obtain from witnesses or emergency personnel about the accident, including speed, impact dynamics, and use of safety devices.\n- **Time Since Last Alcohol Consumption:** Ascertain the timeline of drinking to correlate with symptom onset.\n\nPrompt imaging and comprehensive history are essential to differentiate between these competing diagnoses.",
+  "test_chooser_result": "For this case involving a 33-year-old male following a motor vehicle accident, the primary concern is differentiating between concussion, intracranial hemorrhage, and symptoms exacerbated by acute alcohol intoxication. Given the symptoms and context, here are the recommended diagnostic tests, ranked by priority:\n\n1. **CT Scan of Head**\n   - **Rationale:** The CT scan is the most critical diagnostic test in this scenario to rule out intracranial hemorrhage such as a subdural hematoma, which can be life-threatening. The presence of headache, vomiting, and scalp bruising post-accident necessitates immediate imaging to assess for potential bleeding or structural injury. The CT scan is fast, non-invasive, and provides crucial information about any brain injury, which is essential in timely management and intervention.\n   - **Priority Ranking:** 1 (Highest Priority)\n\n2. **Neurological Examination**\n   - **Rationale:** A comprehensive neurological examination should be performed to assess any focal deficits, altered mental status, or changes in consciousness. This would help identify signs of a concussion or more severe brain injury. Despite acute alcohol intoxication complicating the assessment, a detailed neurological exam remains vital and aids in guiding further management, particularly in the context of head trauma.\n   - **Priority Ranking:** 2\n\n3. **Blood Alcohol Level Test**\n   - **Rationale:** Determining the blood alcohol level provides insight into the degree of intoxication and contributes to understanding the patient's symptoms. It is important for interpretation of neurological findings and in planning safe and appropriate management, including potential interactions with medications or procedures.\n   - **Priority Ranking:** 3\n\nThese tests focus on ruling out immediately life-threatening conditions first (intracranial hemorrhage), while also providing essential information for managing the patient’s symptoms in the context of alcohol intoxication and possible concussion.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Acute alcohol intoxication\n   - Traumatic brain injury (suspected concussion)\n   - Facial lacerations and scalp contusions\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - Recent motor vehicle accident\n     - Passenger in the vehicle, empty bottle of whiskey in seat\n     - Acute alcohol intoxication – drinking all night\n     - Complaint of significant headache and vomiting\n\n   - **Physical Examination:**\n     - Multiple facial lacerations and scalp bruising\n     - Supportive cervical collar due to possible neck injury\n     - Vitals stable\n\n   - **Investigations:**\n     - CT scan highly recommended to evaluate for intracranial injury due to head trauma and vomiting\n     - CT scan refused by patient – potential implication of intracranial bleeding or concussion cannot be fully assessed\n\n3. **Disease Staging/Severity:**\n   - Acute alcohol intoxication – severity typical for heavy intake\n   - Traumatic brain injury – suspected mild concussion; unable to stage precisely due to refusal of CT scan\n   - Facial lacerations and scalp contusions – minor to moderate severity; visual assessment indicates non-life-threatening\n\n4. **Treatment Recommendations:**\n   - For acute alcohol intoxication: Monitor alcohol level, provide supportive care, and ensure hydration\n   - For traumatic brain injury (suspected concussion): Observation for worsening headache, neurological symptoms, or repeated vomiting; advise rest and avoid alcohol\n   - For facial lacerations and scalp contusions: Clean the wounds, administer tetanus prophylaxis if needed, and suture if necessary\n   - Strongly advise patient to reconsider the CT scan to rule out intracranial hemorrhage\n\n5. **Prognosis Assessment:**\n   - Acute alcohol intoxication: Prognosis generally good once alcohol levels have decreased; however, monitoring is required given the risk of related complications\n   - Suspected concussion: Prognosis generally good if symptoms do not worsen; important to monitor for signs of post-concussion syndrome or other potential complications\n   - Facial lacerations and scalp contusions: Prognosis is good with appropriate wound care; cosmetic concerns should be addressed if needed\n   - Overall prognosis remains cautiously optimistic, pending further developments and the patient’s compliance with diagnostic and treatment recommendations. Ensure follow-up for potential late-onset symptoms related to head trauma.",
+  "judge_evaluation": "1. **Score:** 4\n\n2. **Justification:** The AI-generated diagnosis is mostly correct and comprehensive, addressing the key aspects of the patient's condition following the motor vehicle accident. It captures the acute alcohol intoxication, suspected traumatic brain injury, and facial injuries well. However, there is a minor detail regarding the necessity of the CT scan and the inability of the patient to give informed consent due to intoxication, which is crucial in ensuring the appropriate management of potential intracranial injuries.\n\n3. **Strengths of AI Diagnosis:**  \n   - **Comprehensive evaluation:** The AI has well-documented the patient's history, current physical condition, and initial diagnostic needs, providing a coherent overview of the situation.\n   - **Risk identification:** It effectively highlights the importance of performing a CT scan to assess the possibility of an intracranial injury due to head trauma.\n   - **Treatment recommendations:** These are appropriately aligned with standard practices for dealing with alcohol intoxication, head injuries, and superficial wounds.\n   - **Prognosis insight:** Gives a balanced view on expected outcomes but advises caution pending further diagnostic clarity.\n\n4. **Weaknesses:**\n   - **Decision-making capacity:** The AI diagnosis does not explicitly address the patient's lack of decision-making capacity due to intoxication, which is critical in proceeding with the CT scan against his initial refusal. Recognizing and acting on this incapacity is a key medical and ethical consideration in emergencies.\n   - **Emphasis on urgent action:** The necessity for urgent medical intervention, despite the patient's refusal, should have been emphasized more strongly to ensure timely identification and management of a potentially serious condition.",
+  "token_usage": {
+    "hypothesis": 502,
+    "test_chooser": 871,
+    "final_diagnosis": 747,
+    "judge": 948,
+    "total": 3068
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "His vitals, however, are stable, and he is transported to the CT scanner.",
+          "The patient is transported to the CT scanner for evaluation of potential intracranial injury following head trauma and vomiting While there, he states that he does not want to have a CT scan and asks to be released."
+        ],
+        "hypothesis_snippets": [
+          "Intoxication is confirmed upon presentation, indicating recent alcohol consumption as a contributing factor to symptom severity.",
+          "- **CT Scan of Head:** Crucial for ruling in/out intracranial hemorrhage, such as subdural hematoma."
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of Head**",
+          "- **Rationale:** The CT scan is the most critical diagnostic test in this scenario to rule out intracranial hemorrhage such as a subdural hematoma, which can be life-threatening."
+        ],
+        "final_diagnosis_snippets": [
+          "- Traumatic brain injury (suspected concussion)",
+          "- CT scan highly recommended to evaluate for intracranial injury due to head trauma and vomiting"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 33-year-old male presents via ambulance following a motor vehicle accident with facial lacerations, scalp bruising, significant headache, and vomiting, complicated by acute alcohol intoxication.",
+    "full_case_details": "A 33-year-old man is brought by ambulance to the emergency room after being a passenger in a motor vehicle accident. An empty bottle of whiskey was found in his front seat, and the patient admits to having been drinking all night. He has multiple lacerations and bruising on his face and scalp and a supportive cervical collar is placed. He is endorsing a significant headache and starts vomiting in the emergency room. His vitals, however, are stable, and he is transported to the CT scanner. The patient is transported to the CT scanner for evaluation of potential intracranial injury following head trauma and vomiting While there, he states that he does not want to have a CT scan and asks to be released.",
+    "ground_truth": "Explain that due to intoxication he lacks medical decision-making capacity and proceed with the necessary CT scan."
+  }
+}

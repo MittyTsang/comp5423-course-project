@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00129",
+  "timestamp": "2026-04-17T00:06:02.885211",
+  "source_case_file": "cases\\original_cases\\medqa_case_00129.json",
+  "model": "gpt-4o",
+  "ground_truth": "Intramuscular epinephrine (1:1000), followed by corticosteroids and antihistamines",
+  "hypothesis_result": "**1. Anaphylaxis**\n   - **Probability Estimate:** 75%\n   - **Supporting Evidence:** The patient's acute dyspnea, itching, and hypotension are classic symptoms of anaphylaxis, particularly given the recent exposure to contrast media. Her known seafood allergy may be associated with an increased risk of contrast-induced allergic reactions.\n\n**2. Contrast-Induced Nephropathy (CIN)**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** While CIN typically presents as a deterioration in renal function, its link to contrast administration requires consideration. Acute hypotension could potentially contribute to renal hypoperfusion, although it is not the primary presentation here without renal function measurements.\n\n**3. Anxiety/Panic Attack**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Although anxiety/panic can lead to symptoms like dyspnea and tachycardia, it is less likely given the physical manifestations (itching, hypotension) and temporal relationship with contrast administration.\n\n**Key Information Needed:**\n- Detailed allergy history, including any previous reactions to contrast media.\n- Vital signs trend, especially blood pressure and heart rate over time.\n- Evidence of other systemic involvement such as airway compromise, rash distribution, or gastrointestinal symptoms.\n- Recent laboratory tests, including renal function tests and serum tryptase.\n- Immediate management steps taken and response to interventions (e.g., administration of epinephrine).\n",
+  "test_chooser_result": "Based on the case details provided and the initial differential diagnosis, here are the recommended diagnostic tests with rationale and priority ranking:\n\n### 1. Serum Tryptase Test\n**Rationale:**  \n- **Purpose:** Serum tryptase is a specific marker for mast cell activation and is commonly elevated in systemic allergic reactions such as anaphylaxis. \n- **Timing:** It should be measured ideally within 1-3 hours after the onset of anaphylactic symptoms.\n- **Why:** This test is critical in confirming anaphylaxis, which is the most probable diagnosis (75% probability estimate) given the clinical presentation of dyspnea, itching, and hypotension post-contrast exposure.\n\n**Priority Ranking: 1**  \n**Cost-Effectiveness:** Serum tryptase is a cost-effective test because it provides definitive evidence for mast cell degranulation, helping to confirm or rule out anaphylaxis, and guides further management.\n\n---\n\n### 2. Renal Function Tests (Serum Creatinine and Blood Urea Nitrogen)\n**Rationale:**  \n- **Purpose:** Assessing renal function is essential to verify or rule out contrast-induced nephropathy (CIN), especially given the link between hypotension and potential renal hypoperfusion.\n- **Why:** Although CIN is less likely in this acute setting (15% probability estimate), changes in renal function can provide important information if the patient's symptoms change or persist.\n\n**Priority Ranking: 2**  \n**Cost-Effectiveness:** Regular renal function tests are inexpensive and provide quick insights into kidney performance, crucial for monitoring changes post-contrast administration.\n\n---\n\n### 3. Comprehensive Allergy Assessment\n**Rationale:**  \n- **Purpose:** Gather detailed information about any previous allergic reactions, specifically related to contrast media. This includes a review of past exposure to contrast agents and other allergens.\n- **Why:** Understanding the patient's allergy history can help corroborate the diagnosis of anaphylaxis and inform safer management strategies in future diagnostic procedures, reducing the risk of similar adverse events.\n\n**Priority Ranking: 3**  \n**Cost-Effectiveness:** While this assessment may involve some time and possible allergy testing, it is essential for personalized care and prevention of further allergic reactions.\n\n---\n\nThese tests will provide critical information to guide diagnosis and management, addressing the most probable cause of the patient's symptoms while taking cost-effectiveness into account.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   The patient is experiencing an anaphylactoid reaction to radiocontrast dye, likely related to her pre-existing allergy to seafood.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient is reported to have no significant past medical history but has an allergy to certain kinds of seafood, which may share allergenic components with the radiocontrast dye.\n     - No known drug allergies.\n   - **Physical Examination:**\n     - Manifestation of symptoms occurred immediately after administration of intravenous radiocontrast dye.\n     - Symptoms include generalized itching, urticarial rashes, facial angioedema, dyspnea, elevated pulse rate, hypotension, and increased respiration rate.\n   - **Investigations:**\n     - CT provided confirmation of the absence of immediate contraindications (i.e., normal renal function).\n     - The sudden onset of symptoms following contrast administration points to an immune-mediated reaction or anaphylactoid event.\n\n3. **Disease Staging/Severity:**\n   - The severity is significant given the life-threatening nature of hypotension and respiratory compromise.\n   - The condition can be considered a severe, acute anaphylactoid reaction, necessitating immediate intervention.\n\n4. **Treatment Recommendations:**\n   - **Immediate Management:**\n     - Administer epinephrine intramuscularly (0.3–0.5 mg of 1:1000 solution) to counteract hypotension and respiratory symptoms.\n     - Provide high-flow oxygen to aid in respiratory distress.\n     - Start IV fluids (normal saline) rapidly to address hypotension.\n     - Consider antihistamines (e.g., diphenhydramine) and corticosteroids (e.g., prednisolone) to reduce inflammation and urticaria.\n   - **Post-stabilization Monitoring:**\n     - Continuous monitoring of vital signs is essential.\n     - Observe for any biphasic or delayed reactions.\n   - **Long-term Measures:**\n     - Record the dye-related reaction prominently in her medical records to guide future medical imaging and ensure cautious consideration of contrast agents.\n\n5. **Prognosis Assessment:**\n   - Generally good prognosis if the reaction is identified early and managed promptly with appropriate interventions.\n   - As anaphylactoid reactions to contrast media can escalate rapidly, timely administration of emergency treatments usually ensures recovery without lasting effects.\n   - Counseling on future avoidance of similar agents will help prevent recurrence.",
+  "judge_evaluation": "1. **Score: 5**\n\n2. **Justification:**\n   The AI-generated diagnosis accurately identifies the patient’s condition as an anaphylactoid reaction to radiocontrast dye, likely related to her allergy to seafood. It describes the clinical presentation and the diagnostic basis effectively, including the history, physical examination, and investigational findings. The recommended treatment plan aligns perfectly with the ground truth, prescribing intramuscular epinephrine, along with corticosteroids and antihistamines, which are standard for managing severe anaphylactoid reactions.\n\n3. **Strengths of AI diagnosis:**\n   - The diagnosis correctly identifies the immediate allergic-type reaction following the administration of radiocontrast dye, utilizing history and clinical findings.\n   - Recognition of the potential link between seafood allergy and radiocontrast reaction was insightful.\n   - Comprehensive treatment recommendations that cover immediate and post-stabilization management.\n   - Clear emphasis on timely intervention and potential for favorable prognosis if managed promptly.\n\n4. **Weaknesses (if any):**\n   - The AI could elaborate on the mechanisms of potential cross-reactivity between seafood allergens and radiocontrast media for a deeper understanding.\n   - While the AI mentions counseling for future avoidance, more information on alternative imaging modalities that could be considered might strengthen the recommendation section.\n\nOverall, the AI-generated diagnosis and treatment plan are complete and sufficiently detailed, accurately reflecting standard medical practices for this clinical scenario.",
+  "token_usage": {
+    "hypothesis": 397,
+    "test_chooser": 871,
+    "final_diagnosis": 776,
+    "judge": 917,
+    "total": 2961
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 45-year-old woman with suspected colon cancer and seafood allergy presents with acute dyspnea, itching, and hypotension following contrast administration.",
+          "A 45-year-old woman, suspected of having colon cancer, is advised to undergo a contrast-CT scan of the abdomen.",
+          "After tests confirm normal renal function, she is taken to the CT scan room where radiocontrast dye is injected intravenously and a CT scan of her abdomen is conducted."
+        ],
+        "hypothesis_snippets": [
+          "Her known seafood allergy may be associated with an increased risk of contrast-induced allergic reactions.",
+          "- **Supporting Evidence:** While CIN typically presents as a deterioration in renal function, its link to contrast administration requires consideration."
+        ],
+        "test_chooser_snippets": [
+          "Serum Tryptase Test\n**Rationale:**  \n- **Purpose:** Serum tryptase is a specific marker for mast cell activation and is commonly elevated in systemic allergic reactions such as anaphylaxis.",
+          "- **Timing:** It should be measured ideally within 1-3 hours after the onset of anaphylactic symptoms."
+        ],
+        "final_diagnosis_snippets": [
+          "The patient is experiencing an anaphylactoid reaction to radiocontrast dye, likely related to her pre-existing allergy to seafood.",
+          "- CT provided confirmation of the absence of immediate contraindications (i.e., normal renal function)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 45-year-old woman with suspected colon cancer and seafood allergy presents with acute dyspnea, itching, and hypotension following contrast administration.",
+    "full_case_details": "A 45-year-old woman, suspected of having colon cancer, is advised to undergo a contrast-CT scan of the abdomen. She has no comorbidities and no significant past medical history. There is also no history of drug allergy. However, she reports that she is allergic to certain kinds of seafood. After tests confirm normal renal function, she is taken to the CT scan room where radiocontrast dye is injected intravenously and a CT scan of her abdomen is conducted. While being transferred to her ward, she develops generalized itching and urticarial rashes, with facial angioedema. She becomes dyspneic. Her pulse is 110/min, the blood pressure is 80/50 mm Hg, and the respirations are 30/min. Her upper and lower extremities are pink and warm.",
+    "ground_truth": "Intramuscular epinephrine (1:1000), followed by corticosteroids and antihistamines"
+  }
+}

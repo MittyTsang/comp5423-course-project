@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00275",
+  "timestamp": "2026-04-17T00:11:14.895870",
+  "source_case_file": "cases\\original_cases\\medqa_case_00275.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "改用azithromycin 10 mg/kg/day qd",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Viral Bronchitis  \n- Probability: 50%  \n- Supporting evidence: Common in children, presenting with fever, cough, and bilateral fine crackles; typically follows an upper respiratory infection.\n\n2) Pneumonia (likely viral or atypical bacterial)  \n- Probability: 30%  \n- Supporting evidence: Fever and cough for 3 days, bilateral crackles suggest lung parenchymal involvement; common pathogens in this age group include Mycoplasma pneumoniae and respiratory viruses.\n\n3) Asthma exacerbation with viral infection  \n- Probability: 15%  \n- Supporting evidence: Cough and bilateral crackles can be due to airway inflammation and mucus; fever can occur if triggered by viral infection; age group prone to asthma.\n\n2. Key Information Needed for Further Evaluation:  \n- Presence of dyspnea, tachypnea, or chest pain  \n- Oxygen saturation and vital signs  \n- Character and duration of cough (productive/non-productive)  \n- Presence of wheezing or prolonged expiration on auscultation  \n- Past medical history of asthma or atopy  \n- Exposure history (sick contacts, recent travel)  \n- Laboratory tests (CBC, CRP, chest X-ray)  \n- Response to initial symptomatic treatment",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, the following diagnostic tests are recommended:\n\n1. **Chest X-ray (CXR)**  \n   - **Rationale:** Helps to differentiate pneumonia from viral bronchitis or asthma exacerbation by identifying lung infiltrates/consolidation suggestive of bacterial or viral pneumonia; presence of hyperinflation or peribronchial thickening may support asthma.  \n   - **Cost-effectiveness:** Moderate cost; provides critical diagnostic information to guide treatment.\n\n2. **Complete Blood Count (CBC) with Differential**  \n   - **Rationale:** To assess for leukocytosis (suggestive of bacterial infection) vs. normal or lymphocytic predominance (viral infection); may also help identify eosinophilia if asthma is suspected.  \n   - **Cost-effectiveness:** Low cost; useful supportive evidence.\n\n3. **Pulse Oximetry**  \n   - **Rationale:** Non-invasive and immediate assessment of oxygenation status to evaluate severity and need for supplemental oxygen or hospitalization.  \n   - **Cost-effectiveness:** Very low cost; essential for clinical management.\n\n**Priority Ranking:**  \n1. Pulse Oximetry (immediate evaluation of severity)  \n2. Chest X-ray (key to distinguish pneumonia from bronchitis or asthma)  \n3. CBC with Differential (support diagnosis and guide treatment decisions)\n\nAdditional tests (e.g., CRP, Mycoplasma PCR) can be considered later based on initial test results and clinical progression.",
+  "final_diagnosis": "1. 最終診斷  \n肺炎，可能為典型或非典型細菌感染或病毒感染導致的間質性肺炎，抗生素治療後無明顯改善，須考慮非典型病原或病毒感染。\n\n2. 診斷依據  \n（1）病史：七歲男童發燒、咳嗽持續3天無改善，提示肺部感染可能；  \n（2）理學檢查：雙肺聽診有細囉音（fine crackles），暗示間質性或小氣道病變；  \n（3）影像學：胸部X光顯示雙側對稱性間質性浸潤，較符合間質性肺炎表現，非典型肺炎常見此影像特徵；  \n（4）治療反應：使用cefotaxime（三代頭孢菌素）3天，症狀無明顯改善，提示可能非典型細菌（如肺炎支原體、衣原體）或病毒感染。\n\n3. 疾病分期/嚴重度  \n目前患者無呼吸窘迫，活力良好，屬輕度至中度肺炎，尚未出現呼吸衰竭或重症徵象。\n\n4. 治療建議  \n（1）進一步檢驗：加做肺炎支原體及呼吸道病毒（流感病毒、副流感病毒、腺病毒）PCR檢測或血清抗體；  \n（2）調整抗生素：若非典型肺炎疑慮高，可加入大環內酯類抗生素（如紅黴素或阿奇霉素）或換用針對非典型病原的藥物；  \n（3）支持療法：多喝水、控制發燒、必要時使用止咳藥及氧氣支持（目前尚無缺氧）；  \n（4）密切監測病情：注意呼吸狀況變化，必要時重複影像學評估。\n\n5. 預後評估  \n肺炎兒童若及時適當治療，多數預後良好。此患者活力佳，無呼吸困難，短期內改善可能性大。若感染病原及治療對應恰當，通常1至2週內症狀會逐漸消退。需注意抗生素調整與感染控制，以避免病情惡化或併發症。\n\n總結：  \n本例為7歲男童發燒咳嗽3天，雙肺細囉音及對稱性間質性肺炎，使用第三代頭孢無效，考慮非典型病原感染，建議加做相關檢測並調整抗生素治療，臨床密切監測狀況以確保良好預後。",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis is comprehensive and aligns well with the ground truth recommendation to switch to azithromycin at 10 mg/kg/day once daily. The clinical reasoning appropriately considers the differential diagnosis of typical versus atypical or viral pneumonia, supported by history, physical exam, imaging, and therapeutic response. The AI emphasizes the ineffectiveness of cefotaxime (a third-generation cephalosporin), correctly identifies suspicion for atypical pathogens, suggests appropriate diagnostic tests (PCR and serology), advocates for macrolide therapy (including azithromycin), and includes supportive care and monitoring. The prognosis and staging are realistic and evidence-based. The diagnostic approach and treatment considerations are both precise and clinically sound.\n\n3. Strengths of AI diagnosis:  \n- Thorough integration of clinical, imaging, and treatment response data to form a well-founded diagnosis.  \n- Clear differentiation between typical and atypical/viral pathogens, with proper emphasis on the latter due to poor cephalosporin response.  \n- Specific and practical treatment recommendations consistent with accepted pediatric pneumonia guidelines, including macrolide use.  \n- Comprehensive management plan including diagnostics, treatment, supportive care, and monitoring.  \n- Appropriate staging and prognosis discussion reflecting current standards.\n\n4. Weaknesses (if any):  \n- None clinically significant noted; the AI response is detailed and appropriate. Minor stylistic improvements (e.g., streamlining redundancy) could be made but do not affect diagnostic accuracy.",
+  "token_usage": {
+    "hypothesis": 367,
+    "test_chooser": 663,
+    "final_diagnosis": 872,
+    "judge": 1101,
+    "total": 3003
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "1) Viral Bronchitis  \n- Probability: 50%  \n- Supporting evidence: Common in children, presenting with fever, cough, and bilateral fine crackles; typically follows an upper respiratory infection.",
+          "2) Pneumonia (likely viral or atypical bacterial)  \n- Probability: 30%  \n- Supporting evidence: Fever and cough for 3 days, bilateral crackles suggest lung parenchymal involvement; common pathogens in this age group include Mycoplasma pneumoniae and respiratory viruses."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** Helps to differentiate pneumonia from viral bronchitis or asthma exacerbation by identifying lung infiltrates/consolidation suggestive of bacterial or viral pneumonia; presence of hyperinflation or peribronchial thickening may support asthma.",
+          "- **Cost-effectiveness:** Moderate cost; provides critical diagnostic information to guide treatment."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Presence of dyspnea, tachypnea, or chest pain  \n- Oxygen saturation and vital signs  \n- Character and duration of cough (productive/non-productive)  \n- Presence of wheezing or prolonged expiration on auscultation  \n- Past medical history of asthma or atopy  \n- Exposure history (sick contacts, recent travel)  \n- Laboratory tests (CBC, CRP, chest X-ray)  \n- Response to initial symptomatic treatment"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray (CXR)**",
+          "Chest X-ray (key to distinguish pneumonia from bronchitis or asthma)  \n3."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "7歲男童發燒、咳嗽3天，肺部聽診兩側有細囉音。",
+    "full_case_details": "7歲男童發燒、咳嗽3天，肺部聽診兩側有細囉音（fine crackles），經使用cefotaxime 150 mg/kg/day q6h治療3天之後，發燒持續存在，但該男童活力良好，無呼吸窘迫，胸部X光片呈對稱性間質性浸潤。",
+    "ground_truth": "改用azithromycin 10 mg/kg/day qd"
+  }
+}

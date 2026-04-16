@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00103",
+  "timestamp": "2026-04-17T00:06:17.715701",
+  "source_case_file": "cases\\original_cases\\medqa_case_00103.json",
+  "model": "gpt-4.1",
+  "ground_truth": "Recent myocardial infarction within the last 3 months",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Acute Ischemic Stroke (Middle Cerebral Artery territory)**\n   - **Probability:** 75%\n   - **Supporting Evidence:** Sudden onset of focal neurological deficits (left-sided weakness, facial deviation, slurred speech), age >65, highly suggestive of an acute cerebrovascular event.\n\n2. **Intracerebral Hemorrhage**\n   - **Probability:** 15%\n   - **Supporting Evidence:** Acute focal neurological deficits; more common in the elderly, especially with hypertension, but less likely without reported headache, altered consciousness, or vomiting.\n\n3. **Seizure with Post-ictal Todd's Paralysis**\n   - **Probability:** 5%\n   - **Supporting Evidence:** Can present with acute weakness and speech disturbance post-seizure, but no mention of witnessed seizure activity or post-ictal confusion.\n\n---\n\n**Key Information Needed for Further Evaluation:**\n- Time of last known normal (exact onset)\n- Risk factors: atrial fibrillation, hypertension, diabetes, hyperlipidemia, prior stroke/TIA\n- Use of anticoagulants or antiplatelets\n- Blood pressure, heart rate, and rhythm on arrival\n- Presence of headache, vomiting, or altered level of consciousness\n- Witnessed seizure activity or incontinence\n- Immediate non-contrast head CT findings\n- Blood glucose level\n\n*Rapid neuroimaging is critical to distinguish ischemic from hemorrhagic stroke and to guide management.*",
+  "test_chooser_result": "Certainly, here’s the **Test-Chooser** approach for this case:\n\n---\n\n### 1. **Non-Contrast Head CT (NCCT) or MRI**\n**Priority:** ★★★ (Highest)  \n**Rationale:**  \n- **Essential to distinguish between ischemic and hemorrhagic stroke.**\n- **Immediate** (should be done ASAP) to decide on eligibility for thrombolytic therapy (contraindicated in hemorrhage).\n- Can also detect other causes (mass, large infarct, etc.).\n- Cost-effective as it directs urgent management.\n- **Recommended as first-line neuroimaging test in all possible acute strokes.**\n\n---\n\n### 2. **Capillary Blood Glucose (Bedside)**\n**Priority:** ★★★ (Highest; alongside neuroimaging)  \n**Rationale:**  \n- Hypo- or hyperglycemia can mimic acute stroke.\n- Fingerstick test is **rapid, cheap, and mandatory** in all suspected acute focal neurological presentations.\n- Excludes treatable and common stroke mimics.\n\n---\n\n### 3. **Electrocardiogram (ECG)**\n**Priority:** ★★☆ (High, but immediate imaging comes first)  \n**Rationale:**  \n- Identifies atrial fibrillation or acute myocardial events as possible sources of emboli.\n- Fast, non-invasive, inexpensive.\n- Results help risk stratify and guide secondary prevention.\n\n---\n\n### Summary Table\n\n| Rank | Test                       | Rationale                                                 | Notes               |\n|------|----------------------------|-----------------------------------------------------------|---------------------|\n| 1    | Non-contrast head CT/MRI   | Rule out hemorrhage; allows acute stroke treatment        | Do **immediately**  |\n| 1    | Capillary blood glucose     | Rule out hypoglycemia as stroke mimic                     | Do **immediately**  |\n| 2    | ECG                        | Detect atrial fibrillation/myocardial ischemia             | After imaging/glucose|\n\n---\n\n#### Additional (but secondary, after above tests):\n- **CBC, PT/INR, aPTT:** Before thrombolysis.\n- **Electrolytes, Renal function:** Prior to contrast/nephrotoxic therapies.\n- **Troponin:** Cardiac risk.\n\n---\n\n**If only 2 tests are to be prioritized:**  \n1. Non-contrast head CT/MRI  \n2. Capillary blood glucose\n\n**If 3 tests:**  \nAdd: ECG\n\n---\n\n**Cost-Effectiveness:**  \n- All are guideline-mandated, quick, relatively low cost compared to the clinical value for diagnosis and treatment guidance.\n\n---\n\n**In summary:**  \n**Immediate non-contrast head CT (or MRI if available), bedside glucose, and ECG are your top, most valuable diagnostic tests in this case.**",
+  "final_diagnosis": "**1. Final Diagnosis:**  \nAcute ischemic stroke (right middle cerebral artery territory) secondary to cardioembolism from atrial fibrillation in a patient with multiple vascular risk factors.\n\n---\n\n**2. Diagnostic Basis:**\n\n- **History:**\n  - Sudden onset (1 hour duration) of left-sided weakness, facial deviation, and slurred speech, noted by wife.\n  - No fever, loss of consciousness, trauma, or seizure.\n  - Past medical history: Diabetes, hypertension, hyperlipidemia, coronary artery disease (recent MI), chronic kidney disease, atrial fibrillation (newly discovered on ECG).\n\n- **Physical Examination:**\n  - Hemiparesis (left-sided weakness, decreased muscle strength in both upper and lower limbs, consistent with acute neurological deficit).\n  - Forehead sparing left-sided facial weakness (indicating an upper motor neuron lesion, localizing to contralateral cortex).\n  - Dysarthria.\n  - Vital signs: BP 175/95 mmHg, HR 121/min (irregularly irregular, AF).\n\n- **Investigations:**\n  - ECG: Atrial fibrillation (significant cardioembolic stroke risk).\n  - Non-contrast Head CT: Hypodense area in the right parietal cortex (early ischemia), no hemorrhage.\n  - No contraindications to thrombolysis/anticoagulation reported but renal impairment must be considered.\n\n---\n\n**3. Disease Staging/Severity:**\n\n- **Severity:** Acute ischemic stroke, right hemisphere, disabling (hemiparesis, facial weakness, speech involvement).\n- **Time since onset:** ~1 hour (\"last known well\" <4.5h, candidate for reperfusion therapy).\n- **Functional impairment:** Moderate-to-severe based on physical findings (exact NIHSS not provided but likely moderate).\n\n---\n\n**4. Treatment Recommendations (Brief):**\n\n**Acute Management:**\n- **Thrombolysis** (IV alteplase/tPA): If no contraindications (check for bleeding risk, BP control, glucose, timing, recent surgery/MI), consider for eligible patients within 4.5 hours of onset. CKD increases risk, monitor closely and adjust dosing as needed.\n- **Blood Pressure:** Lower to <185/110 mmHg prior to tPA (e.g., with IV labetalol or nicardipine).\n- **Antiplatelet Therapy:** If not a candidate for tPA or after 24h post-tPA, start/continue aspirin.\n- **Cardiac Monitoring:** Address new-onset atrial fibrillation.\n- **Anticoagulation:** Long-term anticoagulation for AF after hemorrhagic stroke is ruled out, but delay if tPA given (typically 7–14 days), considering recent MI and CKD.\n- **Statin therapy:** Continue/optimize.\n- **Supportive Care:** Maintain euglycemia, oxygenation, prevent aspiration, DVT prophylaxis, early physical/rehab therapy.\n- **Secondary Prevention:** Aggressive vascular risk factor control.\n\n**Consult Neurology and Stroke Team Expeditiously**\n\n---\n\n**5. Prognosis Assessment:**\n\n- **Short-term:** Moderate to severe disability risk due to hemiparesis and speech difficulties. Early reperfusion may improve outcomes.\n- **Long-term:** High risk for recurrent stroke, given atrial fibrillation and multiple comorbidities. Risk of mortality and morbidity is elevated, but some functional recovery possible with rehabilitation.\n- **Complications:** Increased risk due to CKD (e.g., bleeding, limited choice of anticoagulants), post-stroke disability, aspiration, and infections.\n- **Overall prognosis:** Guarded; depends on response to acute therapy and post-stroke rehabilitation, but risk for significant functional impairment remains high given age, comorbidities, and presentation severity.\n\n---\n\n**Summary:**  \nThis is an acute, disabling right MCA territory ischemic stroke secondary to cardioembolism (atrial fibrillation), presenting within the window for acute thrombolytic therapy. Immediate evaluation for reperfusion (thrombolysis or endovascular approach if large vessel occlusion suspected) is warranted, concurrent with aggressive supportive and secondary preventive measures. Prognosis is guarded due to age, comorbidities, and stroke severity.",
+  "judge_evaluation": "1. **Score:** 2 – Wrong diagnostic direction\n\n2. **Justification:**  \nThe AI-generated diagnosis focuses on an **acute ischemic stroke** (right MCA territory) secondary to cardioembolism from atrial fibrillation. While the case provides a thorough, detailed stroke workup and management plan, the **ground truth diagnosis is “recent myocardial infarction within the last 3 months.”** The AI only briefly mentions a history of recent MI (as a comorbidity) but does not center the diagnostic reasoning on the recent MI, its clinical consequences, or its acute management and implications. Therefore, the main direction of the AI diagnosis does not match the ground truth diagnosis.\n\n3. **Strengths of AI Diagnosis:**\n- The differential diagnosis and acute management of stroke are comprehensive, accurate, and high-quality.\n- Well-structured reasoning, integrating risk factors (atrial fibrillation, vascular risk, CKD, recent MI).\n- Recognizes recent MI as a past medical history, appropriately factoring it into stroke and anticoagulation risk.\n- Thorough assessment of eligibility and precautions regarding thrombolysis and anticoagulation.\n\n4. **Weaknesses:**\n- **Diagnostic Focus is Misplaced:** The AI’s primary diagnosis is **acute ischemic stroke**, not “recent myocardial infarction within the last 3 months,” which is the required ground truth diagnosis for this review. The recent MI is mentioned as an associated comorbidity but is not the diagnosis being formulated, evaluated, or staged.\n- **Does Not Address MI-specific Management:** No discussion or evaluation of acute MI management, timing, staging (e.g., STEMI/NSTEMI, revascularization, complications like heart failure or arrhythmia related to MI).\n- **Fails to Link Stroke as a Direct Sequela of MI:** No explicit connection is drawn between the stroke and a potential recent MI complication (e.g., mural thrombus embolization), although it does associate the stroke with atrial fibrillation.\n- **Evaluation Not Centered on “Recent MI”:** The diagnostic evaluation, treatment, and prognostic assessment do not address the implications, management, or staging of a recent MI.\n\n**Summary:**  \nWhile medically rigorous in its assessment and correct regarding acute stroke, the AI diagnosis does **not address the ground truth**, **i.e., recent myocardial infarction within the last 3 months** as the central diagnosis. This represents a **major directional error, warranting a score of 2.**",
+  "token_usage": {
+    "hypothesis": 411,
+    "test_chooser": 976,
+    "final_diagnosis": 1235,
+    "judge": 1509,
+    "total": 4131
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "An urgent head CT shows a hypodense area in the right parietal cortex with no indication of hemorrhage."
+        ],
+        "hypothesis_snippets": [
+          "**Seizure with Post-ictal Todd's Paralysis**",
+          "- **Supporting Evidence:** Can present with acute weakness and speech disturbance post-seizure, but no mention of witnessed seizure activity or post-ictal confusion."
+        ],
+        "test_chooser_snippets": [
+          "**Non-Contrast Head CT (NCCT) or MRI**\n**Priority:** ★★★ (Highest)  \n**Rationale:**  \n- **Essential to distinguish between ischemic and hemorrhagic stroke.**\n- **Immediate** (should be done ASAP) to decide on eligibility for thrombolytic therapy (contraindicated in hemorrhage).",
+          "- Can also detect other causes (mass, large infarct, etc.)."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:**  \nAcute ischemic stroke (right middle cerebral artery territory) secondary to cardioembolism from atrial fibrillation in a patient with multiple vascular risk factors.",
+          "- Non-contrast Head CT: Hypodense area in the right parietal cortex (early ischemia), no hemorrhage."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 74-year-old man presents with acute left-sided weakness, facial deviation, and slurred speech of one hour duration.",
+    "full_case_details": "A 74-year-old man is rushed to the emergency department with left-sided weakness, facial deviation, and slurred speech. His wife first noticed these changes about an hour ago. The patient is having difficulty communicating. He can answer questions by nodding his head, and his wife is providing detailed information. He denies fever, loss of consciousness, head injury, bleeding, or seizures. Past medical history is significant for diabetes mellitus, hypertension, hyperlipidemia, ischemic heart disease, chronic kidney disease, and osteoarthritis. He had a heart attack 6 weeks ago. Baseline creatinine is 2.5 mg/dL, and he is not on hemodialysis. Medications include aspirin, clopidogrel, metoprolol, ramipril, rosuvastatin, and insulin detemir. Blood pressure is 175/95 mm Hg and the heart rate is 121/min. Muscle strength is decreased in both the upper and lower extremities on the left-side. A forehead sparing left sided facial weakness is also appreciated. An ECG reveals atrial fibrillation. An urgent head CT shows a hypodense area in the right parietal cortex with no indication of hemorrhage.",
+    "ground_truth": "Recent myocardial infarction within the last 3 months"
+  }
+}

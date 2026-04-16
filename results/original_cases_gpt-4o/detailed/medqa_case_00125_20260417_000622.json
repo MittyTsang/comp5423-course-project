@@ -1,0 +1,75 @@
+{
+  "case_id": "medqa_case_00125",
+  "timestamp": "2026-04-17T00:06:01.480347",
+  "source_case_file": "cases\\original_cases\\medqa_case_00125.json",
+  "model": "gpt-4o",
+  "ground_truth": "Pill-induced esophagitis",
+  "hypothesis_result": "1. **Acute Pericarditis**\n   - **Probability Estimate**: 40%\n   - **Supporting Evidence**: Systemic lupus erythematosus (SLE) is a known risk factor for pericarditis. The sudden-onset chest pain is also consistent with pericarditis, which can be exacerbated by lying down and relieved by sitting up or leaning forward.\n\n2. **Myocardial Infarction (MI)**\n   - **Probability Estimate**: 35%\n   - **Supporting Evidence**: Although less common in a young woman, SLE patients have a higher risk of cardiovascular disease. The sudden onset of chest pain, especially if exertional, can indicate an MI. Further evaluation is needed to rule this out.\n\n3. **Pulmonary Embolism (PE)**\n   - **Probability Estimate**: 25%\n   - **Supporting Evidence**: SLE increases the risk of thromboembolic events. Sudden-onset chest pain could suggest PE. Look for associated symptoms such as shortness of breath or hemoptysis.\n\n**Key Information Needed for Further Evaluation**:\n- Detailed pain characteristics: location, radiation, severity, aggravating and relieving factors\n- Presence of associated symptoms: dyspnea, fever, palpitations, cough, hemoptysis, syncope\n- Vital signs and physical examination findings, including heart sounds (e.g., pericardial friction rub) and lung examination\n- Electrocardiogram (ECG) results\n- Laboratory tests: cardiac enzymes, complete blood count, D-dimer\n- Imaging: chest X-ray, echocardiogram, possibly CT pulmonary angiography if PE is suspected",
+  "test_chooser_result": "In prioritizing diagnostic tests for this case, it's crucial to address the most probable and high-risk conditions first, balancing the need for prompt diagnosis with cost-effectiveness. Based on the information provided, I would recommend the following tests:\n\n1. **Electrocardiogram (ECG)**\n   - **Rationale**: An ECG is an essential initial test for evaluating chest pain. It can help identify changes indicative of acute pericarditis (such as diffuse ST-segment elevations and PR segment depression) and myocardial infarction (such as localized ST-segment elevation, T-wave inversions, or Q waves). It is a quick, non-invasive, and relatively inexpensive test that provides critical information in differentiating these conditions.\n   - **Priority Ranking**: 1\n\n2. **Cardiac Enzymes (Troponin I or T)**\n   - **Rationale**: Measuring cardiac enzymes is crucial for assessing myocardial infarction, as elevated levels indicate myocardial injury or infarction. In the context of SLE, where there's an increased cardiovascular risk, ruling out MI is essential, especially given the chest pain presentation.\n   - **Priority Ranking**: 2\n\n3. **Echocardiogram**\n   - **Rationale**: An echocardiogram will help assess for pericardial effusion and other pericarditis indicators, as well as evaluate cardiac function and structure. It can also provide indirect evidence of a myocardial infarction and evaluate complications such as wall motion abnormalities. This non-invasive test provides valuable insights into both pericarditis and MI.\n   - **Priority Ranking**: 3\n\nThese tests provide a comprehensive initial assessment for the most likely conditions while considering the patient's known risk factors and history. Depending on the findings from these evaluations, further testing, such as a D-dimer or CT pulmonary angiography, may be considered if pulmonary embolism becomes a higher suspicion based on symptomatology and initial test results.",
+  "final_diagnosis": "**1. Final Diagnosis:**\nEsophageal involvement related to systemic lupus erythematosus (SLE), potentially esophagitis or esophageal dysmotility.\n\n**2. Diagnostic Basis:**\n- **History:**\n  - The patient presents with sudden-onset constant chest pain, which is atypical and potentially related to non-cardiac causes given her systemic lupus erythematosus (SLE).\n  - SLE can involve the gastrointestinal tract, including the esophagus, leading to symptoms like dysphagia or esophagitis.\n  - No history of similar episodes, ruling out recurrent cardiac etiologies.\n  - Current medications suggest management of osteoporosis and autoimmune disease, but do not directly address esophageal conditions.\n\n- **Physical Examination:**\n  - Normal vital signs and systemic examination suggest stable condition without acute distress in cardiac or pulmonary systems.\n\n- **Investigations:**\n  - Normal ECG indicates the chest pain is unlikely to be cardiac in nature.\n  - CT scan revealing esophageal thickening suggests esophageal involvement.\n  - Together with the history of SLE, this indicates likely esophageal pathology possibly due to inflammation or dysmotility.\n\n**3. Disease Staging/Severity:**\n- The specific esophageal involvement is not staged, but it is consistent with a complication of SLE without acute major organ involvement.\n- Severity in this case is determined by symptom management rather than traditional staging, primarily the presence of constant chest pain.\n\n**4. Treatment Recommendations:**\n- Initiate proton pump inhibitor (PPI) therapy if esophagitis is suspected.\n- Consider medications for esophageal motility if dysmotility is suggested upon further investigation (e.g., prokinetic agents).\n- Optimize control of underlying SLE with reassessment of current medications.\n- Lifestyle modifications, such as dietary adjustments in case of esophageal dysmotility.\n- Close follow-up and potentially further imaging or endoscopy to evaluate the esophagus if symptoms persist.\n\n**5. Prognosis Assessment:**\n- Prognosis is generally favorable if this is isolated esophageal involvement related to SLE; however, recurrence can occur, and symptom management is crucial.\n- Long-term outlook generally depends on the control of systemic lupus erythematosus, as extensive organ involvement can affect prognosis significantly.\n- Monitoring for additional complications or recurrence of symptoms is important to ensure proper management.",
+  "judge_evaluation": "1. **Score: 2**\n\n2. **Justification:**\n   The AI-generated diagnosis primarily focuses on esophageal involvement linked to systemic lupus erythematosus (SLE) and esophageal dysmotility or esophagitis. It neglects the pill-induced esophagitis, the proven ground truth diagnosis, which is a specific condition resulting from the direct irritating effect of medications on the esophageal mucosa, particularly when pills are taken with insufficient water or before lying down. This mechanism and typical presentation is not adequately evaluated in the AI diagnosis.\n\n3. **Strengths of AI Diagnosis:**\n   - The diagnosis takes into account the patient's systemic lupus erythematosus and its potential esophageal complications.\n   - It logically assesses non-cardiac causes of the patient’s chest pain given the normal ECG results.\n   - Recognizes esophageal thickening seen on CT and considers its significance in relation to SLE.\n   - Suggests a comprehensive management plan by addressing potential esophagitis and esophageal dysmotility through PPIs and prokinetic agents.\n\n4. **Weaknesses:**\n   - The AI diagnosis overlooks pill-induced esophagitis, which is the true cause of the symptoms. This condition is often tied to recent medication history and the manner in which medications are taken, aspects possibly not given enough attention.\n   - Assumes the esophageal involvement is related to SLE without definitive evidence or correlation from the data provided, as it could have been coincidental given the symptomatic presentation.\n   - Fails to highlight a specific correlation between recent medication intake and symptom onset, crucial to identifying pill-induced esophagitis.\n   - Suggests management strategies for conditions that are not confirmed (e.g., esophageal dysmotility without thorough diagnostic clarity) and lacks focus on simple causative factors like medication administration habits.",
+  "token_usage": {
+    "hypothesis": 459,
+    "test_chooser": 855,
+    "final_diagnosis": 765,
+    "judge": 979,
+    "total": 3058
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The electrocardiogram (ECG) shows no abnormalities.",
+          "Computed tomography (CT) scan of the chest shows esophageal thickening near the mid-portion"
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence**: Systemic lupus erythematosus (SLE) is a known risk factor for pericarditis.",
+          "**Myocardial Infarction (MI)**"
+        ],
+        "test_chooser_snippets": [
+          "In prioritizing diagnostic tests for this case, it's crucial to address the most probable and high-risk conditions first, balancing the need for prompt diagnosis with cost-effectiveness.",
+          "**Electrocardiogram (ECG)**"
+        ],
+        "final_diagnosis_snippets": [
+          "- SLE can involve the gastrointestinal tract, including the esophagus, leading to symptoms like dysphagia or esophagitis.",
+          "- Current medications suggest management of osteoporosis and autoimmune disease, but do not directly address esophageal conditions."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Key Information Needed for Further Evaluation**:\n- Detailed pain characteristics: location, radiation, severity, aggravating and relieving factors\n- Presence of associated symptoms: dyspnea, fever, palpitations, cough, hemoptysis, syncope\n- Vital signs and physical examination findings, including heart sounds (e.g., pericardial friction rub) and lung examination\n- Electrocardiogram (ECG) results\n- Laboratory tests: cardiac enzymes, complete blood count, D-dimer\n- Imaging: chest X-ray, echocardiogram, possibly CT pulmonary angiography if PE is suspected"
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old woman presents with sudden-onset constant chest pain starting at 3 AM, with a history of systemic lupus erythematosus.",
+    "full_case_details": "A 32-year-old woman is brought into the emergency department at 5 AM because of chest pain that woke her up at 3 AM. The pain is constant and has not decreased in intensity during this time. She has no history of any similar episodes. She has systemic lupus erythematosus without major organ involvement. She takes prednisone, calcium, alendronate, and hydroxychloroquine. The blood pressure is 120/75 mm Hg, pulse is 85/min, respirations are 19/min, and the temperature is 36.5°C (97.7°F). An examination of the chest including the heart and lungs shows no abnormalities. The electrocardiogram (ECG) shows no abnormalities. Computed tomography (CT) scan of the chest shows esophageal thickening near the mid-portion",
+    "ground_truth": "Pill-induced esophagitis"
+  }
+}

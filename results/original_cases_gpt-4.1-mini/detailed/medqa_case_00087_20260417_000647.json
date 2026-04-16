@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00087",
+  "timestamp": "2026-04-17T00:06:08.062635",
+  "source_case_file": "cases\\original_cases\\medqa_case_00087.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Prostaglandin E2",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n- Persistent Pulmonary Hypertension of the Newborn (PPHN)\n  - Probability: 40%\n  - Supporting Evidence: Newborn presenting with cyanosis and respiratory distress within the first hours of life; bluish skin suggests hypoxemia; PPHN commonly manifests with right-to-left shunting leading to cyanosis.\n\n- Neonatal Respiratory Distress Syndrome (RDS)\n  - Probability: 30%\n  - Supporting Evidence: Respiratory difficulty in a newborn is classic; although more common in preterm infants, it can occur in term infants with surfactant deficiency or delayed adaptation; hypoxemia causes cyanosis.\n\n- Congenital Heart Disease (e.g., Transposition of the Great Arteries)\n  - Probability: 20%\n  - Supporting Evidence: Critical congenital heart lesions often present with cyanosis within hours after birth due to mixing of oxygenated and deoxygenated blood; respiratory distress can be present.\n\n2. Key Information Needed:\n\n- Gestational age and birth history (term vs. preterm, complications)\n- Response to oxygen therapy (improves cyanosis or not)\n- Prenatal history and any known congenital anomalies\n- Physical exam details including heart murmurs, pulses, pre- and post-ductal oxygen saturation comparisons\n- Chest X-ray findings\n- Echocardiogram results to evaluate for structural heart defects or pulmonary hypertension\n- Blood gases to assess oxygenation and acid-base status",
+  "test_chooser_result": "Recommended Diagnostic Tests for this 12-hour-old newborn with cyanosis and respiratory distress:\n\n1. **Pre- and Post-Ductal Pulse Oximetry**\n   - **Rationale:** Non-invasive, bedside test comparing oxygen saturation in the right hand (pre-ductal) vs. either foot (post-ductal). A significant difference suggests right-to-left shunting through the ductus arteriosus, which is characteristic of PPHN or certain cyanotic congenital heart diseases (CHD) such as Transposition of the Great Arteries. Helps distinguish cardiac vs. pulmonary causes and guides urgency of further testing.\n   - **Cost-effectiveness:** Very low cost; quick and informative initial screening.\n   - **Priority:** 1 (highest priority)\n\n2. **Chest X-Ray (CXR)**\n   - **Rationale:** Helps assess lung parenchyma for features consistent with Neonatal Respiratory Distress Syndrome (e.g., ground-glass appearance, low lung volumes), or shows heart size and pulmonary vascularity suggestive of structural heart disease or PPHN. Can also help exclude pneumonia or other pulmonary conditions.\n   - **Cost-effectiveness:** Moderate cost; widely available; provides important visual clues.\n   - **Priority:** 2\n\n3. **Echocardiogram (Cardiac Ultrasound)**\n   - **Rationale:** Definitive test to evaluate for congenital heart defects (e.g., Transposition of the Great Arteries), and to directly assess pulmonary artery pressures and ductal shunting characteristic of PPHN. Can differentiate cardiac from pulmonary causes of cyanosis, guiding management decisions.\n   - **Cost-effectiveness:** Higher cost; requires trained personnel/equipment; nonetheless, essential for diagnosis and treatment planning.\n   - **Priority:** 3\n\n---\n\n**Summary Priority Ranking:**\n\n| Rank | Test                      | Reason                                         |\n|-------|--------------------------|------------------------------------------------|\n| 1     | Pre- and Post-Ductal Pulse Oximetry | Initial quick screen for shunt and cyanosis source |\n| 2     | Chest X-Ray              | Evaluate lung pathology and heart size/pulmonary vascularity |\n| 3     | Echocardiogram            | Definitive diagnosis of heart defects and pulmonary pressures |\n\n---\n\nThis sequence balances cost, non-invasiveness, and diagnostic yield to rapidly narrow differential and guide urgent management. Additional testing (arterial blood gas, labs) can be done subsequently as needed.",
+  "final_diagnosis": "1. Final Diagnosis:  \nTransposition of the Great Arteries (TGA)\n\n2. Diagnostic Basis:  \n- History:  \n  - Newborn, 12 hours old, difficulty breathing (respiratory distress) and cyanosis (bluish skin).  \n  - Unremarkable birth history but maternal diabetes is a risk factor for congenital heart defects.  \n- Physical Examination:  \n  - Single loud second heart sound (S2), indicative of the aortic valve closure rather than the pulmonary valve and consistent with transposed great arteries.  \n  - Cyanosis despite oxygen administration suggests a ductus-dependent congenital heart disease.  \n- Investigations:  \n  - Chest X-ray shows an \"egg-shaped\" or \"egg on a string\" cardiac silhouette, characteristic of TGA, due to the narrow superior mediastinum and an abnormal spatial relationship of great vessels.  \n  - Additional supporting tests (not provided but typically done): Echocardiography confirms the diagnosis by showing the aorta arising from the right ventricle and the pulmonary artery arising from the left ventricle.\n\n3. Disease Staging/Severity:  \n- Severe cyanosis in the newborn period indicates critical TGA, usually ductus-dependent for systemic or pulmonary blood flow. Immediate intervention is necessary to maintain adequate oxygenation.  \n- The severity is defined clinically by cyanosis and heart failure signs, and anatomically by associated defects (e.g., presence or absence of ventricular septal defect or patent foramen ovale) which impact mixing of oxygenated and deoxygenated blood.\n\n4. Treatment Recommendations:  \n- Immediate management:  \n  - Start prostaglandin E1 infusion to maintain or reopen the ductus arteriosus and improve mixing of oxygenated and deoxygenated blood.  \n  - Perform Balloon Atrial Septostomy (Rashkind procedure) in the cardiac catheterization lab to enlarge the atrial septal defect and improve blood mixing.  \n  - Supportive care: Oxygen supplementation, respiratory support, correction of acidosis if present.  \n- Definitive treatment:  \n  - Surgical arterial switch operation (Jatene procedure), ideally performed within the first few weeks of life, to correct the anatomical transposition.\n\n5. Prognosis Assessment:  \n- Without surgical correction, TGA is uniformly fatal within the first year of life due to severe hypoxia.  \n- With early diagnosis, prompt stabilization, and timely arterial switch surgery, survival rates exceed 90%. Neurological outcomes depend on the duration of hypoxia before repair.  \n- Long-term prognosis is generally good with close follow-up; however, patients require lifelong cardiology monitoring for potential complications, including coronary artery issues and arrhythmias.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"Prostaglandin E2,\" which reflects a pharmacological agent or possibly a therapeutic measure, rather than a standalone diagnosis. The AI-generated diagnosis correctly identifies a clinical entity—Transposition of the Great Arteries (TGA)—which commonly requires prostaglandin E1 (not E2) for medical management. However, the question seems to set \"Prostaglandin E2\" as the ground truth diagnosis, which is a medication or treatment-related term, not a diagnosis per se. If the ground truth intends the diagnosis that indicates the use of prostaglandin E2, then the AI's diagnosis is a correct identification of the underlying condition needing such intervention.\n\nBut, prostaglandin E1 is the standard agent used in TGA to maintain ductal patency; prostaglandin E2 is not conventionally employed in this setting. If the ground truth \"Prostaglandin E2\" was meant to represent a diagnosis, that is inaccurate, since it's a drug. The AI diagnosis explicitly describes the cardiac anomaly responsible for symptoms and urgently indicates the need for prostaglandin E1 infusion as treatment.\n\nTherefore, the AI diagnosis is clinically accurate and complete for the given patient presentation, but its diagnosis does not correspond literally with the \"ground truth diagnosis,\" which is a pharmacological agent and is not an actual diagnosis.\n\n3. Strengths of AI diagnosis:  \n- Thorough and detailed diagnostic reasoning based on history, physical exam, and imaging features.  \n- Correct identification of TGA, a critical congenital heart defect requiring prostaglandin therapy.  \n- Clear explanation of disease severity, staging, treatment steps including both medical and surgical interventions.  \n- Accurate prognostic assessment with emphasis on timely repair and expected outcomes.  \n- Overall, medically sound and reflects current standard of care.\n\n4. Weaknesses:  \n- The AI references prostaglandin E1 as treatment, not prostaglandin E2 as in the ground truth, which is factually correct. However, this discrepancy suggests misunderstanding or ambiguity in the ground truth labeling.  \n- The \"diagnosis\" of prostaglandin E2 is a misnomer; prostaglandins are drugs, not diagnoses. The AI appropriately provides a diagnosis rather than a drug name.  \n- If the evaluation is strictly to match the ground truth term, this represents a mismatch in nomenclature rather than diagnostic accuracy.  \n- Minor: could clarify that prostaglandin E1—not E2—is standard for ductus arteriosus patency.\n\nSummary: The AI diagnosis is clinically correct but not aligned with the ground truth \"diagnosis\" which is actually a drug name and therefore conceptually incorrect as a diagnosis. Hence the low score reflects this fundamental discordance.",
+  "token_usage": {
+    "hypothesis": 391,
+    "test_chooser": 886,
+    "final_diagnosis": 712,
+    "judge": 1244,
+    "total": 3233
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The child is examined by the on-call physician, who detects a single loud S2."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Respiratory difficulty in a newborn is classic; although more common in preterm infants, it can occur in term infants with surfactant deficiency or delayed adaptation; hypoxemia causes cyanosis.",
+          "preterm, complications)\n- Response to oxygen therapy (improves cyanosis or not)\n- Prenatal history and any known congenital anomalies\n- Physical exam details including heart murmurs, pulses, pre- and post-ductal oxygen saturation comparisons\n- Chest X-ray findings\n- Echocardiogram results to evaluate for structural heart defects or pulmonary hypertension\n- Blood gases to assess oxygenation and acid-base status"
+        ],
+        "test_chooser_snippets": [
+          "**Pre- and Post-Ductal Pulse Oximetry**",
+          "- **Rationale:** Non-invasive, bedside test comparing oxygen saturation in the right hand (pre-ductal) vs."
+        ],
+        "final_diagnosis_snippets": [
+          "- Unremarkable birth history but maternal diabetes is a risk factor for congenital heart defects.",
+          "- Cyanosis despite oxygen administration suggests a ductus-dependent congenital heart disease."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The chest X-ray shows an 'egg-shaped' heart."
+        ],
+        "hypothesis_snippets": [
+          "preterm, complications)\n- Response to oxygen therapy (improves cyanosis or not)\n- Prenatal history and any known congenital anomalies\n- Physical exam details including heart murmurs, pulses, pre- and post-ductal oxygen saturation comparisons\n- Chest X-ray findings\n- Echocardiogram results to evaluate for structural heart defects or pulmonary hypertension\n- Blood gases to assess oxygenation and acid-base status"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-Ray (CXR)**",
+          "| Rank | Test                      | Reason                                         |\n|-------|--------------------------|------------------------------------------------|\n| 1     | Pre- and Post-Ductal Pulse Oximetry | Initial quick screen for shunt and cyanosis source |\n| 2     | Chest X-Ray              | Evaluate lung pathology and heart size/pulmonary vascularity |\n| 3     | Echocardiogram            | Definitive diagnosis of heart defects and pulmonary pressures |"
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray shows an \"egg-shaped\" or \"egg on a string\" cardiac silhouette, characteristic of TGA, due to the narrow superior mediastinum and an abnormal spatial relationship of great vessels."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 12-hour-old newborn presents with difficulty breathing and bluish skin appearance.",
+    "full_case_details": "A 12-hour-old newborn is found to have difficulty breathing and bluish skin appearance by the shift nurse. The birth was unremarkable and the mother is known to be diabetic. The child is examined by the on-call physician, who detects a single loud S2. The chest X-ray shows an 'egg-shaped' heart.",
+    "ground_truth": "Prostaglandin E2"
+  }
+}

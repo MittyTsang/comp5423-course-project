@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00068",
+  "timestamp": "2026-04-17T00:05:06.574426",
+  "source_case_file": "cases\\original_cases\\medqa_case_00068.json",
+  "model": "gpt-4o",
+  "ground_truth": "Exchange transfusion",
+  "hypothesis_result": "1. **Differential Diagnosis:**\n\n   A. **Acute Stroke (Ischemic)**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** Sudden onset of unilateral motor weakness (right hand and leg), commonly associated with a cerebrovascular event. Sudden neurological deficits are classic features of an ischemic stroke affecting the contralateral side.\n\n   B. **Multiple Sclerosis (MS)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** MS can present with neurological deficits and diffuse body pain. Although less acute than a stroke, in some cases, MS relapses can manifest rapidly. Age of patient falls within common onset for MS.\n\n   C. **Complex Regional Pain Syndrome (CRPS)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Severe body pain with possible motor weakness could be consistent with CRPS, particularly if there was prior trauma or immobilization. It's less likely given the acute nature of the motor symptoms without a known precipitating event.\n\n2. **Key Information Needed for Further Evaluation:**\n   - Detailed medical history including any potential recent head, neck, or limb trauma and chronic medical conditions.\n   - Family medical history, especially of neurological or vascular disorders.\n   - Timing and progression of symptoms: precise onset of weakness and pain.\n   - Assessment of additional neurological symptoms: speech, vision, gait, sensory changes, coordination.\n   - Recent work, associated stress, or lifestyle factors (e.g., changes in activity level, substance use).\n   - Imaging studies: MRI of the brain and spine, CT scan to rule out structural causes.\n   - Laboratory tests: CBC, electrolytes, markers of inflammation (ESR/CRP), and autoimmune screening.\n   - Complete neurological examination to assess the extent of motor and sensory involvement.",
+  "test_chooser_result": "In evaluating this case, it's crucial to prioritize diagnostic tests that can provide definitive information regarding acute neurological events, especially given the high probability of an ischemic stroke and other neurological concerns. Here are the recommended diagnostic tests, along with their rationale and priority ranking:\n\n1. **MRI of the Brain**\n   - **Rationale:** This test will help identify any acute ischemic changes or demyelinating lesions indicative of multiple sclerosis. MRI is sensitive in detecting ischemic strokes, MS plaques, and other brain pathologies. Given the sudden onset of right-side weakness, ruling out a stroke or identifying characteristic MS lesions is critical.\n   - **Priority Ranking:** **1** (Highest priority)\n   - **Cost-Effectiveness:** While more expensive than a CT scan, the MRI provides superior detail and can identify both acute strokes and MS lesions, making it highly valuable for simultaneous assessment of the two leading differential diagnoses.\n\n2. **CT Scan of the Brain**\n   - **Rationale:** This test is crucial for ruling out hemorrhagic stroke or other acute intracranial pathologies, particularly given the sudden onset of symptoms. A CT scan is rapid, widely available, and often the first imaging performed in suspected stroke cases.\n   - **Priority Ranking:** **2** (Second priority)\n   - **Cost-Effectiveness:** A CT scan is less expensive than an MRI and immediately accessible, providing quick information to either confirm or exclude intracerebral hemorrhage and guiding immediate management.\n\n3. **Complete Neurological Examination**\n   - **Rationale:** Although not a laboratory or imaging test, a thorough neurological exam can offer insights into the distribution and pattern of weakness, sensory changes, reflex abnormalities, and gait disturbances. It's essential for narrowing down the differential diagnosis based on clinical presentation.\n   - **Priority Ranking:** **3** (Third priority)\n   - **Cost-Effectiveness:** A neurological exam is a low-cost but high-yield procedure that can help accurately direct subsequent testing and intervention strategies.\n\nIn summary, begin with an MRI to capture detailed brain pathology for both stroke and MS, followed by a CT scan to rule out hemorrhagic stroke, and assess clinical presentation and symptoms through a comprehensive neurological examination. These steps will provide a robust foundation to accurately diagnose or rule out acute neurological conditions.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Stroke, likely ischemic, possibly due to embolic or thrombotic cause.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Sudden onset of right-sided weakness (right hand and right leg).\n     - Diffuse, severe body pain which has been experienced previously.\n     - Patient is an immigrant from South America, which may necessitate consideration of potential infectious or endemic diseases; however, symptoms are suggestive of a cerebrovascular event.\n   - **Physical Exam:**\n     - 2/5 strength in the right arm and leg indicating significant motor weakness, consistent with a neurological deficit.\n   - **Investigations:**\n     - CT of the head shows no bleeding, ruling out hemorrhagic stroke.\n     - These findings of no hemorrhage and sudden onset unilateral weakness are more indicative of an ischemic stroke.\n\n3. **Disease Staging/Severity:**\n   - Given the CT of the head shows no bleeding, but the patient has significant unilateral weakness, the patient may be experiencing an acute ischemic stroke in the left hemisphere affecting the motor cortex or pathways. The weakness is moderate, suggesting partial impairment.\n\n4. **Treatment Recommendations:**\n   - **Immediate Treatment:**\n     - If within the therapeutic window (typically <4.5 hours from symptom onset), administer intravenous thrombolysis with tissue plasminogen activator (tPA), provided no contraindications.\n     - Consideration for mechanical thrombectomy if there is large vessel occlusion and within appropriate time frame, depending on imaging findings like CT angiography.\n   - **Supportive Care:**\n     - Continuous monitoring for neurological changes.\n     - Maintain airway, breathing, and circulation.\n     - Initiate secondary stroke prevention with antiplatelets, statins, and possibly anticoagulants depending on etiology.\n   - **Physical Therapy:**\n     - Early involvement of physical and occupational therapy for rehabilitation of motor function.\n\n5. **Prognosis Assessment:**\n   - Prognosis depends on the rapidity of treatment initiation and the extent of the infarcted brain tissue. If treatment is commenced promptly and effectively, there is potential for significant recovery, though the patient may experience residual deficits necessitating rehabilitation.\n   - The presence of recurrent severe diffuse body pain could indicate a separate chronic condition which should be explored further, possibly contributing to the risk of additional vascular events.\n   - Close follow-up and possibly further imaging and laboratory tests to assess for underlying causes of embolism or thrombosis will be necessary to refine risk stratification and long-term management to prevent future strokes.",
+  "judge_evaluation": "1. **Score: 2**\n\n2. **Justification:**\n   The AI-generated diagnosis suggests ischemic stroke as the cause of the patient's symptoms, which is in the wrong diagnostic direction considering the ground truth diagnosis is exchange transfusion, indicating a situation likely related to severe anemia or a blood disorder like sickle cell disease. The AI diagnosis does not account for the systemic implications or the need for exchange transfusion in its differential.\n\n3. **Strengths of AI diagnosis:**\n   - The AI appropriately identifies signs indicative of a neurological deficit, such as unilateral weakness, and uses imaging data to rule out hemorrhagic stroke.\n   - The management suggestions for ischemic stroke, including thrombolysis and thrombectomy, are clinically sound if an ischemic stroke were occurring.\n\n4. **Weaknesses:**\n   - The AI fails to recognize the systemic nature of the symptoms, such as severe body pain and the implication of exchange transfusion.\n   - It does not consider hematological conditions like sickle cell disease, which can lead to ischemic events due to vaso-occlusive crises and may necessitate exchange transfusion for clinical stabilization.\n   - Limited cultural and geographical context analysis: Although noting the patient's immigrant status, it misses connecting these details to a possible condition prevalent in such populations, such as sickle cell anemia common in South American regions.",
+  "token_usage": {
+    "hypothesis": 473,
+    "test_chooser": 930,
+    "final_diagnosis": 777,
+    "judge": 920,
+    "total": 3100
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT of the head demonstrates no bleeding."
+        ],
+        "hypothesis_snippets": [
+          "Sudden neurological deficits are classic features of an ischemic stroke affecting the contralateral side.",
+          "- Recent work, associated stress, or lifestyle factors (e.g., changes in activity level, substance use)."
+        ],
+        "test_chooser_snippets": [
+          "MRI is sensitive in detecting ischemic strokes, MS plaques, and other brain pathologies.",
+          "Given the sudden onset of right-side weakness, ruling out a stroke or identifying characteristic MS lesions is critical."
+        ],
+        "final_diagnosis_snippets": [
+          "- Patient is an immigrant from South America, which may necessitate consideration of potential infectious or endemic diseases; however, symptoms are suggestive of a cerebrovascular event.",
+          "- CT of the head shows no bleeding, ruling out hemorrhagic stroke."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 33-year-old man presents with sudden onset right hand and right leg weakness and diffuse, severe body pain.",
+    "full_case_details": "A 33-year-old man presents to the emergency department with sudden onset right hand and right leg weakness. The patient was at home cleaning when his symptoms began. He also complains of diffuse and severe pain throughout his entire body which he states he has experienced before. The patient is an immigrant from South America, and his medical history is not known. His temperature is 98.9°F (37.2°C), blood pressure is 128/67 mmHg, pulse is 80/min, respirations are 16/min, and oxygen saturation is 99% on room air. CT of the head demonstrates no bleeding. Physical exam is notable for 2/5 strength in the patient's right arm and right leg.",
+    "ground_truth": "Exchange transfusion"
+  }
+}

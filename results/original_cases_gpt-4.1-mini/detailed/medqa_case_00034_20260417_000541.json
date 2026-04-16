@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00034",
+  "timestamp": "2026-04-17T00:04:57.250710",
+  "source_case_file": "cases\\original_cases\\medqa_case_00034.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Follow the instructions of the wife as the durable power of attorney and withdraw care",
+  "hypothesis_result": "1. Differential Diagnoses:\n\na) Hypertensive Intracerebral Hemorrhage  \n- Probability: 50%  \n- Supporting evidence: Advanced age, common cause of intracranial hemorrhage; often involves deep brain structures; history of hypertension frequently present in such patients.\n\nb) Hemorrhagic Transformation of Ischemic Stroke  \n- Probability: 30%  \n- Supporting evidence: Initial ischemic stroke followed by secondary bleeding; commonly occurs in large infarcts or with reperfusion therapies; consistent with presentation of stroke plus subsequent hemorrhage.\n\nc) Cerebral Amyloid Angiopathy (CAA)-related Hemorrhage  \n- Probability: 15%  \n- Supporting evidence: Age > 70; lobar hemorrhages typical; often linked with recurrent hemorrhages and cognitive decline; no clear hypertension history required.\n\n2. Key Information Needed for Further Evaluation:\n- Detailed past medical history including hypertension, anticoagulant or antiplatelet use  \n- Imaging characteristics (CT/MRI): location and pattern of hemorrhage, evidence of ischemic infarct  \n- Laboratory data: coagulation profile, platelet count  \n- History of recent thrombolytic or anticoagulant therapy  \n- Blood pressure measurements prior to and during hospitalization  \n- Any prior history of stroke or cognitive impairment",
+  "test_chooser_result": "Given the clinical scenario and differential, the goal is to identify the underlying cause of ICH (intracerebral hemorrhage) to guide management and secondary prevention.\n\n**Recommended Diagnostic Tests:**\n\n1. **Non-contrast Head CT Scan (initial and/or follow-up) or Brain MRI with Susceptibility Weighted Imaging (SWI) or Gradient Echo (GRE) sequences**  \n   - **Rationale:**  \n     - To precisely localize the hemorrhage (deep structures like basal ganglia for hypertensive hemorrhage vs. lobar for CAA).  \n     - To detect ischemic infarcts indicating hemorrhagic transformation.  \n     - SWI/GRE MRI sequences are sensitive to microbleeds characteristic of CAA.  \n     - Crucial to differentiate between hypertensive hemorrhage, CAA, and hemorrhagic transformation of stroke.  \n   - **Priority:** #1 (highest priority, directly characterizes brain pathology)\n\n2. **Laboratory Tests: Coagulation Profile (INR/PT, aPTT), Platelet Count**  \n   - **Rationale:**  \n     - To assess for coagulopathy which may suggest bleeding risk from anticoagulants or underlying hematologic abnormalities.  \n     - Identifies if anticoagulation contributed or if correction is needed.  \n     - Informs safety of interventions and prognosis.  \n   - **Priority:** #2\n\n3. **Detailed Medical History Review and Medication Reconciliation**  \n   - **Rationale:**  \n     - Though not a lab test, a thorough chart review or interview with family for hypertension history, anticoagulant/antiplatelet use, recent thrombolytic therapy, prior strokes, or cognitive decline is essential.  \n     - This background informs interpretation of imaging and laboratory data and guides treatment.  \n   - **Priority:** #3\n\n**Summary Priority Ranking:**\n\n| Rank | Test                        | Purpose                                  |  \n|-------|-----------------------------|------------------------------------------|  \n| 1     | Neuroimaging (Head CT/MRI)  | Localize hemorrhage type & ischemic changes |  \n| 2     | Coagulation profile + Platelets | Identify bleeding diathesis or drug effects |  \n| 3     | Medical history review       | Establish clinical context and risk factors |\n\nThis approach balances diagnostic yield with cost-effectiveness, beginning with imaging to confirm and characterize the hemorrhage, then assessing modifiable bleeding risks, and contextualizing with clinical history.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n- Intracerebral hemorrhage (ICH) with subsequent neurological deterioration and multiorgan failure including acute renal failure and septic shock.\n\n2. **Diagnostic Basis:**\n- **History:** 76-year-old male with an acute stroke event resulting in intracranial hemorrhage.\n- **Physical Examination:**\n  - At presentation: Non-responsive to verbal stimuli, withdrawal to pain only, no eye-opening.\n  - Vital signs on ICU day 2: Hypotension (BP 91/54 mmHg), tachycardia (pulse 120/min).\n- **Investigations:**\n  - Head CT showing intracranial hemorrhage.\n  - Clinical course showing deterioration with hypotension, tachycardia, and eventual renal failure suggestive of shock (likely septic or hemorrhagic).\n  - Requirement for intubation for airway protection indicates poor neurologic status.\n\n3. **Disease Staging/Severity:**\n- The patient has a severe intracerebral hemorrhage manifesting with coma (GCS likely ≤8 given no eye-opening and non-responsiveness).\n- Developed complications including septic shock and acute renal failure.\n- Overall, this represents a very severe neurological event with multiorgan failure.\n\n4. **Treatment Recommendations:**\n- Supportive intensive care including mechanical ventilation.\n- Aggressive management of intracranial pressure if elevated.\n- Hemodynamic support with fluids and vasopressors as needed.\n- Treatment of infections with appropriate antibiotics.\n- Renal supportive therapy, potentially renal replacement therapy if indicated.\n- Assessment for prognostication using neurological exams, imaging, and possibly electrophysiologic studies.\n- Discussions regarding goals of care and advanced directives given poor prognosis.\n- Given the documented durable power of attorney and the wife’s statement reflecting patient preferences favoring comfort care, palliative care consultation and potential withdrawal of life-sustaining therapies could be appropriate.\n\n5. **Prognosis Assessment:**\n- Prognosis is poor due to the combination of:\n  - Large intracranial hemorrhage with poor neurological status (coma without eye opening).\n  - Progressive hemodynamic instability and shock.\n  - Multiorgan failure including acute renal failure.\n- High likelihood of death or profound disability with little chance of meaningful neurological recovery.\n- Prognostic scales such as the ICH score (which includes level of consciousness, hematoma volume, intraventricular hemorrhage, age, and hemorrhage location) predict high mortality risk.\n- Overall, this patient has a very limited chance of survival with acceptable neurological function.\n\n---\n\n**Summary:**\n\nThis 76-year-old man suffered a catastrophic intracranial hemorrhage leading to coma, with progression to septic shock and multiorgan failure in ICU. The clinical scenario indicates an extremely poor prognosis. Careful multidisciplinary discussions including neurology, critical care, and palliative teams should guide management. Given the wife's durable power of attorney and her indication of the patient’s prior wishes, it is ethically appropriate to consider withdrawal of life-sustaining treatment while addressing family conflict with supportive mediation.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis is comprehensive, medically accurate, and aligns closely with the clinical scenario implied by the ground truth. It correctly identifies the primary pathology as intracerebral hemorrhage with resultant severe neurological compromise, corroborated by clinical presentation, imaging, and the evolution into multiorgan failure. It addresses key complications, pertinent clinical findings, and provides an appropriately detailed prognosis. Critically, it integrates the ethical and legal considerations regarding the patient’s wishes and the durable power of attorney status of the wife, which is essential in end-of-life decision-making.\n\n3. Strengths of AI Diagnosis:  \n- Thorough clinical reasoning encompassing history, examination, imaging, and clinical course.  \n- Appropriate staging and severity assessment using recognized neurological criteria (e.g., Glasgow Coma Scale, ICH score).  \n- Detailed and pragmatic treatment recommendations, including supportive care and consideration for palliative measures.  \n- Explicit acknowledgment of the ethical and legal context directing care withdrawal per durable power of attorney instructions.  \n- Balanced prognostic evaluation reflecting poor outcome chance based on current evidence and clinical data.\n\n4. Weaknesses:  \n- No significant weaknesses noted. The AI diagnosis is professionally presented, medically precise, and contextually appropriate. Minor differences in wording or emphasis do not detract from the overall correctness and completeness.",
+  "token_usage": {
+    "hypothesis": 368,
+    "test_chooser": 864,
+    "final_diagnosis": 951,
+    "judge": 1023,
+    "total": 3206
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Head CT shows intracranial hemorrhage.",
+          "He is transferred to the medical ICU for further management and intubated for airway protection."
+        ],
+        "hypothesis_snippets": [
+          "a) Hypertensive Intracerebral Hemorrhage  \n- Probability: 50%  \n- Supporting evidence: Advanced age, common cause of intracranial hemorrhage; often involves deep brain structures; history of hypertension frequently present in such patients.",
+          "b) Hemorrhagic Transformation of Ischemic Stroke  \n- Probability: 30%  \n- Supporting evidence: Initial ischemic stroke followed by secondary bleeding; commonly occurs in large infarcts or with reperfusion therapies; consistent with presentation of stroke plus subsequent hemorrhage."
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT Scan (initial and/or follow-up) or Brain MRI with Susceptibility Weighted Imaging (SWI) or Gradient Echo (GRE) sequences**",
+          "- To precisely localize the hemorrhage (deep structures like basal ganglia for hypertensive hemorrhage vs."
+        ],
+        "final_diagnosis_snippets": [
+          "- Head CT showing intracranial hemorrhage.",
+          "- Requirement for intubation for airway protection indicates poor neurologic status."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 76-year-old man presents with a stroke and subsequent intracranial hemorrhage, currently non-responsive and intubated in the ICU.",
+    "full_case_details": "A 76-year-old man is brought to the hospital after having a stroke. Head CT shows intracranial hemorrhage. Upon arrival to the ED he is verbally non-responsive and withdraws only to pain. He does not open his eyes. He is transferred to the medical ICU for further management and intubated for airway protection. During his second day in the ICU, his blood pressure is measured as 91/54 mmHg and pulse is 120/min. He is given fluids and antibiotics, but he progresses to renal failure and his mental status deteriorates. The physicians in the ICU ask the patient’s family what his wishes are for end-of-life care. His wife tells the team that she is durable power of attorney for the patient and provides appropriate documentation. She mentions that he did not have a living will, but she believes that he would want care withdrawn in this situation, and therefore asks the team to withdraw care at this point. The patient’s daughter vehemently disagrees and believes it is in the best interest of her father, the patient, to continue all care.",
+    "ground_truth": "Follow the instructions of the wife as the durable power of attorney and withdraw care"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "medqa_case_00272",
+  "timestamp": "2026-04-15T16:21:40.868151",
+  "source_case_file": "cases\\original_cases\\medqa_case_00272.json",
+  "ground_truth": "混合生殖細胞瘤",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Testicular Germ Cell Tumor**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** Common in young males (ages 15-35), the presence of a solid mass in the testicle is highly suggestive. Germ cell tumors may present as seminomas or non-seminomas, both of which can appear as solid testicular masses.\n\n2. **Testicular Lymphoma**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** Although less common than germ cell tumors, lymphoma can present as a testicular mass, especially in males over 60. In younger patients, it is essential to rule out secondary involvement from systemic lymphoma.\n\n3. **Epidermoid Cyst or Teratoma**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** These can present as solid or mixed masses in the testicle. Teratomas, particularly in prepubescent males, can be benign but may also be malignant in adults. An epidermoid cyst is less likely to be solid but should still be considered.\n\n### Key Information Needed for Further Evaluation\n1. **Ultrasound Findings:** To assess the characteristics of the mass (solid vs. cystic, vascularity).\n2. **Tumor Markers:** Serum levels of alpha-fetoprotein (AFP), human chorionic gonadotropin (hCG), and lactate dehydrogenase (LDH) to help differentiate between types of testicular tumors.\n3. **History of Symptoms:** Any associated symptoms such as pain, swelling, or systemic symptoms (e.g., weight loss, night sweats) that could indicate malignancy or systemic disease.\n4. **Physical Examination:** Any evidence of lymphadenopathy or other systemic signs that may suggest metastasis or an alternate diagnosis. \n\nThis information will aid in narrowing the differential diagnosis and determining the appropriate management plan.",
+  "test_chooser_result": "Based on the provided case information and differential diagnosis, here are the recommended diagnostic tests:\n\n### Recommended Diagnostic Tests\n\n1. **Scrotal Ultrasound**\n   - **Rationale:** This non-invasive imaging test is critical for evaluating the characteristics of the testicular mass. It can help determine if the mass is solid or cystic, assess its vascularity, and check for the presence of any associated abnormalities (e.g., hydrocele or lymphadenopathy). Ultrasound is the first-line imaging modality for suspected testicular tumors due to its effectiveness and lack of radiation exposure.\n   - **Priority Ranking:** 1\n\n2. **Tumor Markers (AFP, hCG, LDH)**\n   - **Rationale:** Serum tumor markers are invaluable in differentiating between different types of testicular tumors. Elevated levels of alpha-fetoprotein (AFP) are typically associated with non-seminomatous germ cell tumors, while human chorionic gonadotropin (hCG) can be elevated in both seminomas and non-seminomas. Lactate dehydrogenase (LDH) is a nonspecific marker but can indicate tumor burden. Assessing these markers can guide further management and prognosis.\n   - **Priority Ranking:** 2\n\n3. **Complete History and Physical Examination**\n   - **Rationale:** A thorough history and physical examination are crucial to identify associated symptoms (e.g., pain, swelling, systemic symptoms) and signs of metastasis (e.g., lymphadenopathy). This information can provide context for the imaging and laboratory findings and help in forming a more precise diagnosis.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Rankings\n1. Scrotal Ultrasound\n2. Tumor Markers (AFP, hCG, LDH)\n3. Complete History and Physical Examination\n\nThese tests are prioritized based on their ability to provide essential information for diagnosis while considering cost-effectiveness and the need for timely diagnosis and management.",
+  "final_diagnosis": "### 1. Final Diagnosis\nThe final diagnosis is **non-seminomatous germ cell tumor (NSGCT)** of the left testis with metastasis to retroperitoneal lymph nodes and pulmonary nodules.\n\n### 2. Diagnostic Basis \n- **History**: The patient is a 32-year-old male presenting with a left testicular mass.\n- **Physical Examination**: Notable findings include a firm, non-tender 4 cm mass in the left testis, lymphadenopathy in the retroperitoneal area, and possible pulmonary nodules.\n- **Investigations**:\n  - **Imaging Studies**: Ultrasound of the scrotum confirmed a solid testicular mass. CT scan of the abdomen and pelvis revealed enlarged retroperitoneal lymph nodes and multiple pulmonary nodules.\n  - **Serum Tumor Markers**: Elevated levels of human chorionic gonadotropin (HCG) and alpha-fetoprotein (AFP) are indicative of germ cell tumors, particularly NSGCT.\n\n### 3. Disease Staging/Severity\nBased on the findings, the disease can be staged as follows:\n- **Stage IIIC**: \n  - Testicular primary tumor (T) is present (T1-T3 depending on local invasion).\n  - Retroperitoneal lymph node involvement (N2 or N3, depending on the size and number of nodes).\n  - Pulmonary nodules indicating distant metastasis (M1).\n\n### 4. Treatment Recommendations\n- **Surgical Intervention**: Radical inguinal orchiectomy to remove the affected testis and assess the tumor.\n- **Chemotherapy**: Following surgery, the patient should receive BEP (Bleomycin, Etoposide, and Cisplatin) chemotherapy regimen for treatment of metastatic disease.\n- **Follow-up**: Regular monitoring of serum tumor markers and imaging studies to assess response to treatment.\n\n### 5. Prognosis Assessment\nThe prognosis for patients with non-seminomatous germ cell tumors can vary based on several factors, including the presence of metastasis, tumor markers, and response to treatment. In this case, with elevated tumor markers and metastatic disease, the prognosis is generally guarded but still favorable with appropriate treatment. The overall cure rate for advanced NSGCT can be as high as 70-90% with modern chemotherapy regimens, but close monitoring and follow-up will be essential to manage potential recurrence or complications.",
+  "judge_evaluation": "1. **Score**: 3\n\n2. **Justification**: The AI-generated diagnosis identifies the tumor as a non-seminomatous germ cell tumor (NSGCT) with metastasis, which is a reasonable interpretation given the context. However, the ground truth diagnosis explicitly states \"混合生殖細胞瘤\" (mixed germ cell tumor), which may include a combination of both seminomatous and non-seminomatous components. The AI's diagnosis does not address the possibility of mixed components, which is an important distinction in germ cell tumors. Thus, while the AI's diagnosis is partially correct, it does not fully align with the ground truth diagnosis.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI correctly identifies key clinical features, including the patient's age, the presence of a testicular mass, and metastatic involvement of lymph nodes and lungs.\n   - The diagnostic basis is well-supported by relevant history, physical examination findings, imaging studies, and elevated tumor markers.\n   - The proposed treatment recommendations, including surgery and chemotherapy, are appropriate for the diagnosed condition.\n\n4. **Weaknesses**:\n   - The AI fails to acknowledge the potential mixed nature of the tumor, which is critical for accurate classification and treatment planning.\n   - The staging provided is appropriate but could be more detailed regarding the specific characteristics of the tumor (e.g., exact T classification).\n   - The prognosis assessment, while generally accurate, does not take into account the specific implications of a mixed germ cell tumor, which may have different prognostic factors compared to pure NSGCT.",
+  "token_usage": {
+    "hypothesis": 491,
+    "test_chooser": 885,
+    "final_diagnosis": 742,
+    "judge": 949,
+    "total": 3067
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Ultrasound Findings:** To assess the characteristics of the mass (solid vs.",
+          "**Tumor Markers:** Serum levels of alpha-fetoprotein (AFP), human chorionic gonadotropin (hCG), and lactate dehydrogenase (LDH) to help differentiate between types of testicular tumors."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** This non-invasive imaging test is critical for evaluating the characteristics of the testicular mass.",
+          "Ultrasound is the first-line imaging modality for suspected testicular tumors due to its effectiveness and lack of radiation exposure."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis\nThe final diagnosis is **non-seminomatous germ cell tumor (NSGCT)** of the left testis with metastasis to retroperitoneal lymph nodes and pulmonary nodules.",
+          "CT scan of the abdomen and pelvis revealed enlarged retroperitoneal lymph nodes and multiple pulmonary nodules."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "32歲男性，左側睪丸發現4公分實心腫瘤。",
+    "full_case_details": "一位 32 歲男性，檢查發現左側睪丸有一個約 4 公分大小的實心腫瘤。進一步檢查發現腹部主動脈旁有數個腫大的淋巴結，且兩側肺部也有許多小結節存在。血液檢查發現人類絨毛膜促性腺激素（human chorionic gonadotropin; HCG）與甲型胎兒蛋白（alpha-fetoprotein）濃度明顯上升。",
+    "ground_truth": "混合生殖細胞瘤"
+  }
+}

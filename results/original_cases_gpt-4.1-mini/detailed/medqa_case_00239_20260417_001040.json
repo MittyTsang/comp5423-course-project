@@ -1,0 +1,82 @@
+{
+  "case_id": "medqa_case_00239",
+  "timestamp": "2026-04-17T00:10:06.600760",
+  "source_case_file": "cases\\original_cases\\medqa_case_00239.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Endoscopy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Acute Appendicitis with Early Peritonitis  \n- Probability: 40%  \n- Supporting evidence: Generalized abdominal pain in a young adolescent, vomiting, and abdominal distension suggest possible progression from localized inflammation to peritoneal irritation.\n\nb) Intestinal Obstruction (e.g., Volvulus, Intussusception)  \n- Probability: 35%  \n- Supporting evidence: Abdominal swelling and vomiting are classic signs of bowel obstruction; generalized pain can result from bowel ischemia or distension.\n\nc) Acute Gastroenteritis with Ileus  \n- Probability: 15%  \n- Supporting evidence: Vomiting and abdominal distension secondary to inflammation; generalized pain may be due to bowel irritation or ileus.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed pain characteristics (onset, location, radiation, severity, progression)  \n- Bowel movement and passage of flatus history  \n- Presence of fever and vital signs (e.g., tachycardia, hypotension)  \n- Abdominal examination findings (tenderness localization, rebound, guarding, bowel sounds)  \n- Laboratory tests (CBC, inflammatory markers, electrolytes)  \n- Imaging studies (abdominal ultrasound, X-ray, or CT scan as indicated)  \n- Past medical and surgical history, including recent trauma or infections",
+  "test_chooser_result": "Based on the clinical picture and differential diagnosis, here are the recommended diagnostic tests prioritized by clinical value and cost-effectiveness:\n\n---\n\n**1. Abdominal Ultrasound**  \n- **Rationale:**  \n  - Non-invasive, no radiation, cost-effective imaging modality.  \n  - Effective in identifying appendicitis (inflamed appendix), intussusception, and signs of bowel obstruction (dilated loops, free fluid).  \n  - Can assess for free fluid or abscess if peritonitis is suspected.  \n- **Priority:** 1 (highest priority)  \n\n**2. Complete Blood Count (CBC) with Differential and C-Reactive Protein (CRP)**  \n- **Rationale:**  \n  - CBC can identify leukocytosis with left shift suggestive of infection/inflammation (supporting appendicitis or infectious process).  \n  - CRP as an inflammatory marker helps differentiate between inflammatory and non-inflammatory causes of abdominal pain.  \n  - These tests are relatively inexpensive and provide rapid supportive evidence.  \n- **Priority:** 2  \n\n**3. Abdominal X-ray (Erect and Supine Views)**  \n- **Rationale:**  \n  - Useful if intestinal obstruction is suspected; can reveal air-fluid levels, dilated bowel loops, or free air if perforation.  \n  - Quick and moderately inexpensive.  \n- **Priority:** 3\n\n---\n\n### Summary Priority Ranking:\n1. **Abdominal ultrasound** (primary imaging to assess appendicitis, obstruction, or intussusception)  \n2. **CBC and CRP** (to assess infection/inflammation severity)  \n3. **Abdominal X-ray** (to evaluate for bowel obstruction or perforation)\n\n---\n\n**Additional Notes:**  \n- If ultrasound is inconclusive and clinical suspicion remains high, abdominal CT can be considered but reserved due to higher cost and radiation exposure.  \n- Vital signs and clinical examination findings will guide urgency and further testing.  \n- Pain and bowel history should be taken concurrently to refine diagnosis.\n\n---\n\nPlease let me know if more details or alternative testing strategies are needed.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute sigmoid volvulus causing large bowel obstruction.\n\n2. Diagnostic Basis:\n- History: The patient presents with a 24-hour history of abdominal swelling, vomiting, and generalized abdominal pain, which are typical symptoms of bowel obstruction.\n- Physical Examination: Diffuse abdominal swelling with active bowel sounds and mild generalized tenderness without peritoneal signs (guarding or rebound) suggests early bowel obstruction without perforation or peritonitis.\n- Investigations: Abdominal X-ray reveals a large dilated loop of bowel with a classic \"coffee bean\" sign, highly characteristic of sigmoid volvulus. Normal leukocyte count (8,000/mm3) supports absence of significant inflammation or ischemia at this stage.\n\n3. Disease Staging/Severity:\nThe absence of peritoneal signs and leukocytosis suggests the sigmoid volvulus is in an early stage without bowel ischemia, strangulation, or perforation. It is therefore an uncomplicated acute sigmoid volvulus.\n\n4. Treatment Recommendations:\n- Initial management includes fluid resuscitation and electrolyte correction.\n- Decompression of the sigmoid colon is urgent; non-surgical detorsion using flexible sigmoidoscopy with endoscopic decompression is preferred initially if no signs of ischemia.\n- If sigmoidoscopic decompression is unsuccessful or if peritonitis develops, prompt surgical intervention (sigmoid resection with or without primary anastomosis) is indicated.\n- Elective sigmoid resection is often recommended after successful decompression to prevent recurrence.\n\n5. Prognosis Assessment:\n- Early diagnosis and prompt decompression typically lead to a good prognosis.\n- Without ischemia or perforation, morbidity and mortality are low.\n- Delay in treatment or progression to bowel ischemia increases risk of complications such as necrosis, perforation, sepsis, and significantly worsens prognosis.\n\nSummary:\nThis 14-year-old boy has acute sigmoid volvulus with bowel obstruction but no signs of ischemia or perforation. Early endoscopic decompression combined with supportive care is appropriate. A good outcome is expected if treated promptly.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies the condition as acute sigmoid volvulus causing large bowel obstruction, consistent with clinical presentation and radiographic findings described. The diagnostic basis thoroughly integrates history, physical exam, and imaging, recognizing classical features such as the “coffee bean” sign. The staging correctly notes the absence of ischemia or perforation, correlating this with clinical and laboratory findings. Treatment recommendations align with standard guidelines, emphasizing initial endoscopic decompression followed by elective surgery, which is the accepted approach. Prognosis considerations are well-articulated and reflect typical outcomes based on disease severity. Overall, the AI's diagnosis and management plan demonstrate sound clinical reasoning matching the ground truth diagnosis via endoscopy.\n\n3. Strengths of AI diagnosis:\n- Precise and unambiguous final diagnosis.\n- Comprehensive incorporation of clinical, examination, laboratory, and imaging data.\n- Appropriate severity stratification without overlooking subtle indicators.\n- Treatment suggestions consistent with evidence-based practice.\n- Clear explanation of prognosis linked to disease stage and management.\n- Well-structured and clinically coherent presentation.\n\n4. Weaknesses (if any):\n- None apparent; the diagnosis and reasoning are thorough and accurate for the scenario described.",
+  "token_usage": {
+    "hypothesis": 379,
+    "test_chooser": 797,
+    "final_diagnosis": 678,
+    "judge": 783,
+    "total": 2637
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Abdominal examination shows diffuse swelling with active bowel sounds.",
+          "Abdominal X-ray shows a large, dilated loop of bowel with a 'coffee bean' appearance, suggesting sigmoid volvulus or significant bowel obstruction."
+        ],
+        "hypothesis_snippets": [
+          "b) Intestinal Obstruction (e.g., Volvulus, Intussusception)  \n- Probability: 35%  \n- Supporting evidence: Abdominal swelling and vomiting are classic signs of bowel obstruction; generalized pain can result from bowel ischemia or distension.",
+          "Key Information Needed for Further Evaluation:  \n- Detailed pain characteristics (onset, location, radiation, severity, progression)  \n- Bowel movement and passage of flatus history  \n- Presence of fever and vital signs (e.g., tachycardia, hypotension)  \n- Abdominal examination findings (tenderness localization, rebound, guarding, bowel sounds)  \n- Laboratory tests (CBC, inflammatory markers, electrolytes)  \n- Imaging studies (abdominal ultrasound, X-ray, or CT scan as indicated)  \n- Past medical and surgical history, including recent trauma or infections"
+        ],
+        "test_chooser_snippets": [
+          "Based on the clinical picture and differential diagnosis, here are the recommended diagnostic tests prioritized by clinical value and cost-effectiveness:",
+          "- Non-invasive, no radiation, cost-effective imaging modality."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nAcute sigmoid volvulus causing large bowel obstruction.",
+          "Diagnostic Basis:\n- History: The patient presents with a 24-hour history of abdominal swelling, vomiting, and generalized abdominal pain, which are typical symptoms of bowel obstruction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Abdominal X-ray shows a large, dilated loop of bowel with a 'coffee bean' appearance, suggesting sigmoid volvulus or significant bowel obstruction."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Detailed pain characteristics (onset, location, radiation, severity, progression)  \n- Bowel movement and passage of flatus history  \n- Presence of fever and vital signs (e.g., tachycardia, hypotension)  \n- Abdominal examination findings (tenderness localization, rebound, guarding, bowel sounds)  \n- Laboratory tests (CBC, inflammatory markers, electrolytes)  \n- Imaging studies (abdominal ultrasound, X-ray, or CT scan as indicated)  \n- Past medical and surgical history, including recent trauma or infections"
+        ],
+        "test_chooser_snippets": [
+          "Abdominal X-ray (Erect and Supine Views)**  \n- **Rationale:**",
+          "**Abdominal X-ray** (to evaluate for bowel obstruction or perforation)"
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Abdominal X-ray reveals a large dilated loop of bowel with a classic \"coffee bean\" sign, highly characteristic of sigmoid volvulus."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 14-year-old boy presents with a 24-hour history of abdominal swelling, vomiting, and generalized abdominal pain.",
+    "full_case_details": "A 14-year-old boy is brought to the emergency department because of abdominal swelling and vomiting over the past 24 hours. He has generalized abdominal pain. He has no history of any serious illnesses and takes no medications. His temperature is 36.7°C (98.1°F), blood pressure is 115/70 mm/Hg, pulse is 88/min, and respirations are 16/min. Abdominal examination shows diffuse swelling with active bowel sounds. Mild generalized tenderness without guarding or rebound is noted. His leukocyte count is 8,000/mm3. Abdominal X-ray shows a large, dilated loop of bowel with a 'coffee bean' appearance, suggesting sigmoid volvulus or significant bowel obstruction. Intravenous fluids have been initiated.",
+    "ground_truth": "Endoscopy"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "medqa_case_00297",
+  "timestamp": "2026-04-17T00:11:45.343552",
+  "source_case_file": "cases\\original_cases\\medqa_case_00297.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "給予靜脈血栓溶解劑（rt-PA）治療",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Acute Ischemic Stroke  \n- Probability: 70%  \n- Supporting evidence: Elderly female with hypertension and diabetes (major stroke risk factors), acute onset of dysarthria and left-sided weakness upon waking, consistent with possible right hemispheric cerebral infarction.\n\nb) Intracerebral Hemorrhage  \n- Probability: 20%  \n- Supporting evidence: Similar risk factors (hypertension), sudden focal neurological deficits; hemorrhagic stroke can present similarly but often with headache or decreased consciousness, though absence does not exclude it.\n\nc) Hypoglycemia-induced focal neurologic deficit  \n- Probability: 5%  \n- Supporting evidence: Diabetes history; hypoglycemia can cause focal neurological signs mimicking stroke, especially in the morning before eating.\n\n2. Key Information Needed for Further Evaluation:  \n- Time last known well and exact onset time  \n- Blood glucose level at presentation  \n- Neurological examination details (NIH Stroke Scale)  \n- Vital signs including blood pressure  \n- Brain imaging (non-contrast CT scan) to differentiate ischemic vs hemorrhagic stroke  \n- Medication history (antithrombotic use, insulin or oral hypoglycemics)  \n- Cardiac evaluation for possible embolic source if ischemic stroke diagnosed",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Non-contrast brain CT scan  \n- Rationale: To rapidly distinguish between ischemic stroke and intracerebral hemorrhage, which critically impacts acute management (e.g., thrombolysis eligibility). It is the gold standard initial imaging in acute stroke presentations and is widely available, cost-effective, and fast.  \n- Priority: 1 (highest priority)\n\nb) Fingerstick blood glucose (or serum glucose)  \n- Rationale: To quickly identify or exclude hypoglycemia as a cause of focal neurological deficits. Hypoglycemia is a reversible and treatable mimic of stroke and must be ruled out immediately. It is inexpensive, rapid, and essential before any other intervention.  \n- Priority: 2\n\nc) Neurological examination including NIH Stroke Scale (NIHSS)  \n- Rationale: To objectively quantify stroke severity and neurologic deficits, aiding clinical decision-making and triage. It informs treatment urgency and prognosis. While it is not a \"test\" in the lab/imaging sense, it is a critical diagnostic tool.  \n- Priority: 3\n\n2. Additional tests (less urgent initially, or based on results):  \n- Vital signs check (including blood pressure)  \n- Medication history review  \n- Cardiac evaluation (ECG, echocardiography) if ischemic stroke confirmed\n\nSummary:  \n| Rank | Test                  | Rationale                                   | Cost-effectiveness/Impact            |  \n|-------|-----------------------|---------------------------------------------|------------------------------------|  \n| 1     | Non-contrast brain CT | Differentiate ischemic vs hemorrhagic stroke | Critical diagnostic info; fast; cost-effective |  \n| 2     | Blood glucose         | Rule out hypoglycemia-induced deficits       | Low cost; immediately actionable   |  \n| 3     | Neurological exam (NIHSS) | Quantify stroke severity                       | No cost; guides treatment          |\n\nThese tests will efficiently clarify diagnosis, guide urgent management, and optimize resource use.",
+  "final_diagnosis": "1. 最終診斷：\n清晨起病的急性缺血性腦中風（acute ischemic stroke），左側偏癱及失語。\n\n2. 診斷依據：\n- 病史：\n  - 70歲女性，有高血壓及糖尿病病史，屬於缺血性腦中風的高危險群。\n  - 清晨起床後，出現語言不清及左側肢體無力，典型為急性腦血管事件。\n- 身體檢查：\n  - 依描述，左側肢體無力，疑似左側運動區缺血性損害。\n  - 言語不清，可能為涉及語言中樞的腦區受損。\n- 輔助檢查：\n  - 腦部斷層掃描(CT)排除腦出血，無出血性病灶及早期腦梗塞明顯變化；因為CT早期不易發現缺血性改變。\n  - 心電圖正常，排除心律不整誘發之心源性栓塞。\n  - 血液生化正常，排除了其他原因。\n  - 血壓160/88為亞急性高血壓狀態。\n\n3. 疾病分期/嚴重度：\n- 依國際常用評分如NIHSS（國家衛生研究院中風量表），雖無具體神經學評分數據，但左側肢體無力及失語提示中度嚴重缺血性腦中風。\n- 發病時間介於4.5小時以上，超過靜脈血栓溶解治療黃金窗，屬於已過急性治療期。\n\n4. 治療建議：\n- 急性期評估後，如符合血栓溶解或血管內治療標準，及時介入；但此病例發病約6.5小時，可能已超過靜脈血栓溶解時間窗，可評估血管內治療可能性（依中心設備及專科評估）。\n- 控制血壓，避免過度降壓，目標保持收縮壓不低於140-180 mmHg。\n- 使用抗血小板藥（如阿斯匹林）以降低再中風風險。\n- 糖尿病與高血壓良好控制，預防再發。\n- 早期復健介入，促進功能恢復。\n- 排查心源性栓塞等潛在原因，如有必要可進一步心臟超音波、動脈超音波檢查。\n\n5. 預後評估：\n- 依患者年齡及合併症，高血壓與糖尿病均增加缺血性腦中風不良預後風險。\n- 發病時間超過靜脈血栓溶解治療黃金窗，復原較慢，殘留神經功能障礙機率較高。\n- 若能早期介入適當復健，預期可達一定程度功能改善，但仍有殘障風險。\n- 預防再中風及嚴格慢性病控制是後續管理重點。",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the clinical presentation of an acute ischemic stroke with left-sided hemiparesis and aphasia, supported by appropriate history, examination, and investigations. The staging, severity assessment, and outline of treatment considerations are generally sound and thorough. However, the Ground Truth Diagnosis specifically emphasizes administration of intravenous thrombolytic therapy (rt-PA), which is the standard acute treatment within the therapeutic window. The AI notes the likely exceeded time window for rt-PA (6.5 hours) and suggests considering endovascular therapy but does not explicitly recommend rt-PA treatment or affirm it is the diagnosis/intervention. Hence, it partially diverges from the Ground Truth on the key treatment decision. This difference reduces the score from 5 to 4.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive description of clinical features with relevant risk factors.  \n- Appropriate exclusion of hemorrhagic stroke by CT and cardiac sources by ECG.  \n- Detailed staging and severity assessment referencing NIHSS.  \n- Sound consideration of treatment options, blood pressure management, secondary prevention, and rehabilitation.  \n- Balanced prognosis assessment based on age, comorbidities, and timing.  \n\n4. Weaknesses:  \n- Does not explicitly recommend or confirm intravenous rt-PA therapy as per Ground Truth, instead highlighting potential time window exclusion.  \n- Lacks a definitive therapeutic plan directly aligned with the Ground Truth emphasis on thrombolytic treatment.  \n- Could improve precision in timing details and decision rationale for rt-PA vs. endovascular therapy.  \n\nOverall, the AI diagnosis is mostly correct and clinically reasonable but diverges from the definitive treatment recommendation, limiting it from a perfect score.",
+  "token_usage": {
+    "hypothesis": 374,
+    "test_chooser": 777,
+    "final_diagnosis": 1006,
+    "judge": 1259,
+    "total": 3416
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "a) Acute Ischemic Stroke  \n- Probability: 70%  \n- Supporting evidence: Elderly female with hypertension and diabetes (major stroke risk factors), acute onset of dysarthria and left-sided weakness upon waking, consistent with possible right hemispheric cerebral infarction.",
+          "b) Intracerebral Hemorrhage  \n- Probability: 20%  \n- Supporting evidence: Similar risk factors (hypertension), sudden focal neurological deficits; hemorrhagic stroke can present similarly but often with headache or decreased consciousness, though absence does not exclude it."
+        ],
+        "test_chooser_snippets": [
+          "a) Non-contrast brain CT scan  \n- Rationale: To rapidly distinguish between ischemic stroke and intracerebral hemorrhage, which critically impacts acute management (e.g., thrombolysis eligibility).",
+          "It is the gold standard initial imaging in acute stroke presentations and is widely available, cost-effective, and fast."
+        ],
+        "final_diagnosis_snippets": [
+          "- 腦部斷層掃描(CT)排除腦出血，無出血性病灶及早期腦梗塞明顯變化；因為CT早期不易發現缺血性改變。"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "70歲女性，有高血壓及糖尿病史，清晨起床發現說話不清及左側肢體無力。",
+    "full_case_details": "一位70歲女性患者，有高血壓、糖尿病病史多年，晚上11點入睡時皆正常，清晨6點起床時，卻發現說話不太清楚，左側肢體無力，早晨6點30分，被家人送至急診室，早晨7點20 分，血壓：160/88 mmHg，所有血液生化檢查、心電圖皆正常，腦斷層檢查無腦出血或其它異常。",
+    "ground_truth": "給予靜脈血栓溶解劑（rt-PA）治療"
+  }
+}

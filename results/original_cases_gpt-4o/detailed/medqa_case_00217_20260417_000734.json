@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00217",
+  "timestamp": "2026-04-17T00:07:16.325728",
+  "source_case_file": "cases\\original_cases\\medqa_case_00217.json",
+  "model": "gpt-4o",
+  "ground_truth": "Surgical evacuation",
+  "hypothesis_result": "**1. Subdural Hematoma**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient's age and recent fall are significant risk factors for subdural hematoma, especially if he is on anticoagulant therapy. The gradual onset of symptoms such as headache, irritability, and memory impairment fits the typical presentation of a chronic subdural hematoma. Nausea and vomiting suggest increased intracranial pressure.\n\n**2. Chronic Traumatic Encephalopathy (CTE)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** While CTE is less common and unlikely to present acutely, the history of a fall could have exacerbated pre-existing pathology from any past traumatic brain injuries. The cognitive changes and irritability are consistent, though the acute nausea and vomiting are less typical.\n\n**3. Post-Concussion Syndrome**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Symptoms like headache, nausea, vomiting, irritability, and cognitive impairment can occur following a concussion. The 2-week history aligns with the development of post-concussion symptoms, but this condition usually doesn't explain vomiting unless it resulted from associated vestibular dysfunction.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed history of the fall: Was there any loss of consciousness, and how severe was the injury?\n- Past medical history, including anticoagulant use or any history of previous head injuries.\n- Neurological examination findings to assess focal deficits or signs of increased intracranial pressure.\n- Imaging studies, such as a CT scan or MRI of the head, to evaluate for bleeding or other structural brain lesions.\n- Laboratory tests to rule out electrolyte imbalances or other metabolic causes of the symptoms.",
+  "test_chooser_result": "Based on the case information and differential diagnoses provided, it is crucial to prioritize diagnostic tests that can quickly confirm or rule out conditions with immediate implications for treatment, particularly subdural hematoma. Here are the recommended tests, their rationale, and their priority ranking:\n\n### 1. CT Scan of the Head\n- **Rationale:** A CT scan is the most efficient and rapid imaging modality to detect subdural hematomas, especially in an acute setting. It provides clear visualization of potential bleeding or lesions, helping to confirm or exclude the primary suspected diagnosis (subdural hematoma). CT imaging is also useful in identifying other structural causes that might explain the patient’s symptoms. Given the urgency and the implications for surgical intervention if a hematoma is present, a CT scan is the first-line choice.\n- **Priority Ranking:** 1 (Highest priority)\n\n### 2. Neurological Examination\n- **Rationale:** Although not a \"diagnostic test\" in the traditional sense, a thorough neurological examination is crucial to assess focal neurological deficits, levels of consciousness, and signs of increased intracranial pressure. The findings will provide guidance on the severity of the condition and influence subsequent management decisions. It also helps differentiate between various causes of the symptoms based on patterns of neurological impairment.\n- **Priority Ranking:** 2\n\n### 3. Medical History Review including Medication Use\n- **Rationale:** Reviewing the patient's medical history, particularly concerning anticoagulant use or previous injuries, offers critical context that can influence the interpretation of clinical findings and imaging results. This information is essential to risk stratify the patient further for intracranial bleeding, assess potential complications, and guide therapeutic decisions. This step is cost-effective and can be conducted concurrently with other assessments.\n- **Priority Ranking:** 3\n\nBy focusing on these tests and assessments, you can efficiently address the most likely and immediately hazardous condition (subdural hematoma) while obtaining vital information to guide further diagnostic and treatment steps.",
+  "final_diagnosis": "1. **Final Diagnosis:** \n   - Subdural hematoma, likely chronic, on the right cerebral hemisphere.\n\n2. **Diagnostic Basis:**\n   - **History:** The patient has a history of irritability, memory impairment, headache, nausea, vomiting, and a fall during a skiing accident two weeks prior; these symptoms are consistent with potential traumatic brain injury and subdural hematoma.\n   - **Physical Examination:** The patient is oriented only to person, exhibits irritability, has hyperreflexia (4+ on the left side), and has a positive Babinski sign on the left. This indicates potential localized neurological dysfunction.\n   - **Investigations:** The CT scan reveals a high-density, 15-mm crescent-shaped collection along the right hemisphere, indicative of a subdural hematoma on the side opposite to the neurological findings. The crescent shape suggests a subdural hematoma rather than an epidural hematoma.\n\n3. **Disease Staging/Severity:**\n   - Given the size (15 mm) and presentation of significant symptoms (altered mental status, focal neurological deficits), this subdural hematoma is considered large and symptomatic, requiring urgent neurosurgical intervention.\n\n4. **Treatment Recommendations:**\n   - Immediate neurosurgical consultation for potential evacuation of the hematoma due to the mass effect and significant neurological symptoms.\n   - Manage intracranial pressure with supportive measures, which may include head elevation and possibly hyperosmolar therapy (e.g., mannitol or hypertonic saline).\n   - Address any coagulopathy issues if present, although nothing directly suggests this from the history.\n\n5. **Prognosis Assessment:**\n   - The prognosis largely depends on the surgical intervention's timing and efficacy. Considering the patient's acute symptomatic presentation with neurological deficits, there is a risk of continued deterioration without intervention.\n   - Given the size and symptoms, if appropriately treated, the patient may recover with partial or complete resolution of symptoms. Age and comorbidities (coronary artery disease, hypertension) could impact recovery speed and outcome. \n\nIn summary, although the situation is serious, prompt and effective neurosurgical treatment can significantly improve outcomes and reduce the risk of permanent neurological impairment.",
+  "judge_evaluation": "1. **Score:** 5\n\n2. **Justification:** The AI-generated diagnosis accurately identifies a subdural hematoma and provides a comprehensive assessment based on history, physical examination, imaging, and treatment recommendations. The description of the CT findings—high-density, crescent-shaped collection—is consistent with a subdural hematoma. The recommendation for surgical evacuation aligns well with the ground truth diagnosis, given the substantial size of the hematoma and the symptomatic presentation.\n\n3. **Strengths of AI Diagnosis:**\n   - **Accuracy in Imaging Interpretation:** The AI correctly identifies the high-density, crescent-shaped appearance on CT imaging as indicative of a subdural hematoma.\n   - **Integration of Clinical Information:** The AI adeptly synthesizes historical data (e.g., recent fall, symptoms) and physical examination findings (e.g., neurological deficits) to arrive at a logical and data-supported diagnosis.\n   - **Appropriate Treatment Recommendations:** The recommendation for urgent neurosurgical intervention is appropriate given the hematoma's size and symptoms. The AI also considers managing intracranial pressure and potential coagulopathy issues, which are relevant in such clinical scenarios.\n   - **Prognostic Consideration:** It provides a reasonable prognosis assessment, considering the severity of symptoms and the importance of timely intervention.\n\n4. **Weaknesses:** \n   - The evaluation of treatment concerning coagulopathy is mentioned broadly but lacks specificity. While it's assumed that there may be no coagulopathy, a closer look at laboratory data (e.g., INR, platelet count) or more explicit recommendations based on potential coagulopathy would enhance the precision.\n\nOverall, the AI has produced an accurate and well-reasoned diagnosis and treatment plan with minor areas potentially needing more detailed exploration.",
+  "token_usage": {
+    "hypothesis": 467,
+    "test_chooser": 861,
+    "final_diagnosis": 842,
+    "judge": 923,
+    "total": 3093
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the head without contrast shows a high-density, 15-mm crescentic collection across the right hemispheric convexity."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The patient's age and recent fall are significant risk factors for subdural hematoma, especially if he is on anticoagulant therapy.",
+          "Chronic Traumatic Encephalopathy (CTE)**"
+        ],
+        "test_chooser_snippets": [
+          "CT Scan of the Head\n- **Rationale:** A CT scan is the most efficient and rapid imaging modality to detect subdural hematomas, especially in an acute setting.",
+          "It provides clear visualization of potential bleeding or lesions, helping to confirm or exclude the primary suspected diagnosis (subdural hematoma)."
+        ],
+        "final_diagnosis_snippets": [
+          "This indicates potential localized neurological dysfunction.",
+          "- **Investigations:** The CT scan reveals a high-density, 15-mm crescent-shaped collection along the right hemisphere, indicative of a subdural hematoma on the side opposite to the neurological findings."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 77-year-old man presents with headache, nausea, vomiting for 24 hours, and a 2-week history of irritability and memory impairment following a fall.",
+    "full_case_details": "A 77-year-old man is brought to the emergency department by his wife because of headache, nausea, and vomiting for 24 hours. His wife says that over the past 2 weeks, he has been more irritable and has had trouble remembering to do routine errands. Two weeks ago, he fell during a skiing accident but did not lose consciousness. He has coronary artery disease and hypertension. He has smoked one pack of cigarettes daily for 50 years. He has had 2 glasses of wine daily since his retirement 10 years ago. Current medications include atenolol, enalapril, furosemide, atorvastatin, and aspirin. He appears acutely ill. He is oriented to person but not to place or time. His temperature is 37°C (98.6°F), pulse is 99/min, respirations are 16/min, and blood pressure is 160/90 mm Hg. During the examination, he is uncooperative and unable to answer questions. Deep tendon reflexes are 4+ on the left and 2+ on the right. Babinski's sign is present on the left. There is mild weakness of the left iliopsoas and hamstring muscles. A CT scan of the head without contrast shows a high-density, 15-mm crescentic collection across the right hemispheric convexity.",
+    "ground_truth": "Surgical evacuation"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00041",
+  "timestamp": "2026-04-17T00:04:59.743508",
+  "source_case_file": "cases\\original_cases\\medqa_case_00041.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Aspirin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- Acute ischemic stroke  \n  - Probability: 70%  \n  - Supporting evidence: Sudden onset of focal neurological deficits (right-sided weakness and slurred speech) consistent with cortical or subcortical ischemia; time window of 1 hour aligns with typical stroke presentation.\n\n- Intracerebral hemorrhage  \n  - Probability: 15%  \n  - Supporting evidence: Similar acute focal neurological symptoms; although less common than ischemic stroke, hemorrhagic stroke should be considered until imaging is done.\n\n- Transient ischemic attack (TIA)  \n  - Probability: 10%  \n  - Supporting evidence: Presentation with focal neurological symptoms lasting less than 24 hours; however, the duration of symptoms here is ongoing at 1 hour which may still be evolving.\n\n2. Key Information Needed for Further Evaluation:  \n- Time of symptom onset (exact)  \n- History of hypertension, diabetes, atrial fibrillation, smoking, or previous stroke/TIA  \n- Presence of headache, vomiting, or altered consciousness (to assess for hemorrhage)  \n- Vital signs including blood pressure  \n- Neurological examination details (NIH Stroke Scale score)  \n- Brain imaging (non-contrast CT head urgently)  \n- Blood glucose and coagulation profile  \n- Cardiac evaluation (ECG to assess for arrhythmia)",
+  "test_chooser_result": "1. Most Valuable Diagnostic Tests:\n\na) Non-contrast CT scan of the head  \nb) Blood glucose measurement  \nc) Electrocardiogram (ECG)\n\n2. Rationale:\n\na) Non-contrast CT head: This is the most important initial test to distinguish between ischemic stroke and intracerebral hemorrhage. It is widely available, rapid, and cost-effective. Identifying hemorrhage immediately affects treatment decisions (e.g., contraindication to thrombolysis).\n\nb) Blood glucose measurement: Hypoglycemia or hyperglycemia can mimic or worsen stroke symptoms. Rapid glucose testing is inexpensive and essential to rule out metabolic causes and guide acute management.\n\nc) ECG: Atrial fibrillation and other arrhythmias are common stroke risk factors and potential embolic sources. Early cardiac evaluation helps in etiologic diagnosis and secondary prevention planning.\n\n3. Priority Ranking:\n\n1) Non-contrast CT head (highest priority to exclude hemorrhage)  \n2) Blood glucose (urgent adjunct to imaging)  \n3) ECG (important but can be done after imaging and glucose testing)\n\nThis sequence optimizes diagnostic yield, cost-effectiveness, and timely management.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nAcute ischemic stroke involving the left middle cerebral artery territory, likely cardioembolic in origin.\n\n2. **Diagnostic Basis:**  \n- **History:** Sudden onset of right-sided weakness and slurring of speech lasting 1 hour; no trauma or bleeding history. Risk factors include chronic atrial fibrillation (a major source of cardioembolic stroke), hypertension, and smoking.  \n- **Physical Examination:** Right hemiparesis affecting both upper and lower limbs, right facial weakness with deviation of the mouth’s angle to the left (indicative of lower motor neuron facial palsy on the right side). Irregular tachycardic pulse consistent with atrial fibrillation, and elevated blood pressure.  \n- **Investigations:**  \n  - Non-contrast CT head negative for hemorrhage or established infarct—consistent with hyperacute ischemic stroke within the therapeutic window.  \n  - Normal blood glucose levels exclude hypoglycemia as mimic.  \n  - Absence of bleeding makes thrombolytic therapy a consideration.  \n\n3. **Disease Staging/Severity:**  \n- NIH Stroke Scale (NIHSS) would quantify stroke severity (not given but can be estimated moderate severity based on hemiparesis and dysarthria).  \n- Time from symptom onset is 1 hour, within the acceptable window for thrombolysis.  \n- CHA2DS2-VASc score ≥2 (due to age >45, hypertension) supports atrial fibrillation as stroke etiology.\n\n4. **Treatment Recommendations:**  \n- Immediate stabilization: Monitor airway, breathing, circulation; maintain normoxia.  \n- Blood pressure management: Allow permissive hypertension (BP <185/110 mm Hg) as thrombolysis candidate.  \n- **Reperfusion therapy:** Given the diagnosis of acute ischemic stroke, symptom onset within 4.5 hours, absence of bleeding, and patient on rivaroxaban (direct oral anticoagulant - DOAC), IV thrombolysis with intravenous alteplase is generally contraindicated unless rivaroxaban effects are proven absent (e.g., normal coagulation parameters, last dose >24-48 hours, or specific anti-factor Xa assay if available). Mechanical thrombectomy may be indicated if large vessel occlusion is identified on vascular imaging.  \n- Obtain urgent vascular imaging (CT angiography) to evaluate for large vessel occlusion.  \n- Consult neurology/stroke team immediately.  \n- Continue/adjust anticoagulation after acute phase—high-risk cardioembolic stroke requires resumption of anticoagulation careful balancing hemorrhagic conversion risk.  \n- Blood pressure control with valsartan or other agents after acute phase.  \n- Supportive care including physical therapy.  \n\n5. **Prognosis Assessment:**  \n- Prognosis depends on timely reperfusion and extent of cerebral injury. Early intervention improves functional outcome.  \n- Atrial fibrillation-related strokes tend to be severe.  \n- Risk of recurrence without anticoagulation is high.  \n- Patient’s elevated blood pressure and smoking habits are unfavorable factors but modifiable.  \n- With optimal treatment, significant recovery is possible, but residual deficits may persist depending on infarct size.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe Ground Truth Diagnosis is \"Aspirin,\" which presumably refers to the key treatment or a diagnosis related to aspirin sensitivity or usage (though not clearly specified as a diagnosis, likely the intended focus is on aspirin therapy or aspirin-induced condition). The AI-generated \"Final Diagnosis\" is an acute ischemic stroke of cardioembolic origin based on atrial fibrillation. This is a fundamentally different diagnostic conclusion—an acute cerebrovascular event rather than a condition directly related to aspirin. While the detailed AI diagnostic workup is thorough and clinically relevant for ischemic stroke, it does not align with the Ground Truth Diagnosis. The AI’s diagnosis is plausible and well-rationalized but misses the point if the intended diagnosis is related to aspirin.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical reasoning including history, exam, and investigations.  \n- Appropriate differential diagnosis and consideration of stroke etiology (cardioembolic due to atrial fibrillation).  \n- Detailed treatment recommendations consistent with established stroke guidelines.  \n- Good assessment of prognosis and clinical staging.\n\n4. Weaknesses:  \n- The AI diagnosis does not match the Ground Truth Diagnosis “Aspirin” in any meaningful diagnostic or management sense.  \n- Does not address aspirin-related issues (such as aspirin allergy, aspirin-induced bleeding, or aspirin as antiplatelet therapy).  \n- Fails to identify any aspirin-related diagnosis or implications.  \n- Lack of clarity on the Ground Truth Diagnosis makes evaluation challenging, but AI's stroke diagnosis is distinct and unrelated to aspirin.\n\nIn summary, while the AI generated a clinically sound stroke diagnosis, it does not correctly identify or relate to the Ground Truth Diagnosis centered on aspirin, resulting in a score of 2 for a wrong diagnostic direction.",
+  "token_usage": {
+    "hypothesis": 378,
+    "test_chooser": 607,
+    "final_diagnosis": 951,
+    "judge": 1128,
+    "total": 3064
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There is no history of head trauma, myocardial infarction, recent surgery, gastrointestinal or urinary bleeding.",
+          "Non-contrast CT scan of the head shows no evidence of intracranial hemorrhage or acute ischemic changes."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Time of symptom onset (exact)  \n- History of hypertension, diabetes, atrial fibrillation, smoking, or previous stroke/TIA  \n- Presence of headache, vomiting, or altered consciousness (to assess for hemorrhage)  \n- Vital signs including blood pressure  \n- Neurological examination details (NIH Stroke Scale score)  \n- Brain imaging (non-contrast CT head urgently)  \n- Blood glucose and coagulation profile  \n- Cardiac evaluation (ECG to assess for arrhythmia)"
+        ],
+        "test_chooser_snippets": [
+          "a) Non-contrast CT scan of the head  \nb) Blood glucose measurement  \nc) Electrocardiogram (ECG)",
+          "a) Non-contrast CT head: This is the most important initial test to distinguish between ischemic stroke and intracerebral hemorrhage."
+        ],
+        "final_diagnosis_snippets": [
+          "Risk factors include chronic atrial fibrillation (a major source of cardioembolic stroke), hypertension, and smoking.",
+          "- **Physical Examination:** Right hemiparesis affecting both upper and lower limbs, right facial weakness with deviation of the mouth’s angle to the left (indicative of lower motor neuron facial palsy on the right side)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 45-year-old man presents with right-sided weakness and slurring of speech for 1 hour.",
+    "full_case_details": "A 45-year-old man presents to the emergency department with complaints of right-sided weakness and slurring of speech for 1 hour. There is no history of head trauma, myocardial infarction, recent surgery, gastrointestinal or urinary bleeding. He has hypertension, chronic atrial fibrillation, and a 20 pack-year cigarette smoking history. The medication list includes valsartan and rivaroxaban. The vital signs include: blood pressure 180/92 mm Hg, pulse 144/min and irregular, and temperature 37.2°C (99.0°F). On physical examination, there is a facial asymmetry with a deviation of angle of mouth to the left side on smiling. Muscle strength is reduced in both upper and lower limbs on the right side while on the left side it’s normal. Random blood glucose is 104 mg/dL. A complete blood count is normal. Non-contrast CT scan of the head shows no evidence of intracranial hemorrhage or acute ischemic changes.",
+    "ground_truth": "Aspirin"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "case_id": "medqa_case_00113",
+  "timestamp": "2026-04-16T12:56:33.305848",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00113.json",
+  "ground_truth": "Intravenous esmolol",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Aortic Dissection**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:**\n     - Sudden-onset severe ripping upper back pain suggests a potentially life-threatening condition.\n     - History of non-compliant hypertension increases the risk of vascular complications.\n     - Pain radiating to the back can suggest involvement of the aorta.\n   \n2. **Pulmonary Embolism (PE)**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:**\n     - Sudden onset of sharp chest or back pain can be indicative of PE.\n     - Accompanying symptoms such as dyspnea or hemoptysis could be present.\n     - Risk factors such as recent travel, surgery, or immobility may be highlighted.\n     \n3. **Myocardial Infarction (MI)**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:**\n     - Severe back pain could be a referral pain from cardiac ischemia, particularly in older patients.\n     - Risk factors include age, hypertension, and potential dyslipidemia or other cardiovascular issues.\n     - Associated symptoms like chest pain or shortness of breath would further support the diagnosis.\n\n### Key Information Needed for Further Evaluation\n- Vital signs (blood pressure, heart rate, respiratory rate, oxygen saturation)\n- Acute cardiac biomarkers (troponin levels)\n- ECG for signs of ischemia or other abnormalities\n- Imaging studies, such as a chest X-ray or CT angiography, to evaluate for aortic dissection or PE.\n- Detailed history of pain onset, any associated symptoms (e.g., nausea, sweating), and patient history (e.g., medication compliance, other health issues).",
+  "test_chooser_result": "In this case, prioritizing diagnostic tests for a 58-year-old man presenting with sudden-onset severe ripping upper back pain—which is highly suggestive of aortic dissection given the risk factors of hypertension—is crucial for effective and timely diagnosis. Here are the recommended tests along with their rationale and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **Chest CT Angiography (CTA)**\n   - **Rationale:**\n     - CTA is the gold standard for diagnosing aortic dissection and can provide rapid and accurate visualization of the aorta and surrounding structures. It allows for differentiation between dissection, aneurysm, and other acute thoracic pathologies.\n     - Given the high probability (70%) of aortic dissection, this test is critical to confirm or rule out the diagnosis quickly.\n   - **Priority:** **1st**\n\n2. **ECG (Electrocardiogram)**\n   - **Rationale:**\n     - An ECG is essential to evaluate for any signs of myocardial infarction, which could present as atypical pain (e.g., back pain in this age group). Assessing cardiac rhythm and Ischemic changes is crucial, especially since MI is a potential differential diagnosis.\n     - The test is quick, non-invasive, and cost-effective, allowing immediate assessment of the cardiac status of the patient.\n   - **Priority:** **2nd**\n\n3. **Cardiac Biomarkers (Troponin Levels)**\n   - **Rationale:**\n     - Measuring cardiac biomarkers helps in evaluating for myocardial infarction. Elevated troponin levels indicate cardiac damage, which could help differentiate between dissecting aorta pain versus pain due to myocardial ischemia.\n     - Although the likelihood of MI is lower compared to aortic dissection, the risk factors present (e.g., hypertension) warrant a thorough cardiac evaluation.\n   - **Priority:** **3rd**\n\n### Summary of Diagnostic Test Priorities\n\n1. **Chest CT Angiography (CTA)**: Most critical for confirming or ruling out aortic dissection.\n2. **ECG**: Immediate assessment of cardiac function and exclusion of myocardial infarction.\n3. **Cardiac Biomarkers (Troponin Levels)**: Assess cardiac injury, especially given the atypical presentation.\n\nThese tests are cost-effective compared to the potential consequences of a missed or delayed diagnosis of aortic dissection, and they provide a broad yet focused assessment of the patient's condition.",
+  "final_diagnosis": "### 1. Final Diagnosis:\n**Aortic Dissection (Type A)**\n\n### 2. Diagnostic Basis:\n- **History:**\n  - The patient describes sudden-onset, severe, ripping upper back pain, which is classic for aortic dissection.\n  - He has a long-standing history of non-compliant hypertension, a significant risk factor for dissection.\n  \n- **Physical Exam:**\n  - Vital signs reveal disparity in blood pressure readings between arms, which can suggest an abnormality in aortic anatomy or flow, consistent with a dissection.\n  - Tachycardia (heart rate of 110/min) may reflect pain or compensatory mechanisms related to potential decreased perfusion.\n  \n- **Investigations:**\n  - The CT scan of the chest shows no evidence of other thoracic pathology (e.g., pulmonary embolism or pneumonia) that could explain the acute upper back pain.\n  - Given the presentation and risk factors, the presumptive interpretation of the CT results is important; while the original report does not mention findings consistent with dissection, the clinical risk factors and symptoms necessitate ruling it out.\n\n### 3. Disease Staging/Severity:\n- Since the dissection type is suspected to be Type A, which involves the ascending aorta, this subtype is generally considered more severe due to the risk of aortic rupture or compromised circulation to vital organs.\n\n### 4. Treatment Recommendations:\n- **Immediate Management:**\n  - The patient should be admitted to the surgical ICU for close monitoring.\n  - Blood pressure control is crucial; initiate IV antihypertensive medications (e.g., nicardipine or labetalol) to reduce systolic blood pressure to a target of 100-120 mmHg.\n  \n- **Surgical Intervention:**\n  - Consult cardiovascular surgery for possible surgical repair if dissection is confirmed.\n  - Type A dissections often require surgical intervention to repair the affected aortic segment and prevent complications.\n\n### 5. Prognosis Assessment:\n- The prognosis for aortic dissection Type A can be guarded, contingent on timely intervention. \n- The mortality rate significantly increases with delayed surgery; immediate surgical intervention can improve outcomes.\n- Long-term prognosis depends on subsequent management of cardiovascular risk factors, particularly hypertension compliance, after the initial event. If surgically addressed, patients can have favorable outcomes, but they remain at risk for future cardiovascular events.\n\nIn conclusion, based on the clinical presentation, hypertension history, and the workup results, aortic dissection remains a strong possibility, warranting prompt evaluation and management.",
+  "judge_evaluation": "### 1. Score: \n**2 - Wrong diagnostic direction**\n\n### 2. Justification: \nThe AI-generated diagnosis of Aortic Dissection (Type A) does not align with the ground truth diagnosis of Intravenous esmolol, which indicates a focus on medical management typically associated with the treatment of tachycardia or acute hypertension. The AI diagnosis suggests a surgical condition requiring immediate intervention, but it does not provide evidence that aligns with the necessity for esmolol, which is primarily used for rapid ventricular rate control in specific clinical contexts such as atrial fibrillation or acute hypertension. \n\n### 3. Strengths of AI Diagnosis:\n- **Clinical Presentation:** The AI effectively outlines the typical symptoms of an aortic dissection (e.g., severe, ripping pain, blood pressure discrepancies) and recognizes significant risk factors, such as long-standing hypertension, which is commendable.\n- **Detailing of Management:** The recommendation for blood pressure control and the involvement of cardiovascular surgery is clinically appropriate for suspected aortic dissection.\n- **Identification of Disease Risks:** Aortic dissection and its potential complications (e.g., rupture) are well articulated, showcasing an understanding of the urgency of managing this life-threatening condition.\n\n### 4. Weaknesses:\n- **Misalignment with Actual Treatment:** The diagnosis does not reflect the details surrounding the need for intravenous esmolol, which suggests the focus should have been on managing tachycardia or hypertension rather than a life-threatening surgical condition.\n- **Investigative Findings:** There was a lack of corroborative imaging or clinical data provided to validate the suspicion of an aortic dissection, making the diagnosis less substantiated.\n- **Overemphasis on Surgical Intervention:** Without clear evidence of aortic dissection from imaging, recommending surgical consultation may be premature and misrepresents the clinical priorities in this case.\n  \nIn conclusion, while the AI provided a plausible diagnosis given the presentation, it ultimately diverges from the specified ground truth diagnosis related to the management of heart rate or blood pressure that aligns with esmolol use. Therefore, the diagnosis merits a score of 2.",
+  "token_usage": {
+    "hypothesis": 461,
+    "test_chooser": 949,
+    "final_diagnosis": 897,
+    "judge": 1073,
+    "total": 3380
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the chest.",
+          "The bronchial tree and pulmonary vasculature are well-defined without any signs of obstruction or abnormality.",
+          "The bony structures, including the ribs and vertebrae, show no fractures or lesions."
+        ],
+        "hypothesis_snippets": [
+          "**Aortic Dissection**",
+          "- Risk factors such as recent travel, surgery, or immobility may be highlighted."
+        ],
+        "test_chooser_snippets": [
+          "In this case, prioritizing diagnostic tests for a 58-year-old man presenting with sudden-onset severe ripping upper back pain—which is highly suggestive of aortic dissection given the risk factors of hypertension—is crucial for effective and timely diagnosis.",
+          "**Chest CT Angiography (CTA)**"
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\n**Aortic Dissection (Type A)**",
+          "- The patient describes sudden-onset, severe, ripping upper back pain, which is classic for aortic dissection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "### Key Information Needed for Further Evaluation\n- Vital signs (blood pressure, heart rate, respiratory rate, oxygen saturation)\n- Acute cardiac biomarkers (troponin levels)\n- ECG for signs of ischemia or other abnormalities\n- Imaging studies, such as a chest X-ray or CT angiography, to evaluate for aortic dissection or PE."
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 58-year-old man presents with sudden-onset severe ripping upper back pain for 1 hour, with a history of non-compliant hypertension.",
+    "full_case_details": "A 58-year-old man is brought to the emergency department by his family because of severe upper back pain, which he describes as ripping. The pain started suddenly 1 hour ago while he was watching television. He has hypertension for 13 years, but he is not compliant with his medications. He denies the use of nicotine, alcohol or illicit drugs. His temperature is 36.5°C (97.7°F), the heart rate is 110/min and the blood pressure is 182/81 mm Hg in the right arm and 155/71 mm Hg in the left arm. The image is a CT scan of the chest. The lungs appear clear with no visible masses, nodules, or areas of consolidation. The bronchial tree and pulmonary vasculature are well-defined without any signs of obstruction or abnormality. The heart is centrally located with normal size and shape; there are no signs of cardiomegaly or pericardial effusion. The mediastinum appears normal with no lymphadenopathy or masses. The bony structures, including the ribs and vertebrae, show no fractures or lesions. There is no evidence of pleural effusion or pneumothorax. Overall, the thoracic anatomy appears within normal limits. Intravenous opioid analgesia is started.",
+    "ground_truth": "Intravenous esmolol"
+  }
+}

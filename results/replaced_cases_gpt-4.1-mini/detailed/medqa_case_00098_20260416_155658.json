@@ -1,0 +1,84 @@
+{
+  "case_id": "medqa_case_00098",
+  "timestamp": "2026-04-16T15:56:11.329144",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00098.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Gallstone ileus",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Acute cholecystitis  \n- Probability: 40%  \n- Supporting evidence: Right-sided abdominal pain, vomiting, elderly female, common presentation in this demographic.\n\n2) Bowel obstruction (small bowel or large bowel)  \n- Probability: 30%  \n- Supporting evidence: Cramping abdominal pain, vomiting episodes, elderly patients at risk due to adhesions, hernias, or malignancy.\n\n3) Acute appendicitis (atypical presentation)  \n- Probability: 15%  \n- Supporting evidence: Right-sided abdominal pain, though typically lower quadrant; vomiting; elderly may present atypically.\n\n2. Key Information Needed for Further Evaluation:  \n- Pain characteristics: exact location, radiation, quality, severity  \n- Associated symptoms: fever, anorexia, diarrhea, constipation, obstipation  \n- Physical exam: abdominal tenderness, guarding, rebound, Murphy’s sign, bowel sounds  \n- Vital signs: presence of fever, tachycardia, hypotension  \n- Past medical and surgical history: prior abdominal surgeries, gallstones, malignancy  \n- Laboratory studies: CBC, liver function tests, amylase/lipase, electrolytes  \n- Imaging: abdominal ultrasound (to evaluate gallbladder), abdominal X-ray or CT scan (to assess obstruction or other intra-abdominal pathology)",
+  "test_chooser_result": "Given the clinical presentation and differential diagnosis, here are the recommended diagnostic tests:\n\n1. Abdominal Ultrasound  \n- Rationale: Ultrasound is the first-line imaging for suspected acute cholecystitis. It can assess gallbladder wall thickening, presence of gallstones, pericholecystic fluid, and Murphy’s sign on imaging. It is non-invasive, relatively low cost, and readily available. This test can confirm or rule out the highest probability diagnosis (acute cholecystitis).  \n- Priority: 1 (highest priority)\n\n2. Abdominal X-ray (Supine and Upright)  \n- Rationale: Use to evaluate for bowel obstruction by looking for air-fluid levels, dilated bowel loops, or free air. It is cost-effective and quick. It can provide initial assessment for bowel obstruction which is the second most likely diagnosis.  \n- Priority: 2\n\n3. Laboratory Tests: CBC, Liver Function Tests (LFTs), Electrolytes, Amylase/Lipase  \n- Rationale: These labs help assess for infection/inflammation (elevated WBC), liver or biliary involvement (LFTs), electrolyte disturbances due to vomiting, and pancreatic inflammation as part of differential. Elevated WBC and LFT abnormalities support acute cholecystitis or alternative diagnoses. Amylase/lipase can help detect pancreatitis, a possible alternative cause.  \n- Priority: 3\n\nSummary of Priority Ranking:  \n1) Abdominal Ultrasound  \n2) Abdominal X-ray  \n3) Laboratory panels (CBC, LFTs, electrolytes, amylase/lipase)\n\nThis approach balances clinical yield against cost-effectiveness and practicality. If ultrasound rules in cholecystitis, further imaging may not be necessary initially. If ultrasound is negative or inconclusive and suspicion remains for bowel obstruction, CT abdomen/pelvis with contrast could follow as a next step, but initially is more costly and less cost-efficient.",
+  "final_diagnosis": "1. Final Diagnosis:\nPartial small bowel obstruction likely due to adhesive disease or internal hernia in an elderly patient with a background of multiple comorbidities.\n\n2. Diagnostic Basis:\n- History:\n  - 82-year-old female with 6 hours of vague right-sided abdominal cramping pain.\n  - Multiple episodes of vomiting (two episodes yesterday, one earlier today).\n  - Past medical history of chronic cholecystitis with cholelithiasis, treated medically without cholecystectomy due to cardiac disease.\n  - No reported fevers, no significant diarrhea or constipation.\n- Physical examination:\n  - Normal vital signs indicating absence of acute hemodynamic compromise.\n  - Tenderness localized to the right abdomen (implied from history).\n- Investigations:\n  - Abdominal X-ray shows dilated small bowel loops up to 3 cm, consistent with small bowel obstruction or ileus.\n  - No large bowel distension; large bowel collapsed.\n  - No radiological evidence of cholelithiasis or cholecystitis.\n  - No free intra-abdominal air suggesting no perforation.\n  - Other abdominal organs normal, ruling out mass lesions or organomegaly causing obstruction.\n  \nConsidering the acute onset and radiographic findings, partial small bowel obstruction is the most consistent diagnosis. Given her history, mechanical obstruction from adhesions (history of cholecystitis and possible prior inflammation) or internal hernia is possible.\n\n3. Disease Staging/Severity:\n- Partial small bowel obstruction without signs of complete obstruction.\n- No signs of bowel ischemia, perforation, or peritonitis at this stage.\n- Stable vital signs suggest early or mild disease severity.\n- Elderly patient with coexisting cardiac disease increases risk of complications.\n\n4. Treatment Recommendations:\n- Hospital admission for close monitoring.\n- Initial management with:\n  - NPO (nothing by mouth), bowel rest.\n  - Intravenous fluid hydration to maintain electrolyte balance.\n  - Nasogastric decompression if vomiting persists or gastric distension worsens.\n  - Analgesia avoiding NSAIDs due to risk of worsening renal function or GI complications.\n  - Serial abdominal exams and repeat imaging to monitor progression.\n- Avoid surgery initially unless clinical deterioration occurs (signs of strangulation, peritonitis, or complete obstruction).\n- Consider consultation with surgery and cardiology given comorbidities.\n- Review current medications; avoid Naproxen and monitor thyroid and cardiac status.\n\n5. Prognosis Assessment:\n- Generally favorable with partial obstruction treated conservatively if no progression.\n- Risks include bowel ischemia or perforation if obstruction worsens.\n- Advanced age and multiple comorbidities, including third-degree heart block and hypertension, increase perioperative risk if surgery becomes necessary.\n- Close monitoring and timely intervention are key to preventing complications.\n\nIn summary, this elderly woman with right-sided abdominal pain and imaging consistent with partial small bowel obstruction should be managed conservatively initially with supportive care and close observation, with attention to her cardiac and medical comorbidities.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe AI-generated diagnosis identifies partial small bowel obstruction likely due to adhesive disease or internal hernia, which is a broad category of mechanical obstruction, but it fails to recognize the specific etiology of gallstone ileus despite the patient's history of chronic cholecystitis and cholelithiasis. Gallstone ileus is a well-known complication in elderly patients with longstanding gallstone disease and presents as mechanical small bowel obstruction due to a gallstone impacting the bowel, often at the terminal ileum. The AI diagnosis does not incorporate the gallstone ileus possibility nor does it mention searching for Rigler’s triad (pneumobilia, ectopic gallstone, bowel obstruction) on imaging studies. The description of the imaging is incomplete as it lacks details about pneumobilia or ectopic gallstone, which are key to diagnosing gallstone ileus.\n\nThe AI diagnosis leans toward adhesive disease or internal hernia without solid supporting evidence (no prior abdominal surgery mentioned to suggest adhesions, and internal hernia is not supported by the clinical or radiological data provided). This reflects a wrong diagnostic direction as gallstone ileus is a surgical emergency and is the ground truth diagnosis for this case.\n\n3. Strengths of AI diagnosis:\n- Thorough clinical assessment and detailed summary of patient history and examination.\n- Appropriate initial management recommendations for partial small bowel obstruction.\n- Consideration of patient’s comorbidities and perioperative risks is well-detailed.\n- Sensible conservative approach if partial obstruction is confirmed and stable.\n\n4. Weaknesses:\n- Failure to consider gallstone ileus as a diagnosis in a patient with known gallstones and cholecystitis.\n- Lack of detailed radiological interpretation regarding pneumobilia and ectopic gallstone presence.\n- Overemphasis on adhesions/internal hernia without supportive history (no prior surgery) or imaging signs.\n- Missed opportunity to suggest specific imaging modalities (e.g., CT abdomen) to confirm gallstone ileus.\n- Treatment plan could be inadequate without surgical consultation for gallstone ileus.\n\nIn conclusion, the AI diagnosis misses the critical and most likely cause of small bowel obstruction in this clinical scenario, leading to a fundamentally incorrect diagnostic direction despite reasonable supportive management plans.",
+  "token_usage": {
+    "hypothesis": 378,
+    "test_chooser": 778,
+    "final_diagnosis": 1068,
+    "judge": 1199,
+    "total": 3423
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "She is not a good candidate for cholecystectomy due to cardiac disease and is treated with analgesics and ursodeoxycholic acid.",
+          "The stomach is moderately filled with food material but does not show signs of obstruction.",
+          "The small bowel loops are dilated up to 3 cm in diameter, indicating possible ileus or partial obstruction."
+        ],
+        "hypothesis_snippets": [
+          "2) Bowel obstruction (small bowel or large bowel)  \n- Probability: 30%  \n- Supporting evidence: Cramping abdominal pain, vomiting episodes, elderly patients at risk due to adhesions, hernias, or malignancy.",
+          "Key Information Needed for Further Evaluation:  \n- Pain characteristics: exact location, radiation, quality, severity  \n- Associated symptoms: fever, anorexia, diarrhea, constipation, obstipation  \n- Physical exam: abdominal tenderness, guarding, rebound, Murphy’s sign, bowel sounds  \n- Vital signs: presence of fever, tachycardia, hypotension  \n- Past medical and surgical history: prior abdominal surgeries, gallstones, malignancy  \n- Laboratory studies: CBC, liver function tests, amylase/lipase, electrolytes  \n- Imaging: abdominal ultrasound (to evaluate gallbladder), abdominal X-ray or CT scan (to assess obstruction or other intra-abdominal pathology)"
+        ],
+        "test_chooser_snippets": [
+          "Abdominal Ultrasound  \n- Rationale: Ultrasound is the first-line imaging for suspected acute cholecystitis.",
+          "Abdominal X-ray (Supine and Upright)  \n- Rationale: Use to evaluate for bowel obstruction by looking for air-fluid levels, dilated bowel loops, or free air."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nPartial small bowel obstruction likely due to adhesive disease or internal hernia in an elderly patient with a background of multiple comorbidities.",
+          "- Past medical history of chronic cholecystitis with cholelithiasis, treated medically without cholecystectomy due to cardiac disease."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is an X-ray of the abdomen and pelvis."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Pain characteristics: exact location, radiation, quality, severity  \n- Associated symptoms: fever, anorexia, diarrhea, constipation, obstipation  \n- Physical exam: abdominal tenderness, guarding, rebound, Murphy’s sign, bowel sounds  \n- Vital signs: presence of fever, tachycardia, hypotension  \n- Past medical and surgical history: prior abdominal surgeries, gallstones, malignancy  \n- Laboratory studies: CBC, liver function tests, amylase/lipase, electrolytes  \n- Imaging: abdominal ultrasound (to evaluate gallbladder), abdominal X-ray or CT scan (to assess obstruction or other intra-abdominal pathology)"
+        ],
+        "test_chooser_snippets": [
+          "Abdominal X-ray (Supine and Upright)  \n- Rationale: Use to evaluate for bowel obstruction by looking for air-fluid levels, dilated bowel loops, or free air.",
+          "Summary of Priority Ranking:  \n1) Abdominal Ultrasound  \n2) Abdominal X-ray  \n3) Laboratory panels (CBC, LFTs, electrolytes, amylase/lipase)"
+        ],
+        "final_diagnosis_snippets": [
+          "- Abdominal X-ray shows dilated small bowel loops up to 3 cm, consistent with small bowel obstruction or ileus.",
+          "Considering the acute onset and radiographic findings, partial small bowel obstruction is the most consistent diagnosis."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "An 82-year-old woman presents with a 6-hour history of vague right-sided abdominal cramping and multiple episodes of vomiting.",
+    "full_case_details": "An 82-year-old woman visits her primary care provider complaining of a vague cramping pain on the right side of her abdomen for the past 6 hours. She is also and had an episode of vomiting earlier today and two episodes yesterday. Past medical history includes third-degree heart block, gastroesophageal reflux disease, hypertension, hypothyroidism and chronic cholecystitis with cholelithiasis. She is not a good candidate for cholecystectomy due to cardiac disease and is treated with analgesics and ursodeoxycholic acid. Her medications include chlorthalidone, omeprazole, levothyroxine, and occasional naproxen for pain. Vitals are normal. The image is an X-ray of the abdomen and pelvis. The liver, spleen, pancreas, kidneys, and adrenal glands appear normal in size and shape. No focal lesions or masses are observed within these organs. The gallbladder is not distended, and there is no evidence of cholelithiasis. The stomach is moderately filled with food material but does not show signs of obstruction. The small bowel loops are dilated up to 3 cm in diameter, indicating possible ileus or partial obstruction. There is no free air under the diaphragm, which would suggest perforation. The large bowel appears collapsed without any significant distension. The abdominal aorta and its branches do not show any aneurysmal dilation or dissection. The vertebral bodies and intervertebral discs from L1 to S1 are intact, with no fractures or degenerative changes noted. The pelvic bones, including the iliac crests, acetabula, and sacrum, also appear normal.",
+    "ground_truth": "Gallstone ileus"
+  }
+}

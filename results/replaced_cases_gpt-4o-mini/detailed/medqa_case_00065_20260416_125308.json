@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00065",
+  "timestamp": "2026-04-16T12:52:51.889716",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00065.json",
+  "ground_truth": "Laparotomy",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Postoperative Ileus**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient's recent history of undergoing coronary artery bypass graft surgery is a strong risk factor for postoperative ileus. The symptoms of abdominal fullness, bloating, and inability to pass stool or flatus align with this diagnosis, particularly in the postoperative context.\n\n2. **Bowel Obstruction**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The presentation of inability to pass stool or flatus for four days raises suspicion for bowel obstruction. The patient's postoperative status may also predispose him to adhesions, which could lead to mechanical obstruction. The abdominal fullness and bloating further support this diagnosis.\n\n3. **Constipation**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Although less likely in the context of recent surgery, constipation can occur due to changes in diet, medication (like opioids for pain management), and decreased mobility. It is important to consider in the differential diagnosis but typically presents with less acute symptoms compared to ileus or obstruction.\n\n---\n\n**Key Information Needed for Further Evaluation:**\n1. **Patient History:**\n   - Detailed medication review (e.g., pain management, opioids)\n   - Dietary intake post-surgery\n   - Previous bowel habits\n   - Any history of abdominal surgeries or gastrointestinal diseases\n\n2. **Physical Examination Findings:**\n   - Abdominal examination (tenderness, distension, bowel sounds)\n   - Signs of peritonitis or guarding\n\n3. **Diagnostic Imaging:**\n   - Abdominal X-ray or CT scan to evaluate for bowel obstruction or ileus.\n  \n4. **Laboratory Tests:**\n   - Complete blood count (CBC) and electrolytes to assess for dehydration and electrolyte imbalances.",
+  "test_chooser_result": "Based on the provided case information and differential diagnoses, the following diagnostic tests are recommended:\n\n### 1. **Abdominal X-ray**\n   - **Rationale:** An abdominal X-ray is a quick, cost-effective imaging modality that can help identify signs of bowel obstruction (such as air-fluid levels, dilated bowel loops) or ileus. It is especially useful in postoperative patients where the risks of intervention need to be weighed against swift evaluation. \n   - **Priority Ranking:** **1** (Due to rapid availability and efficiency in ruling out significant mechanical obstruction).\n\n### 2. **CT Scan of the Abdomen and Pelvis**\n   - **Rationale:** While more costly than an X-ray, a CT scan is the gold standard for diagnosing bowel obstruction as it provides detailed information about bowel structure and adjacent organs. It can also identify complications such as perforation and significant changes related to ileus. Given the patient's symptoms and recent surgery, a CT scan can clarify the diagnosis when X-ray findings are inconclusive.\n   - **Priority Ranking:** **2** (More definitive than X-ray; important if X-ray suggests obstruction or if symptoms worsen).\n\n### 3. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC can provide crucial information on the patient’s overall health, including signs of infection (elevated white blood cell count), anemia, or dehydration (hemoconcentration). These factors can guide management, especially if surgical intervention becomes necessary.\n   - **Priority Ranking:** **3** (Important for assessing the patient's status and potential complications, but less immediate and diagnostic compared to imaging).\n\n### Summary\n1. **Abdominal X-ray** - To quickly assess for bowel obstruction/ileus.\n2. **CT Scan of the Abdomen and Pelvis** - To confirm findings and rule out complications if indicated.\n3. **Complete Blood Count (CBC)** - To assess overall health status and check for potential complications.\n\nThese tests are prioritized based on the need for rapid diagnosis and cost-effectiveness while considering the clinical significance in relation to the patient's postoperative condition.",
+  "final_diagnosis": "### Final Diagnosis:\nThe patient is suffering from a **small bowel obstruction secondary to an intra-abdominal mass**, likely indicative of a malignant process given the size and characteristics of the mass.\n\n### Diagnostic Basis:\n1. **History**: \n   - Recent surgical history (coronary artery bypass graft).\n   - Complaints of abdominal fullness, bloating, and inability to pass stool or flatus for four days.\n   - A prior history of normal bowel function.\n\n2. **Physical Examination**:\n   - Fever (39°C or 102.2°F) and tachycardia (pulse 110/min), which suggest possible infection or inflammatory process.\n   - Abdominal examination revealed distension, tympany, guarding, and rebound tenderness, which are signs consistent with obstruction and possible peritoneal irritation.\n   - Hypoactive bowel sounds are also indicative of a bowel obstruction.\n\n3. **Investigations**:\n   - **Plain Abdominal X-ray**: Demonstrated multiple dilated loops of small bowel with air-fluid levels, indicating small bowel obstruction.\n   - **CT Scan of Abdomen**: Identified a large, irregularly shaped mass in the right lower quadrant measuring approximately 10 cm, which is consistent with a potential neoplasm. The mass has heterogeneous density and displaces bowel loops but does not cause complete obstruction.\n\n### Disease Staging/Severity:\n- The findings suggest a **mass in the right lower quadrant** possibly consistent with a malignant tumor (e.g., colon cancer). Given the characteristics of the mass and its potential involvement, this is **stage IIIB or higher** depending on local extension and lymph node involvement, but further staging procedures (e.g., biopsy and possibly further imaging) would be necessary to confirm the presence and extent of disease.\n\n### Treatment Recommendations:\n1. **Surgical Consultation**: Immediate surgical evaluation is warranted for the obstruction and potential resection of the identified mass, given the patient’s symptoms and imaging findings.\n2. **Preoperative Care**: Stabilize the patient hemodynamically. Ensure fluid resuscitation, electrolyte repletion, and monitor vital signs closely.\n3. **Postoperative Care**: Long-term management may involve oncological evaluation for chemotherapy or other modalities if malignancy is confirmed.\n\n### Prognosis Assessment:\n- The prognosis heavily depends on the final histological diagnosis of the mass and its operability. If malignant, early-stage cancers can be curable with surgical intervention and adjuvant therapy, but stage IIIB or later may indicate a poorer prognosis due to potential metastatic disease. The overall prognosis also depends on the patient's response to treatment and any comorbidities affecting recovery and treatment tolerance. Regular follow-up and monitoring will be necessary post-intervention to assess treatment efficacy and for potential recurrence.",
+  "judge_evaluation": "1. **Score**: 4\n\n2. **Justification**: The AI-generated diagnosis identifies a small bowel obstruction secondary to an intra-abdominal mass, which aligns closely with the ground truth diagnosis of laparotomy. While the final diagnosis is not explicitly labeled as a laparotomy, the need for surgical intervention is indicated given the severity of the obstruction and the presence of a mass likely associated with malignancy. Therefore, the AI diagnosis is mostly correct but lacks the explicit mention of laparotomy as the surgical intervention.\n\n3. **Strengths of AI Diagnosis**:\n   - Comprehensive assessment: The AI diagnosis summarizes pertinent history, physical examination findings, and imaging results that contribute to a clear understanding of the patient's condition.\n   - Rationale for further intervention: By advocating for surgical consultation and intervention, the AI diagnosis recognizes the critical next steps required for management, reflecting a sound understanding of emergency surgical situations.\n   - Consideration of disease staging: The diagnosis discusses potential cancer staging, which is important for guiding treatment decisions.\n\n4. **Weaknesses (if any)**:\n   - Lack of explicit terms: The diagnosis does not explicitly state that a laparotomy is indicated, which is an essential detail for surgical planning.\n   - Potential oversights on postoperative care: While the recommendations provide general guidance, further detail on specific aspects such as monitoring for postoperative complications is necessary for a comprehensive treatment plan.\n   - Uncertainty in staging: The staging mention suggests a broader range of classification without explicitly listing diagnostic modalities for staging beyond the imaging findings provided, which may limit clarity in the management plan. \n\nOverall, the AI diagnosis is well-structured and comprehensive, but the lack of explicit mention of laparotomy slightly misaligns it with the ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 485,
+    "test_chooser": 903,
+    "final_diagnosis": 1000,
+    "judge": 1030,
+    "total": 3418
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin.",
+          "Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive.",
+          "The X-ray shows multiple dilated loops of small bowel with air-fluid levels, indicating the presence of small bowel obstruction."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The patient's recent history of undergoing coronary artery bypass graft surgery is a strong risk factor for postoperative ileus.",
+          "**Bowel Obstruction**"
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** An abdominal X-ray is a quick, cost-effective imaging modality that can help identify signs of bowel obstruction (such as air-fluid levels, dilated bowel loops) or ileus.",
+          "- **Priority Ranking:** **1** (Due to rapid availability and efficiency in ruling out significant mechanical obstruction)."
+        ],
+        "final_diagnosis_snippets": [
+          "### Final Diagnosis:\nThe patient is suffering from a **small bowel obstruction secondary to an intra-abdominal mass**, likely indicative of a malignant process given the size and characteristics of the mass.",
+          "- A prior history of normal bowel function."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a plain abdominal X-ray.",
+          "The X-ray shows multiple dilated loops of small bowel with air-fluid levels, indicating the presence of small bowel obstruction."
+        ],
+        "hypothesis_snippets": [
+          "- Abdominal X-ray or CT scan to evaluate for bowel obstruction or ileus."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray**",
+          "- **Rationale:** An abdominal X-ray is a quick, cost-effective imaging modality that can help identify signs of bowel obstruction (such as air-fluid levels, dilated bowel loops) or ileus."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Plain Abdominal X-ray**: Demonstrated multiple dilated loops of small bowel with air-fluid levels, indicating small bowel obstruction."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 60-year-old man presents with abdominal fullness, bloating, and inability to pass stool or flatus for four days following a coronary artery bypass graft.",
+    "full_case_details": "Four days after undergoing a coronary artery bypass graft for coronary artery disease, a 60-year-old man complains of abdominal fullness and bloating. Since his surgery, he has not had a bowel movement and is unable to pass flatus. He has no nausea or vomiting. Prior to the operation, the patient had daily bowel movements without abnormalities. He has a history of bipolar disorder and hypertension. His current medications include aspirin, atorvastatin, chlorpromazine, amlodipine, and prophylactic subcutaneous heparin. His temperature is 39°C (102.2°F), pulse is 110/min, and blood pressure is 120/80 mm Hg. Cardiopulmonary examination shows no abnormalities. Abdominal examination shows a distended, tympanic abdomen with guarding and rebound tenderness; bowel sounds are hypoactive. The image is a plain abdominal X-ray. The X-ray shows multiple dilated loops of small bowel with air-fluid levels, indicating the presence of small bowel obstruction. The colon appears to be collapsed. There are no signs of free air or free fluid in the abdomen. The bony structures appear normal without any fractures or abnormalities. The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and shape. There is a large, irregularly shaped mass in the right lower quadrant of the abdomen, measuring approximately 10 cm in diameter. This mass has heterogeneous density with areas of both high and low attenuation. The surrounding bowel loops are displaced but not obstructed. No significant lymphadenopathy or free fluid is observed in the abdominal cavity.",
+    "ground_truth": "Laparotomy"
+  }
+}

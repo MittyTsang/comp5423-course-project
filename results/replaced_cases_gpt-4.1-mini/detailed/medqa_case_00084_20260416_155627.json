@@ -1,0 +1,82 @@
+{
+  "case_id": "medqa_case_00084",
+  "timestamp": "2026-04-16T15:55:50.577265",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00084.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous immunoglobulin therapy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Primary Immunodeficiency (e.g., Common Variable Immunodeficiency or Other Humoral Defects)\n- Probability: 50%\n- Supporting Evidence: History of recurrent pneumonia and otitis media suggests an underlying immune defect impairing antibody production, increasing susceptibility to encapsulated bacterial infections.\n\n2) Cystic Fibrosis\n- Probability: 25%\n- Supporting Evidence: Recurrent respiratory infections and productive cough in a young child raise concern for CF, which leads to defective mucociliary clearance and recurrent bacterial infections.\n\n3) Primary Ciliary Dyskinesia\n- Probability: 15%\n- Supporting Evidence: Recurrent respiratory infections and otitis media can result from impaired mucociliary clearance due to ciliary dysfunction.\n\n2. Key Information Needed for Further Evaluation\n- Detailed family history of immunodeficiency or genetic disorders\n- Growth and developmental milestones\n- Physical exam focusing on ear, nasal passages, clubbing, and chest\n- Immunologic workup: quantitative immunoglobulins, vaccine titers\n- Sweat chloride test or genetic testing for CF\n- Nasal nitric oxide measurement and ciliary biopsy if primary ciliary dyskinesia suspected\n- Chest imaging (X-ray or CT scan) to assess for bronchiectasis or structural lung disease",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnosis, here are the recommended diagnostic tests:\n\n---\n\n### 1. Quantitative Immunoglobulin Levels (IgG, IgA, IgM)\n\n**Rationale:**  \nA primary immunodeficiency, especially humoral defects like Common Variable Immunodeficiency, is the most likely diagnosis (50%). Measuring serum immunoglobulin levels is a key initial screening test that is relatively inexpensive and widely available. Low or absent immunoglobulins would strongly support the diagnosis and guide further specialized immunologic evaluation.\n\n---\n\n### 2. Sweat Chloride Test\n\n**Rationale:**  \nAs cystic fibrosis accounts for 25% probability, and it is a common cause of recurrent respiratory infections and productive cough in young children, the sweat chloride test remains the gold standard initial screening test for CF. It is cost-effective, simple to perform, and definitive if positive.\n\n---\n\n### 3. Chest X-ray\n\n**Rationale:**  \nImaging is essential to assess the extent of lung involvement, detect structural abnormalities (e.g., bronchiectasis which can be seen in CF or primary ciliary dyskinesia), and identify acute pneumonia. Chest X-ray is less expensive and readily accessible compared to CT and provides valuable information to guide management and further testing.\n\n---\n\n## Priority Ranking\n\n1. **Quantitative Immunoglobulins** – highest priority given the strongest clinical suspicion for immunodeficiency and its cost-effective, straightforward nature.  \n2. **Sweat Chloride Test** – next priority due to significant probability of CF and its diagnostic value.  \n3. **Chest X-ray** – important to evaluate lung pathology and guide clinical decisions; helps differentiate causes and urgency.\n\n---\n\n## Summary\n\n| Test                    | Approximate Cost | Priority Ranking | Clinical Value                       |\n|-------------------------|-----------------|------------------|------------------------------------|\n| Quantitative Immunoglobulins | Low             | 1                | Screens for humoral immunodeficiency |\n| Sweat Chloride Test      | Low to moderate | 2                | Diagnostic for cystic fibrosis      |\n| Chest X-ray             | Low             | 3                | Assesses lung structure and infection |\n\n---\n\nIf these initial tests are inconclusive and clinical suspicion remains high for primary ciliary dyskinesia, then nasal nitric oxide measurement and ciliary biopsy may be considered as subsequent steps.\n\n---\n\n**In summary:** Start with immunoglobulin levels, sweat chloride test, and chest X-ray to efficiently narrow the differential diagnosis with good cost-effectiveness.",
+  "final_diagnosis": "1. Final Diagnosis:\n   X-linked agammaglobulinemia (XLA)\n\n2. Diagnostic Basis:\n   - History:\n     * Recurrent sinopulmonary infections (pneumonia and otitis media) since infancy.\n     * Multiple episodes of otitis media (6 times since birth), indicating a pattern of recurrent bacterial infections.\n   - Physical Examination:\n     * Hypoplastic (small) tonsils without exudate - typical in agammaglobulinemia due to absence of mature B cells.\n     * Purulent ear discharge consistent with ongoing bacterial infection.\n     * Coarse crackles in the right lung field corresponding to pneumonia.\n   - Investigations:\n     * Chest X-ray showing patchy infiltrates consistent with pneumonia.\n     * Flow cytometry revealed absence of B cells with normal T cell counts — hallmark of XLA due to mutation in the BTK gene leading to B cell maturation arrest.\n   \n3. Disease Staging/Severity:\n   - Active pneumonia with hypoxia (O2 saturation 93% on room air).\n   - Febrile systemic infection with increased respiratory and heart rate.\n   - Current infectious complications placing the patient in an acute active infection phase.\n   - Chronic immunodeficiency state with severe hypogammaglobulinemia likely.\n   \n4. Treatment Recommendations:\n   - Immediate:\n     * Hospital admission for close monitoring.\n     * Empiric intravenous broad-spectrum antibiotics targeting encapsulated bacteria (e.g., Streptococcus pneumoniae, Haemophilus influenzae) — such as ceftriaxone or cefotaxime.\n     * Supportive care including oxygen supplementation as needed.\n   - Long-term:\n     * Initiate lifelong immunoglobulin replacement therapy (intravenous or subcutaneous immunoglobulin) to prevent recurrent infections.\n     * Educate family regarding infection precautions.\n     * Regular monitoring for infections and potential complications.\n     * Avoid live vaccines.\n     * Genetic counseling for family.\n   \n5. Prognosis Assessment:\n   - With early diagnosis and appropriate immunoglobulin replacement therapy, patients with XLA have significantly improved quality of life and reduced infection rates.\n   - Prognosis depends on timely initiation of treatment and prevention of chronic lung disease.\n   - Without treatment, high morbidity and mortality due to recurrent severe bacterial infections.\n   - Continued follow-up is necessary to monitor for potential complications such as chronic lung disease or secondary infections.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies X-linked agammaglobulinemia (XLA) based on the clinical history, physical findings, and relevant investigations such as flow cytometry showing absent B cells with normal T cells. The diagnostic reasoning is sound and fits well with the ground truth diagnosis of intravenous immunoglobulin therapy, which is the standard treatment for XLA. The AI outlines the manifestations (recurrent sinopulmonary infections, hypoplastic tonsils), diagnostic methods, disease severity, and provides appropriate treatment recommendations, including both acute management and long-term immunoglobulin replacement therapy. The prognosis assessment is also accurate and consistent with current medical knowledge.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive integration of history, examination, and laboratory findings to establish diagnosis.  \n- Correct identification of hallmark features of XLA (absent B cells, hypogammaglobulinemia, recurrent bacterial infections).  \n- Logical, stepwise treatment recommendations addressing both acute infection and chronic immunodeficiency management.  \n- Inclusion of genetic counseling and vaccination precautions demonstrating thoroughness.  \n- Well-articulated prognosis with consideration of treatment impact.\n\n4. Weaknesses:  \n- There are no notable weaknesses; the AI diagnosis is complete, precise, and appropriately detailed. Minor stylistic improvements could be made for readability, but these do not detract from clinical accuracy.",
+  "token_usage": {
+    "hypothesis": 376,
+    "test_chooser": 880,
+    "final_diagnosis": 831,
+    "judge": 899,
+    "total": 2986
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 2-year-old boy presents with a 2-day history of fever, fatigue, and productive cough, with a history of recurrent pneumonia and otitis media.",
+          "A 2-year-old boy is brought to the emergency department because of fever, fatigue, and productive cough for the past 2 days."
+        ],
+        "hypothesis_snippets": [
+          "1) Primary Immunodeficiency (e.g., Common Variable Immunodeficiency or Other Humoral Defects)\n- Probability: 50%\n- Supporting Evidence: History of recurrent pneumonia and otitis media suggests an underlying immune defect impairing antibody production, increasing susceptibility to encapsulated bacterial infections.",
+          "2) Cystic Fibrosis\n- Probability: 25%\n- Supporting Evidence: Recurrent respiratory infections and productive cough in a young child raise concern for CF, which leads to defective mucociliary clearance and recurrent bacterial infections."
+        ],
+        "test_chooser_snippets": [
+          "**Rationale:**  \nA primary immunodeficiency, especially humoral defects like Common Variable Immunodeficiency, is the most likely diagnosis (50%).",
+          "**Rationale:**  \nAs cystic fibrosis accounts for 25% probability, and it is a common cause of recurrent respiratory infections and productive cough in young children, the sweat chloride test remains the gold standard initial screening test for CF."
+        ],
+        "final_diagnosis_snippets": [
+          "* Recurrent sinopulmonary infections (pneumonia and otitis media) since infancy.",
+          "* Multiple episodes of otitis media (6 times since birth), indicating a pattern of recurrent bacterial infections."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation\n- Detailed family history of immunodeficiency or genetic disorders\n- Growth and developmental milestones\n- Physical exam focusing on ear, nasal passages, clubbing, and chest\n- Immunologic workup: quantitative immunoglobulins, vaccine titers\n- Sweat chloride test or genetic testing for CF\n- Nasal nitric oxide measurement and ciliary biopsy if primary ciliary dyskinesia suspected\n- Chest imaging (X-ray or CT scan) to assess for bronchiectasis or structural lung disease"
+        ],
+        "test_chooser_snippets": [
+          "Chest X-ray",
+          "Chest X-ray is less expensive and readily accessible compared to CT and provides valuable information to guide management and further testing."
+        ],
+        "final_diagnosis_snippets": [
+          "* Chest X-ray showing patchy infiltrates consistent with pneumonia."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 2-year-old boy presents with a 2-day history of fever, fatigue, and productive cough, with a history of recurrent pneumonia and otitis media.",
+    "full_case_details": "A 2-year-old boy is brought to the emergency department because of fever, fatigue, and productive cough for the past 2 days. He had similar symptoms 6 months ago when he was diagnosed with pneumonia. Three weeks ago, he was diagnosed with otitis media for the 6th time since birth and was treated with amoxicillin. His temperature is 38.7°C (101.7°F), the pulse is 130/min, the respirations are 36/min, and the blood pressure is 84/40 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 93%. Examination shows purulent discharge in the left ear canal and hypoplastic tonsils without exudate. Coarse crackles are heard over the right lung field on auscultation. The image is a chest X-ray. There are patchy opacities in the right lung, predominantly in the lower and middle zones. The left lung appears clear. The heart size is normal. No pleural effusion or pneumothorax is observed.. Flow cytometry shows absent B cells and normal T cells.",
+    "ground_truth": "Intravenous immunoglobulin therapy"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00297",
+  "timestamp": "2026-04-16T15:58:35.402831",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00297.json",
+  "model": "gpt-4o",
+  "ground_truth": "給予靜脈血栓溶解劑（rt-PA）治療",
+  "hypothesis_result": "**Differential Diagnosis List:**\n\n1. **Acute Ischemic Stroke**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** Sudden onset of speech difficulties (dysarthria or aphasia) and unilateral weakness (left-sided hemiparesis) are classic signs of ischemic stroke. Her age and medical history of hypertension and diabetes are significant risk factors for cerebrovascular accident.\n\n2. **Intracerebral Hemorrhage**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Although less common than ischemic stroke, intracerebral hemorrhage can also present with acute neurological deficits such as speech impairment and unilateral weakness. Her history of hypertension increases the risk, especially for hemorrhagic stroke.\n\n3. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Similar sudden neurological symptoms can occur with TIA, which is a temporary blockage of blood flow in the brain. Though often brief, TIAs can resemble strokes but without lasting damage. This warrants consideration given her vascular risk factors.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed timeline of symptom progression and duration.\n- Neurological examination findings.\n- Imaging studies, preferably an immediate CT scan or MRI of the brain, to differentiate between ischemic and hemorrhagic stroke.\n- Review of vital signs, particularly blood pressure and glucose levels.\n- Complete blood count, coagulation profile, and electrolyte panel.\n- Past medical history review for previous similar episodes.\n- Evaluation of heart rhythm and potential cardiac sources of emboli (e.g., arrhythmias like atrial fibrillation).",
+  "test_chooser_result": "In this scenario, the most valuable diagnostic tests need to be selected to rapidly diagnose the patient's condition, given the high suspicion of an acute cerebrovascular event. Here is the recommendation based on maximizing diagnostic yield and prioritizing immediate care:\n\n### Recommended Diagnostic Tests:\n\n1. **Non-contrast CT Scan of the Brain**\n   - **Rationale:** \n     - **Primary Objective:** Differentiate between ischemic and hemorrhagic stroke. A non-contrast CT scan is the fastest and most efficient way to rule out intracerebral hemorrhage.\n     - **Immediate Value:** Provides rapid visualization of any hemorrhagic bleeding or other abnormalities, crucial for determining the immediate course of treatment.\n     - **Cost-effectiveness:** Although an initial cost, it potentially avoids inappropriate treatment such as thrombolysis in case of hemorrhage, which could have severe consequences.\n   - **Priority Ranking:** **1**\n\n2. **Blood Tests: Complete Blood Count, Coagulation Profile, and Blood Chemistry**\n   - **Rationale:** \n     - **Comprehensive Overview:** Provides information on hemoglobin levels, platelet count, and coagulation factors, which can be critical for both differentiating types of strokes and for management decisions, such as the use of anticoagulants or thrombolytic therapy.\n     - **Supportive Data:** Assess glucose levels for immediate correction since they can affect or mimic stroke symptoms, especially in diabetics.\n     - **Cost-effectiveness:** Minimal risk and relatively low cost, useful for general health status and guiding therapeutic adjustments.\n   - **Priority Ranking:** **2**\n\n3. **Electrocardiogram (ECG)**\n   - **Rationale:** \n     - **Potential Cardiac Source:** Evaluate for arrhythmias like atrial fibrillation, which are common sources of embolic stroke. Immediate detection can substantially impact treatment protocols.\n     - **Non-invasive and Quick:** Fast results that can guide secondary prevention strategies and might identify immediate cardiac causes of emboli if present.\n     - **Cost-effectiveness:** Highly cost-effective and addresses critical cardiac factors that could prevent future events.\n   - **Priority Ranking:** **3**\n\n### Note \n\nThese prioritized tests are designed to rapidly identify the type and source of cerebrovascular event and immediate actionable data critical in stroke management and prevention strategies. While MRI offers more detail for ischemic stroke, the CT scan is more effective for immediate exclusion of hemorrhagic stroke in emergency settings. Follow-up evaluations may include additional imaging with MRI and further cardiac assessment if needed.",
+  "final_diagnosis": "1. **Final Diagnosis**: \n   - Acute Ischemic Stroke, likely due to a transient ischemic attack (TIA) or small vessel disease, given the sudden onset of symptoms and the negative initial CT scan.\n\n2. **Diagnostic Basis**:\n   - **History**: \n     - The patient is 70 years old with a history of hypertension and diabetes mellitus, which are significant risk factors for cerebrovascular disease.\n     - Sudden onset of dysarthria (slurred speech) and left-sided weakness noticed upon awakening.\n     - The time of onset suggests a possible ischemic event, most likely occurring between 11 PM (when the patient was last known to be normal) and 6 AM (when the symptoms were observed).\n   \n   - **Physical Exam**:\n     - Observations of dysarthria and left-sided weakness correlate with potential cerebral infarction.\n   \n   - **Investigations**:\n     - The normal CT scan indicates no hemorrhagic stroke or major infarct visible yet. This is consistent with an early presentation of ischemic stroke, where CT can be initially normal.\n     - Normal blood biochemistry and ECG do not exclude a vascular event.\n\n3. **Disease Staging/Severity**:\n   - Since the CT scan shows no acute infarction and based on the presentation, this may be a minor stroke or TIA. Symptoms suggest a possible involvement of the right hemisphere or brainstem, affecting speech and left-sided motor control.\n\n4. **Treatment Recommendations**:\n   - Immediate management includes:\n     - Initiate antiplatelet therapy, such as aspirin, unless contraindicated.\n     - Control hypertension and manage blood glucose levels to reduce further risk.\n     - Consider further imaging (e.g., MRI) to assess for ischemic changes not visible on CT.\n     - Evaluate the need for thrombolytic therapy by assessing the time window from the onset of symptoms.\n     - Implement secondary prevention strategies, including anticoagulation if atrial fibrillation is detected.\n\n5. **Prognosis Assessment**:\n   - If symptoms resolve or are minor with no significant infarction, prognosis can be favorable with appropriate management and risk-factor modification.\n   - Risk of recurrence is present, highlighting the importance of secondary prevention and strict control of blood pressure, glucose, and lipid levels.\n   - Regular follow-up for monitoring and comprehensive stroke rehabilitation may be necessary to manage any residual deficits and improve quality of life.",
+  "judge_evaluation": "1. **Score**: 2 - Wrong diagnostic direction\n\n2. **Justification**: The AI-generated diagnosis does not align with the ground truth diagnosis. While it identifies acute ischemic stroke and suggests treatment considerations such as antiplatelet therapy and potential thrombolytic therapy, the ground truth diagnosis specifically indicates the administration of a thrombolytic agent, rt-PA. This suggests that the acute ischemic stroke was recognized as requiring immediate administration of thrombolysis, which is not explicitly emphasized in the AI diagnosis.\n\n3. **Strengths of AI diagnosis**:\n   - The AI diagnosis correctly identifies the possibility of acute ischemic stroke considering the patient's details such as age, history of hypertension, and diabetes mellitus.\n   - It accurately describes the significance of the negative initial CT scan in early ischemic stroke scenarios.\n   - The inclusion of secondary prevention strategies and management of risk factors is appropriate in the context of cerebrovascular disease.\n\n4. **Weaknesses**:\n   - The AI did not emphasize the immediate administration of rt-PA, which is critical given the ground truth diagnosis. The AI underlines antiplatelet therapy rather than thrombolytic therapy.\n   - The AI mentions the potential involvement of a transient ischemic attack (TIA) or minor stroke without fully focusing on the acute treatment requirement indicated by the ground truth. This suggests a misunderstanding or vague interpretation of urgency in treatment.\n   - The AI diagnosis could be misleading if the window for rt-PA administration was applicable but not directly addressed as a priority.",
+  "token_usage": {
+    "hypothesis": 447,
+    "test_chooser": 950,
+    "final_diagnosis": 795,
+    "judge": 938,
+    "total": 3130
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "70歲女性，有高血壓及糖尿病史，清晨起床發現說話不清及左側肢體無力。\n一位70歲女性患者，有高血壓、糖尿病病史多年，晚上11點入睡時皆正常，清晨6點起床時，卻發現說話不太清楚，左側肢體無力，早晨6點30分，被家人送至急診室，早晨7點20 分，血壓：160/88 mmHg，所有血液生化檢查、心電圖皆正常，The image is a CT scan of the brain.",
+          "The brain structures appear normal with no visible abnormalities or lesions.",
+          "There is no midline shift or mass effect observed.。"
+        ],
+        "hypothesis_snippets": [
+          "Her age and medical history of hypertension and diabetes are significant risk factors for cerebrovascular accident.",
+          "This warrants consideration given her vascular risk factors."
+        ],
+        "test_chooser_snippets": [
+          "In this scenario, the most valuable diagnostic tests need to be selected to rapidly diagnose the patient's condition, given the high suspicion of an acute cerebrovascular event.",
+          "**Non-contrast CT Scan of the Brain**"
+        ],
+        "final_diagnosis_snippets": [
+          "- Acute Ischemic Stroke, likely due to a transient ischemic attack (TIA) or small vessel disease, given the sudden onset of symptoms and the negative initial CT scan.",
+          "- The patient is 70 years old with a history of hypertension and diabetes mellitus, which are significant risk factors for cerebrovascular disease."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "70歲女性，有高血壓及糖尿病史，清晨起床發現說話不清及左側肢體無力。",
+    "full_case_details": "一位70歲女性患者，有高血壓、糖尿病病史多年，晚上11點入睡時皆正常，清晨6點起床時，卻發現說話不太清楚，左側肢體無力，早晨6點30分，被家人送至急診室，早晨7點20 分，血壓：160/88 mmHg，所有血液生化檢查、心電圖皆正常，The image is a CT scan of the brain. The brain structures appear normal with no visible abnormalities or lesions. The ventricles are symmetrical and there is no evidence of hydrocephalus. The sulci and gyri are well-defined, indicating no signs of atrophy or swelling. The basal ganglia, thalamus, and cerebellum also appear normal. There is no midline shift or mass effect observed.。",
+    "ground_truth": "給予靜脈血栓溶解劑（rt-PA）治療"
+  }
+}

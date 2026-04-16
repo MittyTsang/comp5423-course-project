@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00092",
+  "timestamp": "2026-04-16T15:54:59.578278",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00092.json",
+  "model": "gpt-4o",
+  "ground_truth": "Administer heparin",
+  "hypothesis_result": "1. **Urolithiasis (Kidney Stone)**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** Flank pain and hematuria are classic symptoms associated with kidney stones. The location of the pain on the left side suggests involvement of the left kidney or ureter. Prevalence is high among young adults and is often the most common cause of hematuria with flank pain.\n\n2. **Urinary Tract Infection (UTI)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** UTIs can present with dysuria, frequency, and flank pain when the infection ascends to involve the kidneys (pyelonephritis). Hematuria can occur due to inflammation of the urinary tract. Pyelonephritis is more common in women and could explain the symptoms.\n\n3. **Glomerulonephritis**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** This renal condition can present with hematuria due to inflammatory changes in the glomeruli. Flank pain may occur but is less common compared to urolithiasis. A comprehensive urinalysis may reveal red cell casts and proteinuria.\n\n**Key Information Needed for Further Evaluation:**\n- Duration and severity of symptoms (especially pain and hematuria)\n- Presence of any additional symptoms (e.g., fever, dysuria, frequency)\n- Medical history, including prior episodes and family history of kidney disease\n- Recent travel or exposure history\n- Results from urinalysis: presence of red blood cells, white blood cells, nitrites, proteins, casts\n- Imaging studies (e.g., ultrasound or CT scan) to identify stones or structural abnormalities\n- Blood tests for renal function (e.g., creatinine, BUN) and markers of infection (e.g., WBC count)",
+  "test_chooser_result": "To efficiently evaluate this case, we need to prioritize the tests that provide the most diagnostic value, considering the differential diagnoses and the probability estimates. Here are the recommended diagnostic tests:\n\n1. **Urinalysis**\n   - **Rationale:** A urinalysis is a cost-effective, non-invasive test that can quickly provide valuable information. It can identify hematuria, pyuria, bacteriuria, proteinuria, and the presence of red blood cell casts. This test is crucial for distinguishing between urolithiasis, urinary tract infection (UTI), and glomerulonephritis. Specifically, red cell casts would suggest glomerulonephritis, whereas the presence of nitrites and leukocyte esterase is more indicative of a UTI. \n   - **Priority Ranking:** 1\n\n2. **Non-Contrast CT Scan of the Abdomen and Pelvis**\n   - **Rationale:** A non-contrast CT scan is the gold standard for diagnosing kidney stones. It provides clear and highly accurate images that help detect stones' size, location, and possible obstruction. Given the high suspicion for urolithiasis and the substantial probability estimate of 50%, identifying or ruling out stones will greatly influence the management plan.\n   - **Priority Ranking:** 2\n\n3. **Urine Culture**\n   - **Rationale:** While a urinalysis can suggest infection, a urine culture is needed to confirm a UTI by identifying the specific causative bacteria and to perform sensitivity testing for appropriate antibiotic selection. This test is particularly important if the results of the urinalysis suggest an infection, such as the presence of nitrites or high levels of white blood cells.\n   - **Priority Ranking:** 3\n\nThese tests are strategically selected to cover the most likely and impactful diagnoses based on the initial probabilities and will guide further management effectively. The results will help refine the diagnosis, potentially eliminating or supporting the differential diagnoses of urolithiasis, UTI, and glomerulonephritis, and help determine subsequent treatment strategies.",
+  "final_diagnosis": "**1. Final Diagnosis:**\n- Hereditary pancreatitis with associated hematuria.\n\n**2. Diagnostic Basis:**\n\n- **History:**\n  - The patient presents with hematuria and left flank pain.\n  - Significant family history includes a brother with bladder cancer at 45 and a father who died of lung cancer at 50.\n  - 15-pack-year smoking history.\n\n- **Physical Exam:**\n  - Vital signs and physical exam are otherwise within normal limits.\n\n- **Investigations:**\n  - **CT Angiogram:** Shows an enlarged pancreas with areas of increased density indicating possible inflammation, consistent with pancreatitis or other pathology.\n  - **Negative Pregnancy Test:** Excludes pregnancy-related causes of hematuria.\n  - **Lab Results:** Pending results of von Willebrand factor activity and lupus anticoagulant panel, excluding bleeding diatheses.\n  - **Other Causes Excluded:** Lack of kidney stones history and normal surrounding organ structures on CT suggest a primary pancreatic issue rather than renal or urinary tract pathology.\n\n**3. Disease Staging/Severity:**\n- Assuming hereditary pancreatitis, staging could align with recurrent acute episodes likely due to genetic predisposition or underlying anatomical abnormalities of the pancreas or ducts. Stage as recurrent acute pancreatitis presently without evidence of chronic complications.\n\n**4. Treatment Recommendations:**\n- **Acute Management:**\n  - Pain control with analgesics.\n  - NPO status: resting the pancreas.\n  - IV fluids for hydration.\n  - Monitor for complications such as infection or systemic inflammatory response.\n\n- **Long-term Management:**\n  - Smoking cessation support due to increased risk factors and exacerbation.\n  - Consider genetic counseling due to family history and possible hereditary pattern.\n  - Dietary modification with a low-fat diet.\n  - Regular follow-up to monitor pancreatic function and catch potential malignancy early, considering family history.\n\n**5. Prognosis Assessment:**\n- The prognosis depends on adherence to lifestyle modifications (especially smoking cessation) and the presence of any genetic mutations. Early identification and management of acute episodes are crucial to reducing the risk of chronic pancreatitis or progression to pancreatic cancer. The familial history of malignancies warrants close monitoring. With appropriate management, many individuals maintain a good quality of life.",
+  "judge_evaluation": "1. **Score:** 1\n\n2. **Justification:** The AI-generated diagnosis of hereditary pancreatitis with associated hematuria is completely incorrect relative to the ground truth diagnosis of administering heparin. The AI assessment focuses on pancreatitis, which does not address the critical need for anticoagulation with heparin as indicated.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI-generated diagnosis identifies a detailed clinical picture and possible explanations for the findings of hematuria and an enlarged pancreas.\n   - It includes thoughtful differential considerations and excludes certain conditions based on history and diagnostic findings.\n   - The AI assessment offers a comprehensive acute and long-term management plan for the diagnosed condition.\n   \n4. **Weaknesses:**\n   - The primary weakness is the failure to correlate with the ground truth diagnosis of administering heparin, suggesting a complete misalignment with what is clinically deemed necessary.\n   - Hematuria in the context provided may be related to anticoagulation issues rather than pancreatic pathology, which the AI does not explore sufficiently.\n   - The connection between hereditary pancreatitis and the symptoms presented is speculative and not supported directly by key clinical findings such as lab results or specific family history of pancreatitis.\n   - There is insufficient attention to direct indications for heparin, such as thromboembolic conditions or other forms of possible coagulation abnormalities hinted at by the panel pending tests.",
+  "token_usage": {
+    "hypothesis": 475,
+    "test_chooser": 884,
+    "final_diagnosis": 863,
+    "judge": 861,
+    "total": 3083
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "She is single and is not sexually active and denies a history of kidney stones or abdominal trauma.",
+          "The rest of the laboratory results including von Willebrand factor activity and lupus anticoagulant panel are pending.",
+          "A CT angiogram is ordered: The image is a CT scan of the abdomen."
+        ],
+        "hypothesis_snippets": [
+          "**Urinary Tract Infection (UTI)**",
+          "- **Supporting Evidence:** UTIs can present with dysuria, frequency, and flank pain when the infection ascends to involve the kidneys (pyelonephritis)."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** A urinalysis is a cost-effective, non-invasive test that can quickly provide valuable information.",
+          "It can identify hematuria, pyuria, bacteriuria, proteinuria, and the presence of red blood cell casts."
+        ],
+        "final_diagnosis_snippets": [
+          "- **CT Angiogram:** Shows an enlarged pancreas with areas of increased density indicating possible inflammation, consistent with pancreatitis or other pathology.",
+          "- **Lab Results:** Pending results of von Willebrand factor activity and lupus anticoagulant panel, excluding bleeding diatheses."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 30-year-old woman presents with hematuria and left flank pain for an unspecified duration.",
+    "full_case_details": "A 30-year-old woman presents to her primary care provider with blood in her urine and pain in her left flank. She has a 5-year history of polycystic ovarian syndrome managed with oral contraceptives and metformin. She is single and is not sexually active and denies a history of kidney stones or abdominal trauma. She has a 15-pack-year smoking history but denies the use of other substances. Her family history is significant for fatal lung cancer in her father at age 50, who also smoked, and recently diagnosed bladder cancer in her 45-year-old brother, who never smoked. On review of systems, she denies weight loss, fever, fatigue, paresthesia, increased pain with urination, or excessive bleeding or easy bruising. She is admitted to the hospital for a workup and observation. Her vital signs and physical exam are within normal limits. A urine pregnancy test is negative. PT is 14 sec and PTT is 20 sec. The rest of the laboratory results including von Willebrand factor activity and lupus anticoagulant panel are pending. A CT angiogram is ordered: The image is a CT scan of the abdomen. The pancreas appears to be enlarged and there are areas of increased density within it, which may indicate inflammation or other pathological changes. The surrounding structures such as the liver, spleen, kidneys, and intestines appear normal in size and shape. No significant abnormalities are observed in these organs. The vertebral column and spinal cord also appear normal..",
+    "ground_truth": "Administer heparin"
+  }
+}

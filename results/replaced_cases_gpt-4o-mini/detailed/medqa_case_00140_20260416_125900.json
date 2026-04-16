@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00140",
+  "timestamp": "2026-04-16T12:58:40.974168",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00140.json",
+  "ground_truth": "Uric acid",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Ureterolithiasis (Kidney Stones)**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient's presentation of flank pain radiating to the groin is classic for renal colic caused by stones. Nausea often accompanies severe pain due to visceral irritation.\n\n2. **Appendicitis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** While the pain is primarily in the flank, appendicitis can present with atypical pain locations, especially in younger males. Nausea is also a common symptom. Further evaluation is required to assess for tenderness in the right lower quadrant.\n\n3. **Musculoskeletal Pain (Lumbar Strain or Herniated Disc)**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Flank pain can be caused by musculoskeletal issues, especially if there's a history of physical activity or trauma. However, this is less likely given the radiation of pain to the groin and associated nausea.\n\n### Key Information Needed for Further Evaluation\n- **History:** Detailed pain characteristics (onset, duration, exacerbating/relieving factors), past medical history, urinary symptoms, and any changes in bowel habits.\n- **Physical Exam:** Focused exam for abdominal tenderness, costovertebral angle tenderness, and any signs of peritoneal irritation.\n- **Diagnostic Tests:** Serum labs (CBC, metabolic panel), urinalysis, and imaging studies (ultrasound or non-contrast CT scan of the abdomen and pelvis) to confirm or rule out the top diagnoses.",
+  "test_chooser_result": "Based on the case information provided, here are the recommended diagnostic tests, along with rationale and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **Non-Contrast CT Scan of the Abdomen and Pelvis**\n   - **Rationale:** This is the gold standard for diagnosing ureterolithiasis. A non-contrast CT scan can quickly identify the presence of kidney stones, their size, location, and any potential complications, such as hydronephrosis. Given the high probability of ureterolithiasis (60%), this test provides critical information for management. It also has the advantage of being non-invasive and can help rule out other conditions such as appendicitis.\n   - **Priority Ranking:** **1**\n\n2. **Urinalysis**\n   - **Rationale:** A urinalysis can provide valuable information about the presence of hematuria (blood in urine), which is commonly associated with kidney stones. It can also identify urinary tract infections (UTIs), which can cause similar symptoms. This test is relatively low-cost and provides quick results that can guide further management or imaging.\n   - **Priority Ranking:** **2**\n\n3. **CBC (Complete Blood Count)**\n   - **Rationale:** A CBC can help assess for signs of infection or inflammation (e.g., elevated white blood cell count), which is important when considering appendicitis as a potential diagnosis. Although it won't confirm ureterolithiasis, it may provide supportive evidence if there are signs of infection. It is a standard initial test in cases of abdominal pain and provides useful baseline data for any subsequent interventions.\n   - **Priority Ranking:** **3**\n\n### Summary of Priority Ranking\n1. Non-Contrast CT Scan of the Abdomen and Pelvis\n2. Urinalysis\n3. CBC (Complete Blood Count)\n\nThis diagnostic approach efficiently focuses on confirming or ruling out the most pressing diagnoses while maintaining cost-effectiveness and providing timely results that align with the clinical presentation.",
+  "final_diagnosis": "### 1. Final Diagnosis\n**Ureteral Stone Disease (Urolithiasis)**\n\n### 2. Diagnostic Basis\n#### History:\n- The patient is a 23-year-old man presenting with right flank pain radiating to the groin, typical of renal colic.\n- Accompanied by nausea, which often correlates with the pain associated with kidney stones.\n\n#### Physical Examination:\n- No rebound tenderness, guarding, or rigidity noted, which reduces the likelihood of acute abdomen from other causes such as appendicitis or perforated viscera.\n\n#### Investigations:\n- X-ray of the abdomen and pelvis: No obvious abnormalities in the renal structure, ureters, or bladder. The absence of significant dilation in the renal pelvis and ureters indicates no obstructive stone.\n- Urinalysis: The presence of mild hematuria supports probable stone disease. The lack of pus cells suggests no concurrent infection.\n\n### 3. Disease Staging/Severity\n**Severity: Mild to Moderate**\n- Based on the absence of severe obstruction, infection, or significant symptoms warranting surgery at this time. The patient is symptomatic but stable.\n\n### 4. Treatment Recommendations\n1. **Pain Management**: NSAIDs (e.g., ibuprofen or ketorolac) for pain relief.\n2. **Hydration**: Encourage oral hydration to facilitate the passage of the stone.\n3. **Medical Expulsive Therapy**: Consider giving alpha-blockers (e.g., tamsulosin) to facilitate the passage of distal stones if applicable.\n4. **Follow-up Imaging**: After conservative management, reassess with imaging in 4-6 weeks if symptoms persist or worsen.\n\n### 5. Prognosis Assessment\n- **Favorable Prognosis**: Most small stones (less than 5mm) can be passed spontaneously with conservative management, and the likelihood of recurrences is moderate but manageable with dietary and lifestyle modifications.\n- Monitoring and possible preventive measures (e.g., dietary changes, increased hydration) will minimize recurrence risk. Overall, the patient can expect a good outcome with appropriate management.",
+  "judge_evaluation": "**Score: 2**\n\n**Justification:**  \nThe AI-generated diagnosis of \"Ureteral Stone Disease (Urolithiasis)\" is incorrect in the context of the provided ground truth diagnosis, which specifically mentions \"Uric acid.\" While the presentation of flank pain and hematuria is consistent with urolithiasis, the absence of observable stones on imaging means that this diagnosis does not entirely capture the underlying potential issue of high uric acid levels, which could predispose the patient to stone formation.\n\n**Strengths of AI Diagnosis:**\n- The AI diagnosis correctly identifies the typical presentation of ureteral stone disease, including the right flank pain radiating to the groin and associated nausea, consistent with renal colic.\n- It presents a structured approach to diagnostics, treatment, and prognosis, which is beneficial for clinical decision-making.\n- It includes recommendations for conservative management and follow-up imaging, which are key components of care in a case suspected of urolithiasis.\n\n**Weaknesses:**\n- The AI did not adequately consider the implication of high levels of uric acid in the problem definition, which is central to the ground truth diagnosis of \"uric acid\" related issues.\n- The diagnostic workup indicated no obstruction, yet a definitive diagnosis of ureteral stone disease was still made. This contradiction raises concerns about the accuracy of the condition diagnosed.\n- The prognosis and treatment recommendations did not address the underlying cause of the patient's symptoms, which could be related to uric acid levels or gout, limiting the response to a symptomatic treatment approach without addressing etiology.\n\nOverall, while the diagnosis reflects some relevant clinical aspects, it lacks alignment with the specific condition being referenced and fails to focus on potential metabolic disturbances that require attention.",
+  "token_usage": {
+    "hypothesis": 424,
+    "test_chooser": 814,
+    "final_diagnosis": 710,
+    "judge": 893,
+    "total": 2841
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The ureters are also visible and appear to be of normal caliber without any evidence of obstruction.",
+          "There are no apparent masses or lesions within the urinary tract.",
+          "The surrounding soft tissues and bony structures, including the lumbar spine and pelvic bones, show no significant abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Flank pain can be caused by musculoskeletal issues, especially if there's a history of physical activity or trauma.",
+          "### Key Information Needed for Further Evaluation\n- **History:** Detailed pain characteristics (onset, duration, exacerbating/relieving factors), past medical history, urinary symptoms, and any changes in bowel habits."
+        ],
+        "test_chooser_snippets": [
+          "**Non-Contrast CT Scan of the Abdomen and Pelvis**",
+          "A non-contrast CT scan can quickly identify the presence of kidney stones, their size, location, and any potential complications, such as hydronephrosis."
+        ],
+        "final_diagnosis_snippets": [
+          "#### Investigations:\n- X-ray of the abdomen and pelvis: No obvious abnormalities in the renal structure, ureters, or bladder.",
+          "The absence of significant dilation in the renal pelvis and ureters indicates no obstructive stone."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is an X-ray of the abdomen and pelvis."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "#### Investigations:\n- X-ray of the abdomen and pelvis: No obvious abnormalities in the renal structure, ureters, or bladder."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 23-year-old man presents with right flank pain radiating to the groin and nausea.",
+    "full_case_details": "A 23-year-old man presents to the emergency room with right flank pain. On physical examination, there is no rebound tenderness, guarding, and rigidity. The pain is radiating to the groin region and is associated with nausea. The image is an X-ray of the abdomen and pelvis. The kidneys are visible, with no obvious abnormalities in size or shape. The renal pelvis appears normal without any signs of dilation. The ureters are also visible and appear to be of normal caliber without any evidence of obstruction. The bladder is well-distended, indicating it has been filled with contrast material for better visualization. There are no apparent masses or lesions within the urinary tract. The surrounding soft tissues and bony structures, including the lumbar spine and pelvic bones, show no significant abnormalities. Urinalysis showed the presence of mild hematuria, an absence of pus cells, and the following crystals (refer to image).",
+    "ground_truth": "Uric acid"
+  }
+}

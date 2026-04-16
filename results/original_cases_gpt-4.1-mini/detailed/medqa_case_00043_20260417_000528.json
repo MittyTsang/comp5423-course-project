@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00043",
+  "timestamp": "2026-04-17T00:05:00.916423",
+  "source_case_file": "cases\\original_cases\\medqa_case_00043.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Conversion disorder",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Ischemic Stroke  \n- Probability: 40%  \n- Supporting evidence: Acute onset of unconsciousness followed by unilateral (left-sided) weakness suggests possible cerebrovascular event affecting right cerebral hemisphere; common cause of sudden neurological deficits.\n\n2) Conversion Disorder (Functional Neurological Symptom Disorder)  \n- Probability: 30%  \n- Supporting evidence: Recent significant psychosocial stressor (job loss); neurological symptoms without clear organic cause often seen in conversion disorder; unconsciousness may be psychogenic.\n\n3) Intracerebral Hemorrhage  \n- Probability: 20%  \n- Supporting evidence: Sudden unconsciousness with focal neurological deficits can result from hemorrhagic stroke; less common in young adults but possible; needs urgent exclusion.\n\n2. Key Information Needed:  \n- Detailed neurological examination findings (e.g. cranial nerves, reflexes)  \n- Vital signs and initial Glasgow Coma Scale scoring  \n- Onset and progression timeline of symptoms  \n- History of headache, trauma, seizures, or substance use  \n- Past medical history including hypertension, coagulopathy, or cardiovascular disease  \n- Imaging studies (non-contrast head CT or MRI)  \n- Laboratory tests including glucose, electrolytes, coagulation profile  \n- Psychiatric history and stressor assessment",
+  "test_chooser_result": "Given the clinical presentation and differential diagnosis, here are the recommended tests with rationales and priorities:\n\n**1. Non-contrast Head CT Scan**  \n- **Rationale:** This is the critical first imaging to differentiate ischemic stroke from intracerebral hemorrhage rapidly. It detects blood with high sensitivity and can quickly rule in/out hemorrhagic stroke, which requires urgent management. CT is faster and more widely available than MRI in emergency settings, making it cost-effective and highly valuable.  \n- **Priority:** 1 (Highest) due to urgent need to distinguish hemorrhagic vs ischemic cause and guide immediate treatment.\n\n**2. Basic Laboratory Tests (Glucose, Electrolytes, Coagulation Panel)**  \n- **Rationale:** Blood glucose abnormalities can mimic stroke symptoms or alter consciousness, and must be identified/excluded promptly. Electrolyte disturbances can contribute to unconsciousness and neurological symptoms. Coagulation profile is necessary if hemorrhage is present or if thrombolytic therapy is considered for ischemic stroke; also to detect any bleeding tendency. These tests are relatively low-cost and quickly available.  \n- **Priority:** 2 (High) since they provide essential supporting data for diagnosis and management.\n\n**3. Detailed Neurological Examination With Glasgow Coma Scale Assessment**  \n- **Rationale:** Provides vital clinical data on neurological status and severity of impairment. Helps localize lesion and guides further testing and treatment. While not a \"test\" in the laboratory sense, it's an essential diagnostic step.  \n- **Priority:** 3 (Essential clinical assessment) but should be performed immediately alongside or before imaging.\n\n---\n\n### Summary of Priority Tests:\n\n| Rank | Test                             | Rationale                                             |\n|-------|--------------------------------|------------------------------------------------------|\n| 1     | Non-contrast Head CT            | Rapid exclusion of hemorrhage and assessment of stroke type |\n| 2     | Labs: Glucose, Electrolytes, Coagulation Profile | Identify metabolic causes, guide stroke therapy     |\n| 3     | Detailed Neurological Exam + GCS | Clinical localization and severity assessment        |\n\nFurther testing such as MRI or psychiatric evaluation can follow based on initial results and clinical course, but first priority is rapid differentiation of potentially life-threatening causes.",
+  "final_diagnosis": "1. Final Diagnosis:\nConversion disorder (functional neurological symptom disorder) presenting as acute left-sided weakness and unconsciousness.\n\n2. Diagnostic Basis:\n- History: A 32-year-old woman with recent significant psychosocial stressor (job loss), found unconscious without preceding trauma or medical illness.\n- Clinical examination:\n   - Left-sided weakness in both upper and lower extremities.\n   - Inability to plantarflex ankle supine but able to stand on toes (a non-organic inconsistency).\n   - Hyperactive deep tendon reflexes (3+) but symmetric and no upper motor neuron lesion signs on imaging.\n   - Unsteady gait.\n- Investigations:\n   - Normal head CT and MRI brain with MR angiography, ruling out acute ischemic or hemorrhagic stroke and vascular malformations.\n   - No structural neurological lesion identified to explain deficits.\n- The inconsistency in weakness and preserved functions despite reported deficits are typical of a functional disorder.\n- The presence of acute onset symptoms with normal imaging and reflexes, combined with psychosocial stressors, supports conversion disorder.\n\n3. Disease Staging/Severity:\n- Not staged in a traditional neurological disease sense.\n- Severity is moderate with significant functional impairment but no structural lesion.\n- Functional deficits impact mobility but patient can still stand on toes, indicating partial preservation of motor function.\n\n4. Treatment Recommendations:\n- Psychosocial support: Address underlying stressors, such as recent job loss.\n- Psychiatric/psychological intervention: Referral for cognitive behavioral therapy (CBT) or psychotherapy focused on conversion disorder.\n- Symptom management: Physical therapy to maintain and improve motor function and prevent disuse atrophy.\n- Avoid unnecessary pharmacological treatment for neurological diseases unless comorbid psychiatric conditions (e.g., depression) are present.\n- Educate patient and family about the diagnosis, affirm that symptoms are real but reversible.\n\n5. Prognosis Assessment:\n- Generally favorable with appropriate psychological intervention.\n- Many patients experience significant improvement or complete resolution of symptoms.\n- Risk of chronicity increases without treatment and if psychosocial stressors persist.\n- Early diagnosis and reassurance improve outcome; follow-up is essential.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis accurately identifies conversion disorder as the final diagnosis, consistent with the Ground Truth. The clinical presentation, imaging findings, and the described inconsistencies in neurological examination align well with established diagnostic criteria for functional neurological symptom disorder (conversion disorder). The diagnostic basis is comprehensive, clearly linking psychosocial stressors and clinical signs, and appropriately ruling out organic pathology. Disease staging is correctly noted as not applicable in the traditional sense. Treatment recommendations are evidence-based and align with current best practices. Prognostic assessment is realistic and supported by literature.\n\n3. Strengths of AI diagnosis:\n- Precise and well-justified final diagnosis.\n- Thorough integration of clinical examination findings and investigative results.\n- Appropriate recognition and explanation of non-organic inconsistencies in neurological exam.\n- Comprehensive and practical treatment recommendations.\n- Balanced and accurate prognosis considering early intervention and psychosocial factors.\n- Clear, professional, and detailed explanation supporting diagnostic conclusions.\n\n4. Weaknesses:\n- None identified. The AI diagnosis is complete, precise, and clinically appropriate without significant omissions or inaccuracies.",
+  "token_usage": {
+    "hypothesis": 365,
+    "test_chooser": 814,
+    "final_diagnosis": 695,
+    "judge": 769,
+    "total": 2643
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the head shows no abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "1) Ischemic Stroke  \n- Probability: 40%  \n- Supporting evidence: Acute onset of unconsciousness followed by unilateral (left-sided) weakness suggests possible cerebrovascular event affecting right cerebral hemisphere; common cause of sudden neurological deficits.",
+          "2) Conversion Disorder (Functional Neurological Symptom Disorder)  \n- Probability: 30%  \n- Supporting evidence: Recent significant psychosocial stressor (job loss); neurological symptoms without clear organic cause often seen in conversion disorder; unconsciousness may be psychogenic."
+        ],
+        "test_chooser_snippets": [
+          "Non-contrast Head CT Scan**  \n- **Rationale:** This is the critical first imaging to differentiate ischemic stroke from intracerebral hemorrhage rapidly.",
+          "It detects blood with high sensitivity and can quickly rule in/out hemorrhagic stroke, which requires urgent management."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nConversion disorder (functional neurological symptom disorder) presenting as acute left-sided weakness and unconsciousness.",
+          "- Hyperactive deep tendon reflexes (3+) but symmetric and no upper motor neuron lesion signs on imaging."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old woman presents with unconsciousness and subsequent left-sided extremity weakness after recent job loss.",
+    "full_case_details": "A 32-year-old woman is brought to the emergency department by her neighbors 30 minutes after they found her unconscious in her yard. Her neighbors report that she has been spending more time at home by herself because she recently lost her job. On arrival, she is unable to provide a history. She appears anxious. Her pulse is 76/min, respirations are 13/min, and blood pressure is 114/72 mm Hg. Examination shows significant weakness of the left upper and lower extremities. She is unable to plantarflex the ankle while supine. She is able to stand on her toes. Her gait is unsteady. Deep tendon reflexes are 3+ and symmetric. A CT scan of the head shows no abnormalities. An MRI of the brain and MR angiography show no abnormalities.",
+    "ground_truth": "Conversion disorder"
+  }
+}

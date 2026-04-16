@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00092",
+  "timestamp": "2026-04-17T00:06:12.562138",
+  "source_case_file": "cases\\original_cases\\medqa_case_00092.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Administer heparin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Nephrolithiasis (Kidney Stones)  \n- Probability: 50%  \n- Supporting evidence:  \n  - Hematuria and flank pain are hallmark symptoms.  \n  - Common in young adults, often unilateral flank pain.\n\n2) Urinary Tract Infection / Pyelonephritis  \n- Probability: 25%  \n- Supporting evidence:  \n  - Hematuria can occur with infection or inflammation.  \n  - Flank pain suggests possible upper urinary tract involvement.\n\n3) Renal Cell Carcinoma  \n- Probability: 10%  \n- Supporting evidence:  \n  - Can cause hematuria and flank pain, though less common in young patients.  \n  - Must consider if symptoms are persistent or progressive.\n\nOther possibilities: Glomerulonephritis, trauma, or vascular causes.\n\n2. Key Information Needed for Further Evaluation:  \n- Duration and character of symptoms (acute vs. chronic, severity, intermittent vs. constant)  \n- Presence of systemic symptoms (fever, weight loss, night sweats)  \n- Urinary symptoms (dysuria, frequency, urgency)  \n- History of trauma or recent vigorous exercise  \n- Past medical history (kidney disease, coagulopathy)  \n- Family history of kidney disease or malignancy  \n- urine analysis results (RBC morphology, presence of casts, infection markers)  \n- Imaging studies (ultrasound or CT abdomen/pelvis)  \n- Blood tests (renal function, inflammatory markers)",
+  "test_chooser_result": "1. Recommended Diagnostic Tests (with priority ranking):\n\nPriority 1: Urinalysis with Microscopy  \n- Rationale: This is a low-cost, widely available initial test that can confirm hematuria, characterize RBC morphology (dysmorphic vs. isomorphic to suggest glomerular vs. non-glomerular source), and detect signs of infection (leukocytes, nitrites), or casts (which may indicate glomerulonephritis or pyelonephritis). It helps narrow the differential diagnoses immediately.\n\nPriority 2: Non-contrast Helical CT scan of abdomen and pelvis (Stone Protocol)  \n- Rationale: CT is the gold standard for diagnosing nephrolithiasis, which is the most probable diagnosis. It is highly sensitive and specific for visualizing urinary tract stones and can also detect other structural abnormalities including masses or obstruction.\n\nPriority 3: Blood tests including CBC, renal function (BUN, creatinine), and inflammatory markers (CRP, ESR)  \n- Rationale: Assess overall health, detect infection or inflammation, and evaluate kidney function. These may aid in diagnosing infection or systemic causes including malignancy.\n\nNote: Ultrasound can be considered as an alternative to CT if radiation exposure or cost is a concern, but it is less sensitive for small stones.\n\nSummary:  \n1) Urinalysis with microscopy — confirm and characterize hematuria and infection (highest priority, inexpensive)  \n2) Non-contrast CT scan abdomen/pelvis — definitive imaging for stone diagnosis and alternative causes (high yield)  \n3) Blood tests — assess infection, renal function, systemic involvement (supportive)\n\nThis sequence balances cost-effectiveness, diagnostic yield, and patient safety.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Nutcracker Syndrome causing left renal vein compression leading to hematuria and left flank pain.\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - Hematuria and left flank pain are the primary presenting symptoms.\n     - No history of kidney stones, trauma, or infection.\n     - Family history significant for bladder cancer (brother) and lung cancer (father), which helps exclude other malignant causes.\n     - No constitutional symptoms (weight loss, fever).\n     - No bleeding diathesis or coagulopathy symptoms.\n     \n   - **Physical Exam:**\n     - Normal vital signs and physical exam, without signs of systemic illness or coagulopathy.\n   \n   - **Investigations:**\n     - Urine pregnancy negative, ruling out pregnancy-related causes.\n     - Coagulation studies (PT, PTT) within normal range, reducing likelihood of bleeding disorders.\n     - CT angiogram demonstrating compression of the left renal vein between the superior mesenteric artery (SMA) and aorta (\"nutcracker\" anatomy).\n     - Pending labs to rule out alternative coagulopathies or autoimmune causes potentially contributing to hematuria.\n   \n   The combination of hematuria and left flank pain with CT angiogram finding of left renal vein compression between the SMA and aorta is diagnostic of Nutcracker Syndrome.\n\n3. **Disease Staging/Severity:**\n   \n   - Nutcracker syndrome is not classically staged but is often categorized based on symptom severity and complications:\n     - Mild: intermittent hematuria, minimal or no pain.\n     - Moderate: persistent hematuria, flank pain, possible orthostatic proteinuria.\n     - Severe: Massive hematuria, severe pain, renal vein hypertension causing varicocele or pelvic congestion syndrome.\n   \n   In this patient, symptoms are moderate with hematuria and flank pain but no severe manifestations or complications.\n\n4. **Treatment Recommendations:**\n   \n   - Initial management is conservative, especially in young patients:\n     - Observation and symptomatic treatment (analgesics for pain).\n     - Encourage weight gain if low BMI, as increased retroperitoneal fat can relieve vascular compression.\n     - Regular follow-up for monitoring hematuria and renal function.\n   - Indications for intervention:\n     - Persistent or severe symptoms resistant to conservative management.\n     - Complications such as significant renal impairment, severe hematuria causing anemia.\n   - Surgical/endovascular options:\n     - Endovascular stenting of the left renal vein.\n     - Transposition of left renal vein.\n     - Autotransplantation of kidney or gonadal vein bypass in refractory or severe cases.\n   \n   At presentation, this patient is appropriate for conservative management with close observation given moderate symptoms and no renal impairment.\n\n5. **Prognosis Assessment:**\n   \n   - Generally favorable prognosis with conservative management, especially in younger adults.\n   - Many patients experience symptom improvement or resolution over time.\n   - Risk of progression to chronic kidney disease is low if left renal vein hypertension does not cause significant renal impairment.\n   - Regular monitoring is essential to detect any worsening or complications.\n   \n---\n\n**Summary:**\n\nThis 30-year-old woman’s hematuria and left flank pain are explained by Nutcracker Syndrome demonstrated on CT angiogram. Normal labs and exam exclude coagulopathy or infection. The recommended approach is conservative management with observation and symptomatic control, reserving interventions for persistent or severe cases. Prognosis is good with appropriate monitoring.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"Administer heparin,\" which strongly suggests a thrombotic or embolic event requiring anticoagulation, such as renal vein thrombosis or other venous thromboembolism. The AI diagnosis of Nutcracker Syndrome, a vascular compression syndrome causing left renal vein compression without thrombosis, does not align with the recommended treatment of heparin. Nutcracker Syndrome is typically managed conservatively or surgically, not with anticoagulation. The AI’s diagnosis fails to address a probable thrombotic process and the necessity for anticoagulation therapy. Thus, it is a wrong diagnostic direction compared to the ground truth.\n\n3. Strengths of AI diagnosis:  \n- Thorough and systematic clinical reasoning based on history, physical exam, and imaging findings.  \n- Accurate description of Nutcracker Syndrome clinical features and imaging findings.  \n- Detailed staging, treatment considerations, and prognosis typical for Nutcracker Syndrome.\n\n4. Weaknesses:  \n- Failure to incorporate or consider thrombotic causes that require heparin therapy.  \n- No evidence presented suggesting the patient’s diagnosis is Nutcracker Syndrome over a thrombotic event.  \n- Ignores the therapeutic implication of the ground truth (heparin administration), indicating a mismatch between diagnosis and treatment.  \n- Lack of differential diagnosis approach including possibilities such as renal vein thrombosis.",
+  "token_usage": {
+    "hypothesis": 411,
+    "test_chooser": 751,
+    "final_diagnosis": 1062,
+    "judge": 1111,
+    "total": 3335
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "She is single and is not sexually active and denies a history of kidney stones or abdominal trauma.",
+          "The rest of the laboratory results including von Willebrand factor activity and lupus anticoagulant panel are pending.",
+          "A CT angiogram is ordered: The CT angiogram reveals compression of the left renal vein between the superior mesenteric artery and the aorta, consistent with Nutcracker syndrome."
+        ],
+        "hypothesis_snippets": [
+          "2) Urinary Tract Infection / Pyelonephritis  \n- Probability: 25%  \n- Supporting evidence:",
+          "- Hematuria can occur with infection or inflammation."
+        ],
+        "test_chooser_snippets": [
+          "Priority 1: Urinalysis with Microscopy  \n- Rationale: This is a low-cost, widely available initial test that can confirm hematuria, characterize RBC morphology (dysmorphic vs.",
+          "non-glomerular source), and detect signs of infection (leukocytes, nitrites), or casts (which may indicate glomerulonephritis or pyelonephritis)."
+        ],
+        "final_diagnosis_snippets": [
+          "- No history of kidney stones, trauma, or infection.",
+          "- CT angiogram demonstrating compression of the left renal vein between the superior mesenteric artery (SMA) and aorta (\"nutcracker\" anatomy)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 30-year-old woman presents with hematuria and left flank pain for an unspecified duration.",
+    "full_case_details": "A 30-year-old woman presents to her primary care provider with blood in her urine and pain in her left flank. She has a 5-year history of polycystic ovarian syndrome managed with oral contraceptives and metformin. She is single and is not sexually active and denies a history of kidney stones or abdominal trauma. She has a 15-pack-year smoking history but denies the use of other substances. Her family history is significant for fatal lung cancer in her father at age 50, who also smoked, and recently diagnosed bladder cancer in her 45-year-old brother, who never smoked. On review of systems, she denies weight loss, fever, fatigue, paresthesia, increased pain with urination, or excessive bleeding or easy bruising. She is admitted to the hospital for a workup and observation. Her vital signs and physical exam are within normal limits. A urine pregnancy test is negative. PT is 14 sec and PTT is 20 sec. The rest of the laboratory results including von Willebrand factor activity and lupus anticoagulant panel are pending. A CT angiogram is ordered: The CT angiogram reveals compression of the left renal vein between the superior mesenteric artery and the aorta, consistent with Nutcracker syndrome.",
+    "ground_truth": "Administer heparin"
+  }
+}

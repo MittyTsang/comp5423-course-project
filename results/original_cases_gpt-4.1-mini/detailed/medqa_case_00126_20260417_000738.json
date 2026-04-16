@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00126",
+  "timestamp": "2026-04-17T00:07:10.180507",
+  "source_case_file": "cases\\original_cases\\medqa_case_00126.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Inpatient observation",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Concussion (Mild Traumatic Brain Injury)\n- Probability: 50%\n- Supporting evidence: Recent head trauma with fall; symptoms of headache and agitation commonly seen in concussion; onset within 1 hour.\n\n2) Intracranial Hemorrhage (Epidural or Subdural Hematoma)\n- Probability: 30%\n- Supporting evidence: Head-first fall raises risk; agitation may indicate altered mental status; headache is common; requires urgent evaluation.\n\n3) Post-traumatic Anxiety or Acute Stress Reaction\n- Probability: 20%\n- Supporting evidence: Agitation could represent psychological response to sudden trauma; headache may be tension-type or related to stress.\n\n2. Key Information Needed for Further Evaluation:\n- Detailed neurological exam including level of consciousness, pupillary response, focal deficits\n- Presence of vomiting, seizures, or loss of consciousness during/after fall\n- Vital signs to assess for hemodynamic stability\n- History of headache characteristics, agitation severity\n- Imaging studies (CT head) to rule out intracranial injury\n- Past medical history including bleeding disorders or previous head injuries\n- Observation over time for progression or resolution of symptoms",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnosis, here are the recommended diagnostic tests:\n\n---\n\n### 1. Non-contrast Head CT Scan  \n**Rationale:**  \n- Essential to rapidly identify or rule out intracranial hemorrhage (epidural or subdural hematoma), which is potentially life-threatening and requires urgent intervention.  \n- High sensitivity for acute bleeding.  \n- Recommended especially given the head-first fall, presence of agitation, and headache within 1 hour.\n\n**Priority:** 1 (Highest priority)  \nBecause intracranial hemorrhage needs to be excluded before considering other causes.\n\n---\n\n### 2. Detailed Neurological Examination  \n**Rationale:**  \n- Bedside clinical assessment to evaluate the level of consciousness (Glasgow Coma Scale), pupillary responses, and focal neurological deficits that might indicate brain injury severity.  \n- Can help distinguish between concussion and more severe brain injury.  \n- Guides urgency and need for imaging.\n\n**Priority:** 2  \nCritical to perform immediately upon presentation but does not involve cost; guides further testing and management.\n\n---\n\n### 3. Vital Sign Monitoring and Observation  \n**Rationale:**  \n- Vital signs (heart rate, blood pressure, respiratory rate, oxygen saturation) help assess hemodynamic stability and possible systemic concerns, such as shock or raised intracranial pressure.  \n- Serial observation can detect progression of symptoms such as worsening agitation, vomiting, or changes in consciousness which may prompt further urgent evaluation.  \n- Cost-effective and essential for clinical decision-making.\n\n**Priority:** 3  \nImportant supportive assessment, essential during ongoing evaluation.\n\n---\n\n### Summary:  \n| Priority | Diagnostic Test             | Why                                     | Notes                         |  \n|----------|----------------------------|-----------------------------------------|-------------------------------|  \n| 1        | Non-contrast Head CT Scan  | Rule out intracranial hemorrhage        | Urgent/definitive imaging     |  \n| 2        | Detailed Neurological Exam | Assess brain function and deficits      | Immediate bedside test        |  \n| 3        | Vital Signs & Observation  | Monitor stability and symptom progression | Continuous monitoring         |  \n\n---\n\n### Additional Considerations:  \n- If CT is negative and neurological exam stable, observation with supportive care may be sufficient.  \n- Past medical history and other labs (e.g., coagulation profile) could be considered depending on clinical suspicion but less urgent initially.  \n- Psychological evaluation can be deferred until emergent injuries are ruled out.\n\n---\n\nIf you need assistance with further management plans or other diagnostic modalities, please let me know!",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Linear non-depressed skull fracture with mild traumatic brain injury (concussion) following head trauma.\n\n2. **Diagnostic Basis:**\n   - **History:** A 7-year-old boy fell head-first from a bike; no loss of consciousness was reported, but there is agitation and headache 1 hour post-injury.\n   - **Physical examination:** Large scalp bruise on the anterior scalp; neurologic exam otherwise normal; vital signs within normal limits except mild tachycardia (likely from agitation/pain).\n   - **Investigations:** Noncontrast CT head shows a non-depressed linear skull fracture with 2-mm separation; no intracranial hemorrhage or brain parenchymal abnormality detected.\n\n3. **Disease Staging/Severity:**\n   - Mild traumatic brain injury with an isolated linear skull fracture without signs of intracranial hemorrhage or brain injury.\n   - No evidence of elevated intracranial pressure or structural brain injury.\n   - Mild severity given normal neurologic exam and imaging limited to non-displaced linear fracture.\n\n4. **Treatment Recommendations:**\n   - Close observation for 24-48 hours for any signs of neurological deterioration (worsening headache, vomiting, altered consciousness, focal deficits).\n   - Pain management with acetaminophen; avoid NSAIDs initially due to bleeding risk.\n   - Educate the family regarding warning signs that require urgent re-evaluation.\n   - Avoid activities with risk of re-injury until cleared by pediatric trauma/neurosurgery.\n   - Typically, fractures of this type without complications do not require surgical intervention.\n   - Follow-up with primary care or pediatric neurology as needed.\n\n5. **Prognosis Assessment:**\n   - Excellent prognosis expected given absence of intracranial injury on imaging, normal neurological examination, and stable vital signs.\n   - Most children recover fully without neurological sequelae.\n   - Risk of future complications such as seizure or growth disturbance at fracture site is very low but clinical monitoring is prudent.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:\nThe AI-generated diagnosis comprehensively identifies and describes the key clinical findings: a linear non-depressed skull fracture with mild traumatic brain injury (concussion), consistent with the patient's presentation. The assessment aligns well with standard clinical management for this injury, including close observation, pain control, and education regarding warning signs. However, the ground truth diagnosis specified \"Inpatient observation,\" which is an important aspect of management that is implicitly mentioned but not explicitly labeled as the primary diagnosis or disposition. The AI's diagnostic output focuses more on the injury and its severity rather than on the management setting, which in this context (mild traumatic brain injury but with skull fracture) is a crucial consideration. Therefore, the AI's diagnosis is medically accurate and detailed but slightly differs in emphasis from the ground truth.\n\n3. Strengths of AI diagnosis:\n- Provides a detailed, structured clinical summary covering history, exam, imaging, staging, treatment, and prognosis.\n- Accurately describes injury severity and appropriate management principles.\n- Correctly identifies that surgery is not indicated.\n- Gives a well-rounded prognosis assessment reflecting typical outcomes in pediatric mild TBI with fracture.\n\n4. Weaknesses:\n- Does not explicitly state inpatient observation as the key management or diagnosis term, which was the ground truth diagnosis.\n- Treatment recommendations are appropriate but could emphasize the necessity of inpatient monitoring given the skull fracture.\n- Slightly overextended into diagnostic detail versus the simpler diagnosis of observation status; could better align the diagnosis title with clinical disposition when that is the ground truth.",
+  "token_usage": {
+    "hypothesis": 345,
+    "test_chooser": 860,
+    "final_diagnosis": 663,
+    "judge": 842,
+    "total": 2710
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A noncontrast CT scan of the head shows a non-depressed linear skull fracture with a 2-mm separation"
+        ],
+        "hypothesis_snippets": [
+          "3) Post-traumatic Anxiety or Acute Stress Reaction\n- Probability: 20%\n- Supporting evidence: Agitation could represent psychological response to sudden trauma; headache may be tension-type or related to stress.",
+          "Key Information Needed for Further Evaluation:\n- Detailed neurological exam including level of consciousness, pupillary response, focal deficits\n- Presence of vomiting, seizures, or loss of consciousness during/after fall\n- Vital signs to assess for hemodynamic stability\n- History of headache characteristics, agitation severity\n- Imaging studies (CT head) to rule out intracranial injury\n- Past medical history including bleeding disorders or previous head injuries\n- Observation over time for progression or resolution of symptoms"
+        ],
+        "test_chooser_snippets": [
+          "Non-contrast Head CT Scan  \n**Rationale:**  \n- Essential to rapidly identify or rule out intracranial hemorrhage (epidural or subdural hematoma), which is potentially life-threatening and requires urgent intervention.",
+          "- Serial observation can detect progression of symptoms such as worsening agitation, vomiting, or changes in consciousness which may prompt further urgent evaluation."
+        ],
+        "final_diagnosis_snippets": [
+          "Linear non-depressed skull fracture with mild traumatic brain injury (concussion) following head trauma.",
+          "- **Investigations:** Noncontrast CT head shows a non-depressed linear skull fracture with 2-mm separation; no intracranial hemorrhage or brain parenchymal abnormality detected."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 7-year-old boy presents with agitation and headache 1 hour after a head-first fall from a bike.",
+    "full_case_details": "A 7-year-old boy is brought to the emergency department by his mother 1 hour after falling off his bike and landing head-first on the pavement. His mother says that he did not lose consciousness but has been agitated and complaining about a headache since the event. He has no history of serious illness and takes no medications. His temperature is 37.1°C (98.7°F), pulse is 115/min, respirations are 20/min, and blood pressure is 100/65 mm Hg. There is a large bruise on the anterior scalp. Examination, including neurologic examination, shows no other abnormalities. A noncontrast CT scan of the head shows a non-depressed linear skull fracture with a 2-mm separation",
+    "ground_truth": "Inpatient observation"
+  }
+}

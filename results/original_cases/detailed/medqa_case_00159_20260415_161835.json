@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00159",
+  "timestamp": "2026-04-15T16:18:11.991233",
+  "source_case_file": "cases\\original_cases\\medqa_case_00159.json",
+  "ground_truth": "Intravenous hydration with normal saline",
+  "hypothesis_result": "**Differential Diagnosis List:**\n\n1. **Acute Arterial Occlusion (Embolism or Thrombosis)**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** Patient's sudden-onset severe right leg pain and history of intermittent claudication suggest compromised blood flow. The acute nature of the pain raises concern for an embolic event or thrombosis, particularly in a patient with possible vascular disease.\n\n2. **Deep Vein Thrombosis (DVT)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The patient's sudden leg pain could also be indicative of DVT, especially if there are risk factors such as immobility or prior surgeries. DVT can cause significant pain and may lead to complications if not treated promptly.\n\n3. **Musculoskeletal Injury (e.g., Strain or Tear)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** While less likely given the acute nature and history of claudication, a severe musculoskeletal injury or strain cannot be ruled out, particularly if there was any recent physical activity or trauma.\n\n**Key Information Needed for Further Evaluation:**\n- **Imaging Studies:** Doppler ultrasound of the leg to assess for DVT and arterial imaging (e.g., CT angiography or ultrasound) to evaluate for acute arterial occlusion.\n- **History:** Detailed vascular history, including risk factors for vascular disease (e.g., smoking, hyperlipidemia, diabetes).\n- **Physical Examination:** Assessment of pulses in the affected leg, skin changes (color, temperature, capillary refill), and any signs of swelling or tenderness.\n- **Laboratory Tests:** D-dimer level to assess for DVT likelihood, possibly followed by a complete blood count (CBC) to check for signs of infection or other abnormalities.",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis provided for the 54-year-old male with sudden-onset severe right leg pain and a history of intermittent claudication, I recommend the following diagnostic tests in priority order:\n\n### 1. **Doppler Ultrasound of the Leg**\n   - **Rationale:** This test is the first-line imaging modality for diagnosing Deep Vein Thrombosis (DVT). Given the patient's acute leg pain and the significant probability of DVT (30%), this test can quickly confirm or rule out the presence of a thrombus in the deep veins. Doppler ultrasound is non-invasive, cost-effective, and provides immediate results to guide further management.\n   - **Priority Ranking:** 1\n\n### 2. **CT Angiography (or Arterial Duplex Ultrasound)**\n   - **Rationale:** To assess for acute arterial occlusion (thrombosis or embolism), CT angiography is highly sensitive and specific for detecting occlusions in the arterial supply of the leg. Given the high probability (50%) of acute arterial occlusion due to the sudden onset of severe pain and history of intermittent claudication, this test is critical for evaluating the vascular status and determining the appropriate intervention (e.g., surgical or endovascular treatment).\n   - **Priority Ranking:** 2\n\n### 3. **D-dimer Level**\n   - **Rationale:** While not definitive, measuring the D-dimer level can help to rule out DVT, especially in the context of a negative Doppler ultrasound. A negative D-dimer test can aid in excluding venous thromboembolism in cases where suspicion is lower. Although the direct utility in diagnosing acute arterial occlusion is limited, it is a useful adjunct in the overall assessment of thrombotic processes.\n   - **Priority Ranking:** 3\n\n### Summary of Cost-Effectiveness:\n- **Doppler Ultrasound** is the most cost-effective and non-invasive method to rule out DVT, which is a significant concern given the patient's symptoms.\n- **CT Angiography** is slightly more expensive but critical for diagnosing arterial occlusion, which is the most serious consideration in this case.\n- **D-dimer testing** is relatively inexpensive and can provide additional context, particularly if the imaging studies are inconclusive.\n\nThis combination of tests will provide a thorough evaluation of the patient’s condition while being mindful of cost and efficiency in diagnosis and management.",
+  "final_diagnosis": "### 1. Final Diagnosis:\nAcute limb ischemia secondary to arterial occlusion in the right leg.\n\n### 2. Diagnostic Basis:\n- **History**: The patient has a 4-month history of intermittent claudication, characterized by cramping pain in the right calf during exertion, which indicates chronic peripheral artery disease (PAD). The sudden onset of severe pain in the right leg for the past 3 hours suggests an acute event, likely due to an embolism or thrombosis.\n  \n- **Physical Examination**: Notably absent popliteal and pedal pulses on the right side indicate significant arterial occlusion. The presence of femoral pulses bilaterally suggests that the occlusion is distal to the femoral artery.\n\n- **Investigations**: The elevated serum creatinine level (1.5 mg/dL) suggests possible renal impairment, which raises concerns about the use of contrast for imaging. However, the CT angiogram is still indicated to visualize the vascular anatomy and assess for occlusion.\n\n### 3. Disease Staging/Severity:\nThe patient is experiencing acute limb ischemia, which can be classified according to the Rutherford classification:\n- **Rutherford Classification**: This case likely falls under Category IIb (rest pain, mild motor/sensory loss) due to the severity of pain and absence of pedal pulses.\n\n### 4. Treatment Recommendations:\n- **Immediate Management**: \n   - Administer analgesics for pain control.\n   - Initiate anticoagulation therapy (e.g., heparin) to prevent further clot formation.\n  \n- **Revascularization**: \n   - Depending on the results of the CT angiogram, surgical intervention may be required, which could include thrombectomy or bypass grafting to restore blood flow to the affected limb.\n  \n- **Long-term Management**: \n   - Address modifiable risk factors: smoking cessation, optimization of diabetes management, and lipid control with statins.\n   - Consider referral to a vascular specialist for further evaluation and management.\n\n### 5. Prognosis Assessment:\nThe prognosis for acute limb ischemia depends on the time to intervention and the extent of tissue viability at the time of treatment. If revascularization occurs promptly, the limb can often be salvaged, and the patient may have a favorable outcome. However, delayed intervention can lead to irreversible tissue damage, limb loss, and increased morbidity and mortality. The presence of comorbidities (diabetes, hypertension, hypercholesterolemia) also affects overall prognosis and long-term outcomes. Continuous follow-up is essential to monitor for recurrence and manage cardiovascular risk factors.",
+  "judge_evaluation": "1. **Score**: 2 - Wrong diagnostic direction\n\n2. **Justification**: The AI-generated diagnosis of \"acute limb ischemia secondary to arterial occlusion in the right leg\" is not supported by the ground truth diagnosis of \"intravenous hydration with normal saline.\" While the AI diagnosis provides a detailed evaluation of a vascular event, it does not align with the need for intravenous hydration, which is typically indicated for conditions like dehydration, fluid resuscitation, or electrolyte imbalances rather than acute limb ischemia. The focus on acute limb ischemia suggests a misinterpretation of the clinical scenario, leading to a treatment recommendation that does not address the primary need for hydration.\n\n3. **Strengths of AI diagnosis**:\n   - Comprehensive assessment: The AI provides a detailed history, physical examination findings, and diagnostic reasoning that demonstrate a thorough understanding of acute limb ischemia.\n   - Use of clinical classification: The application of the Rutherford classification for staging acute limb ischemia showcases an appropriate approach to assessing the severity of the condition.\n   - Clear treatment recommendations: The AI offers a structured management plan that includes immediate and long-term strategies, demonstrating a solid grasp of the potential interventions for vascular occlusion.\n\n4. **Weaknesses (if any)**:\n   - Misalignment with ground truth: The primary weakness is the failure to connect the clinical scenario with the need for intravenous hydration, leading to an incorrect diagnosis and treatment plan.\n   - Overemphasis on acute limb ischemia: The AI diagnosis does not consider other potential causes of the patient's symptoms or the importance of hydration, which could be critical in the context of dehydration or other underlying conditions.\n   - Lack of consideration for alternative diagnoses: The AI does not address or rule out other differential diagnoses that may require hydration, indicating a narrow focus on one possible condition without broader clinical context.",
+  "token_usage": {
+    "hypothesis": 482,
+    "test_chooser": 971,
+    "final_diagnosis": 852,
+    "judge": 1024,
+    "total": 3329
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT angiogram of the right lower extremity is ordered in a patient with elevated serum creatinine."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The patient's sudden leg pain could also be indicative of DVT, especially if there are risk factors such as immobility or prior surgeries.",
+          "- **Supporting Evidence:** While less likely given the acute nature and history of claudication, a severe musculoskeletal injury or strain cannot be ruled out, particularly if there was any recent physical activity or trauma."
+        ],
+        "test_chooser_snippets": [
+          "Doppler ultrasound is non-invasive, cost-effective, and provides immediate results to guide further management.",
+          "**CT Angiography (or Arterial Duplex Ultrasound)**"
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- **History**: The patient has a 4-month history of intermittent claudication, characterized by cramping pain in the right calf during exertion, which indicates chronic peripheral artery disease (PAD).",
+          "However, the CT angiogram is still indicated to visualize the vascular anatomy and assess for occlusion."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 54-year-old male presents with sudden-onset severe right leg pain for 3 hours and a 4-month history of intermittent claudication.",
+    "full_case_details": "A 54-year-old man comes to the emergency department because of severe pain in his right leg that began suddenly 3 hours ago. He has had repeated cramping in his right calf while walking for the past 4 months, but it has never been this severe. He has type 2 diabetes mellitus, hypercholesterolemia, and hypertension. Current medications include insulin, enalapril, aspirin, and simvastatin. He has smoked one pack of cigarettes daily for 33 years. He does not drink alcohol. His pulse is 103/min and blood pressure is 136/84 mm Hg. Femoral pulses are palpable bilaterally. The popliteal and pedal pulses are absent on the right. Laboratory studies show: Hemoglobin 16.1 g/dL; Serum Urea nitrogen 14 mg/dL, Glucose 166 mg/dL, Creatinine 1.5 mg/dL. A CT angiogram of the right lower extremity is ordered in a patient with elevated serum creatinine.",
+    "ground_truth": "Intravenous hydration with normal saline"
+  }
+}

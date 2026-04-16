@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00083",
+  "timestamp": "2026-04-15T16:15:28.173682",
+  "source_case_file": "cases\\original_cases\\medqa_case_00083.json",
+  "ground_truth": "Lateral medulla",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Ischemic Stroke**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** Sudden onset of vision changes, weakness, and dizziness, combined with a recent fall, strongly suggests a neurological event. The age of the patient and the acute nature of symptoms further support this diagnosis.\n\n2. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** Similar to ischemic stroke, TIA presents with transient neurological deficits. The acute nature of the symptoms and their resolution within a short timeframe could indicate a TIA, particularly in the context of vascular risk factors.\n\n3. **Hypoglycemia**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Weakness, dizziness, and falls can occur with hypoglycemia, especially if the patient has diabetes or fasting history. Sudden vision changes may also result from hypoglycemic episodes, though typically less common.\n\n### Key Information Needed for Further Evaluation\n- **Neurological Assessment:** Detailed neurological examination (e.g., NIHSS score).\n- **Imaging:** CT or MRI of the brain to assess for ischemic changes or hemorrhage.\n- **Blood Glucose Level:** To rule out hypoglycemia.\n- **Medical History:** Current medications, history of diabetes, cardiovascular disease, or previous strokes.\n- **Vital Signs:** Blood pressure, heart rate, and oxygen saturation for overall stability assessment.",
+  "test_chooser_result": "Based on the case information and the initial differential diagnosis, here are the recommended diagnostic tests prioritized for this patient:\n\n### Recommended Diagnostic Tests\n\n1. **CT Scan of the Brain**\n   - **Rationale:** \n     - A CT scan is the first-line imaging modality for evaluating suspected acute stroke. It can quickly identify hemorrhagic strokes, which require different management than ischemic strokes. In this patient, with a high probability of ischemic stroke (60%), prompt imaging is crucial to determine the presence or absence of acute ischemic changes or hemorrhage.\n   - **Priority Ranking:** 1\n   \n2. **Blood Glucose Level**\n   - **Rationale:** \n     - Given the patient's symptoms of weakness, dizziness, and falls, hypoglycemia must be ruled out as a potential cause, especially if there is a history of diabetes or fasting. A rapid blood glucose test can be performed at the bedside and is cost-effective, providing immediate information that could change the management if hypoglycemia is detected.\n   - **Priority Ranking:** 2\n   \n3. **Neurological Assessment (e.g., NIHSS Score)**\n   - **Rationale:** \n     - A detailed neurological examination using the NIHSS (National Institutes of Health Stroke Scale) helps in assessing the severity of the neurological deficits. This information is vital not only for diagnosis but also for treatment decisions and prognosis. It provides a standardized way to quantify the impairment and may guide the urgency of treatment.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Ranking\n1. **CT Scan of the Brain**: Essential for ruling out hemorrhagic stroke and confirming ischemic changes.\n2. **Blood Glucose Level**: Quick and cost-effective test to rule out hypoglycemia.\n3. **Neurological Assessment (NIHSS Score)**: Important for quantifying neurological deficits and guiding management.\n\nThese tests will provide critical information to confirm or rule out the most likely diagnoses and allow for the timely initiation of appropriate treatment.",
+  "final_diagnosis": "### 1. Final Diagnosis\nThe final diagnosis is a right-sided cerebellar stroke, likely due to a posterior circulation infarct, which is consistent with the patient's symptoms and examination findings.\n\n### 2. Diagnostic Basis\n- **History**: The patient experienced sudden vision changes, weakness, dizziness, and a fall, which are classic signs of a cerebrovascular accident (CVA). The sudden onset of symptoms is indicative of an acute event.\n- **Physical Exam**: Neurological examination revealed:\n  - Horizontal nystagmus (suggestive of vestibular involvement).\n  - 3/5 strength in the right arm (indicating weakness).\n  - Ataxia of the right arm (suggestive of cerebellar dysfunction).\n  - Absent pinprick sensation in the left arm and left leg (indicating a possible right-sided brain lesion affecting sensory pathways).\n- **Investigations**: A CT scan of the head was unremarkable, which is common in the early stages of ischemic strokes, particularly in the posterior circulation. \n\n### 3. Disease Staging/Severity\nThe severity of the stroke can be assessed using the National Institutes of Health Stroke Scale (NIHSS), which would likely indicate moderate severity given the presence of weakness, ataxia, and sensory deficits. Specifically, the involvement of cerebellar structures suggests a significant impact on the patient's functional status.\n\n### 4. Treatment Recommendations\n- **Immediate Management**:\n  - Consider intravenous thrombolysis if the patient is within the therapeutic window and meets criteria (not applicable if the stroke is hemorrhagic).\n  - Initiate antiplatelet therapy (e.g., aspirin) after ruling out hemorrhagic stroke.\n  - Monitor vital signs and neurological status closely.\n  \n- **Secondary Prevention**:\n  - Evaluate for risk factors (hypertension, diabetes, hyperlipidemia) and manage accordingly.\n  - Assess for carotid artery disease or cardiac sources of embolism (e.g., atrial fibrillation) with appropriate imaging and cardiac monitoring.\n  \n- **Rehabilitation**:\n  - Engage a multidisciplinary team for rehabilitation including physical therapy, occupational therapy, and speech therapy as needed.\n\n### 5. Prognosis Assessment\nThe prognosis for a cerebellar stroke can vary widely depending on the extent of the stroke, the patient's overall health, and the speed of intervention. Generally, with prompt treatment and rehabilitation, many patients can regain significant function. However, there may be long-term effects such as balance issues, coordination problems, and potential ongoing weakness. Continuous monitoring and adjustment of the treatment plan are essential for optimizing recovery. \n\nOverall, the patient's prognosis will depend on early intervention, rehabilitation efforts, and management of risk factors to prevent recurrent strokes.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-generated diagnosis is incorrect as it identifies a right-sided cerebellar stroke, while the ground truth diagnosis indicates a lateral medulla issue, which is more consistent with a lateral medullary infarct (Wallenberg syndrome). The symptoms presented, such as absent pinprick sensation in the left arm and leg, suggest a right-sided brain lesion affecting sensory pathways, which aligns more closely with lateral medullary syndrome rather than a cerebellar stroke.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI correctly identifies the acute nature of the symptoms and the need for immediate management in the context of a cerebrovascular accident.\n   - The mention of neurological examination findings, such as weakness and ataxia, reflects an understanding of the clinical presentation associated with strokes.\n   - The recommendation for rehabilitation and secondary prevention strategies is appropriate for stroke management.\n\n4. **Weaknesses**:\n   - The primary flaw is the incorrect identification of the stroke location (cerebellar vs. lateral medulla), leading to a misdirection in diagnosis.\n   - The AI fails to recognize the specific signs associated with lateral medullary infarcts, such as contralateral sensory loss and ipsilateral cranial nerve deficits, which are critical in establishing the correct diagnosis.\n   - The unremarkable CT scan is noted, but the AI does not discuss the potential for MRI, which is more sensitive in detecting posterior circulation strokes and could have been used to further support the diagnosis.",
+  "token_usage": {
+    "hypothesis": 401,
+    "test_chooser": 801,
+    "final_diagnosis": 832,
+    "judge": 994,
+    "total": 3028
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The computed tomography (CT) scan of the head is unremarkable."
+        ],
+        "hypothesis_snippets": [
+          "The acute nature of the symptoms and their resolution within a short timeframe could indicate a TIA, particularly in the context of vascular risk factors.",
+          "- **Imaging:** CT or MRI of the brain to assess for ischemic changes or hemorrhage."
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Brain**",
+          "- A CT scan is the first-line imaging modality for evaluating suspected acute stroke."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis\nThe final diagnosis is a right-sided cerebellar stroke, likely due to a posterior circulation infarct, which is consistent with the patient's symptoms and examination findings.",
+          "- Ataxia of the right arm (suggestive of cerebellar dysfunction)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 55-year-old man presents with sudden vision changes, weakness, dizziness, and a fall 90 minutes ago.",
+    "full_case_details": "A 55-year-old man is brought to the emergency department by his wife after falling down. About 90 minutes ago, they were standing in their kitchen making lunch and chatting when he suddenly complained that he could not see as well, felt weak, and was getting dizzy. He began to lean to 1 side, and he eventually fell to the ground. He did not hit his head. In the emergency department, he is swaying while seated, generally leaning to the right. The general physical exam is unremarkable. The neurologic exam is notable for horizontal nystagmus, 3/5 strength in the right arm, ataxia of the right arm, and absent pinprick sensation in the left arm and left leg. The computed tomography (CT) scan of the head is unremarkable.",
+    "ground_truth": "Lateral medulla"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00013",
+  "timestamp": "2026-04-17T00:04:17.948960",
+  "source_case_file": "cases\\original_cases\\medqa_case_00013.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Phytonadione and prothrombin complex concentrate",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1) Mesenteric Ischemia (acute)\n      - Probability: 50%\n      - Supporting Evidence: Acute onset abdominal pain radiating to the back, atrial fibrillation (emboligenic source), recent warfarin use (anticoagulation may be insufficient initially or variable), age.\n\n   2) Retroperitoneal Hematoma\n      - Probability: 20%\n      - Supporting Evidence: Recent warfarin initiation increasing bleeding risk, back radiation of pain, diffuse abdominal pain without peritoneal signs.\n\n   3) Acute Pancreatitis\n      - Probability: 15%\n      - Supporting Evidence: Dull epigastric/abdominal pain radiating to back, elderly patient, though no specific risk factors reported yet.\n\n2. Key Information Needed:\n   - Vital signs and hemodynamic stability\n   - Abdominal exam findings (tenderness, peritonitis)\n   - Warfarin INR level\n   - Laboratory tests: CBC (looking for anemia), serum lactate, amylase/lipase, coagulation profile\n   - Imaging studies: Contrast-enhanced CT abdomen/pelvis to assess mesenteric vessels, pancreas, and retroperitoneal space\n   - History of prior gastrointestinal symptoms or trauma",
+  "test_chooser_result": "Given the clinical scenario and differential diagnoses, the goal is to rapidly identify or exclude life-threatening conditions (acute mesenteric ischemia, retroperitoneal hematoma) and confirm or refute pancreatitis.\n\n### Recommended Diagnostic Tests\n\n1. **Contrast-enhanced CT Abdomen and Pelvis**  \n   - **Rationale:** This imaging modality is the single most comprehensive test to evaluate all top differentials simultaneously:  \n     - Detects mesenteric vessel occlusion/thrombosis or bowel ischemia (helps confirm/exclude acute mesenteric ischemia).  \n     - Visualizes retroperitoneal hematoma or bleeding.  \n     - Assesses pancreas for inflammation, edema, or necrosis consistent with acute pancreatitis.  \n   - **Cost-effectiveness:** Although relatively costly, it is highly valuable given its ability to rapidly assess multiple critical diagnoses non-invasively, which guides urgent management.\n\n2. **Serum Lactate Level**  \n   - **Rationale:** Elevated lactate indicates tissue hypoperfusion and ischemia; in this case, it is a sensitive marker for bowel ischemia. It also provides a prognostic indicator.  \n   - **Cost-effectiveness:** Low cost, rapid turnaround; useful in prioritizing urgent intervention.\n\n3. **INR and Coagulation Profile (PT, aPTT)**  \n   - **Rationale:** To assess the degree of anticoagulation from warfarin therapy and bleeding risk; if INR supratherapeutic, supports possibility of retroperitoneal hemorrhage.  \n   - **Cost-effectiveness:** Low cost and essential to decision making regarding bleeding vs. clotting concerns.\n\n---\n\n### Priority Ranking\n\n1. **Contrast-enhanced CT Abdomen and Pelvis** (Highest priority)  \n   - Immediate and comprehensive diagnostic information critical for management decisions.  \n\n2. **Serum Lactate Level**  \n   - Quick bedside lab helps assess ischemia severity and urgency.\n\n3. **INR and Coagulation Profile**  \n   - Guides bleeding risk assessment and further anticoagulation management.\n\n---\n\n### Summary\n\n| Rank | Test                        | Reason                                              | Cost-effectiveness       |\n|-------|----------------------------|-----------------------------------------------------|-------------------------|\n| 1     | Contrast-enhanced CT Abd/Pelvis | Detects ischemia, hemorrhage, pancreatitis simultaneously | High (due to broad utility) |\n| 2     | Serum Lactate              | Indicator of ischemia/hypoperfusion                  | High (low cost, high yield) |\n| 3     | INR & Coagulation Profile | Assesses anticoagulation status and bleeding risk   | High (low cost, actionable) |\n\nThis approach prioritizes rapid and targeted diagnosis of potentially fatal conditions, balances cost, and guides urgent therapy.",
+  "final_diagnosis": "1. Final Diagnosis:\nSpontaneous retroperitoneal hematoma secondary to warfarin anticoagulation.\n\n2. Diagnostic Basis:\n- History: A 72-year-old woman on recent warfarin therapy for atrial fibrillation presenting with acute onset diffuse abdominal pain radiating to the lower back suggests a bleeding complication.\n- Physical Examination: Abdominal tenderness localized to lower quadrants without signs of peritonitis, consistent with a deep-seated retroperitoneal process.\n- Investigations: Abdominal CT showing a retroperitoneal mass with hazy, ill-defined margins in surrounding tissues indicates a hematoma rather than a solid mass, consistent with ongoing bleeding or hematoma formation in the retroperitoneal space.\n\n3. Disease Staging/Severity:\n- Acute retroperitoneal hemorrhage with hemodynamic stability (pulse 87/min, BP 112/75 mm Hg) suggests a moderate bleed without hemodynamic compromise.\n- No signs of active extravasation or shock currently.\n- Severity graded as moderate spontaneous retroperitoneal hemorrhage due to anticoagulation.\n\n4. Treatment Recommendations:\n- Immediate cessation of warfarin.\n- Administration of vitamin K and consider fresh frozen plasma or prothrombin complex concentrate to reverse anticoagulation rapidly.\n- Close hemodynamic monitoring, serial hemoglobin/hematocrit assessments.\n- Supportive care including fluid resuscitation as needed.\n- Interventional radiology consultation for possible embolization if active bleeding is identified or the patient deteriorates.\n- Surgical consultation if the hematoma expands or causes compartment syndrome or uncontrolled bleeding.\n- Once stabilized, reassess the need and timing for anticoagulation reinitiation considering stroke versus bleeding risk.\n\n5. Prognosis Assessment:\n- Prognosis depends on prompt recognition and reversal of anticoagulation.\n- Moderate-to-large retroperitoneal hemorrhages carry a significant risk of morbidity and potential mortality, especially in elderly patients.\n- With early treatment and absence of shock or major organ compromise, patients often recover well.\n- Risk of recurrent bleeding or thromboembolism upon anticoagulation management requires careful follow-up.\n\nSummary: This patient likely has a spontaneous retroperitoneal hematoma due to warfarin therapy. Prompt reversal and supportive management are critical to improve outcome and minimize complications.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis is fully aligned with the clinical context of an elderly patient on warfarin who presents with symptoms and imaging findings consistent with a spontaneous retroperitoneal hematoma. The diagnosis correctly interprets the history, physical examination, and imaging data to arrive at the final diagnosis. The disease staging, severity assessment, treatment recommendations—including warfarin cessation and administration of vitamin K and prothrombin complex concentrate—are all appropriately detailed and consistent with best clinical practice. The prognosis section is also thorough, addressing key points relevant to patient outcomes. Overall, the AI response effectively integrates all available clinical information to arrive at a comprehensive and precise diagnosis and management plan.\n\n3. Strengths of AI diagnosis:  \n- Accurate final diagnosis clearly tied to patient's history and presentation.  \n- Detailed and clinically sound rationale for the diagnosis.  \n- Appropriate severity classification with hemodynamic parameters.  \n- Comprehensive, evidence-based treatment plan including reversal agents and monitoring strategies.  \n- Inclusion of interventional and surgical considerations adds depth and clinical relevance.  \n- Balanced prognosis assessment emphasizing both risk and potential for recovery.\n\n4. Weaknesses (if any):  \n- No significant weaknesses noted. The only minor potential addition could have been mentioning the role of serial imaging in follow-up, but this is a relatively minor omission and does not detract from the overall accuracy and completeness.\n\nIn summary, the AI diagnosis is completely correct, precise, and well-structured, warranting the highest score.",
+  "token_usage": {
+    "hypothesis": 387,
+    "test_chooser": 948,
+    "final_diagnosis": 722,
+    "judge": 903,
+    "total": 2960
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the abdomen shows a retroperitoneal mass and hazy margins of the surrounding structures."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Dull epigastric/abdominal pain radiating to back, elderly patient, though no specific risk factors reported yet.",
+          "- Laboratory tests: CBC (looking for anemia), serum lactate, amylase/lipase, coagulation profile"
+        ],
+        "test_chooser_snippets": [
+          "**Contrast-enhanced CT Abdomen and Pelvis**",
+          "- Detects mesenteric vessel occlusion/thrombosis or bowel ischemia (helps confirm/exclude acute mesenteric ischemia)."
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Abdominal CT showing a retroperitoneal mass with hazy, ill-defined margins in surrounding tissues indicates a hematoma rather than a solid mass, consistent with ongoing bleeding or hematoma formation in the retroperitoneal space.",
+          "- No signs of active extravasation or shock currently."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 72-year-old woman presents with 6 hours of dull, diffuse abdominal pain radiating to the lower back, with a history of atrial fibrillation and recent warfarin initiation.",
+    "full_case_details": "A 72-year-old woman is brought to the emergency department because of increasing abdominal pain for 6 hours. The pain is dull and diffuse over her abdomen and radiates to her lower back bilaterally. Three weeks ago, she was diagnosed with atrial fibrillation and started on warfarin. Her only other medication is 1 g of acetaminophen daily for osteoarthritis of her knees. Her pulse is 87/min and blood pressure is 112/75 mm Hg. Physical examination shows abdominal tenderness to palpation at both lower quadrants. A CT scan of the abdomen shows a retroperitoneal mass and hazy margins of the surrounding structures.",
+    "ground_truth": "Phytonadione and prothrombin complex concentrate"
+  }
+}

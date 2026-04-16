@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00227",
+  "timestamp": "2026-04-16T13:05:50.260812",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00227.json",
+  "ground_truth": "Pancreatic adenocarcinoma (associated with CA 19-9 marker)",
+  "hypothesis_result": "**Differential Diagnosis List:**\n\n1. **Cholangiocarcinoma (Bile Duct Cancer)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The presentation of jaundice, weight loss, and intermittent upper abdominal pain are classic symptoms of cholangiocarcinoma. The age of the patient is also an important risk factor, and this cancer is more prevalent in older adults.\n\n2. **Pancreatic Cancer**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The same presenting symptoms of jaundice and weight loss are common in pancreatic cancer, particularly when the tumor compresses the bile duct. The patient’s advanced age is also a contributing factor.\n\n3. **Hepatocellular Carcinoma (Liver Cancer)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The combination of jaundice and weight loss may indicate liver dysfunction, and hepatocellular carcinoma can develop in patients with underlying liver disease, especially in those at risk due to age.\n\n**Key Information Needed for Further Evaluation:**\n\n1. **Imaging Studies:**\n   - Ultrasound, CT scan, or MRI of the abdomen to assess for masses, biliary obstruction, and liver pathology.\n\n2. **Laboratory Tests:**\n   - Liver function tests (LFTs), complete blood count (CBC), and tumor markers such as CA 19-9 and alpha-fetoprotein (AFP).\n\n3. **Medical History:**\n   - History of liver disease (e.g., hepatitis, cirrhosis), recent travel history, substance use, and family history of cancer.\n\n4. **Biopsy:**\n   - If structural lesions are found on imaging, a tissue biopsy may be necessary to establish a definitive diagnosis.",
+  "test_chooser_result": "Based on the case information provided, the key goal is to identify the most valuable diagnostic tests that can help narrow down the differential diagnoses for this patient. The two most probable diagnoses are cholangiocarcinoma and pancreatic cancer, both of which have overlapping symptoms. \n\n### Recommended Diagnostic Tests:\n\n1. **Imaging Studies (CT scan of the abdomen)**\n   - **Rationale:** A CT scan is highly effective in visualizing abdominal organs and can help identify any masses, bile duct obstructions, and liver pathology. With contrast-enhanced CT, we can assess the vascularity of lesions and further evaluate for the presence of local metastasis. This imaging study can also help differentiate between the two primary concerns (cholangiocarcinoma vs. pancreatic cancer) by showing the exact anatomy and possible involved structures, including the pancreas and biliary tree.\n   - **Priority Ranking:** 1\n\n2. **Liver Function Tests (LFTs) with Tumor Markers (CA 19-9)**\n   - **Rationale:** LFTs will provide insight into the liver's functional capacity and help determine the extent of liver dysfunction, which is critical in cases of suspected malignancy. CA 19-9 is a tumor marker that is particularly useful in pancreatic cancer and cholangiocarcinoma, as elevated levels can support the diagnosis of these conditions. While it is not specific, its elevation in the setting of biliary obstruction is a concerning indicator of malignancy.\n   - **Priority Ranking:** 2\n\n3. **Ultrasound of the Abdomen**\n   - **Rationale:** An abdominal ultrasound can quickly assess for biliary dilatation, masses, and ascites. It is an excellent initial imaging modality as it is less invasive and more cost-effective than CT. Although less definitive than a CT scan, it may reveal important clues to the diagnosis. If findings are atypical or further evaluation is needed, a CT scan can be performed afterward based on ultrasound results.\n   - **Priority Ranking:** 3\n\n### Summary of Test Prioritization:\n1. **CT scan of the abdomen** - Most definitive imaging modality.\n2. **Liver Function Tests + CA 19-9** - Provides functional assessment of the liver and helps in suspicion of malignancy.\n3. **Ultrasound of the abdomen** - Quick, cost-effective initial imaging to identify any immediate concerns; can guide further testing. \n\nCombining these tests will give a comprehensive view of the patient's condition and aid in narrowing down the differential diagnoses effectively and cost-efficiently. If structural abnormalities are confirmed, a biopsy would follow for definitive diagnosis.",
+  "final_diagnosis": "### 1. Final Diagnosis\nThe final diagnosis for this patient is **gallbladder carcinoma** (cholangiocarcinoma is also a consideration given the obstructive jaundice and gallbladder findings but gallbladder carcinoma is more likely given the presentation).\n\n### 2. Diagnostic Basis\n- **History**: The patient has classic symptoms of biliary obstruction, including jaundice, intermittent upper abdominal pain, and significant weight loss. The weight loss and pain relief with Tylenol could suggest some level of intermittent gallbladder or biliary system dysfunction.\n- **Physical Examination**: The presence of mild jaundice and a palpable gallbladder suggests potential obstruction or infiltration of the gallbladder or bile ducts.\n- **Laboratory Findings**: The markedly elevated total and direct bilirubin, along with significantly elevated alkaline phosphatase levels, indicate cholestasis, which is commonly seen in biliary obstruction.\n- **Imaging (CT scan)**: Although the CT scan did not reveal any masses or lesions, the presence of a palpable gallbladder and elevated bilirubin levels suggest that further imaging might be necessary to assess for any obstruction or mass that could explain the patient's symptoms. Commonly, gallbladder pathology may not be evident in the early stages on CT.\n\n### 3. Disease Staging/Severity\nWhile definitive staging requires further evaluation, clinical suspicion for malignancy based on the symptomatology and physical examination suggests a possibility of advanced disease (e.g., stage II or III, depending on the depth of invasion and any involvement of regional lymph nodes which may need to be evaluated with further imaging like ultrasound, MRI, or endoscopic ultrasonography). Current staging is ambiguous when relying solely on the provided CT scan and clinical picture.\n\n### 4. Treatment Recommendations\n- **Referral to Oncology/Gastroenterology**: Given the concern for malignancy, an urgent referral to a surgical oncologist for evaluation and potential surgical intervention (cholecystectomy with exploration) is indicated.\n- **Further Imaging**: Consider obtaining an MRI or ERCP to determine the nature of the biliary obstruction; this is crucial for preoperative assessment of lesions or other bile duct pathologies.\n- **Supportive Care**: Initiate management for symptomatic relief, including pain control and nutritional support due to weight loss. Ensure monitoring of liver function and consider biliary drainage if clinically indicated.\n\n### 5. Prognosis Assessment\nThe prognosis of gallbladder carcinoma is generally poor, with a 5-year survival rate varying significantly based on the stage at diagnosis, presence of metastasis, and surgical resectability. Without surgical intervention, patients often have a limited survival time due to the aggressive nature of the disease and complications related to jaundice and biliary obstruction. Early detection and surgical management can help improve outcomes, emphasizing the importance of prompt evaluation and treatment.",
+  "judge_evaluation": "### 1. Score\n**2 - Wrong diagnostic direction**\n\n### 2. Justification\nThe AI-generated diagnosis of gallbladder carcinoma is incorrect given the ground truth diagnosis of pancreatic adenocarcinoma. The symptoms described, including biliary obstruction and elevated bilirubin levels, indeed point towards biliary pathology or malignancy, but the specific diagnosis should align with pancreatic adenocarcinoma, especially given the association with the CA 19-9 tumor marker. The focus of the AI's diagnosis on gallbladder issues misidentifies the primary site of malignancy, as the clinical presentation more closely correlates with pancreatic pathology.\n\n### 3. Strengths of AI diagnosis\n- The AI correctly identifies and discusses key symptoms related to biliary obstruction, such as jaundice, abdominal pain, and weight loss.\n- It provides a reasonable approach to further imaging studies, suggesting the need for MRI or ERCP, which are appropriate in cases of suspected biliary obstruction.\n- The AI diagnosis emphasizes the importance of referrals to oncology and gastroenterology for further evaluation and management.\n\n### 4. Weaknesses (if any)\n- The primary and most significant weakness is the misdiagnosis of gallbladder carcinoma instead of the correct pancreatic adenocarcinoma. This represents a critical error as it leads to potentially inappropriate treatment recommendations and a misunderstanding of the patient's prognosis.\n- While it recognizes the possibility of cholangiocarcinoma, it fails to acknowledge the strong association of CA 19-9 with pancreatic adenocarcinoma, which should have been a pivotal factor in guiding the diagnosis.\n- The AI suggests staging that would not be applicable if the primary disease is pancreatic adenocarcinoma, thus misguiding the treatment landscape.\n\nOverall, AI generated a diagnosis that missed the correct etiology of the symptoms and deviated from the confirmed malignancy described in the ground truth.",
+  "token_usage": {
+    "hypothesis": 466,
+    "test_chooser": 996,
+    "final_diagnosis": 933,
+    "judge": 1091,
+    "total": 3486
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Laboratory findings are significant for the following: Total bilirubin 13 mg/dL, Direct bilirubin: 10 mg/dL, Alkaline phosphatase (ALP): 560 IU/L.",
+          "The image is a CT scan of the abdomen.",
+          "The bowel loops show no signs of obstruction or abnormal distension."
+        ],
+        "hypothesis_snippets": [
+          "**Cholangiocarcinoma (Bile Duct Cancer)**",
+          "The age of the patient is also an important risk factor, and this cancer is more prevalent in older adults."
+        ],
+        "test_chooser_snippets": [
+          "**Imaging Studies (CT scan of the abdomen)**",
+          "- **Rationale:** A CT scan is highly effective in visualizing abdominal organs and can help identify any masses, bile duct obstructions, and liver pathology."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis\nThe final diagnosis for this patient is **gallbladder carcinoma** (cholangiocarcinoma is also a consideration given the obstructive jaundice and gallbladder findings but gallbladder carcinoma is more likely given the presentation).",
+          "Diagnostic Basis\n- **History**: The patient has classic symptoms of biliary obstruction, including jaundice, intermittent upper abdominal pain, and significant weight loss."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 62-year-old man presents with jaundice, intermittent upper abdominal pain, and weight loss over several months.",
+    "full_case_details": "A 62-year-old man presents with “yellowing” of the skin. He says he has been having intermittent upper abdominal pain, which is relieved by Tylenol. He also recalls that he has lost some weight over the past several months but can not quantify the amount. His past medical history is significant for type 2 diabetes mellitus. He reports a 40-pack-year smoking history. The patient is afebrile and vital signs are within normal limits. Physical examination reveals mild jaundice and a palpable gallbladder. Laboratory findings are significant for the following: Total bilirubin 13 mg/dL, Direct bilirubin: 10 mg/dL, Alkaline phosphatase (ALP): 560 IU/L. The image is a CT scan of the abdomen. The liver, spleen, and kidneys are visible with normal radiodensity. No abnormal masses or lesions are observed in these organs. The abdominal aorta and inferior vena cava appear normal without any signs of aneurysm or thrombosis. The bowel loops show no signs of obstruction or abnormal distension. There is no evidence of free air or fluid in the peritoneal cavity. The vertebral column appears intact with no fractures or deformities..",
+    "ground_truth": "Pancreatic adenocarcinoma (associated with CA 19-9 marker)"
+  }
+}

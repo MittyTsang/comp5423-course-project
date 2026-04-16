@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00063",
+  "timestamp": "2026-04-16T15:55:04.571422",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00063.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Hyperventilation",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1) Traumatic Brain Injury (e.g., concussion, intracranial hemorrhage)\n      - Probability: 60%\n      - Supporting evidence: Sudden onset lethargy and confusion shortly after high-speed motor vehicle collision strongly suggest acute brain injury.\n\n   2) Hypovolemic Shock due to Internal Hemorrhage\n      - Probability: 25%\n      - Supporting evidence: Post-traumatic confusion and lethargy can result from decreased cerebral perfusion secondary to blood loss; common after high-impact trauma.\n\n   3) Acute Hypoxia (e.g., airway obstruction, pulmonary contusion)\n      - Probability: 10%\n      - Supporting evidence: Trauma can cause respiratory compromise leading to hypoxia, manifesting as altered mental status.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Vital signs including blood pressure, heart rate, respiratory rate, oxygen saturation\n   - Glasgow Coma Scale score and detailed neurological examination\n   - Airway patency and respiratory assessment\n   - Presence of external injuries or signs of hemorrhage\n   - Imaging studies: CT head to evaluate for intracranial injury; chest and abdominal imaging for internal trauma\n   - Laboratory studies including hemoglobin/hematocrit, arterial blood gases, electrolytes\n   - History including loss of consciousness, amnesia, use of anticoagulants or antiplatelets",
+  "test_chooser_result": "Given the patient's presentation and differential diagnosis, the goal is to rapidly identify or exclude life-threatening causes of altered mental status post high-speed trauma. Below are the recommended diagnostic tests, their rationales, and priority rankings:\n\n---\n\n### 1. Non-contrast Head CT Scan  \n**Rationale:**  \n- Immediate and definitive for identifying traumatic brain injury (TBI) such as intracranial hemorrhage, contusions, skull fractures, or brain edema causing lethargy and confusion.  \n- Rapid imaging guides urgent neurosurgical or medical intervention.  \n- Given the 60% probability and severity of TBI in this context, this test is high-yield and often standard of care in trauma with altered mental status.\n\n**Priority:**  \n1 (Highest priority)\n\n---\n\n### 2. Focused Assessment with Sonography in Trauma (FAST) or Abdominal Ultrasound (if FAST available) / Portable Chest X-ray  \n**Rationale:**  \n- Rapid bedside ultrasound exam to detect internal hemorrhage in the abdomen or pericardium supports or excludes hypovolemic shock due to internal bleeding (second highest probability, 25%).  \n- Portable chest X-ray identifies major thoracic injuries causing hypoxia such as pneumothorax, hemothorax, or pulmonary contusions.  \n- These tests are fast, non-invasive, and cost-effective compared to full CT scans initially.\n\n**Priority:**  \n2  \n\n---\n\n### 3. Pulse Oximetry and Arterial Blood Gas (ABG) Analysis  \n**Rationale:**  \n- Assess oxygenation and ventilation status to confirm or exclude hypoxia and respiratory compromise (third differential, 10%).  \n- ABG provides data on oxygenation, ventilation, and acid-base status which helps guide respiratory support and further diagnostics.  \n- Pulse oximetry is immediate, non-invasive, low-cost.\n\n**Priority:**  \n3 (alongside or immediately after imaging)\n\n---\n\n### Additional Considerations (not priority tests at this time but important in work-up):  \n- CBC/Hemoglobin to quantify blood loss  \n- Electrolytes and glucose to rule out metabolic causes  \n- Detailed neuro exam including GCS  \n- Vital signs and continuous monitoring  \n\n---\n\n**Summary of Recommendations:**\n\n| Rank | Test                          | Purpose                                          | Notes                        |\n|-------|------------------------------|-------------------------------------------------|------------------------------|\n| 1     | Non-contrast Head CT          | Diagnose TBI                                    | Critical for altered consciousness post-trauma |\n| 2     | FAST (bedside US) or Chest X-ray | Detect internal bleeding or thoracic injury     | Rapid, bedside, cost-effective |\n| 3     | Pulse oximetry + ABG          | Assess for hypoxia and respiratory status       | Non-invasive, immediate data  |\n\nThis approach balances urgency, diagnostic yield, and cost effectiveness for initial evaluation of this trauma patient.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute right-sided subdural hematoma (SDH) following traumatic brain injury in a patient on anticoagulation therapy.\n\n2. Diagnostic Basis:\n- History: High-speed motor vehicle collision with blunt head trauma; unrestrained passenger; known hypertension, atrial fibrillation (on warfarin), and chronic lower back pain.\n- Physical Examination: Lethargy and confusion suggest altered mental status; pupils equal and sluggish; no focal neurological deficits; vital signs show mild tachycardia, bradypnea, and elevated blood pressure.\n- Investigations: Non-contrast brain CT scan demonstrates a crescent-shaped hyperdense lesion along the right cerebral hemisphere consistent with an acute subdural hematoma measuring approximately 10 mm in thickness without midline shift or mass effect; normal ventricles and sulci; negative FAST exam; coagulation status is likely impaired due to warfarin use (fresh frozen plasma administered).\n\n3. Disease Staging/Severity:\n- Acute subdural hematoma without significant midline shift or mass effect.\n- Glasgow Coma Scale (GCS) estimated to be in the mild to moderate head injury range (patient is lethargic and confused but able to open eyes spontaneously and move extremities on command).\n- No focal neurological deficits.\n- Patient is at increased risk of hematoma expansion due to anticoagulation.\n\n4. Treatment Recommendations:\n- Immediate reversal of anticoagulation with fresh frozen plasma (FFP) and vitamin K to reduce ongoing bleeding risk.\n- Close neurological monitoring in an intensive care or neurosurgical step-down unit.\n- Serial neurological examinations and repeat brain imaging (CT) within 6-12 hours or earlier if neurological status worsens.\n- Neurosurgical consultation for possible surgical evacuation if hematoma enlarges, neurological status deteriorates, or midline shift develops.\n- Supportive care including airway protection, oxygenation, and blood pressure management (avoid hypotension and hypertension extremes).\n- Pain control and prevention of secondary brain injury.\n\n5. Prognosis Assessment:\n- Prognosis depends on hematoma size, neurological status, and timely management.\n- Currently, the hematoma is moderate in size without mass effect and no focal deficits, which is favorable.\n- The patient’s age, anticoagulant use, and initial altered mental status increase risk for deterioration.\n- Early reversal of anticoagulation and close monitoring improve the chance of a good neurological outcome.\n- Potential for progression to increased intracranial pressure and neurological decline remains, requiring vigilant observation.",
+  "judge_evaluation": "1. Score: 1\n\n2. Justification:  \nThe ground truth diagnosis is hyperventilation, a functional or respiratory-related condition typically characterized by rapid or deep breathing leading to respiratory alkalosis. The AI-generated diagnosis is an acute right-sided subdural hematoma following traumatic brain injury in a patient on anticoagulation therapy, a serious intracranial structural pathology unrelated to hyperventilation. The AI diagnosis is not only clinically distinct but pathophysiologically unrelated to the ground truth diagnosis. Therefore, the AI's diagnostic direction is completely incorrect.\n\n3. Strengths of AI diagnosis:  \n- The AI-generated diagnosis is detailed, comprehensive, and well-structured.  \n- It includes relevant history, physical exam findings, imaging results, disease severity assessment, treatment recommendations, and prognosis considerations.  \n- The clinical reasoning aligns with the described traumatic context and anticoagulation status.\n\n4. Weaknesses:  \n- The AI diagnosis does not correspond at all to the ground truth diagnosis of hyperventilation.  \n- It fails to recognize or address the actual clinical presentation or diagnosis provided.  \n- There is no overlap or partial match between the AI diagnosis and the ground truth; thus, it is entirely off-target.",
+  "token_usage": {
+    "hypothesis": 388,
+    "test_chooser": 965,
+    "final_diagnosis": 921,
+    "judge": 876,
+    "total": 3150
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "There is no significant midline shift or mass effect observed."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Post-traumatic confusion and lethargy can result from decreased cerebral perfusion secondary to blood loss; common after high-impact trauma.",
+          "3) Acute Hypoxia (e.g., airway obstruction, pulmonary contusion)"
+        ],
+        "test_chooser_snippets": [
+          "Non-contrast Head CT Scan  \n**Rationale:**  \n- Immediate and definitive for identifying traumatic brain injury (TBI) such as intracranial hemorrhage, contusions, skull fractures, or brain edema causing lethargy and confusion.",
+          "Focused Assessment with Sonography in Trauma (FAST) or Abdominal Ultrasound (if FAST available) / Portable Chest X-ray  \n**Rationale:**  \n- Rapid bedside ultrasound exam to detect internal hemorrhage in the abdomen or pericardium supports or excludes hypovolemic shock due to internal bleeding (second highest probability, 25%)."
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Non-contrast brain CT scan demonstrates a crescent-shaped hyperdense lesion along the right cerebral hemisphere consistent with an acute subdural hematoma measuring approximately 10 mm in thickness without midline shift or mass effect; normal ventricles and sulci; negative FAST exam; coagulation status is likely impaired due to warfarin use (fresh frozen plasma administered).",
+          "Disease Staging/Severity:\n- Acute subdural hematoma without significant midline shift or mass effect."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "Focused Assessment with Sonography in Trauma (FAST) or Abdominal Ultrasound (if FAST available) / Portable Chest X-ray  \n**Rationale:**  \n- Rapid bedside ultrasound exam to detect internal hemorrhage in the abdomen or pericardium supports or excludes hypovolemic shock due to internal bleeding (second highest probability, 25%).",
+          "- Portable chest X-ray identifies major thoracic injuries causing hypoxia such as pneumothorax, hemothorax, or pulmonary contusions."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 66-year-old man presents with lethargy and confusion 20 minutes after a high-speed motor vehicle collision.",
+    "full_case_details": "A 66-year-old man is brought to the emergency department 20 minutes after being involved in a high-speed motor vehicle collision in which he was the unrestrained passenger. His wife confirms that he has hypertension, atrial fibrillation, and chronic lower back pain. Current medications include metoprolol, warfarin, hydrochlorothiazide, and oxycodone. On arrival, he is lethargic and confused. His pulse is 112/min, respirations are 10/min, and blood pressure is 172/78 mm Hg. The eyes open spontaneously. The pupils are equal and sluggish. He moves his extremities in response to commands. There is a 3-cm scalp laceration. There are multiple bruises over the right upper extremity. Cardiopulmonary examination shows no abnormalities. The abdomen is soft and nontender. Neurologic examination shows no focal findings. Two large-bore peripheral intravenous catheters are inserted. A 0.9% saline infusion is begun. A focused assessment with sonography in trauma is negative. The image is a CT scan of the brain. There is a crescent-shaped hyperdense area along the right cerebral hemisphere, consistent with an acute subdural hematoma. The hematoma measures approximately 10 mm in thickness. There is no significant midline shift or mass effect observed. The ventricles and sulci appear normal, indicating no hydrocephalus or significant atrophy.. Fresh frozen plasma is administered.",
+    "ground_truth": "Hyperventilation"
+  }
+}

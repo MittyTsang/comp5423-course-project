@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00186",
+  "timestamp": "2026-04-16T13:02:31.584744",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00186.json",
+  "ground_truth": "Carotid artery stenting",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** The abrupt onset of left-sided weakness and decreased sensation that resolved within 40 minutes is indicative of a TIA, which typically results from a temporary blockage of blood flow to the brain. The sudden nature and quick resolution fit classic TIA presentations.\n\n2. **Seizure with Postictal Weakness**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** If the left-sided weakness was accompanied by any witnessed tonic-clonic activity or confusion before the recovery, this could suggest a focal seizure with postictal weakness (Todd's paralysis), which can resolve quickly. However, absence of seizure-like activity reduces probability.\n\n3. **Migraine with Aura**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Some migraines can present with neurological deficits such as weakness and sensory changes. However, the complete resolution within a short timeframe and absence of a headache would make this less likely but still a possibility if the clinical history supports it.\n\n### Key Information Needed for Further Evaluation\n- **History of Symptoms:** Any prior episodes of similar weakness, headache, or aura. \n- **Neuro Exam:** Detailed neurological examination to assess any lingering deficits.\n- **Imaging:** MRI or CT scan of the brain to rule out acute ischemic changes or structural lesions.\n- **Cardiovascular Risk Factors:** History of hypertension, diabetes, atrial fibrillation, or smoking. \n- **Laboratory Tests:** Investigate cholesterol, blood glucose levels, and inflammatory markers if necessary. \n- **Witness Reports:** Information from bystanders or family about the event's duration, characteristics, and any associated symptoms.",
+  "test_chooser_result": "Given the clinical scenario and differential diagnoses you have outlined for the 79-year-old man with abrupt left-sided weakness that resolved swiftly, the most valuable diagnostic tests would be as follows:\n\n### Recommended Diagnostic Tests\n\n1. **CT Scan of the Head**\n   - **Rationale:** A non-contrast CT scan is a rapid and cost-effective test that can help rule out acute intracranial hemorrhage or other structural abnormalities. In the context of a potential TIA, it's important to ensure there is no acute stroke or significant brain lesion that would change management. Given the time-sensitive nature of TIA and transient symptoms, CT is often the first imaging modality used in acute neurological presentations.\n   - **Priority Ranking:** 1\n\n2. **MRI of the Brain**\n   - **Rationale:** While CT is generally the first imaging test, an MRI can provide more detailed information about brain tissue. If the CT is inconclusive or shows no acute changes, MRI is the next step as it can detect new ischemic lesions that may not be present on a CT scan, especially in cases of TIA where symptoms resolve quickly. MRI can also rule out cerebral venous thrombosis or other subtle pathologies.\n   - **Priority Ranking:** 2\n\n3. **Cardiac Monitoring with EKG and Holter Monitor (if indicated)**\n   - **Rationale:** Given that TIA is often related to cardiac sources (like atrial fibrillation), an initial EKG can help identify arrhythmias that can lead to embolic strokes. A Holter monitor may be warranted if arrhythmias are suspected but not identified on the initial EKG. This test is essential to evaluate the potential source of emboli contributing to cerebral ischemia and to manage risk effectively.\n   - **Priority Ranking:** 3\n\n### Summary of Test Priorities:\n1. **CT Scan of the Head** - Immediate and cost-effective assessment to rule out acute hemorrhage or major structural issues.\n2. **MRI of the Brain** - Follow-up imaging if CT findings are inconclusive to assess for subtle ischemic changes.\n3. **Cardiac Monitoring (EKG + Holter)** - Assessment for any arrhythmias that could predispose to further cerebrovascular events.\n\nThis prioritization reflects both urgency and cost-effectiveness, addressing immediate safety concerns while allowing for a thorough evaluation of possible causes for the symptoms.",
+  "final_diagnosis": "### 1. Final Diagnosis\nTransient Ischemic Attack (TIA) due to right internal carotid artery stenosis.\n\n### 2. Diagnostic Basis\n- **History:** The patient experienced abrupt onset of left-sided weakness and decreased sensation that resolved within 40 minutes, consistent with the presentation of a TIA. He has multiple vascular risk factors, including hypertension, diabetes mellitus, chronic obstructive pulmonary disease, and a significant smoking history.\n  \n- **Physical Exam:** Although specific details of the physical examination are not provided, the history of left-sided weakness indicates a neurological deficit that aligns with TIA.\n  \n- **Investigations:**\n  - **CT Scan of the Brain:** Normal brain anatomy with no acute ischemic changes, which supports the diagnosis of TIA rather than a stroke.\n  - **Carotid Duplex Ultrasonography:** Findings reveal 90% stenosis of the right internal carotid artery, which is a significant stenosis potentially leading to reduced blood flow to the brain and a risk factor for TIAs and strokes.\n  - **Echocardiogram:** Normal findings, which helps rule out cardiac sources of emboli.\n\n### 3. Disease Staging/Severity\n- While TIA does not have a formal staging system like stroke, the severity based on carotid stenosis is significant. A 90% stenosis indicates a high risk of future cerebrovascular events.\n\n### 4. Treatment Recommendations\n1. **Immediate:** Start dual antiplatelet therapy with aspirin and clopidogrel to reduce the risk of subsequent stroke.\n2. **Long-term:** \n   - Optimize management of vascular risk factors: control hypertension, blood glucose levels (diabetes), and cessation of smoking.\n   - Consider evaluation by a vascular surgeon for possible carotid endarterectomy or stenting given the high-grade stenosis if the patient's clinical condition and anatomy allow.\n3. **Lifestyle modifications:** Encourage smoking cessation, dietary changes, and an active lifestyle within limits.\n\n### 5. Prognosis Assessment\nThe prognosis following a TIA is variable, but it is important to note that TIAs are strong predictors of future strokes. According to current literature, patients with TIA are at a 10-20% risk of having a stroke within 90 days, with the highest risk in the first week. Proper management of risk factors and interventions to address the carotid stenosis can significantly reduce this risk and improve long-term outcomes. Continuous follow-up and monitoring for any recurrence of symptoms are essential.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI diagnosis indicates Transient Ischemic Attack (TIA) due to right internal carotid artery stenosis, which is a misdiagnosis considering the ground truth diagnosis of carotid artery stenting. Though the AI correctly identifies significant stenosis, it fails to recognize the necessity of intervention - carotid artery stenting - as the definitive management for the described condition. The AI does not acknowledge necessary treatments for the identified 90% stenosis, which could lead to further cerebrovascular events without intervention.\n\n3. **Strengths of AI diagnosis**:\n   - The AI accurately describes the clinical presentation of TIA, including appropriate risk factors and the transient nature of symptoms.\n   - It correctly identifies and interprets the findings from the carotid duplex ultrasonography, noting the significant stenosis.\n   - Dual antiplatelet therapy and management of vascular risk factors are appropriately recommended.\n\n4. **Weaknesses (if any)**:\n   - The primary weakness of the AI diagnosis is the failure to recognize the urgency and necessity of performing carotid artery stenting considering the significant stenosis and high risk of stroke.\n   - Lack of emphasis on the surgical intervention (stenting or endarterectomy) that is indicated based on the degree of carotid stenosis.\n   - While the patient is rightly advised to address risk factors, overlooking the surgical option undermines the patient's care plan and may jeopardize optimal outcomes.",
+  "token_usage": {
+    "hypothesis": 463,
+    "test_chooser": 940,
+    "final_diagnosis": 860,
+    "judge": 932,
+    "total": 3195
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The patient has essential hypertension, type 2 diabetes mellitus, chronic obstructive pulmonary disease, and a 50 pack-year smoking history.",
+          "He also had an ST-elevation myocardial infarction 3 years ago.",
+          "The image is a CT scan of the brain."
+        ],
+        "hypothesis_snippets": [
+          "**Seizure with Postictal Weakness**",
+          "- **Supporting Evidence:** If the left-sided weakness was accompanied by any witnessed tonic-clonic activity or confusion before the recovery, this could suggest a focal seizure with postictal weakness (Todd's paralysis), which can resolve quickly."
+        ],
+        "test_chooser_snippets": [
+          "**CT Scan of the Head**",
+          "- **Rationale:** A non-contrast CT scan is a rapid and cost-effective test that can help rule out acute intracranial hemorrhage or other structural abnormalities."
+        ],
+        "final_diagnosis_snippets": [
+          "He has multiple vascular risk factors, including hypertension, diabetes mellitus, chronic obstructive pulmonary disease, and a significant smoking history.",
+          "- **CT Scan of the Brain:** Normal brain anatomy with no acute ischemic changes, which supports the diagnosis of TIA rather than a stroke."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 79-year-old man presents with abrupt onset of left-sided weakness and decreased sensation that spontaneously resolved within 40 minutes.",
+    "full_case_details": "A 79-year-old man is brought to the emergency department after he noted the abrupt onset of weakness accompanied by decreased sensation on his left side. His symptoms developed rapidly, peaked within 1 minute, and began to spontaneously resolve 10 minutes later. Upon arrival in the emergency room 40 minutes after the initial onset of symptoms, they had largely resolved. The patient has essential hypertension, type 2 diabetes mellitus, chronic obstructive pulmonary disease, and a 50 pack-year smoking history. He also had an ST-elevation myocardial infarction 3 years ago. The image is a CT scan of the brain. The brain structures appear normal, with no visible abnormalities or lesions. The ventricles and sulci are within normal limits, indicating no signs of hydrocephalus or atrophy. The gray and white matter differentiation is clear, suggesting no acute ischemic changes. There is no evidence of hemorrhage, mass effect, or midline shift. Overall, the CT scan shows a normal brain anatomy without any pathological findings.. Carotid duplex ultrasonography reveals 90% stenosis of the right internal carotid. His transthoracic echocardiogram does not reveal any intracardiac abnormalities.",
+    "ground_truth": "Carotid artery stenting"
+  }
+}

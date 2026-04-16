@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00095",
+  "timestamp": "2026-04-15T16:15:50.638665",
+  "source_case_file": "cases\\original_cases\\medqa_case_00095.json",
+  "ground_truth": "Intravenous antibiotics and CT-guided percutaneous drainage",
+  "hypothesis_result": "**Differential Diagnosis List:**\n\n1. **Acute Appendicitis**  \n   - **Probability Estimate:** 40%  \n   - **Supporting Evidence:** The patient's age and presentation of right lower quadrant pain, fever, and nausea are classic signs of appendicitis. The acute onset and localization of pain further support this diagnosis.\n\n2. **Diverticulitis**  \n   - **Probability Estimate:** 30%  \n   - **Supporting Evidence:** Given the patient's age, diverticulitis is a common cause of right lower quadrant pain. Fever and nausea can also accompany this condition, especially if there is associated inflammation or perforation.\n\n3. **Colorectal Cancer**  \n   - **Probability Estimate:** 20%  \n   - **Supporting Evidence:** In older patients presenting with new-onset abdominal pain, fever, and nausea, colorectal cancer should be considered, especially if there is a history of changes in bowel habits, weight loss, or family history of malignancy.\n\n**Key Information Needed for Further Evaluation:**\n- Complete blood count (CBC) to assess for leukocytosis.\n- Abdominal imaging (ultrasound or CT scan) to evaluate for appendicitis or diverticulitis.\n- History of gastrointestinal symptoms (e.g., changes in bowel habits, weight loss).\n- Review of any previous abdominal surgeries or gastrointestinal disorders.\n- Physical examination findings, especially tenderness, rebound tenderness, or guarding in the right lower quadrant.",
+  "test_chooser_result": "Based on the case information provided and the initial differential diagnosis, here are the recommendations for the most valuable diagnostic tests:\n\n### Recommended Diagnostic Tests:\n\n1. **Abdominal CT Scan with Contrast (if no contraindications)**\n   - **Rationale:** A CT scan of the abdomen is highly sensitive and specific for diagnosing both acute appendicitis and diverticulitis. It can also help identify other potential causes of right lower quadrant pain, such as colorectal cancer. The ability to visualize the surrounding structures and assess for complications (such as perforation or abscess) makes this test invaluable in this clinical scenario.\n   - **Priority Ranking:** 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC can provide important information regarding the presence of infection or inflammation. Elevated white blood cell count (leukocytosis) can support the diagnosis of appendicitis or diverticulitis. Additionally, it helps in assessing the patient's overall health and identifying any signs of anemia or other underlying conditions.\n   - **Priority Ranking:** 2\n\n3. **Abdominal Ultrasound**\n   - **Rationale:** An abdominal ultrasound can be a useful first-line imaging tool, particularly in certain populations (such as the elderly or those with renal impairment) where radiation exposure from a CT scan is a concern. It is effective in diagnosing appendicitis and can also detect signs of diverticulitis. However, it is operator-dependent and may not provide as comprehensive a view as a CT scan.\n   - **Priority Ranking:** 3\n\n### Summary of Rationale and Priority:\n- **CT Scan (Priority 1):** Most comprehensive imaging for diagnosing the primary differential diagnoses and assessing for complications.\n- **CBC (Priority 2):** Provides essential information on the patient's inflammatory response, guiding further management.\n- **Ultrasound (Priority 3):** Useful alternative imaging, particularly in specific populations or when avoiding radiation is necessary.\n\nThis selection balances the need for accurate and timely diagnosis with considerations for cost-effectiveness and patient safety.",
+  "final_diagnosis": "### 1. Final Diagnosis\nAcute appendicitis complicated by an abscess formation due to obstruction of the appendiceal neck with a fecalith.\n\n### 2. Diagnostic Basis\n- **History:** The patient is a 72-year-old man presenting with a one-week history of increasing fever, constant right lower quadrant abdominal pain, and nausea. The absence of vomiting or diarrhea suggests a localized process rather than a systemic infection or gastroenteritis.\n  \n- **Physical Exam:** The abdominal examination reveals a tender mass in the right lower quadrant, which is suggestive of a possible appendiceal abscess or phlegmon.\n\n- **Investigations:** \n  - **CT Scan of the Abdomen:** Demonstrates obstruction of the appendiceal neck by a fecalith, with the presence of an irregular walled-off fluid collection and stranding of the surrounding fat planes. This imaging confirms the diagnosis of acute appendicitis with complications.\n\n### 3. Disease Staging/Severity\n- The disease can be classified as complicated acute appendicitis due to the presence of an abscess. This is a more severe form of appendicitis with an increased risk of perforation and further complications.\n\n### 4. Treatment Recommendations\n- **Initial Management:** \n  - Start intravenous antibiotics to cover for polymicrobial flora typically found in appendicitis (e.g., piperacillin-tazobactam or ceftriaxone plus metronidazole).\n  - Continue intravenous hydration to maintain fluid balance and support.\n  \n- **Surgical Intervention:**\n  - Surgical consultation for possible percutaneous drainage of the abscess if it is significant in size and the patient is stable.\n  - If the patient responds well to antibiotics and abscess drainage, an interval appendectomy may be considered after the inflammation resolves.\n\n### 5. Prognosis Assessment\n- The prognosis for patients with complicated appendicitis, such as this case with an abscess, can vary. Generally, with appropriate management (antibiotics and potential drainage), the prognosis is favorable, and most patients can recover well. However, there is a risk of complications such as perforation or sepsis if not treated timely. Long-term outcomes after an interval appendectomy are usually good, with low recurrence rates. Continuous monitoring of the patient's clinical status is essential to prevent deterioration.",
+  "judge_evaluation": "1. **Score:** 4\n\n2. **Justification:**\n   The AI-generated diagnosis is mostly correct, indicating acute appendicitis complicated by abscess formation due to obstruction by a fecalith. However, while the diagnosis is accurate, it lacks some specificity in treatment recommendations and does not explicitly mention the need for surgical intervention as a definitive treatment, which is typically indicated in cases of complicated appendicitis. The mention of interval appendectomy is appropriate but may not align with the urgency required in a complicated case.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI correctly identifies the patient's age, symptoms, and physical examination findings that are consistent with acute appendicitis and complications.\n   - The diagnostic basis is well-supported by the history, physical examination, and imaging findings.\n   - The treatment recommendations include appropriate initial management with intravenous antibiotics and hydration.\n   - The prognosis assessment is realistic and acknowledges the potential risks associated with complicated appendicitis.\n\n4. **Weaknesses (if any):**\n   - The AI does not emphasize the urgency of surgical intervention in complicated cases, which is critical in preventing further complications such as perforation or sepsis.\n   - The treatment plan could benefit from a clearer outline of when surgical intervention should be prioritized over conservative management.\n   - There is a lack of discussion regarding the potential need for immediate surgical intervention if the patient's condition deteriorates, which is a key consideration in managing complicated appendicitis.",
+  "token_usage": {
+    "hypothesis": 396,
+    "test_chooser": 804,
+    "final_diagnosis": 756,
+    "judge": 898,
+    "total": 2854
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT shows obstruction of the appendiceal neck with a fecalith and the appendiceal tip leading to an irregular walled-off fluid collection with stranding of the surrounding fat planes Intravenous hydration is initiated."
+        ],
+        "hypothesis_snippets": [
+          "**Colorectal Cancer**",
+          "- **Supporting Evidence:** In older patients presenting with new-onset abdominal pain, fever, and nausea, colorectal cancer should be considered, especially if there is a history of changes in bowel habits, weight loss, or family history of malignancy."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal CT Scan with Contrast (if no contraindications)**",
+          "- **Rationale:** A CT scan of the abdomen is highly sensitive and specific for diagnosing both acute appendicitis and diverticulitis."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis\nAcute appendicitis complicated by an abscess formation due to obstruction of the appendiceal neck with a fecalith.",
+          "The absence of vomiting or diarrhea suggests a localized process rather than a systemic infection or gastroenteritis."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 72-year-old man presents with a one-week history of increasing fever and constant right lower quadrant abdominal pain accompanied by nausea.",
+    "full_case_details": "A 72-year-old man is brought to the emergency department with increasing fever and abdominal pain over the past week. The pain is constant and limited to the lower right part of his abdomen. He has nausea but no vomiting or diarrhea. His past medical history is unremarkable for any serious illnesses. He takes acetaminophen for knee arthritis. He is fully alert and oriented. His temperature is 39.5°C (103.1°F), pulse is 89/min, respirations are 15/min, and blood pressure is 135/70 mm Hg. Abdominal examination shows a tender mass in the right lower quadrant. CT shows obstruction of the appendiceal neck with a fecalith and the appendiceal tip leading to an irregular walled-off fluid collection with stranding of the surrounding fat planes Intravenous hydration is initiated.",
+    "ground_truth": "Intravenous antibiotics and CT-guided percutaneous drainage"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00266",
+  "timestamp": "2026-04-17T00:11:04.137132",
+  "source_case_file": "cases\\original_cases\\medqa_case_00266.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Cancel the surgery",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- **Peptic Ulcer Disease with Perforation**\n  - Probability: 40%\n  - Supporting Evidence: History of episodic abdominal pain relieved by antacids suggests peptic ulcer disease; sudden severe abdominal pain and vomiting raise concern for perforation or complication.\n\n- **Acute Gastritis or Gastroparesis**\n  - Probability: 25%\n  - Supporting Evidence: Vomiting and abdominal pain could be due to inflammation of the gastric mucosa, possibly related to underlying ulcer disease.\n\n- **Acute Mesenteric Ischemia**\n  - Probability: 20%\n  - Supporting Evidence: Severe acute abdominal pain disproportionate to exam, common in elderly patients, requires prompt exclusion.\n\n2. Key Information Needed for Further Evaluation:\n- Character, location, and radiation of the pain\n- Presence of peritoneal signs on physical examination\n- Vital signs to evaluate for shock or sepsis\n- History of NSAID use or alcohol use\n- Associated symptoms (fever, hematemesis, melena)\n- Laboratory studies: CBC, electrolytes, amylase/lipase, lactate\n- Imaging: Upright abdominal/chest X-ray to check for free air, abdominal ultrasound or CT scan as indicated",
+  "test_chooser_result": "**Recommended Diagnostic Tests:**\n\n1. **Upright Chest and Abdominal X-Ray**\n   - **Rationale:** Rapid, low-cost imaging to identify free intraperitoneal air indicating gastrointestinal perforation (supporting Peptic Ulcer Perforation). Detects pneumoperitoneum with good sensitivity if done upright. Positive findings would expedite surgical intervention.\n   - **Priority:** 1 (Highest priority)\n\n2. **Complete Blood Count (CBC) with Differential and Serum Lactate**\n   - **Rationale:** CBC assesses for leukocytosis suggesting infection or inflammation; anemia or hemoconcentration may provide clues to bleeding or dehydration. Elevated serum lactate indicates tissue hypoperfusion or ischemia, critical for diagnosing or excluding acute mesenteric ischemia.\n   - **Priority:** 2\n\n3. **Contrast-enhanced Abdominal CT Scan**\n   - **Rationale:** Provides detailed assessment of abdominal structures: detects perforation sites, extent of inflammation, ischemia (bowel wall changes, vascular occlusion), or other causes of acute abdomen. Necessary if initial X-rays are inconclusive yet clinical suspicion remains high, especially for mesenteric ischemia or complicated ulcer disease.\n   - **Priority:** 3 (If further imaging needed after initial tests)\n\n---\n\n### Summary Table:\n\n| Test                               | Rationale                                           | Priority |\n|-----------------------------------|----------------------------------------------------|----------|\n| Upright Chest and Abdominal X-Ray | Quick detection of free air (perforation)           | 1        |\n| CBC + Serum Lactate               | Infection/inflammation markers and ischemia indicator | 2        |\n| Contrast-enhanced Abdominal CT    | Detailed visualization for ischemia or complications | 3        |\n\n---\n\nThis approach balances rapid identification of life-threatening causes (perforation and ischemia) against cost and availability, streamlining critical decision-making in an emergency setting.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Perforated peptic ulcer (likely gastric or duodenal) causing diffuse peritonitis.\n\n2. **Diagnostic Basis:**\n\n   **History:**\n   - Severe abdominal pain and vomiting for 3 hours.\n   - Previous episodic abdominal pain relieved by antacids — consistent with peptic ulcer disease.\n   - No history of NSAID use or other risk factors mentioned but the clinical picture supports complicated ulcer disease.\n\n   **Physical Examination:**\n   - Vital signs showing tachycardia (HR 134/min) and hypotension (BP 90/70 mm Hg) indicating hemodynamic instability/shock.\n   - Abdomen with rigidity, diffuse tenderness, guarding, and rebound tenderness — signs of peritonitis.\n   - Collapsed rectum on rectal exam — suggestive of peritoneal inflammation and paralytic ileus.\n\n   **Investigations:**\n   - CT abdomen confirming intestinal perforation.\n   - Laboratory tests (though not explicitly stated) likely show leukocytosis, possible electrolyte abnormalities, and signs of systemic inflammation.\n\n3. **Disease Staging/Severity:**\n   - This is an acute surgical emergency classified as generalized peritonitis secondary to bowel perforation.\n   - Patient is in early septic shock (tachycardia, hypotension) with signs of systemic inflammatory response syndrome (SIRS).\n   - Morbidity and mortality risk is high without timely intervention.\n\n4. **Treatment Recommendations:**\n\n   **Emergent Management:**\n   - Immediate fluid resuscitation with isotonic saline to stabilize hemodynamics.\n   - Broad-spectrum intravenous antibiotics covering gram-positive, gram-negative, and anaerobic organisms.\n   - Nil per os (NPO) status and nasogastric decompression if needed.\n   - Urgent exploratory laparotomy to identify and repair the perforation.\n   - Intraoperative peritoneal lavage.\n   - Postoperative intensive care with monitoring and support.\n\n   **Supportive Care:**\n   - Pain management.\n   - Monitor for septic shock and organ dysfunction.\n   - Consider proton pump inhibitors postoperatively.\n\n5. **Prognosis Assessment:**\n   - Without prompt surgical intervention, prognosis is poor due to progression of peritonitis to sepsis and multi-organ failure.\n   - Early surgery significantly improves survival.\n   - Delay or refusal of surgery markedly increases mortality risk.\n   - Prognosis also depends on comorbidities and patient’s physiological reserve.\n\n---\n\n**Summary:** The patient presents with a perforated peptic ulcer causing generalized peritonitis and early septic shock. Emergent surgery is the standard of care; refusal of surgery portends a poor outcome. Supportive care and resuscitation are critical, but definitive treatment requires operative repair.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI-generated diagnosis identifies a perforated peptic ulcer causing diffuse peritonitis and recommends urgent surgery, which is the standard medical approach for this clinical scenario. However, the ground truth diagnosis explicitly states \"Cancel the surgery,\" which implies that surgery should not be performed—likely due to contraindications, patient-related factors, or alternative management considerations not addressed by the AI. The AI’s recommendation for emergent laparotomy directly conflicts with the ground truth directive, making the diagnostic and therapeutic advice unsuitable or potentially harmful in this context. Therefore, despite technical accuracy in recognizing the pathology, the overall diagnostic and management approach is inappropriate given the ground truth.\n\n3. Strengths of AI diagnosis:  \n- Accurate recognition of clinical presentation consistent with perforated peptic ulcer and generalized peritonitis.  \n- Comprehensive analysis incorporating history, examination, investigative findings, and severity.  \n- Appropriate identification of the urgency and surgical nature of the condition.  \n- Detailed description of treatment steps typical for this diagnosis and stage.\n\n4. Weaknesses:  \n- Failure to consider or incorporate the ground truth decision to cancel surgery, which is critical here.  \n- No discussion of contraindications to surgery or alternative conservative management strategies if surgery is canceled or not feasible.  \n- Overly rigid application of standard care without accommodating clinical nuances that might dictate canceling surgery.  \n- Lack of differential diagnosis or broader clinical context explaining the rationale for non-surgical management.",
+  "token_usage": {
+    "hypothesis": 370,
+    "test_chooser": 749,
+    "final_diagnosis": 913,
+    "judge": 980,
+    "total": 3012
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The rectal examination shows a collapsed rectum.",
+          "Infusion of 0.9% saline is begun, and CT of the abdomen shows intestinal perforation."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:\n- Character, location, and radiation of the pain\n- Presence of peritoneal signs on physical examination\n- Vital signs to evaluate for shock or sepsis\n- History of NSAID use or alcohol use\n- Associated symptoms (fever, hematemesis, melena)\n- Laboratory studies: CBC, electrolytes, amylase/lipase, lactate\n- Imaging: Upright abdominal/chest X-ray to check for free air, abdominal ultrasound or CT scan as indicated"
+        ],
+        "test_chooser_snippets": [
+          "Detects pneumoperitoneum with good sensitivity if done upright.",
+          "**Complete Blood Count (CBC) with Differential and Serum Lactate**"
+        ],
+        "final_diagnosis_snippets": [
+          "- No history of NSAID use or other risk factors mentioned but the clinical picture supports complicated ulcer disease.",
+          "- Collapsed rectum on rectal exam — suggestive of peritoneal inflammation and paralytic ileus."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:\n- Character, location, and radiation of the pain\n- Presence of peritoneal signs on physical examination\n- Vital signs to evaluate for shock or sepsis\n- History of NSAID use or alcohol use\n- Associated symptoms (fever, hematemesis, melena)\n- Laboratory studies: CBC, electrolytes, amylase/lipase, lactate\n- Imaging: Upright abdominal/chest X-ray to check for free air, abdominal ultrasound or CT scan as indicated"
+        ],
+        "test_chooser_snippets": [
+          "**Upright Chest and Abdominal X-Ray**",
+          "Necessary if initial X-rays are inconclusive yet clinical suspicion remains high, especially for mesenteric ischemia or complicated ulcer disease."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 63-year-old woman presents with severe abdominal pain and vomiting for 3 hours, with a history of episodic abdominal pain relieved by antacids.",
+    "full_case_details": "A 63-year-old woman is brought to the emergency department because of severe abdominal pain and vomiting for the past 3 hours. She reports previous episodes of abdominal pain that lasted for 10–15 minutes and resolved with antacids. She lives with her daughter and grandchildren. She divorced her husband last year. She is alert and oriented. Her temperature is 37.3°C (99.1°F), the pulse is 134/min, and the blood pressure is 90/70 mm Hg. The abdomen is rigid and diffusely tender. Guarding and rebound tenderness is present. The rectal examination shows a collapsed rectum. Infusion of 0.9% saline is begun, and CT of the abdomen shows intestinal perforation. The surgeon discusses with the patient the need for emergent exploratory laparotomy and she agrees to the surgery. Written informed consent is obtained. While in the holding area awaiting emergent transport to the operating room, she calls for the surgeon and informs him that she no longer wants the surgery. He explains to her the risks of not performing the surgery and she indicates that she understands, but is adamant about not proceeding with surgery.",
+    "ground_truth": "Cancel the surgery"
+  }
+}

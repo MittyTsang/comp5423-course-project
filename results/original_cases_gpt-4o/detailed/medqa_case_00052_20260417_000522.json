@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00052",
+  "timestamp": "2026-04-17T00:04:59.230169",
+  "source_case_file": "cases\\original_cases\\medqa_case_00052.json",
+  "model": "gpt-4o",
+  "ground_truth": "Administer intravenous insulin and glucose",
+  "hypothesis_result": "**Differential Diagnosis List for Right Hip Pain Post-Fall**\n\n1. **Hip Fracture**\n   - **Probability estimate:** 70%\n   - **Supporting evidence:** Older age, mechanism of injury (fallen and found hours later), common presentation in patients with falls. High prevalence among individuals over 60 due to possible osteoporosis or decreased bone density increasing fracture risk.\n\n2. **Hip Contusion**\n   - **Probability estimate:** 15%\n   - **Supporting evidence:** Trauma from a fall can also lead to soft tissue injury like a contusion, especially if the impact was not sufficient to cause a fracture. Pain and tenderness localized to the hip region can be suggestive.\n\n3. **Hip Dislocation**\n   - **Probability estimate:** 10%\n   - **Supporting evidence:** Fall could lead to dislocation, particularly if the mechanism involved a direct impact or twisting motion. More common in individuals with a history of hip replacement or other joint instability.\n\n**Key Information Needed for Further Evaluation:**\n- **Imaging Results**: Obtain an X-ray or CT scan to confirm fracture/dislocation.\n- **Clinical Examination**: Assess range of motion, presence of swelling/bruising, and tenderness; check for limb shortening or external rotation indicative of fracture or dislocation.\n- **Medical History**: Review any history of osteoporosis, previous fractures, or joint replacements.\n- **Pain Characteristics**: Detailed description of pain onset, location, and characteristics to differentiate between types of injury.\n- **Functional Impact**: Evaluate the ability to bear weight or walk pre- and post-injury.",
+  "test_chooser_result": "Based on the provided case information and differential diagnosis, here are the most valuable diagnostic tests with their rationale and priority ranking:\n\n1. **X-ray of the Hip**\n   - **Rationale:** An X-ray is the first-line imaging modality used to evaluate bone integrity in trauma cases. It is highly effective in detecting fractures, which is the most probable diagnosis in this case given the patient's age, mechanism of injury, and presentation. An X-ray can quickly identify hip fractures and provide information on their type and extent, which guides further management.\n   - **Priority Ranking:** 1 (highest priority) due to its utility in confirming or ruling out the most likely diagnosis and its cost-effectiveness and wide availability.\n\n2. **CT Scan of the Hip**\n   - **Rationale:** If the X-ray results are inconclusive or if there is a need to further characterize a fracture detected on the X-ray, a CT scan provides detailed cross-sectional images and a clearer view of complex or subtle fractures. This is particularly valuable if surgical intervention is being considered, as it aids in surgical planning.\n   - **Priority Ranking:** 2 (secondary priority) to further assess or confirm fracture details after the initial X-ray, especially if suspicion remains high for injury not clearly visible on X-ray.\n\n3. **Physical Examination**\n   - **Rationale:** A comprehensive physical examination is crucial to assess for pain localization, range of motion limitations, limb shortening, or external rotation, which can help differentiate between fracture, dislocation, or soft tissue injury. It's non-invasive, cost-effective, and provides critical clinical data that guides the choice of further imaging and management.\n   - **Priority Ranking:** 3 (essential initial step) to inform subsequent diagnostic and therapeutic steps based on clinical findings.\n\nThese tests are selected considering the probability of a hip fracture and the need to confirm or refine the suspected diagnosis, while also being mindful of cost-effectiveness and clinical utility.",
+  "final_diagnosis": "1. **Final Diagnosis**: \n   - *Displaced femoral neck fracture* secondary to fall.\n   - *Acute kidney injury (AKI)* due to rhabdomyolysis and resultant *hyperkalemia*.\n\n2. **Diagnostic Basis**:\n   - **History**: The patient, a 62-year-old male with a history of renal transplant and type 2 diabetes, experienced a fall and remained on the floor for several hours, leading to immobility and subsequent muscle injury.\n   - **Physical Examination**: Shortened and externally rotated right leg indicative of femoral neck fracture. Extensive bruising over the right buttock and thigh is consistent with fall injury.\n   - **Investigations**: \n     - *X-ray*: Confirmed displaced femoral neck fracture.\n     - *Laboratory findings*: \n       - **Hyperkalemia**: Serum K+ 7.1 mmol/L and peaked T waves on ECG.\n       - **Rhabdomyolysis indicators**: Creatine kinase 1,562 U/L and brown urine, strongly positive for blood on dipstick but likely absence of RBCs on microscopy suggest myoglobinuria.\n       - **Metabolic Acidemia**: Serum bicarbonate (HCO3-) 18 mmol/L indicating a metabolic acidosis.\n       - *Renal Function*: Increased creatinine 1.6 mg/dL indicates renal impairment.\n       - *Electrolyte disturbances*: Elevated Na+ and Cl- levels.\n   \n3. **Disease Staging/Severity**:\n   - *Femoral neck fracture*: Displaced - requires immediate surgical intervention.\n   - *Acute Kidney Injury*: Likely Stage 1 AKI based on creatinine elevation and clinical presentation, secondary to rhabdomyolysis.\n   - *Hyperkalemia*: Severe enough to cause ECG changes, necessitating immediate intervention.\n\n4. **Treatment Recommendations**:\n   - **Femoral Neck Fracture**: Surgical intervention with total hip replacement, already underway.\n   - **Hyperkalemia**: \n     - Calcium gluconate administration to stabilize cardiac membrane.\n     - Insulin and glucose or beta-2 agonists to drive potassium intracellularly.\n     - Possible administration of sodium bicarbonate if indicated to counteract acidosis and drive potassium intracellularly.\n     - Consideration for dialysis if refractory hyperkalemia or worsening renal function.\n   - **Rhabdomyolysis**:\n     - Aggressive intravenous hydration to enhance renal clearance of myoglobin.\n     - Close monitoring of renal parameters and electrolytes.\n\n5. **Prognosis Assessment**:\n   - *Short-term*:\n     - Successful stabilization of electrolytes and renal function is critical. Risk of cardiac complications due to hyperkalemia exists, but with prompt treatment, complications are preventable.\n   - *Long-term*:\n     - Post-surgical recovery from hip replacement variable and contingent on patient’s overall health status and rehabilitation commitment.\n     - Risk of recurrent renal impairment and careful monitoring required, given history of renal transplantation and current rhabdomyolysis episode.\n     - Diabetes management is crucial for overall prognosis and minimizing future complications. \n\nContinued collaboration with nephrology and orthopedics is essential to optimize patient outcomes.",
+  "judge_evaluation": "1. **Score**: 4 - Mostly correct, minor details differ.\n\n2. **Justification**: \n   - The AI diagnosis covers the key aspects correctly: a displaced femoral neck fracture, AKI due to rhabdomyolysis, and severe hyperkalemia. These align well with the clinical scenario provided. The management plan is appropriate and aligns with the standard treatment protocols for hyperkalemia, rhabdomyolysis, and a femoral neck fracture. However, the AI can refine certain details, such as staging the AKI more accurately according to the latest criteria or providing clearer indications for potential dialytic intervention.\n\n3. **Strengths of AI diagnosis**:\n   - Comprehensive evaluation incorporating history, physical examination, and investigation results.\n   - Logical connection between rhabdomyolysis and AKI, explaining hyperkalemia and renal impairment.\n   - Correct recognition of the severity of hyperkalemia and recommending appropriate interventions such as calcium gluconate and insulin with glucose.\n   - Thoughtful treatment plan that includes immediate surgical intervention for the fracture and prudent measures to address electrolyte imbalances and renal function.\n\n4. **Weaknesses**:\n   - AKI staging might need more precision and alignment with RIFLE, AKIN, or KDIGO criteria to determine severity more accurately.\n   - While the AI mentions potential sodium bicarbonate use, it could have elaborated on when and why this might be chosen amid logistic insights, considering potential risks in transplanted kidneys.\n   - The AI could have briefly noted the implications of diabetes and the history of renal transplantation on healing and recovery from surgery or AKI.\n   - Consideration of the precise fluid management plan for rhabdomyolysis could be more detailed, particularly concerning electrolyte correction protocols.",
+  "token_usage": {
+    "hypothesis": 423,
+    "test_chooser": 808,
+    "final_diagnosis": 1025,
+    "judge": 1146,
+    "total": 3402
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "X-ray of the right hip shows a displaced femoral neck fracture."
+        ],
+        "hypothesis_snippets": [
+          "**Hip Fracture**",
+          "High prevalence among individuals over 60 due to possible osteoporosis or decreased bone density increasing fracture risk."
+        ],
+        "test_chooser_snippets": [
+          "It is highly effective in detecting fractures, which is the most probable diagnosis in this case given the patient's age, mechanism of injury, and presentation.",
+          "An X-ray can quickly identify hip fractures and provide information on their type and extent, which guides further management."
+        ],
+        "final_diagnosis_snippets": [
+          "- *Displaced femoral neck fracture* secondary to fall.",
+          "- **Physical Examination**: Shortened and externally rotated right leg indicative of femoral neck fracture."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "X-ray of the right hip shows a displaced femoral neck fracture."
+        ],
+        "hypothesis_snippets": [
+          "**Key Information Needed for Further Evaluation:**\n- **Imaging Results**: Obtain an X-ray or CT scan to confirm fracture/dislocation."
+        ],
+        "test_chooser_snippets": [
+          "**X-ray of the Hip**",
+          "- **Rationale:** An X-ray is the first-line imaging modality used to evaluate bone integrity in trauma cases."
+        ],
+        "final_diagnosis_snippets": [
+          "- *X-ray*: Confirmed displaced femoral neck fracture."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 62-year-old man presents with right hip pain after a fall and being found on the floor several hours later.",
+    "full_case_details": "A 62-year-old man is brought to the emergency room because of pain in his right hip. He was found lying on the floor several hours after falling onto his right side. Ten years ago, he received a renal transplant from a living related donor. He has a 4-year history of type 2 diabetes. Current medications include prednisone, cyclosporine, and metformin. Examination shows a shortened and externally rotated right leg. There is extensive bruising over the right buttock and thigh. X-ray of the right hip shows a displaced femoral neck fracture. The patient is resuscitated in the emergency room and taken to surgery for a right total hip replacement. Post-operative laboratory studies show: Hemoglobin 11.2 g/dL; Serum: Na+ 148 mmol/L, K+ 7.1 mmol/L, Cl- 119 mmol/L, HCO3- 18 mmol/L, Urea nitrogen 22 mg/dL, Creatinine 1.6 mg/dL, Glucose 200 mg/dL, Creatine kinase 1,562 U/L. His urine appears brown. Urine dipstick is strongly positive for blood. ECG shows peaked T waves. Intravenous calcium gluconate is administered.",
+    "ground_truth": "Administer intravenous insulin and glucose"
+  }
+}

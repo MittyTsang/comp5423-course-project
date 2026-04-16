@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00167",
+  "timestamp": "2026-04-17T00:08:02.911598",
+  "source_case_file": "cases\\original_cases\\medqa_case_00167.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Scheduled short-acting opioid administration",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Distal Radius Fracture (e.g., Colles' fracture)\n- Probability: 50%\n- Supporting Evidence: Fall onto outstretched arms commonly causes distal radius fractures; severe bilateral arm pain localized to wrists supports this; construction worker with high-impact trauma.\n\nb) Bilateral Radial Head Fractures\n- Probability: 30%\n- Supporting Evidence: Fall on outstretched arms transmits force to elbow, radial head is commonly injured; bilateral involvement possible due to mechanism and severity of fall; pain possibly localized near elbows.\n\nc) Bilateral Forearm Soft Tissue Injury (e.g., muscular strain, ligamentous injury)\n- Probability: 20%\n- Supporting Evidence: Severe pain with trauma but no fractures; pain over muscles/tendons; no deformity or neurovascular deficits; less likely given severity.\n\n2. Key Information Needed for Further Evaluation:\n\n- Detailed physical exam focusing on swelling, deformity, tenderness, range of motion at wrist and elbow\n- Neurovascular assessment of both upper extremities\n- Imaging studies: bilateral wrist and elbow X-rays to identify fractures or dislocations\n- Mechanism details including landing position and use of protective equipment\n- Pain characteristics, any numbness, or weakness in arms/hands\n- Past medical history including bone health or previous injuries",
+  "test_chooser_result": "Recommended Diagnostic Tests:\n\n1. **Bilateral Wrist X-rays (PA and lateral views)**  \n   - **Rationale:** Distal radius fractures (e.g., Colles' fracture) are highly suspected given mechanism and symptom localization. Wrist X-rays are the gold standard to detect fractures/dislocations in the wrist region. Early identification ensures appropriate immobilization or intervention.  \n   - **Priority:** 1 (Highest priority due to highest probability diagnosis and sites of severe pain)\n\n2. **Bilateral Elbow X-rays (AP and lateral views)**  \n   - **Rationale:** To evaluate for radial head fractures or other elbow injuries related to the fall. Given the possibility of bilateral injury and mechanism of injury, elbow imaging is needed to rule in/out fractures that influence management.  \n   - **Priority:** 2\n\n3. **Focused Neurovascular Examination (clinical test, not imaging)**  \n   - **Rationale:** Assessing circulation, motor function, and sensation in both upper extremities is critical to identify any neurovascular compromise that requires urgent intervention. It is inexpensive, immediate, and essential for clinical decision-making.  \n   - **Priority:** 3 (but should be done immediately on presentation)\n\nSummary with Prioritization:\n1. Bilateral wrist X-rays  \n2. Bilateral elbow X-rays  \n3. Neurovascular exam (clinical test; done immediately bedside, no additional cost)\n\nThis approach balances cost-effectiveness and diagnostic yield to confirm or exclude the key suspected injuries. Additional imaging or tests (e.g., MRI, CT) should be reserved for inconclusive X-rays or complications.",
+  "final_diagnosis": "1. Final Diagnosis:\n- Nondisplaced right ulnar fracture secondary to trauma from a fall onto outstretched arms (FOOSH).\n\n2. Diagnostic Basis:\n- History: 29-year-old male fell 10 feet onto outstretched arms, resulting in immediate severe bilateral arm pain.\n- Physical examination: Severe pain (10/10), right forearm hematoma, no neurovascular deficits noted.\n- Imaging: X-ray of right arm confirms a nondisplaced fracture of the ulna. CT abdomen and pelvis negative for other injuries.\n- Vital signs stable but patient diaphoretic and in distress secondary to pain.\n\n3. Disease Staging/Severity:\n- Fracture is nondisplaced, indicating a less severe injury without bone misalignment.\n- No evidence of neurovascular compromise or other associated injuries.\n- Stable vital signs with controlled oxygenation, no signs of systemic trauma or shock.\n\n4. Treatment Recommendations:\n- Pain management: Given patient's history of opioid use disorder on methadone maintenance, use multimodal analgesia including acetaminophen, NSAIDs if no contraindications, and cautious opioid use if needed with close monitoring.\n- Immobilization: Application of a well-padded splint or cast to immobilize the ulna and facilitate healing.\n- Orthopedic follow-up: Arrange outpatient fracture clinic for repeat imaging and monitoring of fracture healing.\n- Activity modification: Advise rest and avoidance of weight-bearing or heavy lifting with the affected arm until healing.\n- Monitor for potential complications: compartment syndrome signs, neurovascular deficits.\n\n5. Prognosis Assessment:\n- Nondisplaced ulna fractures generally have an excellent prognosis with appropriate immobilization.\n- Healing typically occurs within 6-8 weeks.\n- Risk of complications such as nonunion or malunion is low in nondisplaced fractures.\n- Patient adherence to treatment and follow-up will be critical; pain management should be carefully balanced to reduce relapse risk from opioid use disorder.",
+  "judge_evaluation": "1. Score: 1\n\n2. Justification:\nThe ground truth diagnosis is \"Scheduled short-acting opioid administration,\" which relates to pharmacologic management, likely in the context of pain control. The AI-generated diagnosis instead focuses on identifying and managing a nondisplaced right ulnar fracture secondary to trauma from a fall. While the fracture diagnosis is thorough and medically reasonable based on the provided clinical scenario, it does not correspond to or verify the stated ground truth. The AI did not address or recognize the scheduled opioid administration, which is the core diagnosis in the ground truth. This reflects a complete diagnostic mismatch, not even partially overlapping or related.\n\n3. Strengths of AI diagnosis:\n- Detailed and comprehensive fracture diagnosis based on history, examination, and imaging.\n- Appropriate staging of injury severity and prognosis assessment.\n- Well-rounded treatment recommendations including pain management, immobilization, and monitoring.\n- Integration of clinical nuances such as opioid use disorder and multimodal analgesia.\n\n4. Weaknesses:\n- Failure to identify or acknowledge the actual diagnosis provided in the ground truth.\n- No reference to scheduled short-acting opioid administration or rationale behind that diagnosis.\n- Entire diagnostic focus is orthopedic trauma rather than pharmacologic treatment or scheduled medication administration, which is the actual diagnosis.\n- Lack of diagnostic consistency and relevance to the presented ground truth diagnosis.",
+  "token_usage": {
+    "hypothesis": 376,
+    "test_chooser": 696,
+    "final_diagnosis": 671,
+    "judge": 784,
+    "total": 2527
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "29-year-old male construction worker presents with severe bilateral arm pain after a 10-foot fall onto outstretched arms.",
+          "29-year-old construction worker is brought to the emergency department after falling 10 ft (3 m) from the scaffolding at a construction site.",
+          "X-ray of the right arm shows a nondisplaced fracture of the ulna."
+        ],
+        "hypothesis_snippets": [
+          "a) Distal Radius Fracture (e.g., Colles' fracture)\n- Probability: 50%\n- Supporting Evidence: Fall onto outstretched arms commonly causes distal radius fractures; severe bilateral arm pain localized to wrists supports this; construction worker with high-impact trauma.",
+          "b) Bilateral Radial Head Fractures\n- Probability: 30%\n- Supporting Evidence: Fall on outstretched arms transmits force to elbow, radial head is commonly injured; bilateral involvement possible due to mechanism and severity of fall; pain possibly localized near elbows."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** Distal radius fractures (e.g., Colles' fracture) are highly suspected given mechanism and symptom localization.",
+          "Wrist X-rays are the gold standard to detect fractures/dislocations in the wrist region."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\n- Nondisplaced right ulnar fracture secondary to trauma from a fall onto outstretched arms (FOOSH).",
+          "- Imaging: X-ray of right arm confirms a nondisplaced fracture of the ulna."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "X-ray of the right arm shows a nondisplaced fracture of the ulna."
+        ],
+        "hypothesis_snippets": [
+          "- Detailed physical exam focusing on swelling, deformity, tenderness, range of motion at wrist and elbow\n- Neurovascular assessment of both upper extremities\n- Imaging studies: bilateral wrist and elbow X-rays to identify fractures or dislocations\n- Mechanism details including landing position and use of protective equipment\n- Pain characteristics, any numbness, or weakness in arms/hands\n- Past medical history including bone health or previous injuries"
+        ],
+        "test_chooser_snippets": [
+          "**Bilateral Wrist X-rays (PA and lateral views)**",
+          "Wrist X-rays are the gold standard to detect fractures/dislocations in the wrist region."
+        ],
+        "final_diagnosis_snippets": [
+          "- Imaging: X-ray of right arm confirms a nondisplaced fracture of the ulna."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "29-year-old male construction worker presents with severe bilateral arm pain after a 10-foot fall onto outstretched arms.",
+    "full_case_details": "29-year-old construction worker is brought to the emergency department after falling 10 ft (3 m) from the scaffolding at a construction site. He reports that he landed on his outstretched arms, which are now in severe pain (10/10 on a numeric scale). He has a history of opioid use disorder and is currently on methadone maintenance treatment. His pulse is 100/min, respirations are 20/min, and blood pressure is 140/90 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. He is diaphoretic and in distress. Physical examination shows a hematoma on the patient's right forearm. X-ray of the right arm shows a nondisplaced fracture of the ulna. CT of the abdomen and pelvis shows no abnormalities. The patient requests pain medication.",
+    "ground_truth": "Scheduled short-acting opioid administration"
+  }
+}

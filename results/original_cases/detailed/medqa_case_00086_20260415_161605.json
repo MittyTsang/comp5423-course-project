@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00086",
+  "timestamp": "2026-04-15T16:15:40.799991",
+  "source_case_file": "cases\\original_cases\\medqa_case_00086.json",
+  "ground_truth": "Endotracheal intubation and mechanical ventilation",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Acute Asthma Exacerbation**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient has a history of asthma, and the acute onset of severe dyspnea after outdoor play suggests possible exposure to allergens or irritants, triggering an exacerbation.\n\n2. **Exercise-Induced Bronchoconstriction**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The symptoms occurred after physical activity (playing outside), which is a common trigger for exercise-induced bronchospasm in asthmatic children, especially if they were engaged in vigorous activity.\n\n3. **Foreign Body Aspiration**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Sudden onset of severe respiratory distress in a child can indicate foreign body aspiration, especially if there was any recent play involving small objects. However, the history of asthma makes this slightly less likely.\n\n### Key Information Needed for Further Evaluation\n- **Detailed history of the event:** Duration and nature of symptoms, any associated symptoms (e.g., wheezing, coughing, chest tightness), and the environment during play (e.g., exposure to pets, pollen, or other allergens).\n- **Previous asthma management:** Recent medication use (e.g., rescue inhalers), adherence to asthma action plan, and any recent changes in her asthma control.\n- **Physical examination findings:** Vital signs, auscultation of lung sounds for wheezing or prolonged expiration, and assessment of accessory muscle use.\n- **History of recent respiratory infections or changes in baseline symptoms:** Any recent upper respiratory infections or changes in her usual asthma symptoms to assess for possible viral triggers.\n\nThis information will assist in confirming the diagnosis and guiding appropriate management.",
+  "test_chooser_result": "Based on the case information and the initial differential diagnosis, here are the recommended diagnostic tests along with their rationale and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **Peak Expiratory Flow Rate (PEFR) Measurement**\n   - **Rationale:** PEFR is a quick and effective way to assess the severity of airway obstruction in asthmatic patients. It provides immediate feedback on the patient's current level of respiratory function and can help differentiate between an acute asthma exacerbation and other causes of respiratory distress. A significant drop in PEFR compared to the patient's baseline can confirm an exacerbation and guide treatment decisions.\n   - **Priority Ranking:** 1\n\n2. **Pulse Oximetry**\n   - **Rationale:** This non-invasive test measures the oxygen saturation of hemoglobin in the blood. Monitoring oxygen levels is crucial in acute respiratory distress situations to determine if the patient is hypoxic and requires supplemental oxygen or more aggressive management. It can help assess the severity of the asthma exacerbation and guide further interventions.\n   - **Priority Ranking:** 2\n\n3. **Chest X-ray (if indicated)**\n   - **Rationale:** While not routinely required for an acute asthma exacerbation, a chest X-ray may be warranted if there are concerns about foreign body aspiration or other complications, such as pneumonia. It can help visualize any obstruction or underlying pathology that might contribute to the acute respiratory distress. However, it is less cost-effective than PEFR and pulse oximetry in this specific scenario.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Ranking\n1. **Peak Expiratory Flow Rate (PEFR) Measurement** - Immediate assessment of airway obstruction.\n2. **Pulse Oximetry** - Monitoring oxygen saturation to assess hypoxia.\n3. **Chest X-ray (if indicated)** - Assessing for foreign body aspiration or other complications.\n\nThese tests are prioritized based on their ability to quickly provide critical information that impacts immediate management decisions, while also considering cost-effectiveness and the specific context of an acute asthma exacerbation.",
+  "final_diagnosis": "**1. Final Diagnosis:**\nAcute exacerbation of asthma with respiratory failure.\n\n**2. Diagnostic Basis:**\n- **History:** The patient is an 8-year-old girl with a known history of asthma, who presents with acute severe dyspnea after playing outside, indicating a potential trigger for an asthma exacerbation.\n- **Physical Examination:** The girl exhibits significant respiratory distress with severe intercostal retractions and is unable to lie down, which suggests a critical state of respiratory compromise. The hyperresonance on percussion indicates possible air trapping, and decreased air entry suggests severe airflow obstruction.\n- **Vital Signs:** The elevated pulse rate (tachycardia) and increased respiratory rate indicate stress and respiratory distress. The PEFR of 50% indicates severe obstruction.\n- **Chest X-ray:** Hyperexpansion of the lungs and flattening of the diaphragms suggest air trapping, consistent with severe asthma exacerbation; no pneumothorax or infiltrates are noted, ruling out other causes of acute respiratory distress.\n- **Arterial Blood Gas (ABG) Analysis:** The patient's PaO2 of 50 mm Hg indicates severe hypoxemia, pH of 7.38 shows mild acidosis (possible respiratory acidosis due to CO2 retention), and PaCO2 of 47 mm Hg indicates hypercapnia, consistent with respiratory failure.\n\n**3. Disease Staging/Severity:**\nThis patient is experiencing a severe acute asthma exacerbation, classified as \"severe\" based on the following criteria:\n- Use of accessory muscles of respiration\n- Inability to speak full sentences\n- PEFR < 50% predicted\n- Significant hypoxemia and hypercapnia as indicated by ABG.\n\n**4. Treatment Recommendations:**\n- **Immediate Management:**\n  - Administer high-flow oxygen to address hypoxemia.\n  - Initiate nebulized bronchodilator therapy (e.g., albuterol) and consider adding ipratropium bromide for additional bronchodilation.\n  - Administer systemic corticosteroids (e.g., prednisone or methylprednisolone) to reduce airway inflammation.\n  - Consider intravenous magnesium sulfate for severe exacerbations not responding to standard therapy.\n- **Monitoring:** Continuous monitoring of vital signs, oxygen saturation, and respiratory effort. Repeat ABGs to assess the response to treatment.\n- **Further Evaluation:** If the patient does not improve, consider the need for intubation or advanced airway management.\n\n**5. Prognosis Assessment:**\nThe prognosis for this patient depends on the rapidity and effectiveness of treatment. With appropriate and timely management, most children with severe asthma exacerbations can stabilize and recover. However, the presence of significant hypoxemia and hypercapnia indicates a serious condition that requires vigilant monitoring and intervention. Long-term management should include a review of the asthma action plan, potential adjustments to her maintenance therapy, and education on recognizing early signs of exacerbations to prevent future severe episodes.",
+  "judge_evaluation": "1. **Score:** 2\n\n2. **Justification:** The AI-generated diagnosis of \"acute exacerbation of asthma with respiratory failure\" does align with the patient's presentation, but it ultimately diverges from the ground truth diagnosis of \"endotracheal intubation and mechanical ventilation.\" While the AI correctly identifies the acute exacerbation of asthma and the associated respiratory failure, it fails to recognize that the patient's condition necessitates endotracheal intubation and mechanical ventilation as the definitive management step. This oversight indicates a lack of recognition of the severity of the respiratory failure and the need for advanced airway management.\n\n3. **Strengths of AI diagnosis:**\n   - The AI accurately captures the patient's history, physical examination findings, and vital signs, which support the diagnosis of a severe asthma exacerbation.\n   - The diagnostic basis is well-articulated, with a logical progression from clinical findings to the proposed management.\n   - The treatment recommendations are appropriate for managing a severe asthma exacerbation, including the use of bronchodilators, corticosteroids, and monitoring.\n\n4. **Weaknesses (if any):**\n   - The AI diagnosis does not adequately address the need for endotracheal intubation and mechanical ventilation, which is critical given the patient's severe respiratory failure and hypoxemia.\n   - The AI fails to fully recognize the urgency of the situation, which may lead to delays in necessary interventions.\n   - The prognosis assessment, while generally accurate, does not sufficiently emphasize the immediate need for advanced airway management in the context of severe respiratory distress.",
+  "token_usage": {
+    "hypothesis": 460,
+    "test_chooser": 868,
+    "final_diagnosis": 984,
+    "judge": 1041,
+    "total": 3353
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "At present, she is sitting leaning forward with severe retractions of the intercostal muscles."
+        ],
+        "hypothesis_snippets": [
+          "**Exercise-Induced Bronchoconstriction**",
+          "- **Supporting Evidence:** The symptoms occurred after physical activity (playing outside), which is a common trigger for exercise-induced bronchospasm in asthmatic children, especially if they were engaged in vigorous activity."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** PEFR is a quick and effective way to assess the severity of airway obstruction in asthmatic patients.",
+          "It provides immediate feedback on the patient's current level of respiratory function and can help differentiate between an acute asthma exacerbation and other causes of respiratory distress."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Physical Examination:** The girl exhibits significant respiratory distress with severe intercostal retractions and is unable to lie down, which suggests a critical state of respiratory compromise.",
+          "The hyperresonance on percussion indicates possible air trapping, and decreased air entry suggests severe airflow obstruction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Her blood is sent for evaluation and a chest X-ray is ordered.",
+          "Chest X-ray shows hyperexpansion of the lungs with flattening of the diaphragms and no evidence of pneumothorax or infiltrates Her arterial blood gas reports are as follows: PaO2 50 mm Hg, pH 7.38, PaCO2 47 mm Hg, HCO3 27 mEq/L."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "**Chest X-ray (if indicated)**",
+          "- **Rationale:** While not routinely required for an acute asthma exacerbation, a chest X-ray may be warranted if there are concerns about foreign body aspiration or other complications, such as pneumonia."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Chest X-ray:** Hyperexpansion of the lungs and flattening of the diaphragms suggest air trapping, consistent with severe asthma exacerbation; no pneumothorax or infiltrates are noted, ruling out other causes of acute respiratory distress."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "An 8-year-old girl with a history of asthma presents with acute severe dyspnea and respiratory distress for one hour after playing outside.",
+    "full_case_details": "An 8-year-old girl is brought to the emergency department by her parents with severe difficulty in breathing for an hour. She is struggling to breathe. She was playing outside with her friends, when she suddenly fell to the ground, out of breath. She was diagnosed with asthma one year before and has since been on treatment for it. At present, she is sitting leaning forward with severe retractions of the intercostal muscles. She is unable to lie down. Her parents mentioned that she has already taken several puffs of her inhaler since this episode began but without response. On physical examination, her lungs are hyperresonant to percussion and there is decreased air entry in both of her lungs. Her vital signs show: blood pressure 110/60 mm Hg, pulse 110/min, respirations 22/min, and a peak exploratory flow rate (PEFR) of 50%. She is having difficulty in communicating with the physician. Her blood is sent for evaluation and a chest X-ray is ordered. Chest X-ray shows hyperexpansion of the lungs with flattening of the diaphragms and no evidence of pneumothorax or infiltrates Her arterial blood gas reports are as follows: PaO2 50 mm Hg, pH 7.38, PaCO2 47 mm Hg, HCO3 27 mEq/L.",
+    "ground_truth": "Endotracheal intubation and mechanical ventilation"
+  }
+}

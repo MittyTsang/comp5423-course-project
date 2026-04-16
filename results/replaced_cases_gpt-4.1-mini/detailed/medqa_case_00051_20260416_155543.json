@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00051",
+  "timestamp": "2026-04-16T15:54:56.679027",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00051.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous alteplase therapy",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   a) Acute Ischemic Stroke  \n      - Probability: 60%  \n      - Supporting evidence: Sudden onset of focal neurological deficits, common cause of acute neurological symptoms, often presenting in emergency settings.\n\n   b) Intracerebral Hemorrhage  \n      - Probability: 20%  \n      - Supporting evidence: Acute neurological symptoms with sudden onset, especially if associated with hypertension or coagulopathy; may present similarly to ischemic stroke but requires different management.\n\n   c) Seizure with Postictal Neurological Deficit (Todd’s paralysis)  \n      - Probability: 15%  \n      - Supporting evidence: Acute onset neurological symptoms following a witnessed or unwitnessed seizure, transient neurological deficits, may mimic stroke.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Detailed history including exact time of symptom onset and progression  \n   - Neurological examination findings (focal deficits, level of consciousness)  \n   - Past medical history (vascular risk factors, anticoagulation, seizures)  \n   - Medication history  \n   - Vital signs (blood pressure, oxygenation)  \n   - Head CT or MRI to differentiate ischemic versus hemorrhagic stroke  \n   - Laboratory studies including coagulation profile and metabolic panel  \n   - Possible electroencephalogram (EEG) if seizure suspected",
+  "test_chooser_result": "Given the clinical scenario of acute neurological symptoms with a differential diagnosis weighted heavily toward ischemic stroke and intracerebral hemorrhage, urgent differentiation is critical for appropriate management.\n\n**Recommended Diagnostic Tests:**\n\n1. **Non-contrast Head CT Scan**  \n   - **Rationale:** Rapidly excludes or confirms intracerebral hemorrhage, a critical step since hemorrhagic stroke requires vastly different acute management compared to ischemic stroke. It is widely available, fast, and relatively cost-effective compared to MRI in emergency settings.  \n   - **Priority:** 1 (Highest) — Immediate imaging is essential to rule out hemorrhage before thrombolytic therapy.\n\n2. **Basic Laboratory Studies including Coagulation Profile (PT/INR, aPTT) and Metabolic Panel**  \n   - **Rationale:** Identifies contraindications to thrombolysis (e.g., coagulopathy), assesses metabolic causes mimicking stroke (e.g., hypoglycemia), and provides data on electrolytes and renal function to guide treatment. These are relatively inexpensive and quickly available.  \n   - **Priority:** 2 — Needed before therapy initiation and to evaluate other etiologies.\n\n3. **12-lead Electrocardiogram (ECG)** (Optional, but valuable)  \n   - **Rationale:** Detects cardiac arrhythmias such as atrial fibrillation, a common cause of cardioembolic stroke, which influences secondary prevention. Though not directly diagnostic of the acute event, it contributes to understanding stroke etiology for longer-term management.  \n   - **Priority:** 3 — Useful but can be done after immediate priorities.\n\n**Additional Considerations:**  \n- An EEG is usually not first-line unless seizures are strongly suspected or if the diagnosis remains unclear after initial tests; given cost and urgency, it is lower priority in acute emergency evaluation.  \n- MRI is more sensitive but less accessible and slower, often reserved after initial CT.\n\n---\n\n### Summary of Priority Ranking:\n\n| Rank | Test                         | Reason                                                                                         |\n|-------|------------------------------|------------------------------------------------------------------------------------------------|\n| 1     | Non-contrast Head CT          | Rapid differentiation of hemorrhagic vs ischemic stroke; guides acute treatment decisions.    |\n| 2     | Lab studies (Coagulation, Metabolic panel) | Identifies contraindications to treatment; rules out metabolic mimics; informs management.     |\n| 3     | ECG                          | Assists in identifying cardiac sources of embolism for secondary prevention strategies.       |\n\nThis approach balances clinical urgency, accuracy, and cost-effectiveness in acute neurological presentations.",
+  "final_diagnosis": "1. Final Diagnosis:\nHypertensive urgency with acute neurological symptoms, likely transient ischemic attack (TIA) or minor ischemic stroke without hemorrhage.\n\n2. Diagnostic Basis:\n- History & Presentation: The patient presented with acute onset neurological symptoms (not specified in detail), which warrants emergent evaluation for stroke or other acute brain pathology.\n- Physical Exam: Vital signs show elevated blood pressure (174/102 mm Hg) and mild tachycardia (pulse 101/min), with normal temperature (37.1°C).\n- Investigations: Non-contrast CT head scan is normal, showing no hemorrhage, infarct, mass effect, or other acute abnormalities. The normal CT scan rules out hemorrhagic stroke and gross ischemic changes at this early stage.\n\n3. Disease Staging/Severity:\n- The absence of CT abnormalities suggests that if ischemic stroke is present, it is in an early or minor stage, possibly a TIA or very small infarct not yet visible on CT.\n- The elevated blood pressure indicates hypertensive urgency, which may have precipitated the neurological symptoms.\n- Neurological examination details are not provided; therefore, NIH Stroke Scale scoring or other stroke severity assessment is not possible.\n\n4. Treatment Recommendations:\n- Immediate management of blood pressure: cautiously lower blood pressure to prevent further cerebrovascular injury but avoid rapid lowering that could reduce cerebral perfusion.\n- Initiate antiplatelet therapy if ischemic stroke/TIA is suspected (e.g., aspirin 160-325 mg).\n- Conduct further diagnostic evaluation: MRI brain with diffusion-weighted imaging (DWI) to detect early ischemic changes, carotid Doppler ultrasound, cardiac evaluation (e.g., EKG, echocardiogram) for embolic sources.\n- Address modifiable risk factors: strict blood pressure control, glucose management if diabetic, smoking cessation.\n- Monitor neurological status closely; admit for observation if necessary.\n\n5. Prognosis Assessment:\n- Prognosis is generally favorable if prompt treatment is administered and no infarction or hemorrhage occurs.\n- Risk of recurrent stroke is significant if hypertension and other vascular risk factors are not controlled.\n- Early intervention and secondary prevention measures improve outcomes and reduce morbidity.\n\nSummary:\nThe patient’s acute neurological symptoms with a normal CT scan and elevated blood pressure suggest a TIA or minor ischemic stroke in the setting of hypertensive urgency. Further diagnostic workup and careful blood pressure management are essential. Prognosis depends on timely intervention and control of vascular risk factors.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe AI-generated diagnosis identifies hypertensive urgency with acute neurological symptoms likely representing TIA or minor ischemic stroke, which is a reasonable clinical consideration based on the presentation and imaging. However, it does not recognize or include the \"Intravenous alteplase therapy\" as the final diagnosis or treatment, which is the ground truth diagnosis. The ground truth implies the patient was diagnosed with an acute ischemic stroke eligible for thrombolytic therapy, a critical distinction that the AI missed. The AI’s focus on hypertensive urgency and conservative management with antiplatelets and blood pressure control without acknowledging thrombolytic treatment represents a significant deviation from the correct diagnosis and management pathway. This omission impacts the accuracy and completeness of the diagnosis and treatment recommendations.\n\n3. Strengths of AI diagnosis:  \n- Correctly identifies the clinical presentation as acute neurological symptoms with elevated blood pressure.  \n- Appropriately excludes hemorrhagic stroke based on normal CT head imaging.  \n- Suggests reasonable differential diagnosis including TIA or minor ischemic stroke.  \n- Provides a thoughtful approach to blood pressure management and further diagnostic evaluation.  \n- Emphasizes prognosis and secondary prevention measures.\n\n4. Weaknesses:  \n- Fails to identify or recommend intravenous alteplase therapy, which is the definitive ground truth diagnosis and treatment for eligible acute ischemic stroke patients within the therapeutic window.  \n- Underestimates the urgency and specific treatment indicated in the scenario.  \n- Does not mention stroke severity assessment tools (e.g., NIHSS) beyond noting lack of data, which are critical for thrombolysis decisions.  \n- Suggests antiplatelet therapy initiation without addressing the acute reperfusion therapy that is standard of care in appropriate cases.  \n- Overall, diagnostic and management approach is conservative and incomplete compared to the ground truth.",
+  "token_usage": {
+    "hypothesis": 362,
+    "test_chooser": 879,
+    "final_diagnosis": 748,
+    "judge": 1001,
+    "total": 2990
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A plain CT scan of the patient's head is performed immediately and the result is shown: The image is a CT scan of the brain.",
+          "The cerebral cortex appears intact, with no signs of atrophy or lesions.",
+          "There is no midline shift or mass effect observed."
+        ],
+        "hypothesis_snippets": [
+          "c) Seizure with Postictal Neurological Deficit (Todd’s paralysis)",
+          "- Detailed history including exact time of symptom onset and progression"
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT Scan**",
+          "It is widely available, fast, and relatively cost-effective compared to MRI in emergency settings."
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Non-contrast CT head scan is normal, showing no hemorrhage, infarct, mass effect, or other acute abnormalities.",
+          "The normal CT scan rules out hemorrhagic stroke and gross ischemic changes at this early stage."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A patient presents for emergency evaluation following the acute onset of neurological symptoms.",
+    "full_case_details": "A plain CT scan of the patient's head is performed immediately and the result is shown: The image is a CT scan of the brain. The ventricles are normal in size and shape, with no evidence of hydrocephalus or other abnormalities. The cerebral cortex appears intact, with no signs of atrophy or lesions. The basal ganglia and thalamus are also visible and appear normal. There is no midline shift or mass effect observed. The sulci and gyri are well-defined, indicating no significant swelling or edema. Overall, the brain structures appear symmetrical and within normal limits.. His temperature is 37.1°C (98.8°F), pulse is 101/min and blood pressure is 174/102 mm Hg.",
+    "ground_truth": "Intravenous alteplase therapy"
+  }
+}

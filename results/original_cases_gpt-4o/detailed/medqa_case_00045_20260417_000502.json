@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00045",
+  "timestamp": "2026-04-17T00:04:42.283724",
+  "source_case_file": "cases\\original_cases\\medqa_case_00045.json",
+  "model": "gpt-4o",
+  "ground_truth": "Unfractionated heparin",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Pulmonary Embolism**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** Sudden onset of severe dyspnea, especially in a young woman, raises suspicion for pulmonary embolism. Risk factors include recent travel, immobility, or a personal history of clotting disorders. Unresponsiveness can follow if there is significant obstruction to blood flow.\n   \n2. **Cardiac Arrhythmia (e.g., Ventricular Tachycardia or Fibrillation)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Acute dyspnea followed by loss of consciousness can indicate a severe cardiac event. Arrhythmias can lead to hemodynamic instability, especially in someone with potential undiagnosed heart conditions or electrolyte imbalances.\n\n3. **Pneumothorax**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Spontaneous pneumothorax can cause sudden dyspnea, especially if tension pneumothorax develops. A history of previous pneumothorax, smoking, or underlying lung disease may support this diagnosis.\n\n**Key Information Needed for Further Evaluation:**\n- **Medical History:** Including any prior chest pain, respiratory issues, recent surgery, or trauma.\n- **Risk Factors:** Travel history, lifestyle factors such as smoking, or current medications.\n- **Physical Examination Findings:** Presence of cyanosis, chest asymmetry, breath sounds, and heart rhythm irregularities.\n- **Diagnostic Tests:** Obtain a chest X-ray, ECG, D-dimer tests, and potentially a CT pulmonary angiogram for further evaluation of pulmonary embolism and pneumothorax.",
+  "test_chooser_result": "For the case described, here is the recommendation for the most valuable diagnostic tests:\n\n### Recommended Diagnostic Tests:\n\n1. **CT Pulmonary Angiogram**\n   - **Rationale:** A CT pulmonary angiogram is the gold standard test to diagnose pulmonary embolism, which is the most probable diagnosis given the presentation of sudden severe dyspnea and unresponsiveness. It provides a direct visualization of the pulmonary vasculature and can confirm or rule out the presence of emboli. This is the highest priority test due to the serious nature of a possible pulmonary embolism and the immediate need for intervention.\n   - **Priority:** 1\n\n2. **ECG (Electrocardiogram)**\n   - **Rationale:** An ECG is critical for detecting cardiac arrhythmias, such as ventricular tachycardia or fibrillation, which can lead to acute dyspnea and unresponsiveness. This test is quick, non-invasive, and provides immediate information that can be vital for acute management. Given its importance in assessing potential life-threatening cardiac events, it should be conducted promptly after addressing the possibility of PE.\n   - **Priority:** 2\n\n3. **Chest X-ray**\n   - **Rationale:** A chest X-ray is essential to evaluate for pneumothorax, particularly tension pneumothorax, which can also cause sudden dyspnea. While not as definitive for small pulmonary emboli, it helps rule out other causes of acute respiratory distress, such as pneumothorax, cardiac silhouette abnormalities, or other anatomical abnormalities. It is cost-effective and provides vital preliminary information that complements other tests.\n   - **Priority:** 3\n\n### Summary:\n- **CT Pulmonary Angiogram** is prioritized due to its ability to directly address the most likely and life-threatening cause.\n- **ECG** is the next priority to evaluate cardiac etiologies, given the risk of arrhythmias causing unresponsiveness.\n- **Chest X-ray** is important to evaluate for pneumothorax and is cost-effective, supporting further differential diagnosis.\n\nThe combination of these tests will offer critical insights into the three primary differential diagnoses and guide urgent management decisions.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Massive Pulmonary Embolism (PE).\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Sudden onset of severe dyspnea and unresponsiveness suggests acute respiratory compromise potentially due to cardiac or vascular issues.\n   - **Physical Examination:**\n     - Tachycardia (pulse of 160/min) and tachypnea (respirations of 32/min) indicate significant physiological stress, likely compensatory to maintain oxygenation and perfusion.\n     - Hypotension (blood pressure of 60/30 mm Hg) suggests a shock state, which could be due to obstructive shock from the embolism.\n     - Unresponsiveness is indicative of inadequate cerebral perfusion due to hypotension.\n   - **Investigations:**\n     - CT angiography of the chest confirms extensive pulmonary embolism in both lungs.\n     - Clinical presentation and imaging together confirm the diagnosis of a massive PE.\n\n3. **Disease Staging/Severity:**\n   - The presentation of severe dyspnea, circulatory shock, and unresponsiveness categorizes this as a massive pulmonary embolism, carrying a high risk of hemodynamic instability and is life-threatening.\n\n4. **Treatment Recommendations:**\n   - Immediate aggressive supportive measures including:\n     - Administering high-flow oxygen or intubation if necessary to maintain adequate oxygenation.\n     - Initiating fluid resuscitation to improve blood pressure and circulation.\n     - Use of vasopressor support if hypotension persists despite fluid resuscitation.\n   - Pharmacologic management with anticoagulation:\n     - The patient has been administered a drug inhibiting both thrombin and factor Xa, likely a direct thrombin inhibitor (such as dabigatran, argatroban) or a direct factor Xa inhibitor (such as rivaroxaban or apixaban), but considering acute management, possibly a combination in the form of an indirect inhibitor like heparin might be used.\n     - Consideration for thrombolytic therapy (e.g., alteplase) given the massive and life-threatening nature of the PE.\n   - Surgical intervention such as embolectomy may be reserved for cases refractory to medical therapy.\n\n5. **Prognosis Assessment:**\n   - The prognosis in massive PE is guarded. Early and aggressive management is crucial for survival.\n   - Prompt administration of anticoagulants and, potentially, thrombolytics can significantly improve outcomes.\n   - The presence of hypotension and unresponsiveness indicates a high risk of mortality; however, successful stabilization and reperfusion of pulmonary vasculature can lead to recovery.\n   - Monitoring and supportive care in an intensive care setting are essential to optimize recovery potential.",
+  "judge_evaluation": "1. **Score**: 3 - Partially correct\n\n2. **Justification**:\n   - The AI-generated diagnosis correctly identifies the presence of a massive pulmonary embolism (PE) based on the clinical presentation and the CT angiography findings. This matches the description of a patient experiencing sudden onset of severe dyspnea, hypotension, tachycardia, tachypnea, and unresponsiveness, all classic signs of massive PE, and the subsequent confirmation by imaging.\n   - However, the ground truth diagnosis of \"unfractionated heparin\" refers to a treatment or medication choice rather than a diagnosis. A more precise diagnostic alignment with therapeutic direction could have been indicated.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI correctly identifies and interprets key symptoms and clinical findings that align with massive pulmonary embolism.\n   - Appropriate assessment of the severity based on clinical signs (e.g., hypotension, unresponsiveness) reflects a critical understanding of the condition's seriousness and is consistent with appropriate risk stratification.\n   - The proposed management plan, including supportive measures and considerations for anticoagulation and potentially thrombolytic therapy, aligns well with standard treatment protocols for massive PE.\n\n4. **Weaknesses**:\n   - The AI diagnosis is not cohesive with the ground truth diagnosis, which is unfractionated heparin. The AI seems to have confused a treatment modality with an underlying diagnosis; unfractionated heparin is an anticoagulant often used in the management of PE, not a diagnosis in itself. Therefore, the correct diagnosis should tie directly to PE with unfractionated heparin as part of the treatment plan.\n   - While the AI narrative is comprehensive regarding treatment options and prognostic considerations, these points should have been connected more directly to the ground truth focus on unfractionated heparin as part of the treatment for the diagnosed condition.",
+  "token_usage": {
+    "hypothesis": 447,
+    "test_chooser": 880,
+    "final_diagnosis": 742,
+    "judge": 1059,
+    "total": 3128
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT angiography of the chest shows extensive pulmonary embolism in both lungs.",
+          "She is given a drug that inhibits both thrombin and factor Xa."
+        ],
+        "hypothesis_snippets": [
+          "Risk factors include recent travel, immobility, or a personal history of clotting disorders.",
+          "Unresponsiveness can follow if there is significant obstruction to blood flow."
+        ],
+        "test_chooser_snippets": [
+          "**CT Pulmonary Angiogram**",
+          "- **Rationale:** A CT pulmonary angiogram is the gold standard test to diagnose pulmonary embolism, which is the most probable diagnosis given the presentation of sudden severe dyspnea and unresponsiveness."
+        ],
+        "final_diagnosis_snippets": [
+          "- Hypotension (blood pressure of 60/30 mm Hg) suggests a shock state, which could be due to obstructive shock from the embolism.",
+          "- CT angiography of the chest confirms extensive pulmonary embolism in both lungs."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- **Diagnostic Tests:** Obtain a chest X-ray, ECG, D-dimer tests, and potentially a CT pulmonary angiogram for further evaluation of pulmonary embolism and pneumothorax."
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "- **Rationale:** A chest X-ray is essential to evaluate for pneumothorax, particularly tension pneumothorax, which can also cause sudden dyspnea."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 35-year-old woman presents with sudden onset of severe dyspnea and subsequent unresponsiveness.",
+    "full_case_details": "A 35-year-old woman is brought to the emergency department 30 minutes after the onset of severe dyspnea. On arrival, she is unresponsive. Her pulse is 160/min, respirations are 32/min, and blood pressure is 60/30 mm Hg. CT angiography of the chest shows extensive pulmonary embolism in both lungs. She is given a drug that inhibits both thrombin and factor Xa.",
+    "ground_truth": "Unfractionated heparin"
+  }
+}

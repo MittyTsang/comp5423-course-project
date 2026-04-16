@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00098",
+  "timestamp": "2026-04-16T15:55:07.616647",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00098.json",
+  "model": "gpt-4o",
+  "ground_truth": "Gallstone ileus",
+  "hypothesis_result": "1. **Acute Cholecystitis**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient’s age and gender increase the risk for gallbladder disease. Right-sided abdominal cramps and vomiting are consistent with acute cholecystitis. Elderly women commonly present atypically with acute cholecystitis.\n\n2. **Small Bowel Obstruction**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Vomiting and abdominal cramping are classic symptoms of bowel obstruction. The elderly are more prone to obstructions from adhesions or hernias, and the abrupt onset aligns with a mechanical cause.\n\n3. **Acute Appendicitis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Although less common in someone of this age, appendicitis should still be considered due to the location and nature of the pain. Vomiting can accompany appendiceal irritation.\n\nKey Information Needed for Further Evaluation:\n- **Detailed History:** History of gallstones, previous surgeries (possibly indicating adhesions), fever, changes in bowel habits, or any similar past episodes.\n- **Physical Examination:** Presence of abdominal tenderness, guarding, or rebound tenderness, specifically focusing on Murphy's sign for gallbladder irritation and Rovsing’s sign for appendiceal involvement.\n- **Laboratory Tests:** Complete blood count for leukocytosis, liver function tests, and electrolyte panels to assess metabolic derangements due to vomiting.\n- **Imaging Studies:** Abdominal ultrasound for gallbladder and hepatobiliary tree analysis or a CT scan of the abdomen to explore possible bowel obstruction or appendicitis.\n- **Surgical History:** Determine any past abdominal surgeries which could indicate adhesion-related obstructions.",
+  "test_chooser_result": "In evaluating the case of this 82-year-old woman with right-sided abdominal cramping and vomiting, it is important to select diagnostic tests that efficiently distinguish between acute cholecystitis, small bowel obstruction, and acute appendicitis. Here are the recommended tests:\n\n1. **Abdominal Ultrasound**\n   - **Rationale:** The abdominal ultrasound is a cost-effective, non-invasive test that is particularly valuable in assessing for acute cholecystitis. It can evaluate the gallbladder for stones, wall thickening, and the presence of pericholecystic fluid. Additionally, it may show signs of a high-grade bowel obstruction, such as distended bowel loops and free fluid, though it is less definitive for obstruction.\n   - **Priority Ranking:** 1\n   - **Reason for Priority:** This test directly addresses the most probable condition (acute cholecystitis) and can provide immediate and valuable information about other potential abdominal pathologies.\n\n2. **CT Scan of the Abdomen and Pelvis (with Oral and IV Contrast, if possible)**\n   - **Rationale:** A CT scan is highly sensitive and specific for diagnosing small bowel obstruction, and it effectively evaluates appendicitis with visualization of the appendix and surrounding structures. It offers additional insights into complications like bowel perforation, ischemia, or abscess formation and can indirectly assess the gallbladder.\n   - **Priority Ranking:** 2\n   - **Reason for Priority:** Although more expensive than ultrasound, a CT scan provides a comprehensive overview that helps rule in or rule out multiple conditions, particularly given the high differential probability of a small bowel obstruction and the possibility of appendicitis.\n\n3. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC is a quick and economical laboratory test that can provide useful information about the presence of infection or inflammation, indicated by elevated white blood cell counts. This supports the diagnosis of any of the suspected conditions, as leukocytosis can occur in cholecystitis, bowel obstruction, or appendicitis.\n   - **Priority Ranking:** 3\n   - **Reason for Priority:** Though not diagnostic on its own, a CBC is an essential part of the initial evaluation that supplements clinical judgment and imaging findings.\n\nThese tests should collectively provide the data needed to differentiate between the proposed differential diagnoses while considering cost-effectiveness and minimizing patient discomfort.",
+  "final_diagnosis": "Certainly. Here is a professional and systematic assessment of the case:\n\n**1. Final Diagnosis:**\nPartial small bowel obstruction (SBO).\n\n**2. Diagnostic Basis:**\n- **History:** The patient is an 82-year-old woman presenting with a 6-hour history of vague right-sided abdominal cramping and multiple episodes of vomiting. Her past medical history includes chronic cholecystitis with cholelithiasis which could contribute to digestive complications, although the gallbladder does not appear distended or currently inflamed in imaging.\n- **Physical Exam:** Her vitals are normal. No additional physical exam findings are provided, but the vomiting and right-sided abdominal cramping suggest gastrointestinal dysfunction.\n- **Investigations:** The abdominal X-ray shows dilated small bowel loops up to 3 cm, which indicates a possible ileus or partial obstruction. The absence of free air under the diaphragm rules out bowel perforation. The collapsed large bowel suggests that the obstruction is affecting proximal bowel passage.\n\n**3. Disease Staging/Severity:**\nGiven the moderate dilation of the small bowel and absence of complete obstruction or perforation, this case likely represents an early or partial small bowel obstruction without ischemia or necrosis.\n\n**4. Treatment Recommendations:**\n- **Conservative Management:** Initiate bowel rest by keeping the patient NPO (nil per os) initially.\n- **Fluid and Electrolyte Management:** Administer intravenous fluids to maintain hydration and correct any electrolyte imbalances due to vomiting.\n- **Nasogastric Decompression:** Consider insertion of a nasogastric tube to relieve the pressure and decompress the stomach, reducing the risk of further vomiting and bowel distension.\n- **Monitoring Response:** Frequent monitoring should be carried out to observe signs of improvement such as reduction in abdominal cramping and vomiting. If symptoms persist or worsen, surgical consultation may be necessary.\n\n**5. Prognosis Assessment:**\nGiven the patient's age and cardiac comorbidities, careful monitoring and management are essential. If the condition responds well to conservative measures, prognosis can be cautiously optimistic, with gradual improvement over a few days. However, if complications arise, such as complete obstruction or compromised bowel perfusion, surgical intervention would carry higher risks for this patient due to her cardiac history. Aging and comorbidities warrant a careful, tailored approach to ensure optimal recovery and avoid complications. Further investigation to identify the cause of the partial obstruction (e.g., adhesions, hernia) might be considered if recurrent episodes occur.\n\nContinual assessment is essential to ensure timely intervention and adjust the management plan according to the response to treatment.",
+  "judge_evaluation": "1. **Score:** 2 - Wrong diagnostic direction\n\n2. **Justification:** The AI-generated diagnosis of partial small bowel obstruction does not align accurately with the ground truth diagnosis of Gallstone ileus. Gallstone ileus is a specific type of mechanical bowel obstruction caused by a gallstone passing into the gastrointestinal tract through a cholecystoenteric fistula, typically leading to obstruction at the ileum. The AI diagnosis overlooks key historical indicators such as the past medical history of chronic cholecystitis with cholelithiasis, which strongly suggest the possibility of gallstone ileus, especially in combination with obstructive symptoms. The AI failed to identify this particular cause of bowel obstruction, instead offering a more generalized diagnosis of small bowel obstruction without addressing the underlying etiology suggested by the patient's history.\n\n3. **Strengths of AI diagnosis:**\n   - The AI correctly identifies the presence of bowel obstruction symptoms, noting the patient's history of vomiting and abdominal cramping alongside imaging findings of dilated bowel loops, which are consistent with obstruction.\n   - The management strategy outlined by the AI is generally appropriate for conservative treatment of bowel obstructions and demonstrates consideration for patient safety, given her age and cardiac history.\n  \n4. **Weaknesses:**\n   - The AI missed the specific diagnosis of gallstone ileus, which requires recognizing the connection between the patient’s history of cholecystitis with cholelithiasis and the potential for gallstone migration causing bowel obstruction.\n   - There was no mention or evaluation for a cholecystoenteric fistula, which is a key component in the pathophysiology of gallstone ileus.\n   - Though providing conservative management recommendations, the AI does not address the need for potentially identifying or removing the obstructing gallstone, which is essential in the management of gallstone ileus.\n   - Lack of specific investigation or imaging recommendation tailored to identifying gallstone ileus, such as abdominal CT scans that may show pneumobilia, the presence of gallstones outside the gallbladder, or an enteric fistula.",
+  "token_usage": {
+    "hypothesis": 458,
+    "test_chooser": 938,
+    "final_diagnosis": 976,
+    "judge": 1068,
+    "total": 3440
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "She is not a good candidate for cholecystectomy due to cardiac disease and is treated with analgesics and ursodeoxycholic acid.",
+          "The stomach is moderately filled with food material but does not show signs of obstruction.",
+          "The small bowel loops are dilated up to 3 cm in diameter, indicating possible ileus or partial obstruction."
+        ],
+        "hypothesis_snippets": [
+          "**Small Bowel Obstruction**",
+          "- **Supporting Evidence:** Vomiting and abdominal cramping are classic symptoms of bowel obstruction."
+        ],
+        "test_chooser_snippets": [
+          "In evaluating the case of this 82-year-old woman with right-sided abdominal cramping and vomiting, it is important to select diagnostic tests that efficiently distinguish between acute cholecystitis, small bowel obstruction, and acute appendicitis.",
+          "- **Rationale:** The abdominal ultrasound is a cost-effective, non-invasive test that is particularly valuable in assessing for acute cholecystitis."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:**\nPartial small bowel obstruction (SBO).",
+          "No additional physical exam findings are provided, but the vomiting and right-sided abdominal cramping suggest gastrointestinal dysfunction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is an X-ray of the abdomen and pelvis."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** The abdominal X-ray shows dilated small bowel loops up to 3 cm, which indicates a possible ileus or partial obstruction."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "An 82-year-old woman presents with a 6-hour history of vague right-sided abdominal cramping and multiple episodes of vomiting.",
+    "full_case_details": "An 82-year-old woman visits her primary care provider complaining of a vague cramping pain on the right side of her abdomen for the past 6 hours. She is also and had an episode of vomiting earlier today and two episodes yesterday. Past medical history includes third-degree heart block, gastroesophageal reflux disease, hypertension, hypothyroidism and chronic cholecystitis with cholelithiasis. She is not a good candidate for cholecystectomy due to cardiac disease and is treated with analgesics and ursodeoxycholic acid. Her medications include chlorthalidone, omeprazole, levothyroxine, and occasional naproxen for pain. Vitals are normal. The image is an X-ray of the abdomen and pelvis. The liver, spleen, pancreas, kidneys, and adrenal glands appear normal in size and shape. No focal lesions or masses are observed within these organs. The gallbladder is not distended, and there is no evidence of cholelithiasis. The stomach is moderately filled with food material but does not show signs of obstruction. The small bowel loops are dilated up to 3 cm in diameter, indicating possible ileus or partial obstruction. There is no free air under the diaphragm, which would suggest perforation. The large bowel appears collapsed without any significant distension. The abdominal aorta and its branches do not show any aneurysmal dilation or dissection. The vertebral bodies and intervertebral discs from L1 to S1 are intact, with no fractures or degenerative changes noted. The pelvic bones, including the iliac crests, acetabula, and sacrum, also appear normal.",
+    "ground_truth": "Gallstone ileus"
+  }
+}

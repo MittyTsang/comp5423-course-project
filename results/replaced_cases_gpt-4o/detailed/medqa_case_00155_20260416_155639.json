@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00155",
+  "timestamp": "2026-04-16T15:56:19.522131",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00155.json",
+  "model": "gpt-4o",
+  "ground_truth": "Malingering",
+  "hypothesis_result": "**1. Acute Appendicitis**\n   - Probability Estimate: 30%\n   - Supporting Evidence: Acute appendicitis is common in young adults and often presents with severe abdominal pain. While nausea and vomiting are frequent, their absence doesn't exclude appendicitis. The pain is typically periumbilical initially but moves to the right lower quadrant. Localized tenderness and fever can support the diagnosis.\n\n**2. Pancreatitis**\n   - Probability Estimate: 25%\n   - Supporting Evidence: Acute pancreatitis typically presents with severe epigastric pain. Although nausea and vomiting are common, cases without these symptoms occur. Consideration should be given to recent alcohol use or gallstones as precipitating factors. Elevated lipase or amylase levels are diagnostic indicators.\n\n**3. Mesenteric Ischemia**\n   - Probability Estimate: 20%\n   - Supporting Evidence: Mesenteric ischemia might present with disproportionally severe pain compared to physical exam findings, known as \"pain out of proportion.\" The patient’s demographic fits, and absence of nausea/vomiting does not rule it out. Risk factors such as atrial fibrillation, recent embolic events, or vascular disease should be considered.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed history concerning onset, location, and radiation of pain\n- Any recent dietary changes, alcohol intake, or drug use\n- Past medical history including gastrointestinal issues, surgeries, or vascular disorders\n- Physical exam focusing on tenderness, guarding, rebound, and any palpable masses\n- Laboratory workup including CBC, liver enzymes, amylase, lipase, and electrolytes\n- Imaging studies such as abdominal ultrasound or CT scan for further anatomical evaluationviders like pneumonia or vasculitis, or GI sources like hepatic issues. Statistical evidence for these is less prevalent without systemic markers or respiratory symptoms.",
+  "test_chooser_result": "To effectively diagnose this patient's condition, we'll focus on tests that can provide clear insights into the most probable conditions based on the given differential diagnoses. Here are the recommended tests ranked by priority:\n\n1. **Abdominal CT Scan**\n   - **Rationale**: An abdominal CT scan is excellent for visualizing the appendix to confirm or rule out acute appendicitis. It also allows for identification of pancreatic abnormalities suggestive of pancreatitis and can detect signs of mesenteric ischemia, such as bowel wall thickening or pneumatosis intestinalis.\n   - **Priority**: **High** – This test can provide critical anatomical information quickly and help distinguish between multiple potential diagnoses.\n\n2. **Serum Lipase and Amylase Levels**\n   - **Rationale**: Elevated levels of lipase and amylase are indicative of pancreatitis. Lipase, specifically, is more sensitive and specific for pancreatitis than amylase. These tests are non-invasive and rapidly available, making them essential in ruling out or confirming acute pancreatitis.\n   - **Priority**: **Medium** – These tests are highly specific for pancreatitis, which holds the second highest probability estimate, and can provide rapid results.\n\n3. **CBC with Differential**\n   - **Rationale**: A CBC can reveal leukocytosis which is supportive of an inflammatory process such as appendicitis or infections causing pancreatitis. It can also identify markers of ischemia (e.g., elevated lactate levels if incorporated and available). While not diagnostic of mesenteric ischemia directly, it can support clinical suspicion.\n   - **Priority**: **Low** – Though less specific, the test is cost-effective, and the results can contribute valuable information regarding infection or inflammation.\n\nIn summary:\n1. **Abdominal CT Scan** is the highest priority due to its comprehensive ability to evaluate multiple conditions.\n2. **Serum Lipase and Amylase Levels** are next due to their specificity for pancreatitis.\n3. **CBC with Differential** provides supportive but non-specific information and completes the initial workup efficiently.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Possible factitious disorder or a somatoform disorder such as somatic symptom disorder. Alternatively, malingering could be considered if secondary gain is suspected.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Intractable 10/10 abdominal pain without nausea or vomiting.\n     - Previous similar ED visits with resolution upon administration of narcotics.\n     - Long history of migraines, depression, and antisocial personality disorder traits.\n   - **Physical Examination:**\n     - The absence of physical signs consistent with severe organic abdominal pathology.\n   - **Investigations:**\n     - Clear CT scan of the chest, with all structures appearing normal. Absence of pleural effusion or pneumothorax.\n\n3. **Disease Staging/Severity:**\n   - No applicable staging, as the suspected condition involves psychological rather than organic or progressive pathology.\n\n4. **Treatment Recommendations:**\n   - Engage psychiatric consultation for further evaluation and management of psychiatric comorbidities.\n   - Develop a multidisciplinary approach involving psychiatry, psychotherapy, and possibly social work for comprehensive care.\n   - Avoid unnecessary narcotic use. Consider using non-narcotic analgesics and psychotherapy to address pain management.\n   - Educate the patient on the nature of the disorder and the importance of mental health treatment.\n   - Regular follow-up appointments to monitor symptoms and psychiatric health.\n\n5. **Prognosis Assessment:**\n   - Prognosis depends significantly on psychological factors and willingness to engage in mental health treatment.\n   - Improvement is possible with adherent psychiatric care and behavioral therapy.\n   - Chronic nature of personality disorders may pose challenges to complete symptom resolution.\n   - Continued education and supportive care may improve overall functional outcomes and quality of life.",
+  "judge_evaluation": "1. **Score:** 3 - Partially correct\n\n2. **Justification:**  \n   The AI-generated diagnosis considers multiple psychiatric conditions, including factitious disorder, somatoform disorders, and malingering. Factitious and somatoform disorders involve producing symptoms without conscious intent for external gain, whereas malingering involves fabricating symptoms for external benefits, such as narcotics. Malingering is the ground truth diagnosis, suggesting the key aspect of external motivation for the reported symptoms. The AI does identify malingering as a possibility but does not assert it as the definitive diagnosis, misaligning with the ground truth.\n\n3. **Strengths of AI diagnosis:**  \n   - Comprehensive evaluation of possible psychiatric conditions, including somatoform and factitious disorders, which share symptomatic elements with malingering.\n   - Recognition of the significance of psychiatric consultations in cases of non-organic symptoms with associated psychiatric comorbidities.\n   - Suggests management strategies that cover a broad range of potential psychiatric disorders and promotes minimizing narcotic use, which aligns with avoiding reinforcing potential malingering behavior.\n\n4. **Weaknesses:**  \n   - The AI does not decisively point to malingering despite the presence of key indicators such as symptom resolution with narcotics and repeat visits with similar presentations, which suggest a potential for secondary gain.\n   - Lack of emphasis on evaluating the patient's motivations and external incentives, critical components in diagnosing malingering.\n   - The diagnostic conclusion remains too broad and lacks specificity, potentially impacting the clarity and direction of treatment plans.",
+  "token_usage": {
+    "hypothesis": 473,
+    "test_chooser": 890,
+    "final_diagnosis": 605,
+    "judge": 782,
+    "total": 2750
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 26-year-old man presents with intractable 10/10 abdominal pain without nausea or vomiting.",
+          "A 26-year-old man presents to the emergency department with complaints of intractable, 10/10 abdominal pain without nausea or vomiting.",
+          "The image is a CT scan of the chest."
+        ],
+        "hypothesis_snippets": [
+          "Consideration should be given to recent alcohol use or gallstones as precipitating factors.",
+          "Risk factors such as atrial fibrillation, recent embolic events, or vascular disease should be considered."
+        ],
+        "test_chooser_snippets": [
+          "To effectively diagnose this patient's condition, we'll focus on tests that can provide clear insights into the most probable conditions based on the given differential diagnoses.",
+          "**Abdominal CT Scan**"
+        ],
+        "final_diagnosis_snippets": [
+          "- Possible factitious disorder or a somatoform disorder such as somatic symptom disorder.",
+          "Alternatively, malingering could be considered if secondary gain is suspected."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 26-year-old man presents with intractable 10/10 abdominal pain without nausea or vomiting.",
+    "full_case_details": "A 26-year-old man presents to the emergency department with complaints of intractable, 10/10 abdominal pain without nausea or vomiting. The image is a CT scan of the chest. The lungs are clear, with no visible masses or nodules. The heart and mediastinal structures appear normal in size and shape. No pleural effusion or pneumothorax is observed., and other aspects of his history and physical examination suggest that his complaints may not be organic in etiology. His medical record is notable for previous ED visits with similar complaints that had resolved on one occasion with narcotic agents. A previous psychiatric evaluation reports a long history of migraines, depression, and characteristics of antisocial personality disorder.",
+    "ground_truth": "Malingering"
+  }
+}

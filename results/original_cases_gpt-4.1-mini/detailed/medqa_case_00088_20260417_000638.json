@@ -1,0 +1,83 @@
+{
+  "case_id": "medqa_case_00088",
+  "timestamp": "2026-04-17T00:06:08.086334",
+  "source_case_file": "cases\\original_cases\\medqa_case_00088.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Emergent laparotomy",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   1. Acute bowel obstruction (e.g., large bowel obstruction)\n      - Probability: 50%\n      - Supporting evidence: Marked abdominal distension suggests bowel obstruction; elderly patients with diabetes and limited communication due to Alzheimer's are at risk for delayed presentation.\n\n   2. Acute abdominal catastrophe (e.g., perforated viscus with peritonitis)\n      - Probability: 30%\n      - Supporting evidence: Unresponsiveness and abdominal distension may indicate severe intra-abdominal infection or sepsis; elderly patients often present atypically.\n\n   3. Acute severe metabolic derangement (e.g., diabetic ketoacidosis or hyperosmolar hyperglycemic state with ileus)\n      - Probability: 20%\n      - Supporting evidence: History of diabetes; metabolic derangements can cause decreased consciousness and abdominal distension from paralytic ileus.\n\n2. Key information needed for further evaluation:\n\n   - Vital signs including temperature, heart rate, blood pressure, respiratory rate, oxygen saturation\n   - Physical examination focusing on abdominal exam (tenderness, rebound, bowel sounds)\n   - Laboratory tests: CBC, electrolytes, liver and renal function, blood glucose, lactate, arterial blood gas\n   - Imaging: upright abdominal X-ray or abdominal CT scan to assess for obstruction, perforation, or other causes of distension\n   - History details from caregivers regarding onset and progression of symptoms, medication use, recent infections or events",
+  "test_chooser_result": "1. **Abdominal CT Scan with Contrast (if stable renal function) or Non-contrast if contraindicated**\n\n   - *Rationale:* This provides detailed imaging capable of distinguishing between bowel obstruction, perforation (free air, fluid), ischemia, or other acute abdominal pathology. It is more sensitive and specific than plain films and will help differentiate the leading diagnoses definitively.\n   - *Priority:* 1 (Highest priority)  \n   - *Cost-effectiveness:* Though more expensive than X-ray, rapid and accurate diagnosis potentially reduces unnecessary exploratory surgery and morbidity.\n\n2. **Basic Metabolic Panel (BMP) including blood glucose and lactate**\n\n   - *Rationale:* This assesses for metabolic derangements such as DKA or hyperosmolar hyperglycemic state which can also explain altered consciousness and ileus (manifested as abdominal distension). Lactate helps detect ischemia or sepsis.\n   - *Priority:* 2  \n   - *Cost-effectiveness:* Moderately low cost and provides essential information for urgent management.\n\n3. **Complete Blood Count (CBC) with differential**\n\n   - *Rationale:* To evaluate for leukocytosis or anemia; leukocytosis supports infection/sepsis or inflammatory process such as perforation or ischemia. Anemia may indicate bleeding.\n   - *Priority:* 3  \n   - *Cost-effectiveness:* Low cost and valuable for infection assessment.\n\n**Summary Priority Ranking:**\n\n1. Abdominal CT scan  \n2. Basic metabolic panel (including glucose, lactate)  \n3. CBC\n\nThese tests together provide a comprehensive and efficient approach to ruling in/out the most critical and probable diagnoses. Additional labs (ABG) and imaging may be performed based on these initial results.",
+  "final_diagnosis": "1. **Final Diagnosis**:  \nAcute high-grade small bowel obstruction with suspicion of bowel ischemia and resultant septic shock.\n\n2. **Diagnostic Basis**:  \n- **History**:  \n  - Elderly patient with significant comorbidities (Alzheimer’s disease, hypertension, diabetes).  \n  - Past surgical history includes open cholecystectomy and multiple cesarean sections, which predisposes to intra-abdominal adhesions and bowel obstruction.  \n  - Found unresponsive with marked abdominal distension.\n\n- **Physical Examination**:  \n  - Unresponsive, febrile, tachycardic, hypotensive, tachypneic.  \n  - Marked abdominal distension with tympanic note suggests significant bowel dilation and gas accumulation.\n\n- **Investigations**:  \n  - Laboratory: lactic acidosis indicative of tissue hypoperfusion/ischemia.  \n  - Upright abdominal radiograph: dilated loops of bowel and air-fluid levels consistent with bowel obstruction.  \n  - CT abdomen/pelvis with contrast: findings consistent with high-grade obstruction and features suggestive of bowel ischemia (likely bowel wall thickening, pneumatosis intestinalis, portal venous gas, or lack of bowel wall enhancement).  \n  - Clinical progression to hypotension despite fluids and respiratory failure requiring intubation consistent with septic shock secondary to bowel ischemia/perforation.\n\n3. **Disease Staging/Severity**:  \n- Severe, life-threatening bowel obstruction complicated by bowel ischemia and septic shock.  \n- The patient is hemodynamically unstable requiring vasopressor support (implied by hypotension despite fluids) and ventilatory support.\n\n4. **Treatment Recommendations**:  \n- Immediate resuscitation with aggressive intravenous fluids and vasopressors to stabilize hemodynamics.  \n- Broad-spectrum intravenous antibiotics to cover enteric organisms.  \n- Nasogastric decompression (already in place).  \n- Emergent surgical consultation for exploratory laparotomy given the evidence of bowel ischemia and clinical deterioration; likely requires resection of necrotic bowel.  \n- Intensive care unit admission for close monitoring and multi-organ support.  \n- Supportive care including glucose control given diabetes and temperature management for infection.\n\n5. **Prognosis Assessment**:  \n- Poor prognosis given advanced age, multiple comorbidities, presence of ischemic bowel, septic shock, and altered mental status.  \n- Mortality rates in elderly patients with bowel ischemia complicated by septic shock are high, especially when diagnosis and operative management are delayed.  \n- Early surgical intervention and intensive care may improve outcomes, but significant morbidity and mortality risk remains.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the emergent clinical situation as a high-grade small bowel obstruction complicated by ischemia and septic shock, which aligns well with the ground truth diagnosis of emergent laparotomy. The diagnostic rationale comprehensively integrates the patient’s history, physical exam findings, laboratory and imaging studies, and clinical progression, reflecting a clear understanding of the pathophysiology and severity of the condition. The treatment recommendations are appropriate and in line with standard clinical practice, emphasizing the urgency of surgical intervention, supportive measures, and ICU care. The prognosis assessment is realistic and evidence-based, acknowledging the patient’s risk factors and clinical course. Overall, the AI’s synthesis of clinical data and management plan reflects expert-level diagnostic reasoning consistent with the established ground truth.\n\n3. Strengths of AI diagnosis:  \n- Thorough and precise clinical reasoning linking history, exam, and diagnostic studies to the diagnosis.  \n- Correct identification of bowel ischemia and septic shock as critical complicating factors raising urgency for surgery.  \n- Appropriate staging of disease severity and hemodynamic instability.  \n- Comprehensive treatment plan that mirrors best practice, including timing of surgery.  \n- Realistic prognostic evaluation that considers patient-specific risks and clinical outcomes.\n\n4. Weaknesses:  \n- Minor: No explicit mention of alternative diagnoses considered or ruled out (e.g., other causes of abdominal distension or shock), though this does not detract significantly from correctness.  \n- Minor: The report implies vasopressor use but does not explicitly recommend its initiation—this is a subtle point and arguably implied.  \nOverall, weaknesses are negligible and do not reduce the high accuracy and completeness of the AI-generated diagnosis.",
+  "token_usage": {
+    "hypothesis": 402,
+    "test_chooser": 749,
+    "final_diagnosis": 906,
+    "judge": 1005,
+    "total": 3062
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Surgical history is notable for an open cholecystectomy at age 38 and multiple cesarean sections.",
+          "Laboratory studies are notable for a lactic acidosis.",
+          "Upright abdominal radiograph shows dilated loops of bowel and air-fluid levels and CT abdomen/pelvis with contrast demonstrates findings consistent with high-grade bowel obstruction or ischemia are performed."
+        ],
+        "hypothesis_snippets": [
+          "Acute bowel obstruction (e.g., large bowel obstruction)",
+          "- Supporting evidence: Marked abdominal distension suggests bowel obstruction; elderly patients with diabetes and limited communication due to Alzheimer's are at risk for delayed presentation."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal CT Scan with Contrast (if stable renal function) or Non-contrast if contraindicated**",
+          "- *Rationale:* This provides detailed imaging capable of distinguishing between bowel obstruction, perforation (free air, fluid), ischemia, or other acute abdominal pathology."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis**:  \nAcute high-grade small bowel obstruction with suspicion of bowel ischemia and resultant septic shock.",
+          "- Past surgical history includes open cholecystectomy and multiple cesarean sections, which predisposes to intra-abdominal adhesions and bowel obstruction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Upright abdominal radiograph shows dilated loops of bowel and air-fluid levels and CT abdomen/pelvis with contrast demonstrates findings consistent with high-grade bowel obstruction or ischemia are performed."
+        ],
+        "hypothesis_snippets": [
+          "- Imaging: upright abdominal X-ray or abdominal CT scan to assess for obstruction, perforation, or other causes of distension"
+        ],
+        "test_chooser_snippets": [
+          "It is more sensitive and specific than plain films and will help differentiate the leading diagnoses definitively.",
+          "- *Cost-effectiveness:* Though more expensive than X-ray, rapid and accurate diagnosis potentially reduces unnecessary exploratory surgery and morbidity."
+        ],
+        "final_diagnosis_snippets": [
+          "- Upright abdominal radiograph: dilated loops of bowel and air-fluid levels consistent with bowel obstruction."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 76-year-old female with a history of Alzheimer's, hypertension, and diabetes presents after being found unresponsive with marked abdominal distension.",
+    "full_case_details": "A 76-year-old female is brought to the emergency department after being found unresponsive in her room at her nursing facility. Past medical history is significant for Alzheimer's disease, hypertension, and diabetes. Surgical history is notable for an open cholecystectomy at age 38 and multiple cesarean sections. On arrival, she is non-responsive but breathing by herself, and her vital signs are T 102.9 F, HR 123 bpm, BP 95/64, RR 26/min, and SaO2 97% on 6L nasal cannula. On physical exam the patient has marked abdominal distension and is tympanic to percussion. Laboratory studies are notable for a lactic acidosis. Upright abdominal radiograph shows dilated loops of bowel and air-fluid levels and CT abdomen/pelvis with contrast demonstrates findings consistent with high-grade bowel obstruction or ischemia are performed. She is started on IV fluids and a nasogastric tube is placed to suction which returns green bilious fluid. Repeat vitals 1 hour later are T 101F, HR 140 bpm, BP 75/44, RR 30/min, and SaO2 is 100% on the ventilator after she is intubated for airway concerns.",
+    "ground_truth": "Emergent laparotomy"
+  }
+}

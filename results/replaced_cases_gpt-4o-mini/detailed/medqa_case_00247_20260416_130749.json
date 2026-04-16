@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00247",
+  "timestamp": "2026-04-16T13:07:29.736965",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00247.json",
+  "ground_truth": "Alteplase",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Ischemic Stroke (Cerebral Infarction)**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** Sudden onset of speech difficulties (aphasia) and right-sided arm and leg weakness suggests hemiparesis, which is characteristic of ischemic stroke. The patient's age also increases the risk. The acute onset (30 minutes) aligns with stroke presentations.\n  \n2. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Similar symptoms (speech difficulties and unilateral weakness) occurring suddenly may suggest TIA, especially considering the short duration (30 minutes). However, TIAs typically resolve within 24 hours, which necessitates further evaluation to confirm its transient nature.\n\n3. **Intracranial Hemorrhage (e.g., Subarachnoid Hemorrhage or Intracerebral Hemorrhage)**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Sudden onset neurological deficits could be indicative of a hemorrhagic event, especially in an elderly patient. While the presentation aligns with stroke, the abrupt nature raises concern for hemorrhage, particularly if accompanied by severe headache or altered consciousness (not detailed in the initial case).\n\n### Key Information Needed for Further Evaluation\n- **Neuroimaging (CT or MRI of the brain)**: To differentiate between ischemic stroke, TIA, and hemorrhagic stroke.\n- **Detailed medical history**: Including risk factors (hypertension, diabetes, atrial fibrillation) and any preceding symptoms (e.g., transient visual loss).\n- **Neurological examination**: Comprehensive assessment of motor function, sensory deficits, and other cognitive functions.\n- **Laboratory tests**: Including blood glucose, INR, CBC, and electrolyte panel.\n- **Cardiac evaluation**: EKG and possibly echocardiogram to assess for arrhythmias or other cardiac sources of embolism.",
+  "test_chooser_result": "Based on the case presented and the differential diagnoses, the following 2-3 diagnostic tests are recommended, prioritized in terms of their immediate value in guiding diagnosis and management:\n\n### Recommended Diagnostic Tests\n\n1. **Non-Contrast CT of the Brain**\n   - **Rationale:** A CT scan is the first-line imaging modality in acute stroke settings. It is crucial to identify if there is an ischemic stroke or an intracranial hemorrhage. Since time is of the essence in managing strokes (up to 4.5 hours for thrombectomy in ischemic stroke), a CT scan will quickly determine if there is any bleeding, which would require different acute management compared to ischemic events. It is widely available, cost-effective, and can quickly rule out hemorrhage.\n   - **Priority Ranking:** #1\n\n2. **Neurological Examination (Physical Examination)**\n   - **Rationale:** A comprehensive neurological examination will assess the extent of the patient's deficits and evaluate other neurological functions. This can help differentiate between TIA, minor strokes, and significant strokes. Although somewhat subjective, it is critical for guiding clinical management and determining the urgency of interventions needed. It will also provide insight into the necessary immediate interventions (e.g., monitoring, rehabilitation, urgent imaging needs).\n   - **Priority Ranking:** #2\n\n3. **Blood Tests (CBC, Glucose, Coagulation Profile)**\n   - **Rationale:** A complete blood count (CBC) can help identify any anemia or infection that may contribute to symptoms, while blood glucose levels are essential to exclude hypoglycemia as a cause of the sudden neurological deficits. A coagulation profile (INR, aPTT) is particularly crucial if a hemorrhagic stroke is a concern or if there are plans for thrombolytic therapy in an ischemic stroke. These tests can be performed quickly and inform the immediate management plan.\n   - **Priority Ranking:** #3\n\n### Summary\n1. **Non-Contrast CT of the Brain:** Essential for stroke diagnosis and ruling out hemorrhage.\n2. **Neurological Examination:** Provides immediate assessment of deficits and guides urgency of further tests and treatments.\n3. **Blood Tests (CBC, Glucose, Coagulation Profile):** Quickly rules out metabolic causes and informs management related to stroke types.\n\nThis approach prioritizes swift diagnosis and management decisions that could significantly impact the patient's outcome while also being cost-effective.",
+  "final_diagnosis": "### 1. Final Diagnosis:\nAcute intracerebral hemorrhage, likely due to hypertension or other vascular anomalies.\n\n### 2. Diagnostic Basis:\n- **History:** The patient is an elderly man presenting with acute onset of neurological deficits, specifically speech difficulties and right-sided weakness.\n- **Physical Exam:** Neurological examination revealed right-sided paralysis and hypoesthesia, a positive Babinski sign on the right, and slurred speech, indicative of focal neurological deficits.\n- **Investigations:** A CT scan of the brain showed a hyperdense area in the left temporal lobe, consistent with an acute intracerebral hemorrhage, along with surrounding hypodensity suggestive of edema or ischemic changes. Normal size of ventricles and sulci ruled out significant mass effect or midline shift.\n\n### 3. Disease Staging/Severity:\nSince the CT scan demonstrates an acute intracerebral hemorrhage without significant compression effects (mass effect), the severity can be tentatively classified as mild to moderate based on the volume and effects on surrounding brain tissue. The rapid resolution of symptoms also points toward a less severe course.\n\n### 4. Treatment Recommendations:\n- **Immediate Management:**\n   - Control of blood pressure to prevent further bleeding.\n   - Neurology and possibly neurosurgical consultation for assessment of need for intervention depending on the volume and location of the hemorrhage.\n- **Supportive Care:**\n   - Monitor neurological status and vital signs frequently.\n   - Ensure safety and rehabilitation services as needed after stabilization.\n\n### 5. Prognosis Assessment:\nThe prognosis is generally guarded due to the patient's age and the nature of intracerebral hemorrhage. However, rapid symptom resolution following treatment may indicate a favorable outcome. Continuous rehabilitation services will be important to address any residual deficits. Close follow-up is required to manage any underlying risk factors, such as hypertension, and to monitor for potential recurrent events.",
+  "judge_evaluation": "1. **Score:** 2\n\n2. **Justification:** The AI-generated diagnosis suggests \"acute intracerebral hemorrhage,\" which may initially appear relevant given the patient's acute neurological deficits and CT findings. However, it fails to address the main aspect of the ground truth diagnosis, which is the treatment with alteplase, indicating a focus on ischemic stroke rather than addressing hemorrhagic events. The proposed diagnosis of \"acute intracerebral hemorrhage\" conflicts with the use of alteplase, which is contraindicated in the presence of a hemorrhagic stroke. Thus, while there are elements of the AI's assessment that are clinically relevant, the overall diagnosis diverges significantly from the treatment indicated.\n\n3. **Strengths of AI diagnosis:**\n   - The AI correctly identifies that the patient presents with acute neurological deficits.\n   - The neurological examination findings (right-sided paralysis, slurred speech) are accurately noted and align with typical presentations of acute strokes.\n   - The recommendation for blood pressure control and neurology consultation demonstrates an appropriate initial management strategy.\n\n4. **Weaknesses (if any):**\n   - The AI diagnosis does not recognize the critical distinction between ischemic and hemorrhagic stroke, misclassifying the nature of the patient's condition and rendering the treatment suggestion of alteplase inappropriate.\n   - It fails to provide guidance regarding the use of alternative therapies or interventions that may be required for a patient with intracerebral hemorrhage, such as monitoring, potential surgical intervention or supportive care specifics.\n   - The severity classification of “mild to moderate” may be misleading, as the presence of acute hemorrhage, particularly in an older patient, can carry significant risks and outcomes.",
+  "token_usage": {
+    "hypothesis": 506,
+    "test_chooser": 988,
+    "final_diagnosis": 646,
+    "judge": 843,
+    "total": 2983
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The ventricles and sulci are normal in size, indicating no significant mass effect or midline shift."
+        ],
+        "hypothesis_snippets": [
+          "**Ischemic Stroke (Cerebral Infarction)**",
+          "- **Supporting Evidence:** Sudden onset of speech difficulties (aphasia) and right-sided arm and leg weakness suggests hemiparesis, which is characteristic of ischemic stroke."
+        ],
+        "test_chooser_snippets": [
+          "**Non-Contrast CT of the Brain**",
+          "- **Rationale:** A CT scan is the first-line imaging modality in acute stroke settings."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** A CT scan of the brain showed a hyperdense area in the left temporal lobe, consistent with an acute intracerebral hemorrhage, along with surrounding hypodensity suggestive of edema or ischemic changes.",
+          "Normal size of ventricles and sulci ruled out significant mass effect or midline shift."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 78-year-old man presents with sudden onset of speech difficulties and right-sided arm and leg weakness for 30 minutes.",
+    "full_case_details": "A 78-year-old man is brought to the emergency department by ambulance 30 minutes after the sudden onset of speech difficulties and right-sided arm and leg weakness. Examination shows paralysis and hypoesthesia on the right side, positive Babinski sign on the right, and slurred speech. The image is a CT scan of the brain. There is a hyperdense area in the left temporal lobe, measuring approximately 1.5 cm in diameter, consistent with an acute intracerebral hemorrhage. Surrounding this hemorrhage is a region of hypodensity that may represent edema or ischemic changes. The ventricles and sulci are normal in size, indicating no significant mass effect or midline shift. The patient's symptoms improve rapidly after pharmacotherapy is initiated and his weakness completely resolves.",
+    "ground_truth": "Alteplase"
+  }
+}

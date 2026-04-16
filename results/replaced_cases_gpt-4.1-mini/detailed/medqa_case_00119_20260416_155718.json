@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00119",
+  "timestamp": "2026-04-16T15:56:41.972834",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00119.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Ceftriaxone, vancomycin, and ampicillin",
+  "hypothesis_result": "1. Differential Diagnoses:\n\na) Acute Bacterial Meningitis  \n- Probability: 60%  \n- Supporting evidence: Fever, severe headache, neck pain, photophobia are classic signs; rapid onset over 2 days is typical; high risk in elderly due to immunosenescence.\n\nb) Viral (Aseptic) Meningitis  \n- Probability: 25%  \n- Supporting evidence: Similar clinical presentation but often less severe; may present subacutely; absence of focal neurological signs favors viral cause.\n\nc) Subarachnoid Hemorrhage (SAH)  \n- Probability: 10%  \n- Supporting evidence: Severe headache and neck pain can indicate meningeal irritation; photophobia may occur; less commonly associated with fever but possible if inflammatory response ensues.\n\n2. Key Information Needed:  \n- Detailed neurological exam (meningismus, focal deficits)  \n- Vital signs and hemodynamic status  \n- Lumbar puncture results (CSF opening pressure, cell count, glucose, protein, Gram stain, culture)  \n- Blood cultures  \n- Neuroimaging (non-contrast head CT) to exclude SAH before LP  \n- Past medical history including immunosuppressive conditions, recent infections or exposures, vaccination status (e.g., pneumococcal, meningococcal)",
+  "test_chooser_result": "1. Recommended Diagnostic Tests and Rationale:\n\na) Non-contrast Head CT Scan (Priority 1)  \n- Rationale: Before performing lumbar puncture, it is critical to exclude subarachnoid hemorrhage (SAH), mass effect, or raised intracranial pressure which contraindicates LP. Given the suspicion of SAH (10% probability) and meningitis, CT is a rapid, non-invasive, and cost-effective initial imaging to guide safe subsequent testing.\n\nb) Lumbar Puncture with CSF Analysis (Priority 2)  \n- Rationale: Essential to differentiate bacterial vs viral meningitis and confirm/exclude meningitis diagnosis. CSF findings (opening pressure, cell counts, glucose, protein, Gram stain, culture) provide direct evidence. Early LP is key for guiding antibiotic therapy and prognosis. Performing LP after CT ensures safety.\n\nc) Blood Cultures (Priority 3)  \n- Rationale: Blood cultures help identify bacteremia which occurs commonly in bacterial meningitis, guide antibiotic choice, and assess systemic infection. They complement CSF culture, especially if antibiotics are started early.\n\n2. Priority Ranking:  \n1) Non-contrast Head CT  \n2) Lumbar Puncture with CSF analysis  \n3) Blood Cultures\n\nThis sequence ensures patient safety, rapid diagnosis, targeted treatment, and cost-effective resource use. Detailed neurological exam and vitals are clinical steps but assumed done already and are part of routine evaluation rather than discrete \"tests\".",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Acute bacterial meningitis.\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - 2-day history of fever, severe headache, neck pain, and photophobia (classic signs of meningeal irritation).\n   \n   - **Physical Examination:**\n     - Fever (38.5°C), tachycardia (pulse 110/min).\n     - Neck stiffness with involuntary flexion of hips and knees on passive neck flexion (Brudzinski’s sign), indicative of meningeal irritation.\n   \n   - **Investigations:**\n     - CSF analysis:\n       - Leukocyte count elevated at 1200/mm³ with predominance of segmented neutrophils (76%) indicating a bacterial etiology.\n       - Elevated protein concentration (113 mg/dL).\n       - Low CSF glucose (21 mg/dL), consistent with bacterial meningitis.\n     - CT brain scan:\n       - Normal brain anatomy, no contraindications for lumbar puncture, no mass lesions or hydrocephalus, supporting safe CSF sampling and no focal CNS lesions.\n\n3. **Disease Staging/Severity:**\n   - This patient has acute bacterial meningitis with systemic inflammatory response manifested by fever and tachycardia. \n   - No evidence of raised intracranial pressure, focal neurological deficits, or altered mental status at this time, which are poor prognostic indicators.\n   - Age (84 years) is a risk factor for increased severity and worse outcomes.\n\n4. **Treatment Recommendations:**\n   - Immediate empiric intravenous antibiotic therapy appropriate for bacterial meningitis in the elderly, ideally started promptly after blood cultures and CSF samples are obtained.\n     - Empiric regimen typically includes:\n       - A third-generation cephalosporin (e.g., Ceftriaxone 2 g IV every 12 hours)\n       - Vancomycin (to cover resistant Streptococcus pneumoniae)\n       - Ampicillin (to cover Listeria monocytogenes, more common in elderly)\n   - Adjunctive corticosteroids (Dexamethasone 0.15 mg/kg IV every 6 hours) initiated before or with the first dose of antibiotics to reduce neurological complications if pneumococcal meningitis is suspected.\n   - Supportive care (hydration, antipyretics, monitoring for complications).\n   - Close monitoring in an inpatient setting, with neurological assessments.\n\n5. **Prognosis Assessment:**\n   - Prognosis depends on rapidity of diagnosis and timely initiation of antibiotics.\n   - Elderly patients have increased risk of morbidity and mortality.\n   - Early treatment improves outcomes, but complications such as hearing loss, cognitive impairment, or death can occur.\n   - Absence of altered mental status and focal deficits currently is favorable, but clinical course needs close monitoring.\n\n**Summary:**\nThe clinical presentation, physical signs, and CSF findings strongly confirm acute bacterial meningitis. Normal brain CT supports no contraindication for lumbar puncture and no structural brain complications at present. Urgent empiric antibacterial therapy with corticosteroids is essential to optimize prognosis.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis is fully consistent with the ground truth diagnosis and clinical scenario of acute bacterial meningitis. It accurately synthesizes relevant clinical data—history, physical examination findings, and cerebrospinal fluid (CSF) analysis—supporting a bacterial etiology. The treatment recommendations precisely match the standard empiric therapy for suspected bacterial meningitis in elderly patients, including the correct use of ceftriaxone, vancomycin, and ampicillin to cover common pathogens such as Streptococcus pneumoniae and Listeria monocytogenes, along with corticosteroids. The diagnostic reasoning, disease staging, and prognosis assessment are comprehensive, evidence-based, and aligned with current clinical guidelines.\n\n3. Strengths of AI diagnosis:  \n- Thorough integration of clinical history, examination, and investigation results leading to an accurate diagnosis.  \n- Appropriate differentiation of bacterial meningitis based on CSF findings (neutrophilic pleocytosis, low glucose, elevated protein).  \n- Correct identification of age-related risk factors and implication for antibiotic selection.  \n- Clear and guideline-concordant antibiotic regimen and adjunctive therapy with corticosteroids.  \n- Detailed discussion of staging, prognostic factors, and supportive care needs.  \n- Provides a well-structured summary that mirrors expert clinical reasoning.\n\n4. Weaknesses (if any):  \n- None significant; the AI diagnosis is precise, evidence-based, and matches the ground truth without omission or errors.  \n- Minor point: Could mention potential need to adjust dosing in renal impairment, but this is a clinical nuance beyond the primary diagnosis and treatment plan.\n\nOverall, the AI-generated diagnosis demonstrates excellent clinical reasoning and adherence to best practice standards for managing acute bacterial meningitis in an elderly patient.",
+  "token_usage": {
+    "hypothesis": 372,
+    "test_chooser": 668,
+    "final_diagnosis": 1016,
+    "judge": 1121,
+    "total": 3177
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The cerebellum appears intact with no signs of atrophy or lesions.",
+          "The brainstem structures are also normal in appearance."
+        ],
+        "hypothesis_snippets": [
+          "a) Acute Bacterial Meningitis  \n- Probability: 60%  \n- Supporting evidence: Fever, severe headache, neck pain, photophobia are classic signs; rapid onset over 2 days is typical; high risk in elderly due to immunosenescence.",
+          "Key Information Needed:  \n- Detailed neurological exam (meningismus, focal deficits)  \n- Vital signs and hemodynamic status  \n- Lumbar puncture results (CSF opening pressure, cell count, glucose, protein, Gram stain, culture)  \n- Blood cultures  \n- Neuroimaging (non-contrast head CT) to exclude SAH before LP  \n- Past medical history including immunosuppressive conditions, recent infections or exposures, vaccination status (e.g., pneumococcal, meningococcal)"
+        ],
+        "test_chooser_snippets": [
+          "a) Non-contrast Head CT Scan (Priority 1)  \n- Rationale: Before performing lumbar puncture, it is critical to exclude subarachnoid hemorrhage (SAH), mass effect, or raised intracranial pressure which contraindicates LP.",
+          "Given the suspicion of SAH (10% probability) and meningitis, CT is a rapid, non-invasive, and cost-effective initial imaging to guide safe subsequent testing."
+        ],
+        "final_diagnosis_snippets": [
+          "Acute bacterial meningitis.",
+          "- Leukocyte count elevated at 1200/mm³ with predominance of segmented neutrophils (76%) indicating a bacterial etiology."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "An 84-year-old woman presents with a 2-day history of fever, severe headache, neck pain, and photophobia.",
+    "full_case_details": "An 84-year-old woman is brought by her caretaker to the physician because of a 2-day history of fever, severe headache, neck pain, and aversion to bright light. She appears uncomfortable. Her temperature is 38.5°C (101.3°F), pulse is 110/min, and blood pressure is 145/75 mm Hg. Physical examination shows involuntary flexion of the bilateral hips and knees with passive flexion of the neck. Cerebrospinal fluid analysis shows a leukocyte count of 1200/mm3 (76% segmented neutrophils, 24% lymphocytes), a protein concentration of 113 mg/dL, and a glucose concentration of 21 mg/dL. The image is a CT scan of the brain. The ventricles are normal in size and shape, with no evidence of hydrocephalus or midline shift. The cortical sulci and gyri appear normal without any signs of atrophy or abnormal widening. There are no visible masses, lesions, or areas of abnormal density within the brain parenchyma. The basal ganglia and thalami are symmetrically positioned and show no abnormalities. The cerebellum appears intact with no signs of atrophy or lesions. The brainstem structures are also normal in appearance. Overall, the CT scan shows a normal brain anatomy with no acute pathological findings..",
+    "ground_truth": "Ceftriaxone, vancomycin, and ampicillin"
+  }
+}

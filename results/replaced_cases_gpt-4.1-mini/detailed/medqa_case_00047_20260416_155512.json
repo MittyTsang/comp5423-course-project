@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00047",
+  "timestamp": "2026-04-16T15:54:38.023964",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00047.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Labetalol",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Subarachnoid Hemorrhage (SAH)\n- Probability: 60%\n- Supporting Evidence: Sudden-onset thunderclap headache, neck pain (meningeal irritation), nausea, and vomiting are classic features suggestive of SAH, often due to ruptured cerebral aneurysm.\n\n2) Reversible Cerebral Vasoconstriction Syndrome (RCVS)\n- Probability: 20%\n- Supporting Evidence: Thunderclap headache is characteristic; commonly affects young to middle-aged women; neck pain and nausea may also be present. Often recurrent headaches over days to weeks.\n\n3) Primary Thunderclap Headache\n- Probability: 10%\n- Supporting Evidence: Sudden severe headache with negative neuroimaging and CSF studies. Usually diagnosis of exclusion after ruling out secondary causes.\n\n(Other considerations: Cervical artery dissection, meningitis, intracerebral hemorrhage)\n\n2. Key Information Needed for Further Evaluation\n- Detailed neurological examination to identify focal deficits\n- Onset characteristics and progression of headache (first or recurrent episode)\n- History of trauma or connective tissue disorder\n- Blood pressure and vital signs\n- Immediate non-contrast CT brain to evaluate for hemorrhage\n- Lumbar puncture if CT negative, to assess for xanthochromia/CSF analysis\n- Vascular imaging (CTA/MRA) to assess for aneurysm or vasoconstriction\n- Screening for infectious symptoms or neck stiffness suggesting meningitis",
+  "test_chooser_result": "Recommended Diagnostic Tests:\n\n1) Non-contrast Head CT (Priority #1)  \n- Rationale: Rapid, widely available, and highly sensitive for detecting acute subarachnoid hemorrhage (SAH) within the first 6 hours of headache onset. This test will identify or exclude the most urgent and likely diagnosis (SAH) that guides immediate management.\n\n2) Lumbar Puncture with CSF Analysis (Priority #2)  \n- Rationale: If the CT is negative or non-diagnostic, lumbar puncture assessing for xanthochromia and red blood cells in CSF is vital to exclude SAH with high sensitivity. It also helps rule out meningitis if infection is a concern.\n\n3) Vascular Imaging (CTA or MRA) (Priority #3)  \n- Rationale: After confirming or excluding SAH, vascular imaging evaluates for cerebral aneurysm or reversible cerebral vasoconstriction syndrome (RCVS). CTA is often preferred due to speed and availability, though MRA can be used if contrast or radiation contraindicated.\n\nSummary:  \n- Stepwise approach starting with non-contrast CT to rapidly rule in/out SAH.  \n- Proceed to lumbar puncture if CT negative but suspicion remains high.  \n- Finally, vascular imaging to detect vascular abnormalities or vasoconstriction syndromes.  \n\nCost-effectiveness:  \n- Non-contrast CT is cost-effective given its rapid turnaround and critical diagnostic value.  \n- Lumbar puncture is low-cost and highly informative when CT is inconclusive.  \n- Vascular imaging should be reserved after initial tests to avoid unnecessary imaging.",
+  "final_diagnosis": "1. Final Diagnosis:\n   - Aneurysmal Subarachnoid Hemorrhage (SAH), suspected despite initial normal CT scan.\n\n2. Diagnostic Basis:\n   - History: Sudden onset “thunderclap” headache, which is a hallmark of subarachnoid hemorrhage. Associated symptoms of nausea, vomiting, neck pain, and stiffness further support meningeal irritation.\n   - Physical Exam: Mild nuchal rigidity and limited neck flexion suggest meningeal irritation consistent with SAH or meningitis. Papilledema indicates increased intracranial pressure, raising concern for intracranial pathology.\n   - Investigations: \n     - Non-contrast CT brain scan normal at 60 minutes after headache onset. Although CT is highly sensitive for SAH within the first 6 hours, sensitivity decreases with time or if hemorrhage is minimal.\n     - Given the clinical presentation and a negative CT, a lumbar puncture (LP) is mandatory to exclude SAH by evaluating cerebrospinal fluid (CSF) for xanthochromia and red blood cells.\n\n3. Disease Staging/Severity:\n   - If SAH is confirmed, clinical grading such as Hunt and Hess scale or WFNS scale would be used to assess severity; however, the patient currently has no focal neurological deficits and is conscious—suggesting a lower grade SAH (Grade I or II).\n   - If LP is negative for SAH, alternative diagnoses such as viral meningitis or reversible cerebral vasoconstriction syndrome must be considered.\n\n4. Treatment Recommendations:\n   - Immediate next step: Perform lumbar puncture to evaluate CSF for xanthochromia.\n   - If SAH confirmed:\n     - Admit to neurocritical care or ICU.\n     - Blood pressure control targeting systolic BP <140 mm Hg using agents such as labetalol or nicardipine.\n     - Bed rest, analgesia (avoid NSAIDs), antiemetics.\n     - Early neurosurgical or endovascular consultation for aneurysm repair.\n     - Monitor and prevent complications such as vasospasm and hydrocephalus.\n   - If LP is negative:\n     - Further investigations including MRI/MRA or CTA to exclude vascular abnormalities.\n     - Consider alternative diagnoses and manage accordingly.\n\n5. Prognosis Assessment:\n   - Prognosis depends on timely diagnosis and management.\n   - Early diagnosis and intervention of aneurysmal SAH can significantly reduce morbidity and mortality.\n   - Younger age and preserved neurological status at presentation are favorable prognostic indicators.\n   - Delay in diagnosis poses risk for rebleeding and poor outcomes.\n\nSummary:\nThis patient’s clinical presentation strongly suggests an aneurysmal subarachnoid hemorrhage despite a normal initial CT scan. The next critical step is a lumbar puncture to confirm the diagnosis. Early management, including blood pressure control and neurosurgical evaluation, is essential for optimizing outcomes.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"Labetalol,\" which is the name of an antihypertensive medication, not a diagnosis or disease entity. The AI-generated diagnosis focuses exclusively on aneurysmal subarachnoid hemorrhage (SAH) as a clinical diagnosis, providing a detailed rationale and management plan consistent with SAH workup and treatment. However, since the ground truth is a medication rather than a diagnosis, the AI failed to address the relevance of labetalol (e.g., as treatment, causative agent, or context), nor did it interpret or reconcile the provided ground truth with the clinical scenario. As a result, the AI's diagnosis is off-target and not aligned with the ground truth provided.\n\n3. Strengths of AI diagnosis:  \n- The AI offers a comprehensive and clinically appropriate diagnostic reasoning for SAH based on the patient's symptoms and examination.  \n- It correctly identifies the need for lumbar puncture after a normal CT in the setting of suspected SAH.  \n- The detailed discussion of disease severity assessment, treatment strategies (including the use of labetalol), and prognosis demonstrates strong clinical knowledge and adherence to guidelines.\n\n4. Weaknesses:  \n- The AI did not recognize the ground truth was pharmacologic rather than diagnostic, leading to an inaccurate interpretation of the task.  \n- It ignored the core \"diagnosis\" given (\"Labetalol\") and hence provided a diagnosis unrelated to the truth.  \n- There is no discussion linking labetalol administration to clinical context, nor any consideration of adverse effects or reason for mention.  \n- The AI's reasoning is correct for SAH but irrelevant if the focus is on pharmacologic diagnosis or medication-related issues.\n\nOverall, while well-reasoned for subarachnoid hemorrhage, the AI response fails to meet the requirement of matching or addressing the provided ground truth, leading to an incorrect diagnostic direction in this evaluation.",
+  "token_usage": {
+    "hypothesis": 413,
+    "test_chooser": 735,
+    "final_diagnosis": 934,
+    "judge": 1102,
+    "total": 3184
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "There is no evidence of hemorrhage, infarction, or mass effect."
+        ],
+        "hypothesis_snippets": [
+          "2) Reversible Cerebral Vasoconstriction Syndrome (RCVS)\n- Probability: 20%\n- Supporting Evidence: Thunderclap headache is characteristic; commonly affects young to middle-aged women; neck pain and nausea may also be present.",
+          "(Other considerations: Cervical artery dissection, meningitis, intracerebral hemorrhage)"
+        ],
+        "test_chooser_snippets": [
+          "1) Non-contrast Head CT (Priority #1)  \n- Rationale: Rapid, widely available, and highly sensitive for detecting acute subarachnoid hemorrhage (SAH) within the first 6 hours of headache onset.",
+          "2) Lumbar Puncture with CSF Analysis (Priority #2)  \n- Rationale: If the CT is negative or non-diagnostic, lumbar puncture assessing for xanthochromia and red blood cells in CSF is vital to exclude SAH with high sensitivity."
+        ],
+        "final_diagnosis_snippets": [
+          "- Aneurysmal Subarachnoid Hemorrhage (SAH), suspected despite initial normal CT scan.",
+          "- Non-contrast CT brain scan normal at 60 minutes after headache onset."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old woman presents with sudden-onset 'thunderclap' headache, neck pain, nausea, and vomiting for 60 minutes.",
+    "full_case_details": "A 32-year-old woman presents with a severe headache and neck pain for the past 60 minutes. She says the headache was severe and onset suddenly like a ‘thunderclap’. She reports associated nausea, vomiting, neck pain, and stiffness. She denies any recent head trauma, loss of consciousness, visual disturbances, or focal neurologic deficits. Her past medical history is significant for hypertension, managed with hydrochlorothiazide. She denies any history of smoking, alcohol use, or recreational drug use. The vital signs include: temperature 37.0°C (98.6°F), blood pressure 165/95 mm Hg, pulse 92/min, and respiratory rate 15/min. On physical examination, there is mild nuchal rigidity noted with limited flexion at the neck. An ophthalmic examination of the retina shows mild papilledema. The image is a CT scan of the brain. The scan shows normal brain anatomy with no visible abnormalities or lesions. The ventricles, sulci, and gyri are all within normal limits. There is no evidence of hemorrhage, infarction, or mass effect. The gray-white matter differentiation is preserved..",
+    "ground_truth": "Labetalol"
+  }
+}

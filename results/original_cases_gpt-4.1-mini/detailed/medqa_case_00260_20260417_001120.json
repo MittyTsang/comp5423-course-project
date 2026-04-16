@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00260",
+  "timestamp": "2026-04-17T00:10:47.676697",
+  "source_case_file": "cases\\original_cases\\medqa_case_00260.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous ciprofloxacin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Malignant (Necrotizing) Otitis Externa\n   - Probability: 65%\n   - Supporting evidence: Elderly diabetic patient (immunocompromised state) with severe, persistent otalgia and otorrhea lasting >1 week, typical for necrotizing infection of external auditory canal often caused by Pseudomonas.\n\n2) Acute Suppurative Otitis Media with Tympanic Membrane Perforation\n   - Probability: 20%\n   - Supporting evidence: Severe ear pain and discharge could result from middle ear infection complicated by perforation causing persistent ear drainage.\n\n3) Chronic Otitis Media or Cholesteatoma with Secondary Infection\n   - Probability: 10%\n   - Supporting evidence: Long duration (>7 days) of ear pain and discharge suggests possible chronic infection or cholesteatoma causing destructive changes and persistent symptoms.\n\n2. Key Information Needed for Further Evaluation\n- Presence of hearing loss, facial nerve function abnormalities, or cranial neuropathies\n- Physical exam findings: condition of external auditory canal, nature of discharge, appearance of tympanic membrane\n- Presence of systemic symptoms: fever, malaise\n- History of prior ear infections or trauma\n- Laboratory results: CBC, ESR/CRP, blood glucose control\n- Imaging: CT of temporal bone to assess bony erosion or mastoid involvement\n- Microbiology: culture of ear discharge to guide antibiotic therapy",
+  "test_chooser_result": "Given the clinical scenario and differential diagnoses, here are the recommended diagnostic tests prioritized by their clinical utility and cost-effectiveness:\n\n---\n\n**1. High-Resolution CT Scan of the Temporal Bone**  \n- **Rationale:** This imaging modality is critical in differentiating malignant (necrotizing) otitis externa from middle ear infections or cholesteatoma. It can detect bone erosion of the external auditory canal, which is a hallmark of necrotizing otitis externa, as well as assess the middle ear and mastoid air cells for involvement, helping to distinguish between middle and external ear pathology. Since the patient has prolonged severe symptoms in a diabetic, early identification of necrotizing infection and its extent is crucial.  \n- **Priority:** #1 (Highest) — because it directly influences diagnosis and management urgency.\n\n---\n\n**2. Microbiological Culture of Ear Discharge**  \n- **Rationale:** Identifying the causative organism, particularly Pseudomonas aeruginosa in necrotizing otitis externa, guides targeted antibiotic therapy. Culture and sensitivity prevent unnecessary broad-spectrum antibiotics, reducing resistance risk and ensuring effective therapy.  \n- **Priority:** #2 — key for targeted treatment, cost-effective and minimally invasive.\n\n---\n\n**3. Laboratory Tests: CBC and Inflammatory Markers (ESR, CRP)**  \n- **Rationale:** These tests assess systemic inflammation and infection severity. Leukocytosis and elevated ESR/CRP support an ongoing necrotizing/infective process. Additionally, blood glucose testing or HbA1c should be reviewed or ordered if not recent, given diabetes as a significant risk factor influencing infection progression and healing.  \n- **Priority:** #3 — supportive data that can be rapidly obtained at relatively low cost.\n\n---\n\n### Summary Recommendation:\n\n| Rank | Test                             | Purpose                              | Comments                  |\n|-------|---------------------------------|------------------------------------|--------------------------|\n| 1     | Temporal bone CT scan            | Detect bone erosion, assess infection extent | Critical for diagnosis    |\n| 2     | Culture of ear discharge         | Identify pathogen and guide antibiotics    | Guides targeted therapy   |\n| 3     | CBC, ESR, CRP (plus glucose)    | Assess systemic inflammation and metabolic control | Supports diagnosis and management |\n\n---\n\n**Note:** Audiometry or examination of cranial nerve function should be part of the clinical exam but may not be immediately necessary as initial diagnostics unless clinically indicated.\n\n---\n\nIf CT is not immediately available or if cost constraints are very strict, initial culture plus laboratory markers combined with thorough clinical evaluation may guide empiric treatment while arranging imaging as soon as feasible.",
+  "final_diagnosis": "1. Final Diagnosis:  \nMalignant (Necrotizing) Otitis Externa caused by Pseudomonas aeruginosa.\n\n2. Diagnostic Basis:  \n- History: A 66-year-old woman with poorly controlled type 2 diabetes mellitus (HbA1c 12.2%, inconsistent insulin use) presenting with 10 days of acute, severe, constant right ear pain and purulent discharge not responding to topical eardrops.  \n- Physical Exam: Swollen pinna and lobule, malodorous purulent discharge, tenderness of the external ear, posterior auricular lymphadenopathy, mild hearing loss, and granulation tissue visible in the external auditory canal.  \n- Laboratory Studies: Marked leukocytosis (18,300/mm³) with neutrophilia indicating infection, hyperglycemia (212 mg/dL), and mild renal impairment (creatinine 1.7 mg/dL).  \n- Imaging: CT head showing severe thickening and enhancement of the soft tissue of the external auditory canal and patchy destruction of the mastoid process, consistent with invasive infection extending beyond the external ear canal.  \n- Pending culture results will likely grow Pseudomonas species, the most common pathogen in malignant otitis externa.\n\n3. Disease Staging/Severity:  \nThis patient has advanced malignant otitis externa with cranial base osteomyelitis evidenced by bone destruction on CT and systemic signs of infection (fever, leukocytosis). The presence of granulation tissue and extensive soft tissue involvement indicates severe disease.\n\n4. Treatment Recommendations:  \n- Hospital admission for intravenous antibiotic therapy targeted at Pseudomonas aeruginosa (e.g., intravenous ciprofloxacin or ceftazidime); pending culture and sensitivity results, antibiotics can be adjusted accordingly.  \n- Strict glycemic control to improve infection control and wound healing.  \n- Pain management.  \n- Surgical debridement is rarely required initially but may be considered if there is abscess formation or failure to respond to medical therapy.  \n- Monitor renal function closely due to existing mild impairment.  \n- Regular follow-up with ENT and infectious disease specialists.  \n\n5. Prognosis Assessment:  \nMalignant otitis externa in diabetic patients carries a significant risk of morbidity and mortality if untreated or treated late. Early aggressive antibiotic therapy generally improves outcomes. Poor glycemic control and delayed treatment worsens prognosis. Complications such as cranial nerve palsies or intracranial extension significantly worsen prognosis. With appropriate treatment, many patients recover, but prolonged therapy (typically 6 weeks or longer) is required.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies malignant (necrotizing) otitis externa caused by Pseudomonas aeruginosa, which is the classic and most significant infection requiring intravenous ciprofloxacin. The diagnostic reasoning reflects a comprehensive clinical understanding evidenced by pertinent history, examination, laboratory, and imaging findings consistent with this diagnosis. Treatment recommendations align precisely with standard care guidelines, emphasizing intravenous antipseudomonal therapy, glycemic control in diabetes, and close monitoring. The prognosis assessment is detailed and appropriate. Given that the ground truth diagnosis was \"intravenous ciprofloxacin,\" the AI's diagnosis justifies the need for this therapy accurately and comprehensively.\n\n3. Strengths of AI Diagnosis:  \n- Comprehensive integration of clinical, lab, and imaging data supporting the diagnosis.  \n- Correct pathogen identification and typical clinical context (diabetic patient with severe external ear infection).  \n- Accurate disease staging, including cranial base osteomyelitis.  \n- Evidence-based treatment plan with attention to glycemic control and renal monitoring.  \n- Discussion of prognosis and disease severity that matches current medical knowledge.\n\n4. Weaknesses:  \n- No significant weaknesses noted; the AI diagnosis aligns well with the ground truth and medical standards. Minor improvement could be the inclusion of mention of empiric coverage pending cultures for other possible pathogens, but this is a minor point given the typical causative organism.",
+  "token_usage": {
+    "hypothesis": 402,
+    "test_chooser": 927,
+    "final_diagnosis": 910,
+    "judge": 933,
+    "total": 3172
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A CT scan of the head shows severe thickening and enhancing of the soft tissue of the external auditory canal with patchy destruction of the mastoid process Culture results of the ear drainage are pending."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Elderly diabetic patient (immunocompromised state) with severe, persistent otalgia and otorrhea lasting >1 week, typical for necrotizing infection of external auditory canal often caused by Pseudomonas.",
+          "- Supporting evidence: Severe ear pain and discharge could result from middle ear infection complicated by perforation causing persistent ear drainage."
+        ],
+        "test_chooser_snippets": [
+          "Given the clinical scenario and differential diagnoses, here are the recommended diagnostic tests prioritized by their clinical utility and cost-effectiveness:",
+          "High-Resolution CT Scan of the Temporal Bone**  \n- **Rationale:** This imaging modality is critical in differentiating malignant (necrotizing) otitis externa from middle ear infections or cholesteatoma."
+        ],
+        "final_diagnosis_snippets": [
+          "- Laboratory Studies: Marked leukocytosis (18,300/mm³) with neutrophilia indicating infection, hyperglycemia (212 mg/dL), and mild renal impairment (creatinine 1.7 mg/dL).",
+          "- Imaging: CT head showing severe thickening and enhancement of the soft tissue of the external auditory canal and patchy destruction of the mastoid process, consistent with invasive infection extending beyond the external ear canal."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 66-year-old woman with type 2 diabetes presents with 10 days of acute, constant, severe right ear pain and discharge.",
+    "full_case_details": "A 66-year-old woman with type 2 diabetes mellitus comes to the physician because of a severely painful right ear with discharge for 10 days. The ear pain was acute in onset and is constant. She has been using over-the-counter eardrops but her symptoms have worsened. Her only medication is insulin, which she uses inconsistently. Her temperature is 39°C (102.2°F), pulse is 108/min, and blood pressure is 130/90 mm Hg. Examination of the right ear shows a swollen pinna and lobule and malodorous purulent discharge; the ear is tender to touch. Posterior auricular lymphadenopathy is present. There is mild hearing loss of the right ear. Otoscopic examination shows a swollen ear canal with granulation tissue. Laboratory studies show: Hemoglobin 13.3 g/dL, Hemoglobin A1c 12.2%, Leukocyte count 18,300/mm3, Segmented neutrophils 76%, Eosinophils 1%, Lymphocytes 20%, Monocytes 3%, Serum Glucose 212 mg/dL, Creatinine 1.7 mg/dL. A CT scan of the head shows severe thickening and enhancing of the soft tissue of the external auditory canal with patchy destruction of the mastoid process Culture results of the ear drainage are pending.",
+    "ground_truth": "Intravenous ciprofloxacin"
+  }
+}

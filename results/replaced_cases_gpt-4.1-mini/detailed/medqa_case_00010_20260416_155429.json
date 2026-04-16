@@ -1,0 +1,82 @@
+{
+  "case_id": "medqa_case_00010",
+  "timestamp": "2026-04-16T15:53:52.578984",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00010.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Oral azithromycin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- **Viral Upper Respiratory Tract Infection (e.g., infectious mononucleosis or other viral syndrome)**\n  - Probability: 50%\n  - Supporting evidence: Subacute fatigue, headache, and dry cough over 3 weeks suggest viral etiology; young adult age group is typical for common viral infections such as EBV; absence of acute severe symptoms.\n\n- **Early or Atypical Pneumonia (e.g., Mycoplasma pneumoniae)**\n  - Probability: 25%\n  - Supporting evidence: Dry cough and headache are common symptoms; subacute presentation fits atypical pneumonia; mild systemic symptoms such as fatigue also present.\n\n- **Chronic Sinusitis with Postnasal Drip and Reactive Cough**\n  - Probability: 15%\n  - Supporting evidence: Headache and dry cough can result from sinus disease; fatigue may reflect chronic inflammation; symptoms lasting longer than 3 weeks may suggest sinus involvement.\n\n2. Key Information Needed for Further Evaluation:\n\n- Detailed history of fever, night sweats, weight loss\n- Presence or absence of sore throat, lymphadenopathy\n- Respiratory examination findings (e.g., crackles, wheezing)\n- Exposure history (contact with sick individuals, travel)\n- Additional symptoms: nasal discharge, conjunctivitis, myalgias\n- Basic laboratory studies: CBC with differential, inflammatory markers\n- Chest imaging (e.g., chest X-ray)\n- Consider viral serologies including EBV and influenza as indicated",
+  "test_chooser_result": "Given the clinical presentation and initial differential diagnosis, the top 2-3 most valuable diagnostic tests to prioritize are:\n\n1. **Complete Blood Count (CBC) with Differential**\n   - **Rationale:**  \n     A CBC will help identify leukocytosis or leukopenia and characterize the white blood cell differential.  \n     - Atypical lymphocytosis would support infectious mononucleosis (EBV or other viral infections).  \n     - Elevated neutrophils may suggest bacterial etiology such as atypical pneumonia.  \n     - Anemia or thrombocytopenia might provide clues toward a more systemic or chronic process.  \n     This test is low-cost, rapid, and highly informative to help narrow the differential.\n\n2. **Chest X-ray (CXR, Posterior-Anterior and Lateral views)**\n   - **Rationale:**  \n     Imaging can identify infiltrates consistent with atypical pneumonia or other pulmonary pathology.  \n     - A normal CXR does not exclude atypical pneumonia but helps rule out bacterial pneumonia or other lung causes.  \n     - Also assesses for sinus involvement if the lower maxillary sinus is visible (but sinus-specific imaging may be required later).  \n     This test is relatively inexpensive and widely available, guiding the need for antibiotic therapy.\n\n3. **EBV Serology (Heterophile antibody test or EBV-specific serologies)**\n   - **Rationale:**  \n     Given the high probability of viral infection, particularly infectious mononucleosis in this age group with fatigue and headache, EBV testing helps confirm diagnosis.  \n     - Appropriate if CBC shows atypical lymphocytes or if clinical suspicion remains high despite other tests.  \n     - Avoid unnecessary antibiotics if confirmed viral etiology.  \n     Somewhat more costly than CBC but cost-effective in avoiding inappropriate treatment.\n\n---\n\n### Priority Ranking:\n\n1. **CBC with Differential** – first and essential; informs further testing and diagnosis.  \n2. **Chest X-ray** – important to evaluate for pneumonia; guides treatment.  \n3. **EBV Serology** – selectively after CBC results; highly valuable in confirming viral etiology.\n\n---\n\n### Additional notes:\n- If CBC and CXR are inconclusive, or symptoms worsen/persist, consider sinus imaging or additional viral panels.  \n- Clinical monitoring remains crucial for progression or new signs (e.g., lymphadenopathy, fever spike).\n\nThis stepwise approach balances cost-effectiveness, diagnostic yield, and clinical relevance.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \n   Primary atypical pneumonia caused by *Mycoplasma pneumoniae* infection.\n\n2. **Diagnostic Basis:**  \n   - **History:** The patient is a young healthy adult with a subacute onset (~3 weeks) of systemic symptoms (fatigue, headache) and respiratory symptoms (dry cough). The insidious course without high fever or purulent sputum is characteristic of atypical pneumonia.  \n   - **Physical Examination:** Mild inspiratory crackles on chest auscultation suggest lung parenchymal involvement without overt consolidation.  \n   - **Investigations:**  \n     - Chest X-ray is normal, which is common early in atypical pneumonia or shows only minimal interstitial changes.  \n     - Gram stain of induced sputum is negative for typical bacteria, consistent with a pathogen lacking a cell wall.  \n     - Culture on specialized cell-free media enriched with yeast extract, horse serum, cholesterol, and penicillin G produces colonies resembling “fried eggs,” which is characteristic of *Mycoplasma pneumoniae.* This confirms the microbiological diagnosis.\n\n3. **Disease Staging/Severity:**  \n   - This case represents a mild to moderate primary atypical pneumonia, localized in the lower respiratory tract without complications or hypoxia.  \n   - No signs of severe disease such as respiratory distress, hypoxemia, or extrapulmonary complications are documented.\n\n4. **Treatment Recommendations:**  \n   - Empiric antibiotic therapy effective against *Mycoplasma pneumoniae,* such as:  \n     - Macrolides (e.g., azithromycin 500 mg on day 1, then 250 mg once daily for 4 days)  \n     - Alternatively, doxycycline (100 mg orally twice daily for 7–10 days) or fluoroquinolones (e.g., levofloxacin) if macrolides are contraindicated.  \n   - Supportive care including hydration, antipyretics, and rest.  \n   - Counsel on monitoring symptoms and returning for care if they worsen or respiratory distress develops.\n\n5. **Prognosis Assessment:**  \n   - Prognosis is excellent with appropriate antibiotic therapy; most patients recover fully without sequelae.  \n   - Relapses are rare with proper treatment, and chronic lung disease does not usually develop.  \n   - Possible mild post-infectious fatigue may persist but resolves over weeks.\n\n**Summary:**  \nA young woman with subacute fatigue, headache, dry cough, and mild bilateral crackles has *Mycoplasma pneumoniae* pneumonia confirmed by characteristic culture findings. Treatment with macrolides or doxycycline is appropriate, and prognosis is very favorable.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the causative pathogen (*Mycoplasma pneumoniae*) and the clinical syndrome (primary atypical pneumonia) consistent with the history, clinical findings, and microbiological evidence described. The diagnostic reasoning is sound, appropriately correlating clinical features with microbiological characteristics (e.g., “fried egg” colonies). The staging and severity assessment are appropriate given the mild presentation. Treatment recommendations align well with current guidelines, highlighting macrolides as first-line therapy and alternatives if contraindicated. Prognostic statements are evidence-based and clinically relevant. The summary succinctly encapsulates the case without inaccuracies.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive integration of clinical, radiologic, and microbiologic data.  \n- Correct application of microbiological culture characteristics for *Mycoplasma pneumoniae.*  \n- Appropriate antibiotic regimen and alternatives provided.  \n- Clear and logical presentation of disease staging and prognosis.  \n- Reflects evidence-based medical standards.\n\n4. Weaknesses (if any):  \n- Minor omission: The AI does not explicitly mention the potential need to consider other atypical bacterial pathogens in differential diagnosis or to rule out viral causes, though this is a minor point given the definitive culture result.  \n- Chest X-ray interpretation might be expanded to mention that imaging can sometimes lag behind clinical symptoms but this does not detract from accuracy.\n\nOverall, the AI-generated diagnosis is fully correct and clinically precise.",
+  "token_usage": {
+    "hypothesis": 412,
+    "test_chooser": 904,
+    "final_diagnosis": 830,
+    "judge": 958,
+    "total": 3104
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities..",
+          "Inoculation of the induced sputum on a cell-free medium that is enriched with yeast extract, horse serum, cholesterol, and penicillin G grows colonies that resemble fried eggs."
+        ],
+        "hypothesis_snippets": [
+          "- **Viral Upper Respiratory Tract Infection (e.g., infectious mononucleosis or other viral syndrome)**",
+          "- Supporting evidence: Subacute fatigue, headache, and dry cough over 3 weeks suggest viral etiology; young adult age group is typical for common viral infections such as EBV; absence of acute severe symptoms."
+        ],
+        "test_chooser_snippets": [
+          "A CBC will help identify leukocytosis or leukopenia and characterize the white blood cell differential.",
+          "- Atypical lymphocytosis would support infectious mononucleosis (EBV or other viral infections)."
+        ],
+        "final_diagnosis_snippets": [
+          "Primary atypical pneumonia caused by *Mycoplasma pneumoniae* infection.",
+          "The insidious course without high fever or purulent sputum is characteristic of atypical pneumonia."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- Detailed history of fever, night sweats, weight loss\n- Presence or absence of sore throat, lymphadenopathy\n- Respiratory examination findings (e.g., crackles, wheezing)\n- Exposure history (contact with sick individuals, travel)\n- Additional symptoms: nasal discharge, conjunctivitis, myalgias\n- Basic laboratory studies: CBC with differential, inflammatory markers\n- Chest imaging (e.g., chest X-ray)\n- Consider viral serologies including EBV and influenza as indicated"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray (CXR, Posterior-Anterior and Lateral views)**",
+          "**Chest X-ray** – important to evaluate for pneumonia; guides treatment."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray is normal, which is common early in atypical pneumonia or shows only minimal interstitial changes."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 27-year-old woman presents with a 3-week history of fatigue, headache, and dry cough.",
+    "full_case_details": "A typically healthy 27-year-old woman presents to the physician because of a 3-week history of fatigue, headache, and dry cough. She does not smoke or use illicit drugs. Her temperature is 37.8°C (100.0°F). Chest examination shows mild inspiratory crackles in both lung fields. The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size and shape appear normal. The diaphragm and costophrenic angles are sharp and well-defined. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no fractures or abnormalities.. A Gram stain of saline-induced sputum shows no organisms. Inoculation of the induced sputum on a cell-free medium that is enriched with yeast extract, horse serum, cholesterol, and penicillin G grows colonies that resemble fried eggs.",
+    "ground_truth": "Oral azithromycin"
+  }
+}

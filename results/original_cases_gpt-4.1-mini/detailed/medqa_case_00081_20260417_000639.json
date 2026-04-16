@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00081",
+  "timestamp": "2026-04-17T00:06:03.127040",
+  "source_case_file": "cases\\original_cases\\medqa_case_00081.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Squamous cell lung carcinoma",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Lung Cancer (Primary bronchogenic carcinoma)  \n- Probability: 60%  \n- Supporting Evidence:  \n  - Age (71 years, increased risk)  \n  - Significant smoking history (35 pack-years)  \n  - Chronic worsening cough and significant weight loss (classic constitutional symptom)  \n\nb) Chronic Obstructive Pulmonary Disease (COPD) Exacerbation or Progression with Secondary Infection  \n- Probability: 20%  \n- Supporting Evidence:  \n  - Smoking history predisposing to COPD  \n  - Chronic cough  \n  - Weight loss may occur in advanced COPD or secondary infections  \n\nc) Tuberculosis (Pulmonary TB)  \n- Probability: 15%  \n- Supporting Evidence:  \n  - Chronic cough and weight loss  \n  - Age is a risk factor  \n  - Smoking increases susceptibility to TB  \n  - Symptoms duration consistent with TB presentation  \n\n2. Key Information Needed for Further Evaluation:  \n- Detailed history: hemoptysis, fever, night sweats, dyspnea, exposure history (TB contacts, occupational exposures)  \n- Physical examination: lymphadenopathy, respiratory findings  \n- Imaging: Chest X-ray and HRCT to identify masses, cavitations, or infiltrates  \n- Laboratory studies: sputum cytology, acid-fast bacilli smear and culture, CBC and inflammatory markers  \n- Pulmonary function tests to assess airflow limitation  \n- Possible bronchoscopy and biopsy for histopathological diagnosis if imaging suggests neoplasm or infection",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnoses, here are the recommended diagnostic tests with rationale and priority ranking:\n\n---\n\n### 1. Chest X-ray (CXR) — **Highest Priority**\n\n**Rationale:**  \n- Provides a rapid, affordable initial assessment of lung parenchyma.  \n- Can reveal masses (suggestive of lung cancer), infiltrates or cavitary lesions (suggestive of TB or infection), hyperinflation (suggestive of COPD).  \n- Guides necessity and urgency of further imaging or invasive procedures.  \n\n**Cost-effectiveness:**  \n- Low cost and widely available.  \n- Essential first-line imaging in chronic cough and weight loss.\n\n---\n\n### 2. Sputum Studies:  \n- **a) Sputum cytology for malignant cells**  \n- **b) Acid-fast bacilli (AFB) smear and culture**  \n\n**Rationale:**  \n- Non-invasive, informative for both suspected lung cancer and TB.  \n- Sputum cytology can detect exfoliated bronchial carcinoma cells, particularly if tumor is endobronchial.  \n- AFB smear and culture confirm or rule out active TB, which is critical given symptoms and epidemiology.  \n- Can detect coexisting infection which may complicate COPD or malignancy.  \n\n**Cost-effectiveness:**  \n- High diagnostic yield for differential diagnoses.  \n- Moderate cost; usually done together.  \n\n---\n\n### 3. High-Resolution Computed Tomography (HRCT) of the Chest — **Conditional Priority (2nd or 3rd, after CXR and sputum)**\n\n**Rationale:**  \n- Provides detailed images delineating tumor characteristics, lymphadenopathy, cavitations, or infiltrates not clear on CXR.  \n- Helps plan bronchoscopy or biopsy.  \n- Important if initial CXR is non-diagnostic or suspicious.\n\n**Cost-effectiveness:**  \n- More expensive than CXR, so best used after initial screening tests identify abnormalities or clinical suspicion remains high.  \n- Avoids unnecessary invasive procedures if imaging clarifies diagnosis.\n\n---\n\n### Summary Prioritization:\n\n| Rank | Test                                   | Reason                 |\n|-------|--------------------------------------|-------------------------|\n| 1     | Chest X-ray                          | Initial, low-cost imaging, screens for mass/infiltrate           |\n| 2     | Sputum cytology + AFB smear/culture | Non-invasive sampling for malignancy and TB                     |\n| 3     | Chest HRCT                          | Detailed imaging for better assessment and procedural planning |\n\n---\n\nIf test results remain inconclusive and suspicion for lung cancer or TB persists, subsequent steps include bronchoscopy with biopsy or further microbiological studies.\n\n---\n\n**In brief:** Start with Chest X-ray and sputum studies. Depending on those results, proceed to HRCT. This approach balances diagnostic value and cost-effectiveness.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Small cell lung carcinoma (SCLC) of the right lung, complicated by hypercalcemia likely due to paraneoplastic syndrome.\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - Age 71 years\n     - Significant smoking history (35 pack-years)\n     - 4-month history of worsening cough\n     - Significant weight loss (10 lbs/4.5 kg) — suggests systemic illness/malignancy\n\n   - **Physical Examination:**\n     - Wheezing over the right lung fields, consistent with airway obstruction or mass effect\n\n   - **Investigations:**\n     - Chest X-ray: Large, central hilar mass in the right lung with post-obstructive changes — typical for central lung tumors like small cell carcinoma or squamous cell carcinoma\n     - Laboratory: Serum calcium of 12.5 mg/dL (normal: ~8.5-10.5 mg/dL) — hypercalcemia is a common paraneoplastic syndrome associated usually with squamous cell carcinoma, but can be elevated in other lung cancers; elevation suggests paraneoplastic syndrome or bone metastases\n     - Further workup including CT chest, PET scan, biopsy (bronchoscopic or CT-guided) is required to define histology and staging definitively.\n\n3. **Disease Staging/Severity:**\n\n   - Based on clinical features and imaging, likely a locally advanced lung cancer.\n   - Small cell lung carcinoma is usually staged as:\n     - Limited stage (tumor confined to ipsilateral hemithorax and regional lymph nodes, amenable to single radiation field)\n     - Extensive stage (beyond that, including distant metastases)\n   - Absence of documented metastases in this data means staging can only be preliminary.\n   - Given weight loss, hypercalcemia, and central mass with post-obstructive changes, a locally advanced or possibly extensive stage disease is suspected pending full staging scans (CT chest/abdomen, MRI brain, PET scan, bone scan).\n\n4. **Treatment Recommendations:**\n\n   - Immediate management of hypercalcemia:\n     - Hydration with intravenous normal saline\n     - Bisphosphonates (e.g., zoledronic acid) or denosumab\n     - Consider calcitonin if severe\n   - Definitive management of lung cancer:\n     - If small cell lung carcinoma:\n       - Limited stage: concurrent chemoradiotherapy with platinum-etoposide based regimen\n       - Extensive stage: systemic chemotherapy with platinum-etoposide; immunotherapy may be added\n     - If squamous cell carcinoma or non-small cell lung cancer (NSCLC) — therapy varies (surgery, combined chemoradiotherapy)\n   - Supportive care and symptom control (address cough, airway obstruction)\n\n5. **Prognosis Assessment:**\n\n   - The prognosis of lung cancer depends on histologic type and stage at diagnosis.\n   - Small cell lung carcinoma generally has a poor prognosis with median survival less than 1 year in extensive disease without treatment.\n   - Presence of hypercalcemia indicates advanced disease with associated paraneoplastic syndrome and is a poor prognostic marker.\n   - Overall, 5-year survival rates for lung cancer remain low; early detection and treatment improve outcomes.\n   - Smoking cessation and supportive care improve quality of life and treatment response.\n\n---\n\n**Summary:** A 71-year-old heavy smoker with a central hilar lung mass, cough, weight loss, wheezing, and hypercalcemia is highly suggestive of centrally located lung carcinoma, most likely small cell or squamous carcinoma with paraneoplastic hypercalcemia. Urgent confirmation of diagnosis and staging is essential, and treatment should include management of hypercalcemia and initiation of oncologic therapy based on tumor type and disease stage.",
+  "judge_evaluation": "1. Score: 3\n\n2. Justification:  \nThe AI diagnosis identifies the presence of a central lung mass in a heavy smoker with systemic symptoms and hypercalcemia, which correctly suggests lung carcinoma with paraneoplastic syndrome. However, it incorrectly labels the tumor histology as \"small cell lung carcinoma\" (SCLC), whereas the ground truth diagnosis is \"squamous cell lung carcinoma\" (SqCC). The two tumor types differ significantly in pathology, clinical behavior, paraneoplastic profiles, and treatment approaches. The AI correctly considers hypercalcemia as a paraneoplastic phenomenon, which is more commonly associated with squamous cell carcinoma rather than SCLC, but the AI fails to reconcile this with its SCLC diagnosis. This inconsistency lowers the diagnostic accuracy. The differentiation between SCLC and squamous cell carcinoma mandates biopsy and histological confirmation, which the AI appropriately notes. The AI also accurately discusses staging approaches, treatment options, and prognosis in a comprehensive manner but bases these recommendations on an incorrect histologic diagnosis.\n\n3. Strengths of the AI diagnosis:  \n- Comprehensive clinical reasoning based on patient history, imaging, and lab findings.  \n- Recognition of hypercalcemia as a paraneoplastic syndrome.  \n- Detailed differential diagnosis including squamous vs. small cell carcinoma.  \n- Appropriate emphasis on need for histologic confirmation.  \n- Inclusion of pertinent staging principles and management strategies.  \n- Supportive care considerations well noted.\n\n4. Weaknesses:  \n- Incorrect final diagnosis labeled as small cell lung carcinoma instead of squamous cell lung carcinoma.  \n- Inconsistent interpretation by associating hypercalcemia mainly with SCLC, while it is classically linked to squamous cell histology.  \n- Does not highlight that hypercalcemia strongly favors squamous cell carcinoma over SCLC and thus points towards a ground truth diagnosis.  \n- Slight ambiguity in reconciling clinical features and paraneoplastic findings with final diagnosis.\n\nOverall, the AI’s diagnostic approach is reasonable but flawed by an incorrect tumor classification that leads to a partial rather than mostly correct diagnosis.",
+  "token_usage": {
+    "hypothesis": 415,
+    "test_chooser": 990,
+    "final_diagnosis": 979,
+    "judge": 1308,
+    "total": 3692
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Chest X-ray reveals a large, central hilar mass in the right lung with associated post-obstructive changes."
+        ],
+        "hypothesis_snippets": [
+          "b) Chronic Obstructive Pulmonary Disease (COPD) Exacerbation or Progression with Secondary Infection  \n- Probability: 20%  \n- Supporting Evidence:",
+          "- Weight loss may occur in advanced COPD or secondary infections"
+        ],
+        "test_chooser_snippets": [
+          "- Can reveal masses (suggestive of lung cancer), infiltrates or cavitary lesions (suggestive of TB or infection), hyperinflation (suggestive of COPD).",
+          "**Cost-effectiveness:**  \n- Low cost and widely available."
+        ],
+        "final_diagnosis_snippets": [
+          "- Wheezing over the right lung fields, consistent with airway obstruction or mass effect",
+          "- Chest X-ray: Large, central hilar mass in the right lung with post-obstructive changes — typical for central lung tumors like small cell carcinoma or squamous cell carcinoma"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Chest X-ray reveals a large, central hilar mass in the right lung with associated post-obstructive changes."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Detailed history: hemoptysis, fever, night sweats, dyspnea, exposure history (TB contacts, occupational exposures)  \n- Physical examination: lymphadenopathy, respiratory findings  \n- Imaging: Chest X-ray and HRCT to identify masses, cavitations, or infiltrates  \n- Laboratory studies: sputum cytology, acid-fast bacilli smear and culture, CBC and inflammatory markers  \n- Pulmonary function tests to assess airflow limitation  \n- Possible bronchoscopy and biopsy for histopathological diagnosis if imaging suggests neoplasm or infection"
+        ],
+        "test_chooser_snippets": [
+          "Chest X-ray (CXR) — **Highest Priority**",
+          "| Rank | Test                                   | Reason                 |\n|-------|--------------------------------------|-------------------------|\n| 1     | Chest X-ray                          | Initial, low-cost imaging, screens for mass/infiltrate           |\n| 2     | Sputum cytology + AFB smear/culture | Non-invasive sampling for malignancy and TB                     |\n| 3     | Chest HRCT                          | Detailed imaging for better assessment and procedural planning |"
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray: Large, central hilar mass in the right lung with post-obstructive changes — typical for central lung tumors like small cell carcinoma or squamous cell carcinoma"
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 71-year-old woman with a 35-pack-year smoking history presents with a 4-month history of worsening cough and significant weight loss.",
+    "full_case_details": "A 71-year-old woman comes to the physician because of a 4-month history of worsening cough and a 4.5-kg (10-lb) weight loss. She has smoked one pack of cigarettes daily for 35 years. Physical examination shows wheezing over the right lung fields. Laboratory studies show a serum calcium concentration of 12.5 mg/dL. Chest X-ray reveals a large, central hilar mass in the right lung with associated post-obstructive changes.",
+    "ground_truth": "Squamous cell lung carcinoma"
+  }
+}

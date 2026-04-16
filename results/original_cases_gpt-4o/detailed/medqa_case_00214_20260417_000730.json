@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00214",
+  "timestamp": "2026-04-17T00:07:14.516108",
+  "source_case_file": "cases\\original_cases\\medqa_case_00214.json",
+  "model": "gpt-4o",
+  "ground_truth": "Streptococcus pneumoniae",
+  "hypothesis_result": "Based on the provided symptoms of high-grade fever, headache, and projectile vomiting in a 6-year-old boy, the top differential diagnoses are as follows:\n\n1. **Meningitis**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** The combination of high-grade fever, headache, and projectile vomiting is strongly suggestive of meningitis. Meningitis often presents with these symptoms, particularly in pediatric patients, and can be caused by viral or bacterial infections.\n\n2. **Intracranial Hypertension (e.g., Brain Tumor or Hydrocephalus)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The presence of headache and projectile vomiting indicates increased intracranial pressure. While intracranial hypertension can be caused by conditions like brain tumors or hydrocephalus, these are usually associated with neurological deficits as well, which were not mentioned but should be considered.\n\n3. **Acute Viral Infection (e.g., Influenza, Dengue)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** High-grade fever and headache can be symptoms of viral infections. While vomiting is less common, it can occur due to systemic perturbation. Specific viral infections can also trigger similar presentations.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed history of symptom onset and progression, including any recent infections or exposures.\n- Neurological examination to assess for signs of meningeal irritation and focal neurological deficits.\n- Any recent travel history or exposure to infectious agents.\n- Complete blood count, C-reactive protein, and urinalysis to evaluate infection markers.\n- Lumbar puncture to assess cerebrospinal fluid (for meningitis diagnosis).\n- Imaging studies (CT or MRI) to check for brain pathology (intracranial hypertension or masses).\n",
+  "test_chooser_result": "Given the clinical presentation and differential diagnosis, the following diagnostic tests are recommended to prioritize:\n\n1. **Lumbar Puncture (LP)**\n   - **Rationale:** Lumbar puncture is critical for direct analysis of cerebrospinal fluid (CSF) to diagnose meningitis. It can distinguish between bacterial and viral etiologies, which have vastly different management strategies. This test is essential because meningitis is a life-threatening condition that requires prompt diagnosis and treatment.\n   - **Priority Ranking:** 1\n\n2. **Neurological Examination**\n   - **Rationale:** A thorough neurological examination can provide immediate insights into potential intracranial hypertension. It assesses for signs of meningeal irritation (e.g., neck stiffness, Kernig's or Brudzinski's signs), focal deficits, and other neurological abnormalities. This non-invasive examination is cost-effective and can guide further testing.\n   - **Priority Ranking:** 2\n\n3. **Head Imaging (CT Scan or MRI)**\n   - **Rationale:** Imaging is necessary if meningeal irritation is absent or if there are any unusual neurological findings. A CT scan can quickly evaluate for conditions like hydrocephalus or brain tumors. Although more expensive, imaging is crucial for ruling out structural causes of increased intracranial pressure, especially if a lumbar puncture cannot be performed safely.\n   - **Priority Ranking:** 3\n\nWhile a lumbar puncture is a definitive test for meningitis and should be prioritized, a thorough neurological examination helps triage the urgency and safety of subsequent diagnostic approaches and imaging is necessary for evaluating potential structural causes of symptoms. This prioritized approach balances the need for rapid diagnosis with cost-effectiveness.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Acute Bacterial Meningitis caused by Streptococcus pneumoniae (Pneumococcal meningitis).\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - A 6-year-old boy with high-grade fever, headache, and projectile vomiting.\n     - No travel or sick contacts.\n     - Up-to-date vaccination and meeting developmental milestones.\n   - **Physical Examination:**\n     - Disorientation and positive Kernig’s sign, indicative of meningeal irritation.\n   - **Investigations:**\n     - **Head CT Scan:** Conducted to rule out increased intracranial pressure or space-occupying lesions; presumably unremarkable since lumbar puncture followed.\n     - **Lumbar Puncture and CSF Analysis:**\n       - High polymorphonuclear leukocyte count (suggestive of a bacterial infection).\n       - Low cerebrospinal fluid (CSF) glucose and elevated protein levels.\n       - Gram stain showing gram-positive lanceolate-shaped cocci in pairs, consistent with Streptococcus pneumoniae.\n       - Culture on blood agar grows mucoid colonies with alpha hemolysis and the ‘draughtsman’ appearance, characteristic of Streptococcus pneumoniae.\n\n3. **Disease Staging/Severity:**\n   - The presence of high-grade symptoms like fever, headache, projectile vomiting, and disorientation, in addition to lab findings, indicate a severe, acute presentation of bacterial meningitis.\n\n4. **Treatment Recommendations:**\n   - **Antibiotic Therapy:**\n     - Initiate empiric antibiotic therapy immediately if not already started: Ceftriaxone or Cefotaxime, combined with Vancomycin to cover for potential penicillin-resistant Streptococcus pneumoniae.\n     - Adjust antibiotics based on culture sensitivity results.\n   - **Supportive Care:**\n     - Close monitoring of vital signs and neurological status.\n     - May require intravenous fluids, antipyretics for fever, and antiemetics for vomiting.\n   - **Adjunctive Therapy:**\n     - Consider Dexamethasone to reduce inflammatory complications if administered before or with the first dose of antibiotics.\n\n5. **Prognosis Assessment:**\n   - With prompt recognition and treatment, bacterial meningitis caused by Streptococcus pneumoniae can have good outcomes but remains a potentially life-threatening condition.\n   - Prognosis depends on the speed of diagnosis and treatment initiation, the strain’s antibiotic sensitivity, and any possible complications.\n   - Potential complications include neurological deficits and hearing loss, requiring careful follow-up.\n   - Continued monitoring and supportive interventions could improve outcomes and reduce long-term sequelae. Early aggressive treatment is essential to decrease morbidity and mortality.",
+  "judge_evaluation": "1. **Score:** 5\n\n2. **Justification:**\n   - The AI-generated diagnosis aligns perfectly with the ground truth diagnosis of Streptococcus pneumoniae. \n   - The presentation of clinical symptoms (fever, headache, vomiting, disorientation) along with physical examination findings such as Kernig’s sign is consistent with acute bacterial meningitis.\n   - The diagnostic investigations, specifically the CSF analysis revealing the presence of gram-positive lanceolate-shaped cocci in pairs, unequivocally point to Streptococcus pneumoniae as the causative organism.\n   - Treatment recommendations are appropriate for pneumococcal meningitis, involving empiric antibiotic therapy with a combination that addresses potential resistance.\n   - The staging denotes the acute and potentially severe nature of the disease, necessitating immediate intervention to improve prognosis.\n\n3. **Strengths of AI diagnosis:**\n   - **Detailed Diagnostic Basis:** Comprehensive utilization of patient history, clinical examination, and laboratory investigations ensures a thorough diagnostic process.\n   - **Appropriate Treatment Protocol:** The recommendation for broad-spectrum antibiotics, with adjustment based on sensitivity, reflects current best practices in treating bacterial meningitis.\n   - **Consideration of Prognosis and Monitoring:** The AI diagnosis acknowledges the urgency and severity of bacterial meningitis, emphasizing the importance of rapid treatment and ongoing patient monitoring to mitigate complications.\n\n4. **Weaknesses:**\n   - **No Weaknesses Identified:** The AI-generated diagnosis is well-structured, accurate, and detailed without any identifiable weaknesses in the provided information. It thoroughly covers all relevant aspects of diagnosis, treatment, and prognosis for Streptococcus pneumoniae meningitis.",
+  "token_usage": {
+    "hypothesis": 464,
+    "test_chooser": 798,
+    "final_diagnosis": 940,
+    "judge": 1002,
+    "total": 3204
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 6-year-old boy presents with high-grade fever, headache, and projectile vomiting.",
+          "A 6-year-old boy and his parents present to the emergency department with high-grade fever, headache, and projectile vomiting.",
+          "He has had no sick contacts at school or at home."
+        ],
+        "hypothesis_snippets": [
+          "Based on the provided symptoms of high-grade fever, headache, and projectile vomiting in a 6-year-old boy, the top differential diagnoses are as follows:",
+          "- **Supporting Evidence:** The combination of high-grade fever, headache, and projectile vomiting is strongly suggestive of meningitis."
+        ],
+        "test_chooser_snippets": [
+          "**Lumbar Puncture (LP)**",
+          "- **Rationale:** Lumbar puncture is critical for direct analysis of cerebrospinal fluid (CSF) to diagnose meningitis."
+        ],
+        "final_diagnosis_snippets": [
+          "Acute Bacterial Meningitis caused by Streptococcus pneumoniae (Pneumococcal meningitis).",
+          "- A 6-year-old boy with high-grade fever, headache, and projectile vomiting."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 6-year-old boy presents with high-grade fever, headache, and projectile vomiting.",
+    "full_case_details": "A 6-year-old boy and his parents present to the emergency department with high-grade fever, headache, and projectile vomiting. The boy was born at 39 weeks gestation via spontaneous vaginal delivery. He is up to date on all vaccines and is meeting all developmental milestones. Past medical history is noncontributory. He has had no sick contacts at school or at home. The family has not traveled out of the area recently. He likes school and playing videogames with his younger brother. Today, his blood pressure is 115/76 mm Hg, heart rate is 110/min, respiratory rate is 22/min, and temperature is 38.4°C (101.2°F). On physical exam, the child is disoriented. Kernig’s sign is positive. A head CT was performed to rule out increased intracranial pressure or space-occupying lesions prior to lumbar puncture in the setting of projectile vomiting and disorientation followed by a lumbar puncture. Several aliquots of CSF were distributed throughout the lab. Cytology showed high counts of polymorphs, biochemistry showed low glucose and elevated protein levels, and a gram smear shows gram-positive lanceolate-shaped cocci alone and in pairs. A smear is prepared on blood agar in an aerobic environment and grows mucoid colonies with clearly defined edges and alpha hemolysis. On later evaluation they develop a ‘draughtsman’ appearance.",
+    "ground_truth": "Streptococcus pneumoniae"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00015",
+  "timestamp": "2026-04-16T15:53:52.579989",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00015.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "13-valent pneumococcal conjugate vaccine",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n- Post-splenectomy Sepsis  \n  - Probability: 40%  \n  - Supporting Evidence: Recent splenectomy increases risk of severe infections with encapsulated organisms; patient is in early post-discharge period where immunocompromise is significant.\n\n- Post-traumatic Hemorrhage or Hematoma Formation  \n  - Probability: 30%  \n  - Supporting Evidence: Recent high-impact trauma from motor vehicle collision; risk of ongoing bleeding or localized collections despite surgery; signs may include hemodynamic instability or localized pain.\n\n- Deep Vein Thrombosis (DVT)/Pulmonary Embolism (PE)  \n  - Probability: 20%  \n  - Supporting Evidence: Postoperative immobilization and trauma increase venous thromboembolism risk; clinical signs could be leg swelling, pain, or respiratory symptoms.\n\n2. Key Information Needed:  \n- Current vital signs and physical examination findings (fever, stability, localized tenderness, signs of infection)  \n- Presence of symptoms such as fever, chills, shortness of breath, chest pain, leg pain/swelling  \n- Laboratory studies including CBC, inflammatory markers, blood cultures  \n- Imaging if indicated (e.g., chest X-ray, ultrasound Doppler of lower extremities, abdominal CT)  \n- Vaccination status post-splenectomy (pneumococcal, meningococcal, Hib)  \n- Antibiotic prophylaxis adherence and postoperative care details",
+  "test_chooser_result": "Based on the clinical context and differential diagnoses probabilities, the 2-3 most valuable diagnostic tests are:\n\n### 1. Complete Blood Count (CBC) with Differential  \n**Rationale:**  \n- Essential for detecting leukocytosis or leukopenia suggestive of infection (post-splenectomy sepsis).  \n- Can help identify anemia or bleeding tendencies indicating ongoing hemorrhage.  \n- Widely available, low cost, and rapid turnaround.  \n\n### 2. Blood Cultures (ideally multiple sets)  \n**Rationale:**  \n- Critical for detecting bacteremia/sepsis, especially from encapsulated organisms in splenectomized patients.  \n- Guides targeted antibiotic therapy.  \n- High diagnostic yield in suspected sepsis.  \n\n### 3. Lower Extremity Venous Doppler Ultrasound  \n**Rationale:**  \n- Non-invasive, relatively low cost.  \n- Essential for evaluating suspected deep vein thrombosis given post-operative immobilization and trauma history.  \n- Early detection can prevent progression to pulmonary embolism.  \n\n---\n\n### Priority Ranking:\n\n1. **CBC with Differential** – rapid, broad overview to triage further testing.  \n2. **Blood Cultures** – directly detect sepsis, urgent in immunocompromised post-splenectomy patients.  \n3. **Venous Doppler Ultrasound** – indicated if clinical signs suggest DVT or to rule out venous thromboembolism.\n\n---\n\nIf clinical signs/symptoms suggest respiratory involvement (e.g., shortness of breath, chest pain), chest imaging (e.g., chest X-ray or CT pulmonary angiogram) can be added subsequently. For abdominal concerns (e.g., localized pain, tenderness), abdominal imaging (e.g., ultrasound or CT) is indicated.\n\nThis testing strategy balances clinical yield, cost, and urgency in the post-splenectomy trauma patient.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Post-splenectomy status following traumatic splenic rupture secondary to motor vehicle collision.\n\n2. **Diagnostic Basis:**\n   - **History:** 29-year-old male involved in a high-impact motor vehicle collision; presented unconscious, hypotensive, and tachycardic consistent with hemorrhagic shock.\n   - **Physical Exam:** Initial emergency presentation involved signs of shock; currently well at follow-up without complications.\n   - **Investigations:** Contrast-enhanced abdominal CT scan showed no evidence of other intra-abdominal injuries or complications; spleen no longer visible, consistent with splenectomy. Intraoperative findings during emergency surgery confirmed splenic rupture necessitating splenectomy.\n\n3. **Disease Staging/Severity:**\n   - Not applicable; this is a post-surgical status after trauma.\n   - The severity pertains to high-grade splenic injury with hemorrhagic shock requiring emergent splenectomy.\n\n4. **Treatment Recommendations:**\n   - **Vaccination:** Ensure appropriate immunization against encapsulated organisms (e.g., pneumococcus, Haemophilus influenzae type b, meningococcus) if not already administered; patient was up-to-date prior to accident but a post-splenectomy booster schedule may be advised.\n   - **Antibiotic prophylaxis:** Educate patient about risk of overwhelming post-splenectomy infection (OPSI) and prophylactic antibiotic use during febrile illnesses or as indicated.\n   - **Patient education:** Emphasize prompt medical evaluation for febrile illnesses, trauma, or infections; carry documentation of asplenic status.\n   - **Follow-up:** Routine monitoring for late complications such as thrombocytosis and consider thromboprophylaxis if platelet counts elevated.\n\n5. **Prognosis Assessment:**\n   - Good prognosis with adequate post-splenectomy care.\n   - Increased lifelong risk of sepsis, especially from encapsulated bacteria; adherence to vaccinations and prophylactic guidelines markedly reduces this risk.\n   - No current complications noted; patient has recovered well from surgery.\n\n**Summary:** This patient is a young adult status-post emergent splenectomy for traumatic splenic rupture. He requires ongoing vigilance for infectious complications and preventive measures to optimize long-term outcomes.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"13-valent pneumococcal conjugate vaccine,\" which describes a vaccine intervention or preventive measure rather than a diagnosis. The AI-generated diagnosis is a detailed clinical diagnosis and management summary focused on post-splenectomy status following traumatic splenic rupture. While this clinical scenario justifies the indication for pneumococcal vaccination, it does not directly address or match the stated ground truth \"diagnosis,\" which is the vaccine itself.\n\nTherefore, the AI output is clinically accurate and relevant for a patient likely indicated for pneumococcal vaccination but does not align with or replicate the ground truth input that represents a vaccine entity rather than a diagnosis. This constitutes a wrong diagnostic direction relative to the ground truth label.\n\n3. Strengths of AI diagnosis:  \n- Provides an accurate, thorough clinical diagnosis and rationale.  \n- Comprehensive description of the traumatic event, clinical findings, and post-splenectomy status.  \n- Appropriate and detailed management recommendations including vaccination, antibiotic prophylaxis, and patient education.  \n- Good explanation of prognosis and long-term considerations.\n\n4. Weaknesses:  \n- Does not correspond to the ground truth diagnosis label, which is the vaccine itself.  \n- Interprets the input as a diagnosis rather than a preventive intervention or treatment.  \n- Fails to explicitly identify or comment on pneumococcal vaccination as the primary diagnosis/label given by ground truth (i.e., conflates diagnosis with preventive care).  \n\nIn summary, the AI diagnosis is clinically sound but inconsistent with the ground truth diagnosis as stated, resulting in a score of 2 for incorrect diagnostic direction.",
+  "token_usage": {
+    "hypothesis": 397,
+    "test_chooser": 768,
+    "final_diagnosis": 752,
+    "judge": 918,
+    "total": 2835
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 29-year-old man presents for post-discharge follow-up after a motor vehicle collision and emergency splenectomy.",
+          "The image is a CT scan of the abdomen.",
+          "The bowel loops show no signs of obstruction or abnormal dilation."
+        ],
+        "hypothesis_snippets": [
+          "- Post-splenectomy Sepsis",
+          "- Supporting Evidence: Recent splenectomy increases risk of severe infections with encapsulated organisms; patient is in early post-discharge period where immunocompromise is significant."
+        ],
+        "test_chooser_snippets": [
+          "Complete Blood Count (CBC) with Differential  \n**Rationale:**  \n- Essential for detecting leukocytosis or leukopenia suggestive of infection (post-splenectomy sepsis).",
+          "Blood Cultures (ideally multiple sets)  \n**Rationale:**  \n- Critical for detecting bacteremia/sepsis, especially from encapsulated organisms in splenectomized patients."
+        ],
+        "final_diagnosis_snippets": [
+          "Post-splenectomy status following traumatic splenic rupture secondary to motor vehicle collision.",
+          "- **History:** 29-year-old male involved in a high-impact motor vehicle collision; presented unconscious, hypotensive, and tachycardic consistent with hemorrhagic shock."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed:  \n- Current vital signs and physical examination findings (fever, stability, localized tenderness, signs of infection)  \n- Presence of symptoms such as fever, chills, shortness of breath, chest pain, leg pain/swelling  \n- Laboratory studies including CBC, inflammatory markers, blood cultures  \n- Imaging if indicated (e.g., chest X-ray, ultrasound Doppler of lower extremities, abdominal CT)  \n- Vaccination status post-splenectomy (pneumococcal, meningococcal, Hib)  \n- Antibiotic prophylaxis adherence and postoperative care details"
+        ],
+        "test_chooser_snippets": [
+          "If clinical signs/symptoms suggest respiratory involvement (e.g., shortness of breath, chest pain), chest imaging (e.g., chest X-ray or CT pulmonary angiogram) can be added subsequently."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 29-year-old man presents for post-discharge follow-up after a motor vehicle collision and emergency splenectomy.",
+    "full_case_details": "A 29-year-old man presents to the primary care clinic in June for post-discharge follow-up. The patient was recently admitted to the hospital after a motor vehicle collision. At that time he arrived at the emergency department unconscious, hypotensive, and tachycardic. The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and shape. There is no evidence of any abnormal masses or lesions within these organs. The abdominal aorta and inferior vena cava are also visible and appear to be of normal caliber. The bowel loops show no signs of obstruction or abnormal dilation. There is no free air or fluid in the peritoneal cavity. The vertebral column appears intact without any fractures or deformities.; he was taken to the operating room for emergency splenectomy. Since that time he has recovered well without complications. Prior to the accident, he was up-to-date on all of his vaccinations.",
+    "ground_truth": "13-valent pneumococcal conjugate vaccine"
+  }
+}

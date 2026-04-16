@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00266",
+  "timestamp": "2026-04-16T13:09:05.583368",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00266.json",
+  "ground_truth": "Cancel the surgery",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Peptic Ulcer Disease (PUD)**\n   - **Probability Estimate**: 40%\n   - **Supporting Evidence**: The patient has a history of episodic abdominal pain that is relieved by antacids, which suggests peptic ulcers. The acute exacerbation of severe abdominal pain and vomiting could coincide with ulcer complications (e.g., perforation or bleeding).\n\n2. **Acute Cholecystitis**\n   - **Probability Estimate**: 30%\n   - **Supporting Evidence**: The patient’s age, sex, and acute severe abdominal pain (potentially postprandial) are risk factors. Nausea and vomiting are also common presenting symptoms of gallbladder inflammation, and abdominal pain in this condition can be severe and localized.\n\n3. **Pancreatitis**\n   - **Probability Estimate**: 20%\n   - **Supporting Evidence**: Severe abdominal pain and vomiting could indicate pancreatitis, especially with potential risk factors (e.g., alcohol use or gallstones). Pain is typically epigastric and can radiate to the back, which might align with the patient’s symptoms.\n\n### Key Information Needed for Further Evaluation\n- **Physical Examination**: Assess for tenderness, guarding, or peritoneal signs, and evaluate for Murphy’s sign.\n- **Imaging Studies**: An abdominal ultrasound or CT scan to assess for gallstones, pancreatitis, or complications of peptic ulcers.\n- **Laboratory Tests**: Complete blood count (CBC) to look for leukocytosis, liver function tests, amylase, and lipase levels to assess for pancreatitis, and potential serologies for H. pylori if PUD is suspected.\n- **Medical History**: Details on the patient’s dietary habits, history of NSAID use, history of gallstones, and previous episodes and treatments for abdominal pain.",
+  "test_chooser_result": "In evaluating this case of a 63-year-old woman with severe abdominal pain and vomiting, the following diagnostic tests should be prioritized based on the differential diagnosis and the need for rapid, effective decision-making.\n\n### Recommended Diagnostic Tests\n\n1. **Abdominal Ultrasound**\n   - **Rationale**: Abdominal ultrasound is a non-invasive and cost-effective imaging study that can quickly assess for gallstones and evaluate for acute cholecystitis. It is particularly useful given the patient's symptoms and age, as it can help visualize the gallbladder and surrounding structures, significantly impacting the management if gallbladder inflammation is found.\n   - **Priority Ranking**: 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale**: A CBC is essential for assessing the patient's overall health, looking for signs of leukocytosis which can indicate an inflammatory process such as acute cholecystitis, pancreatitis, or perforation of a peptic ulcer. A drop in hemoglobin could suggest bleeding, while elevated white blood cell counts could suggest infection or inflammation.\n   - **Priority Ranking**: 2\n\n3. **Serum Amylase and Lipase**\n   - **Rationale**: Measuring amylase and lipase levels will help evaluate for pancreatitis, especially if the abdominal pain is epigastric and radiating. Elevated levels would provide strong evidence for acute pancreatitis, aiding in timely management decisions. Given the risk factors and the acute presentation, it is vital to rule out or confirm this diagnosis.\n   - **Priority Ranking**: 3\n\n### Summary of Recommendations\n\n| **Diagnostic Test**        | **Rationale**                                   | **Priority** |\n|----------------------------|-------------------------------------------------|--------------|\n| Abdominal Ultrasound       | Assess for gallstones and acute cholecystitis  | 1            |\n| Complete Blood Count (CBC) | Identify infection/inflammation & blood loss    | 2            |\n| Serum Amylase and Lipase   | Assess for pancreatitis                         | 3            |\n\nBy prioritizing these tests, we can effectively narrow down the differential diagnosis, facilitate a diagnosis, and initiate appropriate treatment for this patient. The ultrasound leads the approach due to its ability to provide immediate imaging insight, which is crucial in managing acute abdominal conditions, followed by CBC and specific enzyme tests to guide further treatment choices.",
+  "final_diagnosis": "**1. Final Diagnosis:**\nAcute abdomen likely due to perforated viscus, possibly a perforated peptic ulcer.\n\n**2. Diagnostic Basis:**\n- **History:** The patient has a history of episodic abdominal pain relieved by antacids, which is consistent with peptic ulcer disease. The acute onset of severe abdominal pain and vomiting suggests a complication, such as perforation.\n- **Physical Exam:** The patient exhibits signs of rigidity, diffuse tenderness, guarding, and rebound tenderness—all indicative of peritoneal irritation, suggestive of an acute inflammatory process.\n- **Investigations:** The CT scan shows no obstruction or abnormal dilation of the bowel and no free air or fluid, which can complicate the diagnosis. However, the clinical picture of severe abdominal pain with abdominal exam findings suggests a high likelihood of perforation despite negative imaging.\n\n**3. Disease Staging/Severity:**\nGiven the acute presentation with signs of peritonitis and the high likelihood of perforation, this is classified as a surgical emergency. The absence of free air on a CT scan does not rule out perforation, especially in cases such as a contained perforation or a perforated ulcer that has sealed off.\n\n**4. Treatment Recommendations:**\n- **Emergency Surgery:** An exploratory laparotomy is recommended to identify and manage the source of the pain, which is heavily suspected to be due to a perforated viscus (such as a perforated ulcer). Management may involve resection of the involved segment and/or repair of the perforation.\n- **Supportive Care:** Ongoing fluid resuscitation, electrolyte management, and preparation for possible intensive care post-operatively.\n- **Pre/post-operative Care:** Administer antibiotics and maintain NPO status.\n\n**5. Prognosis Assessment:**\nThe prognosis depends on the time to surgical intervention. Prompt surgery in cases of perforated viscus correlates with significantly better outcomes. If the patient persists in declining surgery, she faces a high risk of peritonitis, sepsis, and potentially life-threatening complications within a very short timeframe. Without surgical intervention, the prognosis is poor. However, with timely intervention, the prognosis can be substantially improved, although there still remains a risk of complications related to surgery and underlying disease.",
+  "judge_evaluation": "1. **Score:** 2\n\n2. **Justification:**\n   The AI-generated diagnosis presents a significant concern: it suggests an immediate surgical intervention for a suspected perforated viscus, which contradicts the \"Ground Truth Diagnosis\" of canceling the surgery. While the clinical indicators of potential perforation (history suggestive of peptic ulcer disease, signs of peritoneal irritation, and acute abdominal pain) are appropriately highlighted, the recommendation for emergency surgery is fundamentally at odds with the directive to cancel the surgery. \n\n3. **Strengths of AI Diagnosis:**\n   - **Thorough Clinical Assessment:** The AI provides a detailed evaluation of the patient's history, physical exam findings, and imaging results, showing a strong grasp of clinical signs indicating a potential surgical emergency.\n   - **Recognition of Signs of Peritonitis:** The identification of rigidity, tenderness, and rebound tenderness is appropriate, reinforcing the potential gravity of the situation.\n   - **Acknowledgment of the Possible Diagnostic Challenge:** The AI acknowledges that CT findings can sometimes point towards a perforation even in the absence of free air, reflecting an understanding of the complexities in diagnosing abdominal conditions.\n\n4. **Weaknesses:**\n   - **Incompatibility with Ground Truth Diagnosis:** The most critical flaw is the recommendation for surgery when the directive is to cancel the surgery. This indicates a misunderstanding or misinterpretation of the clinical situation based on the available data.\n   - **Potential Overestimation of Urgency:** While the clinical picture does suggest severe issues, the AI could have considered alternative diagnoses or treatments that align with a non-surgical management plan, particularly if the directive is to avoid surgery.\n   - **Insufficient Exploration of Conservative Management Options:** The focus on surgical intervention neglected to explore non-invasive treatments or further diagnostic evaluations that could be performed prior to making a definitive decision about surgery.",
+  "token_usage": {
+    "hypothesis": 495,
+    "test_chooser": 973,
+    "final_diagnosis": 895,
+    "judge": 945,
+    "total": 3308
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The rectal examination shows a collapsed rectum.",
+          "Infusion of 0.9% saline is begun, and The image is a CT scan of the abdomen.",
+          "The abdominal aorta and inferior vena cava are clearly seen without any signs of aneurysm or dissection."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence**: The patient’s age, sex, and acute severe abdominal pain (potentially postprandial) are risk factors.",
+          "- **Supporting Evidence**: Severe abdominal pain and vomiting could indicate pancreatitis, especially with potential risk factors (e.g., alcohol use or gallstones)."
+        ],
+        "test_chooser_snippets": [
+          "In evaluating this case of a 63-year-old woman with severe abdominal pain and vomiting, the following diagnostic tests should be prioritized based on the differential diagnosis and the need for rapid, effective decision-making.",
+          "- **Rationale**: Abdominal ultrasound is a non-invasive and cost-effective imaging study that can quickly assess for gallstones and evaluate for acute cholecystitis."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** The CT scan shows no obstruction or abnormal dilation of the bowel and no free air or fluid, which can complicate the diagnosis.",
+          "However, the clinical picture of severe abdominal pain with abdominal exam findings suggests a high likelihood of perforation despite negative imaging."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 63-year-old woman presents with severe abdominal pain and vomiting for 3 hours, with a history of episodic abdominal pain relieved by antacids.",
+    "full_case_details": "A 63-year-old woman is brought to the emergency department because of severe abdominal pain and vomiting for the past 3 hours. She reports previous episodes of abdominal pain that lasted for 10–15 minutes and resolved with antacids. She lives with her daughter and grandchildren. She divorced her husband last year. She is alert and oriented. Her temperature is 37.3°C (99.1°F), the pulse is 134/min, and the blood pressure is 90/70 mm Hg. The abdomen is rigid and diffusely tender. Guarding and rebound tenderness is present. The rectal examination shows a collapsed rectum. Infusion of 0.9% saline is begun, and The image is a CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and density. No abnormal masses or lesions are visible within these organs. The abdominal aorta and inferior vena cava are clearly seen without any signs of aneurysm or dissection. The bowel loops do not show any signs of obstruction or abnormal dilation. There is no evidence of free air or fluid in the peritoneal cavity. The vertebral column appears intact with no fractures or deformities.. The surgeon discusses with the patient the need for emergent exploratory laparotomy and she agrees to the surgery. Written informed consent is obtained. While in the holding area awaiting emergent transport to the operating room, she calls for the surgeon and informs him that she no longer wants the surgery. He explains to her the risks of not performing the surgery and she indicates that she understands, but is adamant about not proceeding with surgery.",
+    "ground_truth": "Cancel the surgery"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "case_id": "medqa_case_00107",
+  "timestamp": "2026-04-16T12:55:58.587164",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00107.json",
+  "ground_truth": "Strictureplasty",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Intestinal Obstruction**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** The patient's history of Crohn disease and previous bowel resection increases the likelihood of adhesive disease or strictures causing obstruction. The presence of bilious vomiting and cramping abdominal pain suggests a significant blockage.\n\n2. **Crohn Disease Exacerbation**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The patient has a known history of Crohn disease, which can cause gastrointestinal symptoms including abdominal pain and vomiting due to inflammation, strictures, or complications such as obstruction.\n\n3. **Bowel Ischemia**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** In the context of a patient with a history of bowel resection, the risk of vascular complications resulting in bowel ischemia could be higher. Symptoms of bilious vomiting and abdominal pain can also present with this condition.\n\n### Key Information Needed for Further Evaluation\n- **Imaging Studies:** An abdominal X-ray or CT scan to assess for signs of obstruction, inflammation, or ischemia.\n- **Laboratory Tests:** Complete blood count (CBC) to check for leukocytosis indicating inflammation or infection, and electrolytes to assess for dehydration and electrolyte imbalances due to vomiting.\n- **Physical Examination:** A thorough examination focusing on abdominal tenderness, distension, or signs of peritonitis which may indicate complications requiring surgical intervention.",
+  "test_chooser_result": "Based on the case information provided and the differential diagnosis, the following are the 2-3 most valuable diagnostic tests recommended for this patient:\n\n### Recommended Diagnostic Tests\n\n1. **Abdominal CT Scan (with contrast if no contraindications)**\n   - **Rationale:** A CT scan is the most sensitive and specific imaging modality for evaluating gastrointestinal pathology, including intestinal obstruction, Crohn disease exacerbation, and bowel ischemia. It allows for visualization of the intestines, detection of any obstruction, and assessment of any structural changes such as strictures or inflammation characteristic of Crohn disease. Additionally, it can help identify vascular compromise associated with bowel ischemia.\n   - **Priority Ranking:** 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC is a fundamental laboratory test that helps evaluate the overall health of the patient. It can provide insight into the presence of infection or inflammation via elevated white blood cell counts (leukocytosis). It also assesses hemoglobin levels, which are crucial in case of possible hemorrhage or dehydration due to vomiting. This test is quick, cost-effective, and often performed as part of the initial workup for patients with abdominal symptoms.\n   - **Priority Ranking:** 2\n\n3. **Electrolytes Panel**\n   - **Rationale:** Given the patient's symptoms of bilious vomiting, it is crucial to assess for dehydration and electrolyte imbalances that may have resulted from vomiting. An electrolyte panel can identify abnormalities such as hyponatremia, hypokalemia, or metabolic alkalosis that may require treatment. It is a relatively low-cost test that provides important information for managing the patient’s overall condition.\n   - **Priority Ranking:** 3\n\n### Summary\n1. **Abdominal CT Scan** (Priority 1): Best imaging for identifying obstruction, inflammation, or ischemia.\n2. **Complete Blood Count (CBC)** (Priority 2): Assess for infection/inflammation and overall health status.\n3. **Electrolytes Panel** (Priority 3): Screen for dehydration and electrolyte imbalances.\n\nThese tests, in this order of priority, will provide a comprehensive evaluation necessary for making an accurate diagnosis and guiding further management for this patient.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   The patient has small bowel obstruction due to strictures, likely related to his history of Crohn’s disease.\n\n2. **Diagnostic Basis:**\n   - **History:** The patient’s history includes Crohn's disease and neonatal bowel resection. He presents with recurrent bilious vomiting, cramping abdominal pain, and has not had a bowel movement or passed flatus for one day, indicating possible bowel obstruction.\n   - **Physical Exam:** Examination reveals abdominal distension, tenderness in the periumbilical area and right lower quadrant, and signs suggestive of bowel obstruction (e.g., bilateral tympanitic abdomen).\n   - **Investigations:** The coronal CT scan of the abdomen shows multiple dilated loops of small bowel with air-fluid levels and a collapsed large intestine, indicating obstruction. The absence of free air or significant fluid collections rules out perforation or peritonitis. The findings of two strictures visible during the laparotomy provide direct evidence of the obstructive lesions.\n\n3. **Disease Staging/Severity:**\n   - This patient’s Crohn’s disease likely involves moderate to severe small bowel involvement, as demonstrated by strictures leading to obstruction and requiring surgical intervention. There is no history of acute exacerbation or severe complications like abscess or fistulae at this time.\n\n4. **Treatment Recommendations:**\n   - Following surgical intervention, the patient should be managed by addressing the strictures through resection or strictureplasty, depending on the granulation tissue and state of the bowel. Postoperative care should include:\n     - Nutritional support (possibly enteral feeding or TPN, depending on the extent of resection)\n     - Monitoring for complications such as infection or anastomotic leakage\n     - Considering the use of immunosuppressive therapy (e.g., azathioprine or biologics) for long-term management of Crohn’s disease to help reduce recurrence of strictures.\n\n5. **Prognosis Assessment:**\n   - The prognosis for this patient following surgical intervention is typically good, especially if strictures are managed effectively. Recurrence of strictures in Crohn's disease is common, so long-term follow-up and monitoring are warranted. Regular assessments and adjustments in therapy may optimize management and minimize flare-ups or complications associated with Crohn’s disease.",
+  "judge_evaluation": "1. **Score:** 4\n\n2. **Justification:**\n   The AI-generated diagnosis correctly identifies the condition as a small bowel obstruction due to strictures related to the patient's history of Crohn’s disease. The diagnostic basis includes pertinent history, physical examination findings, and imaging results that support the diagnosis. Strictureplasty is a common and appropriate surgical intervention for bowel strictures in patients with Crohn’s disease, and the recommended management post-surgery reflects standard clinical practice. However, the AI diagnosis could be improved by explicitly stating strictureplasty as the chosen management instead of merely noting it as an option among other surgical interventions.\n\n3. **Strengths of AI Diagnosis:**\n   - Comprehensive assessment of patient history and physical exam findings outlines crucial elements leading to the diagnosis.\n   - The diagnostic imaging results and their interpretation are accurately described, supporting a clear understanding of the bowel obstruction.\n   - Recommendations for management are appropriate and acknowledge the complexities of Crohn's disease and its potential complications.\n\n4. **Weaknesses (if any):**\n   - The AI diagnosis lacks specificity by mentioning stricture resection or strictureplasty as alternatives without prioritizing strictureplasty as the preferred approach given the nature of the strictures and the typical management for Crohn’s related strictures.\n   - There could be a more explicit discussion surrounding the long-term management of Crohn’s disease beyond just addressing the acute obstruction, including a clearer plan for surveillance of recurrent strictures post-operatively.",
+  "token_usage": {
+    "hypothesis": 409,
+    "test_chooser": 856,
+    "final_diagnosis": 950,
+    "judge": 894,
+    "total": 3109
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 32-year-old man with a history of Crohn disease and neonatal bowel resection presents with 1 day of recurrent bilious vomiting and cramping abdominal pain.",
+          "He underwent a partial small bowel resection for midgut volvulus at birth.",
+          "Rectal examination is unremarkable."
+        ],
+        "hypothesis_snippets": [
+          "**Intestinal Obstruction**",
+          "- **Supporting Evidence:** The patient's history of Crohn disease and previous bowel resection increases the likelihood of adhesive disease or strictures causing obstruction."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal CT Scan (with contrast if no contraindications)**",
+          "- **Rationale:** A CT scan is the most sensitive and specific imaging modality for evaluating gastrointestinal pathology, including intestinal obstruction, Crohn disease exacerbation, and bowel ischemia."
+        ],
+        "final_diagnosis_snippets": [
+          "The patient has small bowel obstruction due to strictures, likely related to his history of Crohn’s disease.",
+          "- **History:** The patient’s history includes Crohn's disease and neonatal bowel resection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "### Key Information Needed for Further Evaluation\n- **Imaging Studies:** An abdominal X-ray or CT scan to assess for signs of obstruction, inflammation, or ischemia."
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old man with a history of Crohn disease and neonatal bowel resection presents with 1 day of recurrent bilious vomiting and cramping abdominal pain.",
+    "full_case_details": "A 32-year-old man comes to the emergency department because of recurrent episodes of vomiting for 1 day. He has had over 15 episodes of bilious vomiting. During this period he has had cramping abdominal pain but has not had a bowel movement or passed flatus. He does not have fever or diarrhea. He was diagnosed with Crohn disease at the age of 28 years which has been well controlled with oral mesalamine. He underwent a partial small bowel resection for midgut volvulus at birth. His other medications include vitamin B12, folic acid, loperamide, ferrous sulfate, and vitamin D3. He appears uncomfortable and his lips are parched. His temperature is 37.1°C (99.3°F), pulse is 103/min, and blood pressure is 104/70 mm Hg. The abdomen is distended, tympanitic, and tender to palpation over the periumbilical area and the right lower quadrant. Rectal examination is unremarkable. The image is a coronal CT scan of the abdomen. The liver, spleen, and kidneys appear normal in size and density. There are multiple dilated loops of small bowel with air-fluid levels, suggesting possible obstruction or ileus. The large intestine appears collapsed. No free air or fluid collections are seen within the peritoneal cavity. The abdominal aorta and inferior vena cava are patent without any evidence of aneurysm or thrombosis.. After 24 hours of conservative management with IV fluid resuscitation, nasogastric bowel decompression, promethazine, and analgesia, his condition does not improve and a laparotomy is scheduled. During the laparotomy, two discrete strictures are noted in the mid-ileum, around 20 cm apart.",
+    "ground_truth": "Strictureplasty"
+  }
+}

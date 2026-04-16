@@ -1,0 +1,84 @@
+{
+  "case_id": "medqa_case_00064",
+  "timestamp": "2026-04-16T15:55:05.170161",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00064.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Penicillin G",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n- Pulmonary Tuberculosis (TB)  \n  - Probability: 40%  \n  - Supporting Evidence: Chronic cough with hemoptysis, weight loss, anorexia, and yellow granules in sputum suggestive of caseous material; common in elderly patients.\n\n- Lung Cancer (especially squamous cell carcinoma)  \n  - Probability: 35%  \n  - Supporting Evidence: Age >65, weight loss, hemoptysis; productive cough with blood-tinged sputum; malignancy can cause necrotic sputum resembling granules.\n\n- Chronic Pulmonary Actinomycosis  \n  - Probability: 15%  \n  - Supporting Evidence: Yellow granules (sulfur granules) in sputum, chronic symptoms including weight loss and productive cough; less common but characteristic.\n\n2. Key Information Needed for Further Evaluation:  \n- Detailed smoking and exposure history  \n- Chest imaging (X-ray and CT scan) to identify masses, cavitary lesions, or infiltrates  \n- Sputum analysis: acid-fast bacilli stain and culture, cytology, gram stain and culture including anaerobic cultures  \n- Bronchoscopy with biopsy if indicated  \n- Laboratory tests: CBC, inflammatory markers, and tuberculosis-specific tests (e.g., Quantiferon-TB, tuberculin skin test)",
+  "test_chooser_result": "1. Most Valuable Diagnostic Tests:\n\na) Sputum Acid-Fast Bacilli (AFB) Stain and Culture  \nb) Chest Imaging (Chest X-Ray followed by CT scan if indicated)  \nc) Sputum Cytology and Culture (including anaerobic cultures)\n\n2. Rationale:\n\na) Sputum AFB Stain and Culture:  \n- To confirm or exclude pulmonary tuberculosis, which is the highest-probability diagnosis (40%). AFB stain provides rapid preliminary evidence; culture is the gold standard.  \n- Cost-effective initial test to guide therapy and infection control measures.\n\nb) Chest Imaging:  \n- Chest X-ray is the first line to detect mass lesions, cavitary lesions, or infiltration, which can differentiate between TB, lung cancer, and actinomycosis.  \n- CT scan provides detailed visualization if abnormalities are found or suspicion remains high, assisting in biopsy planning.\n\nc) Sputum Cytology and Culture (including anaerobic cultures):  \n- Cytology assists in detecting malignant cells (lung cancer suspicion 35%).  \n- Anaerobic cultures and Gram stain can identify actinomycosis or other bacterial causes, given presence of sulfur granules and chronic symptoms.\n\n3. Priority Ranking:\n\n1) Sputum AFB Stain and Culture  \n2) Chest X-Ray (then CT if indicated)  \n3) Sputum Cytology and Culture (including anaerobic cultures)\n\nThis sequence balances diagnostic yield, cost-effectiveness, and timely diagnosis, prioritizing ruling out tuberculosis and malignancy, while considering actinomycosis.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Pulmonary Actinomycosis presenting as a cavitary lesion in the right upper lobe.\n\n2. **Diagnostic Basis:**\n\n   **History:**\n   - The patient has a 3-month history of anorexia, weight loss, and productive cough with blood-tinged sputum containing yellow granules.\n   - Previous history of gingivitis (4 months ago), suggesting a mucosal breach and possible source of Actinomyces infection.\n   - Long-standing tobacco use (40 pack-years), which increases susceptibility to pulmonary infections.\n\n   **Physical Examination:**\n   - Presence of crackles over the right upper lung field, correlating with the site of pathology.\n\n   **Investigations:**\n   - Chest X-ray showing a well-defined round opacity with central lucency in the right upper lobe, consistent with a cavitary lesion.\n   - Biopsy photomicrograph showing sulfur granules and filamentous branching Gram-positive bacteria characteristic of Actinomyces species.\n   - The presence of yellow granules in the sputum is pathognomonic for actinomycosis.\n   \n   The combination of clinical features, radiographic findings, and histopathological evidence confirms pulmonary actinomycosis.\n\n3. **Disease Staging/Severity:**\n   - Pulmonary actinomycosis is typically classified by extent rather than formal staging.\n   - This is a localized pulmonary infection with a single cavitary lesion and no evidence of dissemination or extensive lung involvement.\n   - There is no evidence of pleural involvement or mediastinal spread.\n\n4. **Treatment Recommendations:**\n   - Prolonged antibiotic therapy is the mainstay:\n     - High-dose intravenous penicillin G for 2-6 weeks (typically 18-24 million units/day divided every 4-6 hours).\n     - Followed by oral amoxicillin or penicillin V for 6-12 months due to the slow response and risk of relapse.\n   - Alternative agents for penicillin-allergic patients include doxycycline or erythromycin.\n   - Surgical intervention may be required if there is persistent abscess formation, failure to respond to antibiotics, or extensive tissue destruction.\n   - Supportive care, smoking cessation counseling, and management of nutritional status are also important.\n\n5. **Prognosis Assessment:**\n   - With appropriate and timely antibiotic therapy, pulmonary actinomycosis has an excellent prognosis.\n   - Delay in diagnosis/treatment can lead to complications such as extensive fibrosis, chest wall involvement, or dissemination.\n   - Early recognition and prolonged therapy minimize relapse risk.\n   - Given the localized disease and absence of significant comorbidities beyond smoking history, the patient’s prognosis is favorable with adequate treatment.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies pulmonary actinomycosis as the final diagnosis based on the clinical presentation, radiographic findings, and histopathological evidence, which aligns well with the known characteristics of the disease. The detailed history including gingivitis as a possible source of infection, the presence of sulfur granules in sputum and biopsy, and the cavitary lesion in the right upper lobe are all pathognomonic features supporting the diagnosis. Treatment recommendations correctly emphasize prolonged high-dose intravenous penicillin G followed by oral therapy, consistent with standard guidelines. The prognosis assessment and considerations for severity and staging are appropriate and comprehensive.\n\n3. Strengths of AI diagnosis:  \n- Thorough integration of clinical, radiological, and histopathological data.  \n- Accurate identification of key diagnostic features (sulfur granules, branching Gram-positive bacteria).  \n- Appropriate and detailed treatment plan emphasizing prolonged penicillin G therapy.  \n- Consideration of alternative antibiotics for penicillin allergy.  \n- Inclusion of supportive measures and prognosis assessment that reflect clinical reality.\n\n4. Weaknesses (if any):  \n- No significant weaknesses noted. The AI diagnosis is precise, evidence-based, and comprehensive.",
+  "token_usage": {
+    "hypothesis": 389,
+    "test_chooser": 707,
+    "final_diagnosis": 855,
+    "judge": 925,
+    "total": 2876
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 68-year-old man with a 3-month history of anorexia, weight loss, and cough productive of blood-tinged sputum with yellow granules.",
+          "A 68-year-old man comes to the physician because of a 3-month history of anorexia, weight loss, and cough productive of blood-tinged sputum with yellow granules.",
+          "A photomicrograph of a biopsy specimen from the nodule obtained via CT-guided biopsy is shown."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Age >65, weight loss, hemoptysis; productive cough with blood-tinged sputum; malignancy can cause necrotic sputum resembling granules.",
+          "- Chronic Pulmonary Actinomycosis"
+        ],
+        "test_chooser_snippets": [
+          "a) Sputum Acid-Fast Bacilli (AFB) Stain and Culture  \nb) Chest Imaging (Chest X-Ray followed by CT scan if indicated)  \nc) Sputum Cytology and Culture (including anaerobic cultures)",
+          "- Cost-effective initial test to guide therapy and infection control measures."
+        ],
+        "final_diagnosis_snippets": [
+          "Pulmonary Actinomycosis presenting as a cavitary lesion in the right upper lobe.",
+          "- The patient has a 3-month history of anorexia, weight loss, and productive cough with blood-tinged sputum containing yellow granules."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:  \n- Detailed smoking and exposure history  \n- Chest imaging (X-ray and CT scan) to identify masses, cavitary lesions, or infiltrates  \n- Sputum analysis: acid-fast bacilli stain and culture, cytology, gram stain and culture including anaerobic cultures  \n- Bronchoscopy with biopsy if indicated  \n- Laboratory tests: CBC, inflammatory markers, and tuberculosis-specific tests (e.g., Quantiferon-TB, tuberculin skin test)"
+        ],
+        "test_chooser_snippets": [
+          "a) Sputum Acid-Fast Bacilli (AFB) Stain and Culture  \nb) Chest Imaging (Chest X-Ray followed by CT scan if indicated)  \nc) Sputum Cytology and Culture (including anaerobic cultures)",
+          "b) Chest Imaging:  \n- Chest X-ray is the first line to detect mass lesions, cavitary lesions, or infiltration, which can differentiate between TB, lung cancer, and actinomycosis."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray showing a well-defined round opacity with central lucency in the right upper lobe, consistent with a cavitary lesion.",
+          "The combination of clinical features, radiographic findings, and histopathological evidence confirms pulmonary actinomycosis."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 68-year-old man with a 3-month history of anorexia, weight loss, and cough productive of blood-tinged sputum with yellow granules.",
+    "full_case_details": "A 68-year-old man comes to the physician because of a 3-month history of anorexia, weight loss, and cough productive of blood-tinged sputum with yellow granules. Four months ago he was treated for gingivitis. He has smoked 1 pack of cigarettes daily for 40 years. Examination shows crackles over the right upper lung field. The image is a chest X-ray. There is a well-defined, round opacity in the right upper lung field measuring approximately 3 cm in diameter. The opacity has a central lucency, suggesting a cavitary lesion. The surrounding lung parenchyma appears clear without any signs of consolidation or infiltrates. The heart and mediastinum are normal in appearance. No pleural effusion or pneumothorax is observed.. A photomicrograph of a biopsy specimen from the nodule obtained via CT-guided biopsy is shown.",
+    "ground_truth": "Penicillin G"
+  }
+}

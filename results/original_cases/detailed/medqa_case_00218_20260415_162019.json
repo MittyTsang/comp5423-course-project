@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00218",
+  "timestamp": "2026-04-15T16:19:58.912788",
+  "source_case_file": "cases\\original_cases\\medqa_case_00218.json",
+  "ground_truth": "Epinephrine",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Gallstones (Cholelithiasis)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient's right-sided abdominal pain, which may be consistent with biliary colic, along with episodic nausea and vomiting, suggest a possible obstruction of the bile duct due to gallstones.\n\n2. **Appendicitis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Although typically presenting with right lower quadrant pain, the dull right-sided abdominal pain and associated nausea/vomiting could indicate atypical presentation of appendicitis, especially in male patients.\n\n3. **Peptic Ulcer Disease**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The chronicity of abdominal pain and episodic nausea/vomiting may point to a peptic ulcer, particularly if there are risk factors such as NSAID use or history of H. pylori infection.\n\n### Key Information Needed for Further Evaluation\n- Detailed history of pain characteristics (onset, duration, exacerbating/relieving factors)\n- Associated symptoms (fever, changes in bowel habits, weight loss)\n- Past medical and surgical history (gallbladder disease, prior abdominal surgeries)\n- Medication history (NSAIDs, anticoagulants)\n- Dietary habits (fatty meals correlation with symptoms)\n- Laboratory tests (CBC, liver function tests, amylase/lipase)\n- Imaging studies (ultrasound, CT abdomen) to visualize potential biliary or appendiceal pathology.",
+  "test_chooser_result": "Based on the case information provided and the differential diagnosis list, here are the recommendations for the most valuable diagnostic tests:\n\n### Recommended Diagnostic Tests\n\n1. **Abdominal Ultrasound**\n   - **Rationale:** This is a non-invasive, cost-effective first-line imaging study for evaluating gallstones and assessing the biliary tree. Ultrasound can help visualize gallstones, potential inflammation of the gallbladder (cholecystitis), and any biliary obstruction. Given the high probability of gallstones (40%) and their commonality in patients with similar symptoms, this test is essential.\n   - **Priority Ranking:** 1\n\n2. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC can provide valuable information about the patient's overall health and help identify any signs of infection (e.g., leukocytosis) or anemia (which could suggest a bleeding ulcer). This test will aid in assessing the likelihood of appendicitis or peptic ulcer disease, giving further insight into the patient's condition.\n   - **Priority Ranking:** 2\n\n3. **Liver Function Tests (LFTs)**\n   - **Rationale:** Given the right-sided abdominal pain and the possibility of biliary involvement, LFTs help assess liver health and detect any abnormalities in liver enzymes that may suggest cholestasis or liver dysfunction related to gallstones. Elevated liver enzymes can indicate biliary obstruction or complications stemming from gallstones.\n   - **Priority Ranking:** 3\n\n### Summary of Rationale and Cost-Effectiveness\n- **Abdominal Ultrasound** is the most useful initial imaging test due to its effectiveness in diagnosing gallstones and gallbladder disease, as well as being non-invasive and relatively low-cost.\n- **CBC** provides critical information regarding systemic signs of infection or anemia and is a standard, low-cost test in the evaluation of abdominal pain.\n- **Liver Function Tests** are reasonably priced and provide essential information regarding the patient's hepatic status, which is pertinent given the suspected biliary issues.\n\nBy prioritizing these tests, we can efficiently narrow down the differential diagnosis while considering cost-effectiveness and the clinical urgency of identifying the underlying cause of the patient's symptoms.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Hydatid cyst of the liver (Echinococcosis).\n\n2. **Diagnostic Basis:**\n   - **History:** The patient has a 4-month history of dull right-sided abdominal pain, episodic nausea, and vomiting. The presence of a pet dog for 8 years raises suspicion for parasitic infection, specifically echinococcosis.\n   - **Physical Exam:** The abdominal examination reveals a nontender mass below the right costal margin that moves with respiration, suggestive of a liver lesion.\n   - **Laboratory Studies:** Hematological parameters are generally normal, but the elevated eosinophil count (8%) may indicate a parasitic infection.\n   - **Imaging:** Ultrasound shows a focal hypoechoic cyst in the liver measuring 7 cm. An ELISA confirms the diagnosis of hydatid disease, consistent with Echinococcus infection.\n\n3. **Disease Staging/Severity:**\n   - The disease can be classified based on the size of the cyst and potential complications. In this case, the presence of a large 7 cm cyst suggests a significant burden of disease. The acute respiratory distress and hypotension during the procedure indicate potential complications such as cyst rupture or anaphylactic reaction to cyst contents.\n\n4. **Treatment Recommendations:**\n   - Immediate management of acute respiratory distress and hypotension is critical. This includes:\n     - Administering supplemental oxygen and ensuring airway protection.\n     - Fluid resuscitation to address hypotension.\n     - Consideration of epinephrine if anaphylaxis is suspected.\n   - Definitive treatment for the hydatid cyst includes:\n     - Surgical intervention (e.g., cystectomy or omentoplasty) to remove the cyst.\n     - Pre-operative treatment with albendazole may be considered to reduce the risk of complications.\n\n5. **Prognosis Assessment:**\n   - The prognosis depends on the size of the cyst, presence of complications (like rupture), and timely surgical intervention. If treated appropriately, the prognosis is generally favorable. However, delays in treatment or complications can lead to significant morbidity or mortality, particularly if anaphylaxis or severe respiratory compromise occurs. Early diagnosis and intervention are crucial for a better outcome.",
+  "judge_evaluation": "1. **Score:** 2\n\n2. **Justification:** The AI-generated diagnosis of hydatid cyst of the liver (echinococcosis) is incorrect in this context, where the ground truth diagnosis is epinephrine. The clinical scenario suggests an acute allergic reaction or anaphylaxis, likely triggered by exposure to a known allergen or a previous exposure to a substance, which would warrant the use of epinephrine for treatment. The symptoms of acute respiratory distress and hypotension are more indicative of an anaphylactic reaction rather than a parasitic infection like echinococcosis.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI provided a thorough diagnostic basis, including a detailed history, physical examination findings, laboratory studies, and imaging results.\n   - The consideration of potential complications from the cyst, such as rupture or anaphylaxis, demonstrates an understanding of the seriousness of the situation.\n\n4. **Weaknesses:**\n   - The core diagnosis is fundamentally flawed, as it does not align with the ground truth diagnosis of epinephrine, which is critical for managing anaphylaxis.\n   - The AI fails to recognize the acute presentation of respiratory distress and hypotension as signs of anaphylaxis, leading to an incorrect treatment recommendation.\n   - The focus on a parasitic infection detracts from addressing the immediate life-threatening condition that requires epinephrine administration.",
+  "token_usage": {
+    "hypothesis": 418,
+    "test_chooser": 855,
+    "final_diagnosis": 819,
+    "judge": 860,
+    "total": 2952
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "He is scheduled for CT-guided percutaneous drainage under general anesthesia with orotracheal intubation."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The patient's right-sided abdominal pain, which may be consistent with biliary colic, along with episodic nausea and vomiting, suggest a possible obstruction of the bile duct due to gallstones.",
+          "- **Supporting Evidence:** The chronicity of abdominal pain and episodic nausea/vomiting may point to a peptic ulcer, particularly if there are risk factors such as NSAID use or history of H."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** This is a non-invasive, cost-effective first-line imaging study for evaluating gallstones and assessing the biliary tree.",
+          "Ultrasound can help visualize gallstones, potential inflammation of the gallbladder (cholecystitis), and any biliary obstruction."
+        ],
+        "final_diagnosis_snippets": [
+          "The presence of a pet dog for 8 years raises suspicion for parasitic infection, specifically echinococcosis.",
+          "- **Laboratory Studies:** Hematological parameters are generally normal, but the elevated eosinophil count (8%) may indicate a parasitic infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 35-year-old man with a 4-month history of dull right-sided abdominal pain, episodic nausea, and vomiting.",
+    "full_case_details": "A 35-year-old man comes to the physician because of dull abdominal pain on his right side for 4 months. He also reports episodic nausea and vomiting during this period. He does not have fever, altered bowel habits, or weight loss. He has had a pet dog for 8 years. He appears healthy. Vital signs are within normal limits. Abdominal examination shows a nontender mass 3 cm below the right costal margin that moves with respiration. Laboratory studies show: Hemoglobin 14.6 g/dL, Leukocyte count 7200/mm3, Segmented neutrophils 58%, Eosinophils 8%, Lymphocytes 30%, Monocytes 4%. Ultrasound of the abdomen shows a focal hypoechoic cyst within the liver measuring 7 cm. An ELISA confirms the diagnosis. He is scheduled for CT-guided percutaneous drainage under general anesthesia with orotracheal intubation. Seven minutes into the procedure, the patient's oxygen saturation suddenly decreases from 95% to 64%. His heart rate is 136/min, and blood pressure is 86/58 mm Hg. Capnography cannot record an end tidal CO2 waveform. Breath sounds are absent bilaterally.",
+    "ground_truth": "Epinephrine"
+  }
+}

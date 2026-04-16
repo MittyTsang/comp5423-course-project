@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00290",
+  "timestamp": "2026-04-16T15:59:57.244896",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00290.json",
+  "model": "gpt-4.1",
+  "ground_truth": "針對銅綠假單胞菌感染，使用單一療法時氨基糖苷類藥物並非首選有效藥物",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n**1. 慢性阻塞性肺病 (Chronic Obstructive Pulmonary Disease, COPD)**\n   - Probability: 80%\n   - Supporting evidence: 68歲男性、有50年抽菸史、長期慢性咳嗽伴黃痰（符合慢性支氣管炎特徵）、運動性呼吸困難，且因嚴重惡化反覆住院。臨床典型。\n\n**2. 肺癌 (Lung Cancer)**\n   - Probability: 10%\n   - Supporting evidence: 年齡偏高且有長期抽菸史，慢性咳嗽且近期惡化或頻繁住院，這些徵象亦可見於肺癌，特別是若伴有感染和阻塞。\n\n**3. 支氣管擴張症 (Bronchiectasis)**\n   - Probability: 7%\n   - Supporting evidence: 長期有黃痰咳嗽，抽菸史易合併支氣管結構改變，病情反覆惡化住院亦相符，但臨床典型度較COPD及肺癌為低。\n\n---\n\n2. Key Information Needed for Further Evaluation\n\n- 詳細身體檢查結果（如胸部聽診有否哮鳴音/濕囉音）\n- 肺功能檢查（Spirometry，FEV1/FVC）\n- 胸部X光或電腦斷層（有無腫瘤、結構異常、感染、支氣管擴張）\n- 有無體重減輕、咳血、夜間盜汗等B症狀\n- 痰液檢驗（培養及細胞學檢查）\n- 近期感染史及治療反應\n\n請根據進一步檢查規劃後續處置。",
+  "test_chooser_result": "Dr. Test-Chooser’s Recommendations\n\n### 1. Top 2–3 Most Valuable Diagnostic Tests\n\n#### 1) 肺功能檢查 (Spirometry)\n- **Rationale:**  \n   - 必需檢查，用以明確診斷COPD，透過 FEV1/FVC < 0.7 為診斷標準，也能評估嚴重程度和後續治療方向。\n   - 能區分阻塞性（如COPD、支氣管擴張症）與限制性肺病，亦可初步排除部分非阻塞性疾病。\n- **Priority:** #1  \n- **成本效益:**  \n   - 費用低，操作簡單，診斷價值極高，是慢性呼吸困難評估第一線工具。\n\n---\n\n#### 2) 胸部X光 (Chest X-ray)\n- **Rationale:**  \n   - 便宜快速。初步篩查結構改變（例如肺氣腫變化、肺癌腫塊、支氣管擴張特徵、感染陰影）。\n   - 若疑難或懷疑腫瘤、支氣管擴張，日後可加做胸部CT（成本效益考量，初篩X光即可）。\n- **Priority:** #2  \n- **成本效益:**  \n   - 非侵入性，費用低，很多設施皆可執行，可輔助快速縮小診斷範圍。\n\n---\n\n#### 3) 痰液檢查（細菌培養＋細胞學檢查）\n- **Rationale:**  \n   - 本例有大量黃痰，近期反覆住院，常見細菌感染。痰液檢查可指導感染治療與分辨是單純COPD急性惡化或有潛在腫瘤（痰細胞學檢查）。\n- **Priority:** #3  \n- **成本效益:**  \n   - 執行容易且可提供感染與腫瘤資訊，對住院患者尤其重要。痰細胞學費用略高，但初步可與常規細菌培養並行，CP值佳。\n\n---\n\n### 2. 總結排序\n\n| 優先序 | 檢查              | 主要目標                        | 合理性 & 成本效益             |\n|--------|------------------|-------------------------------|------------------------------|\n| 1      | 肺功能檢查        | COPD診斷、分期、排除其他疾病      | 高，費用低                   |\n| 2      | 胸部X光           | 結構性異常（腫瘤、擴張、氣腫等）  | 高，費用低                   |\n| 3      | 痰液檢查          | 細菌感染、惡性腫瘤線索          | 中高，容易取得               |\n\n---\n\n### 3. 備註\n- 若胸部X光異常或高疑腫瘤、支氣管擴張等，之後可追加胸部CT（三順位替補）。\n- 若有其他不解釋之症狀如咳血、體重下降，再考慮進階影像及腫瘤相關標記、支氣管鏡檢查。\n\n---\n\n**結論：**  \n本案例的首要檢查依序為「肺功能檢查」>「胸部X光」>「痰液檢查」。這三項為初步評估慢性呼吸困難與反覆病情惡化患者最具成本效益且診斷價值最高的檢查。",
+  "final_diagnosis": "1. **Final Diagnosis:**\n- Chronic Obstructive Pulmonary Disease (COPD), Global Initiative for Chronic Obstructive Lung Disease (GOLD) stage IV (very severe), with acute exacerbation complicated by ventilator-associated pneumonia (VAP) due to **Pseudomonas aeruginosa**.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - 68-year-old male\n     - >50 years heavy smoking\n     - Chronic productive cough, yellow sputum x10 years\n     - Progressive exertional dyspnea x5 years\n     - Repeated admissions for acute respiratory failure, frequent bacterial pneumonia\n   - **Physical/Laboratory Findings:**\n     - Acute respiratory distress, required intubation and mechanical ventilation\n     - Arterial blood gas: Severe hypoxemia (PaO2 45 mmHg), hypercapnia (PaCO2 70 mmHg), tachypnea (RR 30/min)\n     - Fever and increased purulent sputum during hospitalization\n   - **Imaging:**\n     - CXR: Patchy opacities in right lower lung field suggestive of infection; no left-side consolidation, normal heart size\n   - **Microbiology:**\n     - Sputum culture: **Pseudomonas aeruginosa**\n   - Additional likely findings (not specified but inferred): FEV1 <30% predicted on previous spirometry, signs of chronic respiratory failure\n\n3. **Disease Staging/Severity:**\n   - **COPD:** GOLD IV (very severe)\n     - FEV1 <30% or <50% with chronic respiratory failure/hypercapnia (based on clinical picture)\n     - Frequent exacerbations/hospitalizations (≥2 per year or ≥1 leading to hospitalization)\n     - Chronic respiratory failure present (chronic hypoxemia and hypercapnia)\n   - **Current Episode:** Severe acute exacerbation, complicated by ventilator-associated pneumonia (VAP)\n\n4. **Treatment Recommendations (Brief):**\n   - **Airway and Ventilator Support:**\n     - Continue mechanical ventilation; consider weaning trials if possible\n     - Monitor and manage ventilator parameters to minimize barotrauma and assist CO2 clearance\n   - **Infection control:**\n     - Initiate or adjust antibiotics targeting *Pseudomonas* (e.g., antipseudomonal beta-lactams, fluoroquinolone, aminoglycoside based on sensitivity)\n   - **COPD Management:**\n     - Short-acting bronchodilators via nebulizer/inhaler\n     - Systemic corticosteroids (e.g., methylprednisolone, prednisolone)\n     - Pulmonary toilet (airway clearance measures)\n     - Oxygen therapy to keep SpO2 88-92%\n     - DVT and stress ulcer prophylaxis as indicated\n   - **Supportive Care:**\n     - Nutritional support\n     - Monitor and correct fluid/electrolyte balance\n     - Prevention of secondary complications (pressure sores, catheter-related infection)\n\n5. **Prognosis Assessment:**\n   - **Short-term:** High risk of mortality and morbidity owing to severe COPD, ventilator dependence, and VAP with *Pseudomonas* (an aggressive, antibiotic-resistant pathogen)\n   - **Long-term:** Poor, given very severe COPD, recurrent hospitalizations for respiratory failure, persistent smoking-related lung damage, and chronic respiratory insufficiency. Likelihood of weaning off the ventilator is low, and risk of recurrent infections and multisystem complications is high.\n   - **Advance Care Planning:** Family discussion regarding goals of care, resuscitation status, and potential transition to palliative/hospice care is recommended due to limited long-term survival and poor quality of life.",
+  "judge_evaluation": "1. **Score:** **4 – Mostly correct, minor details differ**\n\n2. **Justification:**  \nThe AI diagnosis is largely accurate and thorough. It correctly identifies the primary conditions—very severe COPD (GOLD IV), acute exacerbation, and ventilator-associated pneumonia (VAP) due to *Pseudomonas aeruginosa*. The diagnostic basis and staging are appropriate, reflecting both chronic disease and acute complications. However, the AI treatment recommendation briefly lists aminoglycosides (e.g., “aminoglycoside based on sensitivity”) as part of antipseudomonal therapy. According to the ground truth, aminoglycosides are not the preferred first-line monotherapy for *Pseudomonas* infections; they are usually used in combination due to suboptimal efficacy as monotherapy and nephrotoxicity. This deviation is minor and does not fundamentally misdirect diagnosis or management, but it reflects a factual inaccuracy regarding antibiotic selection.\n\n3. **Strengths of AI Diagnosis:**  \n- **Thorough and Accurate Clinical Reasoning:** Covers COPD history, symptoms, physical findings, imaging, microbiology, and correctly stages the disease.\n- **Comprehensive Management Plan:** Addresses respiratory support, infection control, COPD-specific interventions, and supportive care.\n- **Prognosis and Advance Care Discussion:** Highlights mortality risk, poor outcome, and need for palliative consideration.\n- **Appropriate Identification of Complications:** Recognizes VAP and its impact in the setting of severe COPD.\n\n4. **Weaknesses:**  \n- **Antibiotic Recommendation Detail:** Mentions aminoglycosides as potential monotherapy, which is not recommended for *Pseudomonas aeruginosa* infections; should emphasize antipseudomonal beta-lactams or combination therapy.\n- **Minor Omission of Treatment Nuance:** While sensitivity-based therapy is referenced, lacks explicit exclusion of aminoglycosides as monotherapy.\n- **Does Not Explicitly Reference Guidelines:** Would benefit from referencing specific guidelines or evidence-based standards for antimicrobial therapy.\n\n**Summary:**  \nThe AI-generated diagnosis is almost fully correct with minor, mostly treatment-related detail discrepancies. It warrants a score of **4** for precise diagnostic direction with slight inaccuracy regarding antimicrobial monotherapy for *Pseudomonas*.",
+  "token_usage": {
+    "hypothesis": 556,
+    "test_chooser": 1385,
+    "final_diagnosis": 1130,
+    "judge": 1387,
+    "total": 4458
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There are patchy opacities in the right lower lung field, which could be indicative of an infection or inflammation.",
+          "No abnormalities are observed in the bony structures of the thorax.，痰液培養為Pseudomonas aeruginosa。"
+        ],
+        "hypothesis_snippets": [
+          "慢性阻塞性肺病 (Chronic Obstructive Pulmonary Disease, COPD)**",
+          "支氣管擴張症 (Bronchiectasis)**"
+        ],
+        "test_chooser_snippets": [
+          "- 若疑難或懷疑腫瘤、支氣管擴張，日後可加做胸部CT（成本效益考量，初篩X光即可）。\n- **Priority:** #2  \n- **成本效益:**",
+          "備註\n- 若胸部X光異常或高疑腫瘤、支氣管擴張等，之後可追加胸部CT（三順位替補）。\n- 若有其他不解釋之症狀如咳血、體重下降，再考慮進階影像及腫瘤相關標記、支氣管鏡檢查。"
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:**\n- Chronic Obstructive Pulmonary Disease (COPD), Global Initiative for Chronic Obstructive Lung Disease (GOLD) stage IV (very severe), with acute exacerbation complicated by ventilator-associated pneumonia (VAP) due to **Pseudomonas aeruginosa**.",
+          "- Chronic productive cough, yellow sputum x10 years"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Rate = 30/min，病患被放置氣管內管後使用呼吸器（ventilator）來維持呼吸。住院後一星期病患出現發燒、黃痰增多，The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "#### 2) 胸部X光 (Chest X-ray)\n- **Rationale:**"
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "68歲男性，抽菸50年，慢性咳嗽黃痰10年，運動性呼吸困難5年，近期頻繁因嚴重呼吸困難住院。",
+    "full_case_details": "一位68歲男性病患抽菸50年，10年前開始咳嗽且有黃痰，5年前開始出現運動性呼吸困難，最近3年有6次因為嚴重呼吸困難住院治療，其中4次被診斷為細菌性肺炎。本次住院在急診動脈血呈現PaO2 = 45 mmHg，PaCO2 = 70 mmHg，Resp. Rate = 30/min，病患被放置氣管內管後使用呼吸器（ventilator）來維持呼吸。住院後一星期病患出現發燒、黃痰增多，The image is a chest X-ray. There are patchy opacities in the right lower lung field, which could be indicative of an infection or inflammation. The left lung appears clear. The heart size and shape appear normal. No abnormalities are observed in the bony structures of the thorax.，痰液培養為Pseudomonas aeruginosa。",
+    "ground_truth": "針對銅綠假單胞菌感染，使用單一療法時氨基糖苷類藥物並非首選有效藥物"
+  }
+}

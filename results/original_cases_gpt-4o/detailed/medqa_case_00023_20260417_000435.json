@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00023",
+  "timestamp": "2026-04-17T00:04:15.621067",
+  "source_case_file": "cases\\original_cases\\medqa_case_00023.json",
+  "model": "gpt-4o",
+  "ground_truth": "Analgesia with opioids and NSAIDs (Hydrocodone and indomethacin)",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Urolithiasis (Kidney Stone)**\n   - **Probability Estimate:** 70%\n   - **Supporting Evidence:** The sudden onset of severe, colicky right flank pain radiating to the groin is classic for kidney stones. Additionally, accompanying nausea is common due to visceral pain. The patient's age and gender also fit the common demographic for urolithiasis.\n\n2. **Acute Pyelonephritis**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Presents with flank pain, although typically less colicky and more constant. Nausea aligns with symptoms of systemic infection. Would expect fever and dysuria, which are not reported but would be relevant to consider.\n\n3. **Acute Appendicitis**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Appendicitis can cause referred flank pain, particularly if retrocecal. Nausea is common, but typically the pain migrates to the right lower quadrant. Pain radiating to the groin is less typical but should not be entirely excluded.\n\n**Key Information Needed for Further Evaluation:**\n\n- **Urinalysis:** To assess for hematuria, which suggests urolithiasis, and pyuria or bacteriuria, indicating infection.\n- **Imaging:** Non-contrast CT of the abdomen and pelvis to visualize stones or possible appendiceal inflammation.\n- **Vital Signs & Physical Exam Findings:** Evaluate for fever, abdominal tenderness, guarding, or rebound tenderness.\n- **History of Previous Episodes:** Confirm any history of kidney stones or recurrent UTIs.\n- **Pain Characteristics:** Nocturnal occurrence, changes with position or movement, and response to analgesics.",
+  "test_chooser_result": "Based on the case information provided, here is a recommendation for the most valuable diagnostic tests, including rationale and priority ranking:\n\n### Recommended Diagnostic Tests:\n\n1. **Non-Contrast CT of the Abdomen and Pelvis**\n   - **Rationale:** A non-contrast CT scan is the gold standard for diagnosing urolithiasis. It can quickly and efficiently identify the presence, size, and location of kidney stones. It may also provide visual evidence of acute appendiceal inflammation or other abdominal pathology.\n   - **Cost-Effectiveness:** Though higher in cost than basic tests, it provides definitive information quickly, can confirm urolithiasis, and effectively rule in or out appendicitis or pyelonephritis based on clinical presentation.\n   - **Priority Ranking:** **1**\n\n2. **Urinalysis**\n   - **Rationale:** Urinalysis is essential for detecting hematuria, a common finding in urolithiasis, and can also identify pyuria or bacteriuria, which would suggest an infection like pyelonephritis. Quick, inexpensive, and valuable in differentiating between stone and infection.\n   - **Cost-Effectiveness:** Very cost-effective with rapid results, making it a key initial diagnostic tool in evaluating urinary tract-related symptoms.\n   - **Priority Ranking:** **2**\n\n3. **Vital Signs & Detailed Physical Examination**\n   - **Rationale:** Vital signs, specifically checking for fever, can help differentiate between urolithiasis and pyelonephritis. A thorough physical exam, particularly abdominal palpation, can assess tenderness, guarding, or rebound which helps evaluate appendicitis likelihood.\n   - **Cost-Effectiveness:** Essential part of initial evaluation, low cost, and critical for guiding further diagnostics and management.\n   - **Priority Ranking:** **3**\n\n### Additional Considerations:\n- **History of Previous Episodes:** Gathering information about previous episodes of similar pain can be helpful, but given the acute presentation, it should follow the immediate diagnostic workup.\n  \nThe combination of these tests provides a comprehensive approach to addressing the most likely diagnoses while efficiently using resources.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Ureteral calculus (ureterolithiasis) with associated right-sided renal colic secondary to nephrolithiasis.\n\n2. **Diagnostic Basis:**\n   - **History:** The patient presents with acute-onset, severe colicky pain in the right flank radiating to the groin, which is typical of renal colic due to ureteral stones. He has associated nausea but denies fever, chills, dysuria, or hematuria, although nephrolithiasis has been previously diagnosed.\n   - **Physical Examination:** The patient exhibits severe right costovertebral angle tenderness and is constantly moving, which is characteristic of renal colic.\n   - **Investigations:** The urine dipstick test shows 2+ blood, indicating hematuria, a common finding in urolithiasis. The noncontrast CT scan is definitive, showing a 4-mm radiopaque stone at the right ureteropelvic junction and mild hydronephrosis, confirming obstruction and supporting the diagnosis.\n\n3. **Disease Staging/Severity:**\n   The presence of a 4-mm diameter stone with associated mild hydronephrosis indicates a small-to-moderate obstruction likely posing a risk of passing spontaneously. The symptoms are acute but currently manageable considering the mild hydronephrosis associated.\n\n4. **Treatment Recommendations:**\n   - **Pain Management:** Continue with appropriate analgesics, such as NSAIDs (e.g., ibuprofen or ketorolac), and consider stronger analgesics if necessary like opioids for severe pain management.\n   - **Hydration:** Maintain intravenous fluid therapy to help facilitate stone passage.\n   - **Antiemetics:** Continue with ondansetron to manage nausea.\n   - **Medical Expulsive Therapy:** Consider alpha-blockers (e.g., tamsulosin) to facilitate stone passage.\n   - **Follow-up:** Re-evaluation is necessary to ensure stone progression and prevent complications. If the stone does not pass or the patient experiences recurrent severe pain, infection, or deterioration, urological intervention may be required (e.g., ureteroscopy or lithotripsy).\n\n5. **Prognosis Assessment:**\n   The prognosis for a 4-mm ureteral stone is generally good, with a high likelihood of spontaneous passage, particularly with supportive medical therapy. While the current symptoms are severe, timely and appropriate management typically results in symptom resolution. Continuation of symptom control and observation should aid in monitoring for potential complications, such as infection or renal function compromise, which are considered uncommon with timely management.",
+  "judge_evaluation": "1. **Score**: 4 - Mostly correct, minor details differ\n\n2. **Justification**:  \n   The AI-generated diagnosis of ureteral calculus (ureterolithiasis) with right-sided renal colic is largely consistent with the clinical presentation and the provided investigative findings. The AI correctly identifies and interprets key clinical features associated with nephrolithiasis, such as acute colicky flank pain, hematuria, and CT findings indicative of a ureteral stone. \n\n   However, there is a slight divergence in emphasis. The Ground Truth Diagnosis focuses primarily on the analgesia provided, highlighting the treatment aspect rather than the underlying condition. This variance accounts for the minor discrepancy given more weight to the underlying condition rather than the treatment in the AI-generated diagnosis.\n\n3. **Strengths of AI diagnosis**:  \n   - **Accurate Symptom Analysis**: The AI did an exceptional job correlating the symptoms (right flank pain, nausea) with common presentations of ureteral stones.\n   - **Logical Diagnostic Path**: It utilized available investigative results (CT scan and urinalysis) to confirm the diagnosis of ureterolithiasis.\n   - **Comprehensive Management Plan**: Recommendations for pain management, hydration, and follow-up care were thorough and aligned with typical clinical guidelines.\n\n4. **Weaknesses**:  \n   - **Emphasis Adjustment**: The AI's diagnosis skews toward identifying and expounding upon the underlying etiology (ureteral calculus), whereas the Ground Truth points to the therapeutic aspect (analgesic management). While not incorrect, a balance that reflects both diagnostic and therapeutic considerations might align better with the Ground Truth. \n   - **Additional Context**: More explicit attention to the patient's previous history with nephrolithiasis and its impact on the current management could offer a fuller picture.\n  \nThis analysis captures the strengths of the AI's approach to diagnosis, while also recognizing the need to account for how diagnostic narratives interplay with treatment focus in medical documentation.",
+  "token_usage": {
+    "hypothesis": 467,
+    "test_chooser": 890,
+    "final_diagnosis": 915,
+    "judge": 1060,
+    "total": 3332
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A noncontrast CT of the abdomen and pelvis reveals a 4-mm-diameter radiopaque stone at the right ureteropelvic junction, several nonobstructing small-diameter stones in the left kidney, and mild hydronephrosis of the right kidney."
+        ],
+        "hypothesis_snippets": [
+          "Nausea aligns with symptoms of systemic infection.",
+          "Would expect fever and dysuria, which are not reported but would be relevant to consider."
+        ],
+        "test_chooser_snippets": [
+          "**Non-Contrast CT of the Abdomen and Pelvis**",
+          "- **Rationale:** A non-contrast CT scan is the gold standard for diagnosing urolithiasis."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Physical Examination:** The patient exhibits severe right costovertebral angle tenderness and is constantly moving, which is characteristic of renal colic.",
+          "The noncontrast CT scan is definitive, showing a 4-mm radiopaque stone at the right ureteropelvic junction and mild hydronephrosis, confirming obstruction and supporting the diagnosis."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [
+          "His past medical history is significant for asymptomatic nephrolithiasis, diagnosed 9 months ago on An upright abdominal radiograph showing asymptomatic nephrolithiasis, which has not yet been treated."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 35-year-old man presents with acute-onset, severe, colicky right flank pain radiating to the groin for 6 hours, associated with nausea.",
+    "full_case_details": "A 35-year-old man presents with acute-onset right flank pain. He says that his symptoms began suddenly 6 hours ago and have not improved. He describes the pain as severe, colicky, and ‘coming in waves’. It is localized to the right flank and radiates to the groin. He says he has associated nausea. He denies any fever, chills, dysuria, or hematuria. His past medical history is significant for asymptomatic nephrolithiasis, diagnosed 9 months ago on An upright abdominal radiograph showing asymptomatic nephrolithiasis, which has not yet been treated. The patient’s vital signs include: temperature 37.0°C (98.6°F), blood pressure 145/90 mm Hg, pulse 119/min, and respiratory rate 21/min. On physical examination, the patient is constantly moving and writhing with pain. There is severe right costovertebral angle tenderness. The remainder of the physical examination is unremarkable. A urine dipstick shows 2+ blood. A noncontrast CT of the abdomen and pelvis reveals a 4-mm-diameter radiopaque stone at the right ureteropelvic junction, several nonobstructing small-diameter stones in the left kidney, and mild hydronephrosis of the right kidney. Intravenous fluids are started and ondansetron is administered.",
+    "ground_truth": "Analgesia with opioids and NSAIDs (Hydrocodone and indomethacin)"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00296",
+  "timestamp": "2026-04-16T16:01:32.786086",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00296.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "立即評估麻醉風險，儘速安排手術進行骨折固定",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Proximal Tibiofibular Joint Dislocation  \n- Probability: 40%  \n- Supporting evidence: External rotation (外翻) of foot suggests lateral displacement; severe pain after trauma; common in high-energy impact to the knee/lower leg.\n\n2) Fibular Head Fracture  \n- Probability: 30%  \n- Supporting evidence: Direct trauma can cause fracture; severe localized pain and deformity; foot malposition due to ligamentous injury around fibular head.\n\n3) Ankle Ligamentous Injury with Associated Instability  \n- Probability: 20%  \n- Supporting evidence: Foot external rotation and severe pain may reflect ligament tears (e.g. lateral ankle ligaments); mechanism of injury consistent with inversion/external rotation forces.\n\n2. Key Information Needed for Further Evaluation  \n- Exact mechanism of injury (direction and force of impact)  \n- Physical exam findings: swelling, deformity, neurovascular status of right lower limb  \n- Imaging studies: X-ray of right lower leg and ankle (to assess bones and alignment)  \n- Ability to bear weight and passive/active range of motion assessment  \n- Presence of associated injuries (knee, hip) that may alter diagnosis or management",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnosis, here is an evidence-based recommendation for diagnostic testing:\n\n---\n\n### Recommended Diagnostic Tests\n\n| Rank | Test                     | Rationale                                                                                                                |\n|-------|-------------------------|--------------------------------------------------------------------------------------------------------------------------|\n| 1     | **X-ray of Right Lower Leg including Knee and Ankle**  | Essential initial imaging to detect fractures (e.g. fibular head), dislocations (proximal tibiofibular joint), and gross alignment abnormalities. Cost-effective and readily available. |\n| 2     | **Physical Neurovascular Examination**                  | Critical to assess limb perfusion and nerve function, which impacts urgency and management. Should be done as part of clinical exam. |\n| 3     | **MRI of Right Lower Leg (if X-ray inconclusive and instability suspected)** | If X-ray is negative but suspicion of ligamentous injury or subtle dislocation remains, MRI provides detailed soft tissue assessment including ligaments and cartilage, supporting diagnosis and planning management. Higher cost, so reserved for inconclusive cases after X-ray. |\n\n---\n\n### Explanation and Priority\n\n1. **X-ray (Priority 1):**  \n   Rapid, low-cost, and effective to rule in/out fractures or dislocations. Since proximal tibiofibular joint dislocation and fibular head fractures are high on differential, X-ray is first-line.\n\n2. **Neurovascular Exam (Priority 2):**  \n   Although not an imaging test, must be performed promptly to identify any emergent complications like compartment syndrome or nerve injury.\n\n3. **MRI (Priority 3):**  \n   Not first-line due to cost and availability, but indicated if symptoms persist or instability exists despite negative or non-diagnostic X-rays, to identify ligamentous tears or subtle soft tissue injury.\n\n---\n\n### Summary\n\n| Test                                  | Priority | Cost Effectiveness       |\n|-------------------------------------|----------|-------------------------|\n| X-ray (Knee + Ankle)                 | 1        | High                    |\n| Neurovascular Physical Exam          | 2        | High (clinical exam)    |\n| MRI (if needed after X-ray)          | 3        | Moderate to low         |\n\n---\n\nPlease advise if you want a suggested imaging protocol or interpretation guidelines.",
+  "final_diagnosis": "1. 最終診斷：\n右側下肢嚴重扭傷（可能為嚴重的韌帶損傷或關節囊損傷），伴隨腳部外翻畸形。X光顯示左髖關節正常，排除骨折或脫臼。右側下肢疼痛劇烈且活動受限，考量為軟組織損傷導致的功能障礙。\n\n2. 診斷依據：\n- 病史：32歲男性，車禍撞擊，右下肢劇痛，移動時疼痛加劇，腳部呈現外翻位置，提示可能有關節或韌帶嚴重受損。\n- 臨床檢查：疼痛明顯限制下肢活動，未見神經血管損傷（無神經麻痺、無脈搏減弱），排除急性血管或神經併發症；腳部外翻暗示穩定性受損。\n- 影像學檢查：左側髖部X光影像正常，無骨折、脫臼，排除骨骼結構異常作為疼痛源。由於主訴為右下肢疼痛，建議對右側關節或骨骼做X光或進一步軟組織影像學檢查（如MRI）以評估韌帶、肌腱及軟組織損傷。\n\n3. 疾病分期／嚴重度：\n- 依照軟組織損傷程度分級，患者症狀屬中重度扭傷（Grade II-III），韌帶可能部分或完全斷裂，造成功能障礙。\n- 無骨折或神經血管併發症，屬於中重度軟組織損傷。\n\n4. 治療建議：\n- 急性期（前三天）採用RICE原則（Rest休息、Ice冰敷、Compression加壓包紮、Elevation抬高）。\n- 給予口服止痛藥（NSAIDs）控制疼痛及減輕發炎。\n- 若疼痛劇烈且有關節不穩定跡象，安排右側下肢X光及MRI評估明確診斷。\n- 物理治療介入，促進活動度及肌力恢復。\n- 若診斷為韌帶完全斷裂或關節嚴重不穩，考慮外科手術修復。\n- 持續追蹤以評估復原狀況。\n\n5. 預後評估：\n- 軟組織損傷無神經血管受損及無骨折脫臼，預後良好。\n- 適當治療下，多數患者可於數週至數月內恢復正常功能。\n- 若早期未適當治療，可能發生關節不穩定、慢性疼痛或關節功能障礙。\n- 建議患者避免早期過度負重，遵從復健計畫，可望恢復活動力並降低併發症風險。",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is to immediately assess anesthesia risk and arrange urgent surgery for fracture fixation, which implies the presence of a fracture requiring surgical intervention. The AI-generated diagnosis, however, concludes there is no fracture or dislocation, and the problem is instead considered a severe soft tissue injury (sprain/ligament injury) without bone involvement. It recommends conservative management initially and further imaging if needed, with surgery only considered for ligament repair if instability is confirmed. This diagnostic direction contradicts the ground truth mandate for urgent surgical fixation of a fracture. The AI diagnosis omits recognition of fracture indicated by the clinical scenario requiring operative fixation, thus failing to identify the key urgent pathological condition.\n\n3. Strengths of AI diagnosis:  \n- Provides a thorough clinical reasoning pathway with detailed clinical, historical, and imaging findings investigation.  \n- Considers nerve and vascular status appropriately in the assessment of limb injury.  \n- Outlines detailed differential diagnosis and management plan consistent with soft tissue injury protocols.  \n- Provides prognostic considerations and emphasizes monitoring and rehabilitation.\n\n4. Weaknesses:  \n- Fails to identify or consider fracture as per the ground truth, missing the critical diagnosis.  \n- The AI’s interpretation of “no fracture” based on left hip X-ray does not address the right lower limb adequately; further imaging recommended but no urgent action taken.  \n- Surgical priority and anesthesia risk assessment are overlooked despite clinical severity and eventual need for immediate surgery per ground truth.  \n- The diagnosis focuses on soft tissue injury when the clinical context demands fracture fixation, leading to potentially dangerous underestimation of injury severity.",
+  "token_usage": {
+    "hypothesis": 355,
+    "test_chooser": 806,
+    "final_diagnosis": 1018,
+    "judge": 1215,
+    "total": 3394
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There are no visible fractures in the femur or pelvis.",
+          "Overall, the bony structures appear intact and normal.。"
+        ],
+        "hypothesis_snippets": [
+          "1) Proximal Tibiofibular Joint Dislocation  \n- Probability: 40%  \n- Supporting evidence: External rotation (外翻) of foot suggests lateral displacement; severe pain after trauma; common in high-energy impact to the knee/lower leg.",
+          "2) Fibular Head Fracture  \n- Probability: 30%  \n- Supporting evidence: Direct trauma can cause fracture; severe localized pain and deformity; foot malposition due to ligamentous injury around fibular head."
+        ],
+        "test_chooser_snippets": [
+          "| Rank | Test                     | Rationale                                                                                                                |\n|-------|-------------------------|--------------------------------------------------------------------------------------------------------------------------|\n| 1     | **X-ray of Right Lower Leg including Knee and Ankle**  | Essential initial imaging to detect fractures (e.g.",
+          "Cost-effective and readily available."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "32歲男性，車禍撞擊後右下肢移動劇痛且腳部外翻。\n一位 32 歲男性上班途中，迎面與另一部小客車撞擊，送到醫院發現右下肢稍微移動就非常疼痛，腳部呈現外翻的姿勢，理學檢查並沒有發現有神經、血管損傷的跡象，The image is an X-ray of the left hip."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation  \n- Exact mechanism of injury (direction and force of impact)  \n- Physical exam findings: swelling, deformity, neurovascular status of right lower limb  \n- Imaging studies: X-ray of right lower leg and ankle (to assess bones and alignment)  \n- Ability to bear weight and passive/active range of motion assessment  \n- Presence of associated injuries (knee, hip) that may alter diagnosis or management"
+        ],
+        "test_chooser_snippets": [
+          "| Rank | Test                     | Rationale                                                                                                                |\n|-------|-------------------------|--------------------------------------------------------------------------------------------------------------------------|\n| 1     | **X-ray of Right Lower Leg including Knee and Ankle**  | Essential initial imaging to detect fractures (e.g.",
+          "|\n| 3     | **MRI of Right Lower Leg (if X-ray inconclusive and instability suspected)** | If X-ray is negative but suspicion of ligamentous injury or subtle dislocation remains, MRI provides detailed soft tissue assessment including ligaments and cartilage, supporting diagnosis and planning management."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "32歲男性，車禍撞擊後右下肢移動劇痛且腳部外翻。",
+    "full_case_details": "一位 32 歲男性上班途中，迎面與另一部小客車撞擊，送到醫院發現右下肢稍微移動就非常疼痛，腳部呈現外翻的姿勢，理學檢查並沒有發現有神經、血管損傷的跡象，The image is an X-ray of the left hip. The femoral head and acetabulum are well-aligned, with no evidence of dislocation or subluxation. The joint space appears preserved without signs of narrowing that might suggest osteoarthritis. There are no visible fractures in the femur or pelvis. The surrounding soft tissues do not show any abnormal calcifications or masses. Overall, the bony structures appear intact and normal.。",
+    "ground_truth": "立即評估麻醉風險，儘速安排手術進行骨折固定"
+  }
+}

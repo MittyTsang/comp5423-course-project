@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00199",
+  "timestamp": "2026-04-16T15:58:50.226391",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00199.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous metoprolol",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Acute Aortic Dissection  \n- Probability: 60%  \n- Supporting evidence: Sudden onset of severe, tearing chest pain radiating to the back is classic; age >60 is a common risk factor.\n\n2) Acute Myocardial Infarction (especially STEMI involving posterior wall)  \n- Probability: 25%  \n- Supporting evidence: Severe chest pain can radiate to back; common in this age group; must be rapidly excluded.\n\n3) Pulmonary Embolism  \n- Probability: 10%  \n- Supporting evidence: Sudden chest pain may radiate to back; less commonly described as tearing; consider if risk factors present.\n\n2. Key Information Needed for Further Evaluation:  \n- Vital signs and physical examination including pulses, blood pressure in both arms, presence of murmurs or neurological deficits.  \n- ECG and cardiac enzymes to evaluate for myocardial infarction.  \n- Chest X-ray to assess mediastinal widening.  \n- CT angiography of the chest (aortic protocol) to confirm or exclude aortic dissection.  \n- History of hypertension, connective tissue disorders, trauma, or prior cardiovascular disease.  \n- Risk factors for thromboembolism (immobility, recent surgery, cancer).",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Electrocardiogram (ECG)  \nb) Chest X-ray (CXR)  \nc) Contrast-enhanced CT Angiography of the Chest (Aortic protocol)\n\n2. Rationale for each test:\n\na) ECG:  \n- Rapid, low-cost, non-invasive test that can identify acute myocardial infarction (especially STEMI) which is in the differential diagnosis with a 25% probability.  \n- Helps in early detection of ischemia or infarction, guiding immediate management such as reperfusion therapy.  \n- Can sometimes show findings suggestive of pericardial involvement or tamponade if associated with aortic dissection.\n\nb) Chest X-ray (CXR):  \n- Low-cost, widely available initial imaging that can identify indirect signs of aortic dissection such as mediastinal widening, abnormal aortic contour, or pleural effusion.  \n- Can help rule out other pathologies such as pneumothorax or pneumonia.  \n- Good for initial screening before more definitive imaging.\n\nc) CT Angiography of the Chest (Aortic protocol):  \n- Gold standard imaging for diagnosing or excluding acute aortic dissection.  \n- Provides detailed visualization of the aorta, identifying the intimal flap, true and false lumens, and extent of dissection.  \n- Also can provide information about pulmonary arteries and coronary anatomy as a secondary benefit.  \n- Higher cost and requires contrast; however, given the high pre-test probability (60%) of aortic dissection, definitive imaging is crucial and cost-effective in this situation.\n\n3. Priority Ranking:\n\n1) ECG — Immediate, rapid bedside test to exclude or identify myocardial infarction. Quick results influence urgent management.  \n2) Chest X-ray — Rapid screening tool to support suspicion of aortic pathology or alternative diagnoses.  \n3) CT Angiography — Definitive diagnostic step for aortic dissection; performed urgently after initial evaluation given the high clinical suspicion.  \n\nSummary: Start with ECG and chest X-ray immediately, then proceed to CT angiography as soon as possible to confirm or exclude aortic dissection, ensuring timely and cost-effective diagnosis.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute Stanford Type A Aortic Dissection.\n\n2. Diagnostic Basis:\n- History: Sudden onset of severe tearing chest pain radiating to the upper back is characteristic of aortic dissection. The patient’s longstanding hypertension and heavy smoking are significant risk factors.\n- Physical Examination: Unequal blood pressure between arms (192/91 mm Hg right arm vs. 159/81 mm Hg left arm) and absent/diminished pulses in the lower extremities suggest involvement of the aortic branch vessels.\n- Vital Signs: Sinus tachycardia and hypertension support an acute emergency.\n- Imaging: Transthoracic echocardiography reveals an intimal flap extending from the ascending aorta to the left subclavian artery, confirming the diagnosis of an aortic dissection involving the ascending aorta.\n- Chest X-ray is not showing mediastinal widening but is not sufficient to rule out dissection; echocardiography is diagnostic here.\n\n3. Disease Staging/Severity:\n- This is an acute (within 14 days of symptom onset) Stanford Type A aortic dissection, involving the ascending aorta and arch vessels.\n- This is a surgical emergency due to risk of aortic rupture, pericardial tamponade, coronary artery involvement, and rapid hemodynamic deterioration.\n\n4. Treatment Recommendations:\n- Immediate blood pressure and heart rate control with intravenous beta-blockers (e.g., esmolol) to reduce shear stress.\n- Pain management with intravenous morphine (already started).\n- Emergent surgical consultation for open surgical repair of the ascending aorta.\n- Avoid anticoagulation or fibrinolytic therapy.\n- Intensive monitoring in an ICU setting.\n\n5. Prognosis Assessment:\n- Without surgical intervention, mortality is extremely high in acute Type A dissections (up to 1% per hour in the first 48 hours).\n- Early surgical repair improves survival significantly.\n- Postoperative mortality remains considerable but lower with prompt treatment.\n- Long-term prognosis depends on extent of dissection, complications, and control of hypertension.\n\nSummary: This patient's clinical presentation, physical findings, and echocardiographic evidence confirm an acute Stanford Type A aortic dissection, requiring emergent surgical management following stabilization with blood pressure control and pain relief.",
+  "judge_evaluation": "1. Score: 1\n\n2. Justification:\nThe ground truth diagnosis indicates \"Intravenous metoprolol,\" which is a treatment—specifically a medication used for blood pressure and heart rate control—rather than a diagnosis of a disease or condition. The AI-generated response provides a detailed diagnosis of \"Acute Stanford Type A Aortic Dissection,\" which is a critical clinical condition with thorough diagnostic rationale, staging, treatment, and prognosis.\n\nSince the ground truth is a treatment modality rather than a diagnosis, and the AI response provides a disease diagnosis unrelated directly to the ground truth phrase, there is a fundamental mismatch. The AI does not address the ground truth \"diagnosis\" as provided (though the ground truth appears to be incorrectly labeled or incomplete). Therefore, from a strict evaluation perspective, the AI's diagnosis is completely different in nature and content from the ground truth.\n\n3. Strengths of AI diagnosis:\n- Provides a comprehensive, clinically valid diagnosis consistent with a typical presentation of an acute aortic dissection.\n- Well-structured reasoning based on history, physical exam, vital signs, imaging, and risk factors.\n- Correct staging and urgency emphasized.\n- Appropriate and evidence-based treatment recommendations are provided.\n- Clear prognosis assessment.\n\n4. Weaknesses:\n- The AI diagnosis does not correspond to the ground truth provided, which is not a diagnosis but a treatment name. This mismatch makes direct comparison impossible.\n- If the ground truth were intended as the treatment used for a diagnosis, the AI neither confirms nor references intravenous metoprolol usage explicitly as part of management.\n- No clarification or attempt to interpret or reconcile the ground truth phrase with the clinical diagnosis is made.",
+  "token_usage": {
+    "hypothesis": 364,
+    "test_chooser": 799,
+    "final_diagnosis": 826,
+    "judge": 923,
+    "total": 2912
+  },
+  "accuracy_score": 1,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities.."
+        ],
+        "hypothesis_snippets": [
+          "1) Acute Aortic Dissection  \n- Probability: 60%  \n- Supporting evidence: Sudden onset of severe, tearing chest pain radiating to the back is classic; age >60 is a common risk factor.",
+          "2) Acute Myocardial Infarction (especially STEMI involving posterior wall)  \n- Probability: 25%  \n- Supporting evidence: Severe chest pain can radiate to back; common in this age group; must be rapidly excluded."
+        ],
+        "test_chooser_snippets": [
+          "a) Electrocardiogram (ECG)  \nb) Chest X-ray (CXR)  \nc) Contrast-enhanced CT Angiography of the Chest (Aortic protocol)",
+          "a) ECG:  \n- Rapid, low-cost, non-invasive test that can identify acute myocardial infarction (especially STEMI) which is in the differential diagnosis with a 25% probability."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nAcute Stanford Type A Aortic Dissection.",
+          "Diagnostic Basis:\n- History: Sudden onset of severe tearing chest pain radiating to the upper back is characteristic of aortic dissection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "ECG shows sinus tachycardia, and The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- Chest X-ray to assess mediastinal widening."
+        ],
+        "test_chooser_snippets": [
+          "a) Electrocardiogram (ECG)  \nb) Chest X-ray (CXR)  \nc) Contrast-enhanced CT Angiography of the Chest (Aortic protocol)",
+          "b) Chest X-ray (CXR):  \n- Low-cost, widely available initial imaging that can identify indirect signs of aortic dissection such as mediastinal widening, abnormal aortic contour, or pleural effusion."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray is not showing mediastinal widening but is not sufficient to rule out dissection; echocardiography is diagnostic here."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 62-year-old man presents with sudden onset of severe tearing chest pain radiating to the upper back for 90 minutes.",
+    "full_case_details": "A 62-year-old man is brought to the emergency department with a sudden onset of severe chest pain, that he describes as tearing. The pain started 90 minutes back and is now referring to the upper back. There is a history of essential hypertension for the past 17 years. The patient has smoked 20–30 cigarettes daily for the past 27 years. Vital signs reveal: temperature 36.8°C (98.2°F), heart rate 105/min, and blood pressure 192/91 mm Hg in the right arm and 159/81 mm Hg in the left arm. Pulses are absent in the right leg and diminished in the left. ECG shows sinus tachycardia, and The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size and shape appear normal. The diaphragm and costophrenic angles are sharp and well-defined. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no fractures or abnormalities.. Transthoracic echocardiography shows an intimal flap arising from the ascending aorta and extended to the left subclavian artery. Intravenous morphine sulfate is started.",
+    "ground_truth": "Intravenous metoprolol"
+  }
+}

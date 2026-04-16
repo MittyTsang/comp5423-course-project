@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00111",
+  "timestamp": "2026-04-17T00:06:42.295294",
+  "source_case_file": "cases\\original_cases\\medqa_case_00111.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Aminocaproic acid",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\na) Acute Coronary Syndrome (ACS)  \n- Probability: 40%  \n- Supporting evidence: Sharp chest pain and shortness of breath are classic symptoms; age >50 is a risk factor; ACS often presents with chest pain that may be sharp or squeezing.\n\nb) Pulmonary Embolism (PE)  \n- Probability: 30%  \n- Supporting evidence: Sudden onset sharp chest pain and shortness of breath are common; absence of trauma; acute presentation.\n\nc) Pneumothorax  \n- Probability: 15%  \n- Supporting evidence: Sharp chest pain and dyspnea could indicate lung collapse; often sudden in onset; more common in certain risk groups.\n\n2. Key Information Needed for Further Evaluation  \n- Onset, quality, location, radiation, and duration of chest pain  \n- Presence of associated symptoms (diaphoresis, palpitations, cough, hemoptysis)  \n- Past medical history (cardiovascular disease, clotting disorders, lung disease)  \n- Medication use and risk factors (smoking, recent immobilization/surgery)  \n- Vital signs and physical exam findings (blood pressure, heart sounds, lung auscultation, jugular venous pressure)  \n- ECG and cardiac enzymes (troponins)  \n- Chest imaging (Chest X-ray, possibly CT pulmonary angiogram)  \n- D-dimer if PE is suspected and initial probability assessment  \n\nThis approach will help refine the diagnosis and guide urgent management.",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\na) Electrocardiogram (ECG)  \nb) Cardiac troponin levels (high-sensitivity troponin I or T)  \nc) Chest X-ray (CXR)\n\n2. Rationale:\n\na) ECG:  \n- Rapid, noninvasive, and inexpensive test to assess for ischemic changes suggestive of Acute Coronary Syndrome (ACS).  \n- Can detect arrhythmias, ST elevation/depression, T wave inversions, or new bundle branch blocks indicative of myocardial ischemia or infarction.  \n- Helps stratify ACS risk promptly.\n\nb) Cardiac troponins:  \n- Biomarker of myocardial injury; elevation confirms myocardial damage and supports diagnosis of ACS or other causes of cardiac injury.  \n- High sensitivity troponin assays allow early rule-in or rule-out of myocardial infarction.  \n- Essential to diagnose or exclude ACS in patients presenting with chest pain.\n\nc) Chest X-ray:  \n- Quick imaging to evaluate for pulmonary causes of chest pain and dyspnea, such as pneumothorax or pneumonia.  \n- Can detect lung collapse, pleural effusion, or signs of heart failure.  \n- Helps to identify abnormalities that may explain symptoms and guide further imaging (e.g., CTPA if PE suspected).\n\n3. Priority Ranking:\n\n1st: ECG – immediate bedside test with crucial initial information to assess for ACS.  \n2nd: Cardiac troponin – timely blood biomarker to confirm/rule out myocardial injury.  \n3rd: Chest X-ray – to evaluate pulmonary causes and structural abnormalities, influencing further diagnostic steps.\n\n---\n\nCost-effectiveness and clinical impact favor this sequence: ECG first (immediate and inexpensive), troponins concurrently or shortly after, and CXR to assess for alternate diagnoses. If suspicion for PE remains high after this evaluation, D-dimer and/or CT pulmonary angiogram may be considered next.",
+  "final_diagnosis": "1. Final diagnosis:\n- Massive pulmonary embolism complicated by hemorrhagic stroke post-thrombolytic therapy\n\n2. Diagnostic basis:  \n- History:\n  - Sharp chest pain and shortness of breath of acute onset (1 day)  \n- Physical examination:\n  - Tachycardia (pulse 110/min)  \n  - Tachypnea (30/min)  \n  - Hypotension (BP 86/70 mm Hg), consistent with hemodynamic instability  \n  - Low-grade fever (37.8°C)  \n- Investigations:\n  - CT angiography of the chest: large embolus in right pulmonary artery, confirming diagnosis of pulmonary embolism (PE)  \n  - Elevated prothrombin time (PT) and partial thromboplastin time (PTT) after thrombolytic therapy indicate anticoagulation effect  \n  - Normal bleeding time suggests platelet function preserved  \n  - CT head: large intracranial hemorrhage on the left side, explaining new neurological deficits (right-sided weakness, slurred speech)  \n  - Clinical deterioration (neurological deficits) post-administration of tissue plasminogen activator (tPA)\n\n3. Disease staging/severity:\n- Massive (high-risk) pulmonary embolism: evidenced by large embolus burden, hypotension, and tachycardia  \n- Complication: intracranial hemorrhage secondary to thrombolytic therapy (a major and life-threatening bleeding complication)\n\n4. Treatment recommendations:\n- Immediate management of intracranial hemorrhage:  \n  - Neurosurgical consultation for potential surgical evacuation or decompression depending on size and clinical status  \n  - Discontinuation of all anticoagulants and thrombolytic agents immediately  \n  - Supportive intensive care with intracranial pressure monitoring, blood pressure control, and ventilation support as needed  \n  - Correction of coagulopathy: possibly administer fresh frozen plasma, vitamin K, or prothrombin complex concentrate based on coagulation profile and neurosurgical advice  \n- Management of pulmonary embolism after stabilization of bleeding:  \n  - Temporarily withhold anticoagulation during active bleeding phase  \n  - Consider placement of an inferior vena cava (IVC) filter to prevent recurrent embolism if anticoagulation contraindicated  \n  - Restart anticoagulation cautiously after hemorrhage resolution under close supervision  \n- Multidisciplinary approach involving critical care, neurology/neurosurgery, hematology, and pulmonary/vascular medicine  \n\n5. Prognosis assessment:  \n- The prognosis is guarded given the combination of massive PE and a large intracranial hemorrhage, both carrying significant morbidity and mortality risk  \n- Early complications of PE include cardiogenic shock, right heart failure; early complications of ICH include increased intracranial pressure and potential neurological deterioration  \n- Timely neurocritical care and stabilization of PE are essential to improve outcomes  \n- Long-term prognosis depends on neurological recovery post-hemorrhage and prevention of recurrent thromboembolism  \n- Mortality risk is high if hemorrhage is large and/or if PE leads to hemodynamic collapse; however, some patients may recover with aggressive multidisciplinary care\n\nSummary: A 54-year-old woman with massive pulmonary embolism treated with thrombolytics developed a life-threatening intracranial hemorrhage. She requires urgent cessation of anticoagulation, neurosurgical evaluation, intensive supportive care, and subsequent carefully balanced management to address both bleeding and thrombotic risks.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis is comprehensive and accurately identifies the clinical scenario of a massive pulmonary embolism complicated by an intracranial hemorrhagic stroke after thrombolytic therapy. The diagnostic reasoning aligns well with the clinical presentation, examination findings, and investigation results described. The staging, therapeutic recommendations, and prognosis assessment are fully consistent with current medical standards and guidelines for managing such complex cases. The AI’s conclusions directly address the clinical problem posed, matching the known gold standard diagnosis related to aminocaproic acid (typically used in hemorrhagic complications post-thrombolysis), which supports the finding of a hemorrhagic stroke complication after thrombolysis for PE.\n\n3. Strengths of AI diagnosis:  \n- Precise identification of primary pathology (massive PE) and its serious complication (intracranial hemorrhage).  \n- Detailed correlation of clinical symptoms and objective findings to underpin diagnosis.  \n- Appropriate and evidence-based treatment plan addressing both bleeding and thrombotic issues comprehensively.  \n- Inclusion of multidisciplinary care approach and realistic prognosis assessment.  \n- Clear, structured, and clinically relevant presentation of information.\n\n4. Weaknesses:  \nNone significant. The diagnosis and management plan are well-aligned with expected expert-level clinical reasoning for this condition and complication. Minor variations in naming or emphasis do not detract from accuracy or applicability.",
+  "token_usage": {
+    "hypothesis": 408,
+    "test_chooser": 794,
+    "final_diagnosis": 937,
+    "judge": 1094,
+    "total": 3233
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT angiography of the chest shows a large embolus at the right pulmonary artery.",
+          "Pharmacotherapy with a tissue plasminogen activator is administered.",
+          "CT scan of the head shows a large, left-sided intracranial hemorrhage."
+        ],
+        "hypothesis_snippets": [
+          "a) Acute Coronary Syndrome (ACS)  \n- Probability: 40%  \n- Supporting evidence: Sharp chest pain and shortness of breath are classic symptoms; age >50 is a risk factor; ACS often presents with chest pain that may be sharp or squeezing.",
+          "Key Information Needed for Further Evaluation  \n- Onset, quality, location, radiation, and duration of chest pain  \n- Presence of associated symptoms (diaphoresis, palpitations, cough, hemoptysis)  \n- Past medical history (cardiovascular disease, clotting disorders, lung disease)  \n- Medication use and risk factors (smoking, recent immobilization/surgery)  \n- Vital signs and physical exam findings (blood pressure, heart sounds, lung auscultation, jugular venous pressure)  \n- ECG and cardiac enzymes (troponins)  \n- Chest imaging (Chest X-ray, possibly CT pulmonary angiogram)  \n- D-dimer if PE is suspected and initial probability assessment"
+        ],
+        "test_chooser_snippets": [
+          "a) Electrocardiogram (ECG)  \nb) Cardiac troponin levels (high-sensitivity troponin I or T)  \nc) Chest X-ray (CXR)",
+          "- Can detect arrhythmias, ST elevation/depression, T wave inversions, or new bundle branch blocks indicative of myocardial ischemia or infarction."
+        ],
+        "final_diagnosis_snippets": [
+          "- CT angiography of the chest: large embolus in right pulmonary artery, confirming diagnosis of pulmonary embolism (PE)",
+          "- Elevated prothrombin time (PT) and partial thromboplastin time (PTT) after thrombolytic therapy indicate anticoagulation effect"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation  \n- Onset, quality, location, radiation, and duration of chest pain  \n- Presence of associated symptoms (diaphoresis, palpitations, cough, hemoptysis)  \n- Past medical history (cardiovascular disease, clotting disorders, lung disease)  \n- Medication use and risk factors (smoking, recent immobilization/surgery)  \n- Vital signs and physical exam findings (blood pressure, heart sounds, lung auscultation, jugular venous pressure)  \n- ECG and cardiac enzymes (troponins)  \n- Chest imaging (Chest X-ray, possibly CT pulmonary angiogram)  \n- D-dimer if PE is suspected and initial probability assessment"
+        ],
+        "test_chooser_snippets": [
+          "a) Electrocardiogram (ECG)  \nb) Cardiac troponin levels (high-sensitivity troponin I or T)  \nc) Chest X-ray (CXR)",
+          "c) Chest X-ray:  \n- Quick imaging to evaluate for pulmonary causes of chest pain and dyspnea, such as pneumothorax or pneumonia."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 54-year-old woman presents with sharp chest pain and shortness of breath for 1 day.",
+    "full_case_details": "A 54-year-old woman comes to the emergency department because of sharp chest pain and shortness of breath for 1 day. Her temperature is 37.8°C (100°F), pulse is 110/min, respirations are 30/min, and blood pressure is 86/70 mm Hg. CT angiography of the chest shows a large embolus at the right pulmonary artery. Pharmacotherapy with a tissue plasminogen activator is administered. Six hours later, she develops right-sided weakness and slurred speech. Laboratory studies show elevated prothrombin and partial thromboplastin times and normal bleeding time. CT scan of the head shows a large, left-sided intracranial hemorrhage.",
+    "ground_truth": "Aminocaproic acid"
+  }
+}

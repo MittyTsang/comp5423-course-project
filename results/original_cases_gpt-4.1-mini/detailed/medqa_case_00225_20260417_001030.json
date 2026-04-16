@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00225",
+  "timestamp": "2026-04-17T00:09:41.056157",
+  "source_case_file": "cases\\original_cases\\medqa_case_00225.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Alcoholic hallucinosis",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n   a) Alcohol Withdrawal Delirium (Delirium Tremens)  \n      - Probability: 60%  \n      - Supporting evidence: History of heavy alcohol use, recent cessation or reduction leading to stupor, tremors, and auditory hallucinations typical of delirium tremens.\n\n   b) Traumatic Brain Injury (TBI) with Contusion/Intracranial Hemorrhage  \n      - Probability: 25%  \n      - Supporting evidence: Forehead cut indicating trauma, stupor which could be due to head injury, possible post-traumatic neuropsychiatric symptoms including hallucinations.\n\n   c) Alcohol-Related Wernicke Encephalopathy/Ethanol-Induced Psychosis  \n      - Probability: 15%  \n      - Supporting evidence: Chronic alcohol use predisposing to thiamine deficiency causing encephalopathy; auditory hallucinations may also occur in alcohol-induced psychosis.\n\n2. Key Information Needed for Further Evaluation:\n\n   - Detailed history of alcohol use and timing of last drink  \n   - Glasgow Coma Scale score and neurological examination results  \n   - Vital signs and evidence of autonomic instability  \n   - Head CT scan to rule out intracranial injury  \n   - Laboratory studies including CBC, electrolytes, liver function tests, blood glucose, blood alcohol level, and thiamine levels if available  \n   - Presence or absence of fever or infection signs  \n   - History of previous withdrawal episodes or psychiatric illness",
+  "test_chooser_result": "1. **Non-contrast Head CT scan**  \n   - **Rationale:** Given the patient's forehead cut and stupor, there is a significant risk (25%) of traumatic brain injury such as contusion or intracranial hemorrhage. A head CT is the fastest, most definitive, and cost-effective imaging to exclude life-threatening intracranial pathology that requires urgent intervention. This will also help differentiate whether neurological symptoms are trauma-related versus withdrawal-related.  \n   - **Priority:** 1 (Highest priority to rule out emergent brain injury)\n\n2. **Basic Laboratory Panel: CBC, Electrolytes, Liver Function Tests (LFTs), Blood Glucose, Blood Alcohol Level**  \n   - **Rationale:** Laboratory tests will identify metabolic disturbances common in alcohol withdrawal and assess liver function impairment due to chronic alcohol use. Electrolyte imbalances (e.g., hyponatremia, hypomagnesemia) can worsen neuropsychiatric symptoms and tremors. Blood glucose is crucial to detect hypoglycemia, which can confound mental status changes. Blood alcohol level helps determine current intoxication versus withdrawal state. CBC helps identify infection or anemia which may contribute to clinical picture.  \n   - **Priority:** 2 (Essential for guiding management and ruling out metabolic causes)\n\n3. **Thiamine level (or empiric thiamine administration if testing not readily available)**  \n   - **Rationale:** Wernicke encephalopathy is a medical emergency that can occur in chronic alcoholics due to thiamine deficiency. Although less likely (15%), early identification and treatment can prevent irreversible brain damage. Testing thiamine levels may not always be rapidly available or cost-effective; empiric high-dose parenteral thiamine is often preferred clinically. However, if testing is affordable and accessible, it helps tailor nutritional therapy.  \n   - **Priority:** 3 (Important but secondary to emergent brain imaging and basic labs)\n\n---\n\n**Summary Priority Order:**\n\n1. Non-contrast Head CT scan  \n2. Basic laboratory panel (CBC, electrolytes, LFTs, glucose, blood alcohol)  \n3. Thiamine level (or empiric treatment)  \n\nThis approach balances urgency, diagnostic yield, and cost, focusing on ruling out life-threatening trauma first, assessing metabolic causes second, and addressing nutritional deficiencies thereafter.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Alcohol withdrawal with delirium tremens (DTs).\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Chronic heavy alcohol consumption for 10 years.\n     - Last drink approximately 12 hours prior to symptom onset (pint of vodka).\n     - Presentation with stupor initially, subsequent return to consciousness with auditory hallucinations and tremors.\n     - Recent trauma (forehead cut), likely due to intoxication or withdrawal-related confusion.\n     - Use of other substances (marijuana, cocaine) but acute intoxication unlikely with normal vitals and pending tox screen.\n   - **Physical Examination:**\n     - Diaphoresis and fine digital tremors (classic signs of alcohol withdrawal).\n     - Mental status changes from stupor to an alert but distressed and hallucinating state.\n     - No focal neurological deficits.\n   - **Investigations:**\n     - Normal non-contrast CT head rules out intracranial hemorrhage or acute structural brain injury.\n     - Pending urine toxicology to exclude other substance intoxications or withdrawal.\n     - Vital signs stable but distressed appearance and diaphoresis strongly suggest autonomic hyperactivity.\n\n3. **Disease Staging/Severity:**\n   - This presentation fits the criteria for severe alcohol withdrawal syndrome, specifically delirium tremens.\n   - DTs typically manifest 48-96 hours after the last drink, but can present earlier in some.\n   - Features supporting DTs: hallucinations, tremors, diaphoresis, autonomic hyperactivity.\n   - No vital sign instability yet but high risk of progression.\n\n4. **Treatment Recommendations:**\n   - Admit patient to a monitored medical or ICU setting.\n   - Prompt initiation of benzodiazepines (e.g., lorazepam or diazepam) for seizure and delirium prophylaxis and treatment.\n   - Supportive care: fluid and electrolyte management (check and correct potassium, magnesium, phosphate), thiamine administration (to prevent Wernicke encephalopathy), multivitamin supplementation.\n   - Control agitation and hallucinations with benzodiazepines; avoid antipsychotics unless benzodiazepines insufficient.\n   - Monitor vital signs, mental status, respiratory function, and fluid balance closely.\n   - Consider use of adjunctive agents in refractory cases (e.g., phenobarbital, clonidine).\n   - Screen and address coexisting substance use once stable.\n\n5. **Prognosis Assessment:**\n   - With timely recognition and appropriate treatment, delirium tremens has a mortality rate of <5%.\n   - Untreated or delayed treatment significantly increases morbidity and mortality (can be as high as 20-35%).\n   - Prognosis depends on severity, comorbidities, and presence of complications (e.g., seizures, aspiration pneumonia).\n   - Long-term prognosis requires engagement in alcohol cessation programs to prevent recurrence.",
+  "judge_evaluation": "1. Score: 3\n\n2. Justification:  \nThe AI-generated diagnosis identifies a severe alcohol withdrawal syndrome, specifically delirium tremens (DTs). This is a related but distinct clinical entity from alcoholic hallucinosis. Alcoholic hallucinosis is characterized primarily by auditory hallucinations with preserved orientation and relatively intact cognition, usually without delirium or marked autonomic instability. In contrast, DTs typically involve global confusion/delirium, autonomic hyperactivity, hallucinations, and a high risk of seizures, generally occurring 48–96 hours after cessation, although timing can vary.\n\nThe patient described with stupor initially, followed by hallucinations and tremors, could represent either early withdrawal states or alcoholic hallucinosis, but the AI diagnosis leans toward DTs given the autonomic signs and mental status change. However, the original ground truth diagnosis of alcoholic hallucinosis implies a psychotic syndrome without delirium or severe autonomic instability. The AI did not differentiate adequately between alcoholic hallucinosis and DTs, which affects correct treatment urgency and prognosis.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and detailed reasoning using history, physical exam, and investigation findings.  \n- Appropriate recognition of alcohol withdrawal signs such as tremors, diaphoresis, and hallucinations.  \n- Well-outlined disease staging, treatment recommendations, and prognosis for alcohol withdrawal delirium.  \n- Correct emphasis on thiamine administration and benzodiazepine use for alcohol withdrawal syndromes.\n\n4. Weaknesses:  \n- Misclassification of alcoholic hallucinosis as delirium tremens, missing the diagnostic nuance.  \n- Failure to highlight the preserved orientation and absence of delirium characteristic of alcoholic hallucinosis.  \n- Assumption of DTs presence despite the relatively early symptom onset and stable vital signs without classical delirium features.  \n- The treatment approach (intensive monitoring and aggressive benzodiazepines) appropriate for DTs might be excessive or different from the management of alcoholic hallucinosis, which can sometimes be managed less aggressively with antipsychotics if no delirium is present.  \n- No mention of differential diagnosis distinguishing alcoholic hallucinosis from DTs or other psychotic disorders.\n\nIn summary, the AI diagnosis is partially correct in recognizing alcohol-related psychosis but errs in attributing the clinical picture to DTs rather than alcoholic hallucinosis.",
+  "token_usage": {
+    "hypothesis": 404,
+    "test_chooser": 876,
+    "final_diagnosis": 865,
+    "judge": 1186,
+    "total": 3331
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Non-contrast head CT is normal, and he is monitored in the emergency department."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: History of heavy alcohol use, recent cessation or reduction leading to stupor, tremors, and auditory hallucinations typical of delirium tremens.",
+          "- Head CT scan to rule out intracranial injury"
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT scan**",
+          "A head CT is the fastest, most definitive, and cost-effective imaging to exclude life-threatening intracranial pathology that requires urgent intervention."
+        ],
+        "final_diagnosis_snippets": [
+          "- Normal non-contrast CT head rules out intracranial hemorrhage or acute structural brain injury.",
+          "- Vital signs stable but distressed appearance and diaphoresis strongly suggest autonomic hyperactivity."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 48-year-old man presents with stupor, a forehead cut, and subsequent auditory hallucinations and tremors following heavy alcohol consumption.",
+    "full_case_details": "A 48-year-old man is brought to the emergency department after he was found in a stuporous state with a small cut on his forehead on a cold night in front of his apartment. Non-contrast head CT is normal, and he is monitored in the emergency department. Twelve hours later, he yells for help because he hears the wallpaper threatening his family. He also has a headache. The patient started drinking regularly 10 years ago and consumed a pint of vodka prior to admission. He occasionally smokes marijuana and uses cocaine. His vital signs are within normal limits. On mental status examination, the patient is alert and oriented. He appears markedly distressed and is diaphoretic. A fine digital tremor on his right hand is noted. The remainder of the neurological exam shows no abnormalities. Urine toxicologic screening is pending.",
+    "ground_truth": "Alcoholic hallucinosis"
+  }
+}

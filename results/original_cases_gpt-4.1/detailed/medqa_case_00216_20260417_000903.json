@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00216",
+  "timestamp": "2026-04-17T00:08:38.309497",
+  "source_case_file": "cases\\original_cases\\medqa_case_00216.json",
+  "model": "gpt-4.1",
+  "ground_truth": "Azithromycin",
+  "hypothesis_result": "Certainly.\n\n**Top 3 Differential Diagnoses**\n\n1. **Acute Bronchitis**\n   - **Probability**: 50%\n   - **Supporting evidence**: Cough persisting >2 weeks after a viral prodrome (low-grade fever, rhinorrhea, fatigue), typical in acute bronchitis; absence of alarming features such as hemoptysis or significant dyspnea.\n\n2. **Post-Infectious Cough (Upper Airway Cough Syndrome)**\n   - **Probability**: 30%\n   - **Supporting evidence**: Chronic cough following an upper respiratory tract infection, with rhinorrhea and fatigue suggesting a lingering post-viral syndrome.\n\n3. **Community-Acquired Pneumonia**\n   - **Probability**: 15%\n   - **Supporting evidence**: Worsening cough over last 2 days after initial viral symptoms; although not specified, pneumonia should be considered with subacute symptoms and worsening course.\n\n---\n\n**Key Information Needed for Further Evaluation**\n- Presence of sputum (color, amount, blood-stained?)\n- Dyspnea, chest pain, or hypoxia\n- Fever pattern, subjective chills/rigors\n- Smoking history or pre-existing lung disease\n- Occupational exposures or recent sick contacts\n- Travel history or TB risk factors\n- Physical exam findings (crackles, wheeze, consolidation)\n- Recent COVID-19 exposure or vaccination\n\nThis information will guide diagnostic testing and further refine the differential diagnosis.",
+  "test_chooser_result": "Certainly! To select the most valuable diagnostic tests, I’ll focus on distinguishing common, self-limited causes (acute bronchitis, post-infectious cough) from more serious conditions (pneumonia) in a cost-effective manner.\n\n---\n\n## 1. **Chest X-ray**\n\n**Rationale**:  \n- Identifies or excludes pneumonia (key to rule out in setting of worsening cough).\n- Can detect other rare causes (e.g., mass, TB, unexpected findings), adding safety.\n- Quick, low-radiation, and cost-effective.\n- Most guidelines recommend when pneumonia cannot be confidently excluded by exam/history.\n\n**Priority**: **1** (Highest yield)\n\n---\n\n## 2. **Pulse Oximetry (Spot Check)**\n\n**Rationale**:  \n- Rapid, inexpensive.\n- Objectively detects hypoxemia, which supports more serious lower respiratory tract involvement.\n- Guides further care: hypoxemia suggests need for further evaluation or urgent intervention.\n\n**Priority**: **2**\n\n---\n\n## 3. **Sputum Gram Stain and Culture** *(if productive cough and CXR abnormal)*\n\n**Rationale**:  \n- Only indicated if cough is productive **and** there is suspicion for pneumonia or atypical infection.\n- Helps guide antibiotics if pneumonia is confirmed or if unusual organisms are suspected.\n\n**Priority**: **3**  \n(*But only if above indicated; otherwise, not routinely needed*)\n\n---\n\n### **Other Considerations (Not Top 3)**\n- **CBC**: Mildly helpful but unlikely to change management, low yield for most.\n- **COVID-19/Influenza testing**: Consider if local prevalence is high or very recent exposure/symptoms.\n- **TB testing**: Only if risk factors/history.\n\n---\n\n## **Summary Table**\n\n| Test                        | Rationale                                             | Priority |\n|-----------------------------|------------------------------------------------------|----------|\n| Chest X-ray                 | Rule out pneumonia/other lower respiratory pathology | 1        |\n| Pulse Oximetry              | Assess severity/hypoxemia quickly                     | 2        |\n| Sputum Gram Stain & Culture | If productive cough & abnormal CXR                    | 3        |\n\n**Reassessment after history/exam may reduce need for tests if clear viral cause and normal exam.**\n\n---\n\n**Bottom line:**  \n**Chest X-ray** and **pulse oximetry** are the most cost-effective, informative first-line tests for a chronic-worsening cough with possible pneumonia. Sputum studies are next only if pneumonia is identified or strongly suspected.",
+  "final_diagnosis": "**1. Final Diagnosis:**  \n**Post-infectious (subacute) cough, likely due to Bordetella pertussis (Pertussis/whooping cough)**\n\n**2. Diagnostic Basis**  \n- **History:**\n  - Chronic cough (lasting >2 weeks)\n  - Initial prodrome: low-grade fever, rhinorrhea, and fatigue which have resolved\n  - Cough persists and has worsened over the last 2 days, interfering with sleep\n  - No history suggesting an alternative etiology (e.g., asthma, GERD, ACE inhibitor use)\n- **Physical Examination:**\n  - Non-toxic, alert, oriented, no distress\n  - No sinus tenderness, nasal erythema, or conjunctivitis\n  - Erythematous pharynx but no exudate\n  - Clear lungs bilaterally (no crackles, wheezing, or rales)\n- **Investigations:**\n  - Normal chest X-ray: No evidence of pneumonia or other pulmonary pathology\n- **Interpretation:**\n  - The patient’s cough has persisted following resolution of other viral symptoms, consistent with a post-infectious cause.\n  - In adults, pertussis can present as a prolonged paroxysmal cough following a viral-like prodrome, even if classic “whoop” is absent.\n  - No signs of pneumonia, asthma, or other causes.\n\n**3. Disease Staging/Severity:**  \n- **Subacute phase (paroxysmal phase) of pertussis:** The disease is not severe (no hypoxia, no evidence of pneumonia or respiratory distress), but the symptoms are persistent and impacting quality of life (sleep disturbance).\n\n**4. Treatment Recommendations:**  \n- **Supportive:** The most important for post-infectious cough, particularly if >2 weeks since onset.\n- **Antibiotics:** Azithromycin (macrolide) or alternative (clarithromycin, TMP-SMX) if within 3 weeks of cough onset; can reduce transmission, but may not affect symptoms at this late stage.\n- **Cough suppression:** Symptomatic therapy (e.g., dextromethorphan, adequate hydration), though often only minimally helpful.\n- **Patient Education:** Cough may persist for weeks (“100-day cough”). Advise about infectious period—no longer considered contagious after 5 days of antibiotics.\n- **Close Contacts:** Consider chemoprophylaxis for at-risk close contacts (e.g., infants, pregnant women, immunosuppressed).\n\n**5. Prognosis Assessment:**  \nExcellent overall; full recovery is expected. Symptoms may persist for several more weeks but typically resolve without lasting sequelae. No airway risk or complications identified in this case. Hospitalization is not indicated. Notify of any new or worsening symptoms (e.g., respiratory distress, hemoptysis, fever) requiring reassessment.",
+  "judge_evaluation": "1. **Score:** 4 - Mostly correct, minor details differ\n\n2. **Justification:**  \nThe AI-generated diagnosis appropriately identifies post-infectious (subacute) cough, most likely due to Bordetella pertussis, which aligns with the indication for azithromycin—specifically for confirmed or suspected pertussis. The evaluation comprehensively considers history, physical exam, investigations, and discusses correct staging, management, and prognosis. The approach is evidence-based. However, the “ground truth” provided is simply “Azithromycin” (a treatment), not a clinical diagnosis. The AI interprets the clinical scenario to justify the use of azithromycin due to likely pertussis, demonstrating mostly correct reasoning. The minor difference is the focus on a post-infectious etiology versus a purely microbiologic or test-confirmed “pertussis,” but this is clinically reasonable.\n\n3. **Strengths of AI Diagnosis:**\n   - Thorough differential and rationale for post-infectious cough with probable pertussis.\n   - Proper consideration of pertussis’s clinical presentations in adults and rationale for empiric antibiotic use.\n   - Accurate treatment plan, appropriately outlining azithromycin as a first-line agent.\n   - Attention to public health implications (prophylaxis for contacts).\n   - Well-structured, professional, and clinically sound recommendations.\n\n4. **Weaknesses:**\n   - Does not reference any confirmatory diagnostic test for pertussis (e.g., PCR, culture, serology). Diagnosis is clinical and presumptive.\n   - No discussion on the threshold for empirical treatment in the absence of laboratory confirmation.\n   - Assumes pertussis without explicit evidence (though this is common in practice with classic clinical syndrome).\n   - Ground truth provided was “Azithromycin” (medication, not a diagnosis), but the evaluation corresponded reasonably by linking diagnosis to treatment indication.\n\n**Summary:** The AI gives a strong, reasoned, and guideline-consistent clinical diagnosis and therapeutic justification. The minor issue is the absence of explicit confirmation of pertussis (which is typical in outpatient practice), but the overall assessment is appropriate for the scenario. Score: **4**.",
+  "token_usage": {
+    "hypothesis": 419,
+    "test_chooser": 938,
+    "final_diagnosis": 938,
+    "judge": 1156,
+    "total": 3451
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Sclerae are not jaundiced and there are no signs of conjunctivitis."
+        ],
+        "hypothesis_snippets": [
+          "**Post-Infectious Cough (Upper Airway Cough Syndrome)**",
+          "- **Supporting evidence**: Chronic cough following an upper respiratory tract infection, with rhinorrhea and fatigue suggesting a lingering post-viral syndrome."
+        ],
+        "test_chooser_snippets": [
+          "To select the most valuable diagnostic tests, I’ll focus on distinguishing common, self-limited causes (acute bronchitis, post-infectious cough) from more serious conditions (pneumonia) in a cost-effective manner.",
+          "- Can detect other rare causes (e.g., mass, TB, unexpected findings), adding safety."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:**  \n**Post-infectious (subacute) cough, likely due to Bordetella pertussis (Pertussis/whooping cough)**",
+          "- No sinus tenderness, nasal erythema, or conjunctivitis"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Posteroanterior chest X-ray shows no regions of consolidation, hypervascularity or effusion."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "| Test                        | Rationale                                             | Priority |\n|-----------------------------|------------------------------------------------------|----------|\n| Chest X-ray                 | Rule out pneumonia/other lower respiratory pathology | 1        |\n| Pulse Oximetry              | Assess severity/hypoxemia quickly                     | 2        |\n| Sputum Gram Stain & Culture | If productive cough & abnormal CXR                    | 3        |"
+        ],
+        "final_diagnosis_snippets": [
+          "- Normal chest X-ray: No evidence of pneumonia or other pulmonary pathology\n- **Interpretation:**"
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 37-year-old man presents with a chronic cough for 2 weeks, worsening over the last 2 days, following a prodrome of low-grade fever, rhinorrhea, and fatigue.",
+    "full_case_details": "A 37-year-old man presents to the clinic for evaluation of a chronic cough that has increased in frequency and severity for the past 2 days. His cough began 2 weeks ago but was not as bothersome as now. He states that he can hardly get to sleep because he is coughing all the time. Upon further questioning, he says that he had a low-grade fever, runny nose, and fatigue. However, everything resolved except for his cough. He has a history of hyperlipidemia and takes simvastatin. His vital signs are within normal limits. On physical examination, the patient is in no apparent distress and is alert and oriented. His head is normocephalic with non-tender sinuses. Sclerae are not jaundiced and there are no signs of conjunctivitis. Nares are clear without erythema. Examination of the pharynx shows erythematous mucosa without exudate. Lungs are clear to auscultation bilaterally. Posteroanterior chest X-ray shows no regions of consolidation, hypervascularity or effusion.",
+    "ground_truth": "Azithromycin"
+  }
+}

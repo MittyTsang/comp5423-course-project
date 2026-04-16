@@ -1,0 +1,80 @@
+{
+  "case_id": "medqa_case_00121",
+  "timestamp": "2026-04-16T15:56:44.632917",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00121.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Lobectomy",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Primary Immunodeficiency Disorder (e.g., Common Variable Immunodeficiency)\n   - Probability: 40%\n   - Supporting evidence: Recurrent respiratory infections lasting over 2 years in a young child suggest possible underlying immune dysfunction leading to impaired host defense.\n\nb) Cystic Fibrosis\n   - Probability: 30%\n   - Supporting evidence: Chronic respiratory infections beginning in early childhood are characteristic; may have associated failure to thrive or digestive symptoms.\n\nc) Allergic or Asthmatic Airway Disease\n   - Probability: 15%\n   - Supporting evidence: Recurrent respiratory symptoms/infections can be secondary to airway hyperreactivity and mucus stasis promoting infections.\n\n2. Key Information Needed for Further Evaluation:\n- Detailed clinical history including growth parameters, feeding, presence of chronic cough, sputum characteristics, gastrointestinal symptoms\n- Family history of immunodeficiency or genetic disorders\n- Physical examination focusing on respiratory system, growth, and presence of clubbing or nasal polyps\n- Laboratory tests: Complete blood count with differential, immunoglobulin levels (IgG, IgA, IgM), sweat chloride test for cystic fibrosis\n- Chest radiograph or CT scan to assess airway and lung parenchyma\n- Pulmonary function tests if feasible for age\n- Consider referral to immunology and pulmonology specialists for comprehensive evaluation",
+  "test_chooser_result": "Recommended Diagnostic Tests:\n\n1) Immunoglobulin Levels (IgG, IgA, IgM)  \n   - Rationale: To assess for primary immunodeficiency (e.g., Common Variable Immunodeficiency), which is a leading differential diagnosis. Low or abnormal immunoglobulin levels would strongly support immune dysfunction. This test is relatively low-cost, minimally invasive, and provides crucial information about humoral immunity.  \n   - Priority: 1 (highest)  \n\n2) Sweat Chloride Test  \n   - Rationale: To evaluate for cystic fibrosis, a significant differential diagnosis. This non-invasive, standardized test is specific and sensitive for diagnosing CF and can be performed early. Identifying CF early has direct implications for management and prognosis.  \n   - Priority: 2  \n\n3) Complete Blood Count (CBC) with Differential  \n   - Rationale: To detect abnormalities such as neutropenia, lymphopenia, or eosinophilia that may indicate immunodeficiency or allergic airway disease and to assess overall immune cell status. It's inexpensive and widely available, serving as a useful screening baseline.  \n   - Priority: 3  \n\nSummary Priority Ranking:  \n1) Immunoglobulin Levels  \n2) Sweat Chloride Test  \n3) CBC with Differential  \n\nThese three tests provide critical, cost-effective information to differentiate the top suspected diagnoses, guiding further specialized workup and management.",
+  "final_diagnosis": "1. Final Diagnosis:\nThe clinical presentation and imaging findings are consistent with congenital pulmonary airway malformation (CPAM) complicated by recurrent infections and cavitary lesion formation in the right upper lobe.\n\n2. Diagnostic Basis:\n\n- History: Recurrent respiratory infections over 2 years in a young child without immune compromise or family history suggest a localized structural abnormality.\n- Physical Exam: Findings may include decreased breath sounds or crackles over the affected area; however, no systemic signs like clubbing or failure to thrive were mentioned.\n- Investigations:\n  - Chest X-ray: Revealed a well-defined rounded opacity with central lucency (cavitary lesion) in the right upper lobe measuring ~3-4 cm. This suggests cystic lung disease or a cavitary lesion from chronic infection or congenital malformation.\n  - Immune workup: Negative, ruling out primary immunodeficiency.\n  - Birth and development history normal, making acquired causes less likely.\n  \nGiven the absence of immune dysfunction and a localized lung lesion causing repeated infections, CPAM (formerly called congenital cystic adenomatoid malformation) is the most likely diagnosis. Other differentials like bronchogenic cyst or sequestration are less likely without anomalous vascular supply or systemic venous drainage.\n\n3. Disease Staging/Severity:\nCPAM can be classified by Stocker classification (types 0-IV) based on cyst size, but this requires CT imaging and histology for typing. Severity correlates with lesion size and complications.\n\n- Currently, this lesion is about 3-4 cm with superimposed infection causing cavitation.\n- The recurrent infections suggest a symptomatic lesion needing intervention.\n  \n4. Treatment Recommendations:\n\n- Surgical resection (lobectomy or segmentectomy) of the affected lobe is the treatment of choice to:\n  - Remove the anatomical abnormality to prevent recurrent infections.\n  - Exclude malignancy or carcinoma development in rare cases.\n- Preoperative management includes antibiotic therapy targeting the causative organisms of recent infections.\n- Postoperative care should monitor respiratory function and growth.\n- If surgery is contraindicated, conservative management including antibiotics and close monitoring might be considered but is not optimal.\n\n5. Prognosis Assessment:\n\n- Prognosis after complete surgical resection in an otherwise healthy child is excellent, with most children achieving full recovery.\n- Without treatment, recurrent infections may cause persistent lung damage, bronchiectasis, or rarely malignant transformation.\n- Early diagnosis and management reduce morbidity and improve long-term lung function.\n\nSummary:\nIn a 3-year-old with recurrent respiratory infections and a cavitary lesion in the right upper lung, CPAM complicated by infection is the most likely diagnosis. Surgical resection is recommended for definitive treatment, with an excellent prognosis post-intervention.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the underlying pathology as congenital pulmonary airway malformation (CPAM) with secondary infection and cavitation, which logically aligns with the clinical presentation of recurrent respiratory infections localized to the right upper lobe in a young child. It appropriately integrates clinical history, physical examination, imaging findings, and immune status to exclude alternative etiologies. The AI diagnosis aligns with the need for lobectomy as definitive treatment, matching the ground truth. Furthermore, the discussion of disease classification, management, and prognosis demonstrates comprehensive understanding.\n\n3. Strengths of AI diagnosis:  \n- Accurate identification of CPAM as the primary diagnosis given the clinical and imaging data.  \n- Thorough diagnostic reasoning incorporating history, imaging, and immune workup.  \n- Recognition of relevant differential diagnoses and rationale for their exclusion.  \n- Clear treatment recommendation coherent with standard clinical guidelines (lobectomy for symptomatic CPAM).  \n- Consideration of disease staging, surgery rationale, and prognosis.  \n- Comprehensive and well-structured summary.\n\n4. Weaknesses:  \n- Minor: The AI does not explicitly mention the ground truth terminology \"lobectomy\" as the diagnosis but rather as treatment, although this is not a substantive flaw since lobectomy is a surgical procedure, not a diagnosis.  \n- The AI could improve by referencing CT imaging explicitly as the next investigative step if not already done, since staging CPAM by Stocker classification requires CT and histopathology. However, this is a minor omission.  \n\nOverall, the AI diagnosis is complete, precise, and consistent with the ground truth diagnosis of lobectomy for CPAM.",
+  "token_usage": {
+    "hypothesis": 377,
+    "test_chooser": 652,
+    "final_diagnosis": 800,
+    "judge": 1004,
+    "total": 2833
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 3-year-old boy presents with recurrent respiratory infections over the past 2 years.",
+          "The family physician referred the child because of recurrent respiratory infections over the past 2 years.",
+          "No other significant abnormalities are noted in the lungs, mediastinum, or bony structures."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Recurrent respiratory infections lasting over 2 years in a young child suggest possible underlying immune dysfunction leading to impaired host defense.",
+          "- Supporting evidence: Chronic respiratory infections beginning in early childhood are characteristic; may have associated failure to thrive or digestive symptoms."
+        ],
+        "test_chooser_snippets": [
+          "Low or abnormal immunoglobulin levels would strongly support immune dysfunction.",
+          "Identifying CF early has direct implications for management and prognosis."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nThe clinical presentation and imaging findings are consistent with congenital pulmonary airway malformation (CPAM) complicated by recurrent infections and cavitary lesion formation in the right upper lobe.",
+          "- History: Recurrent respiratory infections over 2 years in a young child without immune compromise or family history suggest a localized structural abnormality."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:\n- Detailed clinical history including growth parameters, feeding, presence of chronic cough, sputum characteristics, gastrointestinal symptoms\n- Family history of immunodeficiency or genetic disorders\n- Physical examination focusing on respiratory system, growth, and presence of clubbing or nasal polyps\n- Laboratory tests: Complete blood count with differential, immunoglobulin levels (IgG, IgA, IgM), sweat chloride test for cystic fibrosis\n- Chest radiograph or CT scan to assess airway and lung parenchyma\n- Pulmonary function tests if feasible for age\n- Consider referral to immunology and pulmonology specialists for comprehensive evaluation"
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray: Revealed a well-defined rounded opacity with central lucency (cavitary lesion) in the right upper lobe measuring ~3-4 cm."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 3-year-old boy presents with recurrent respiratory infections over the past 2 years.",
+    "full_case_details": "A 3-year-old boy is brought to a respiratory specialist. The family physician referred the child because of recurrent respiratory infections over the past 2 years. The image is a chest X-ray. A well-defined, rounded opacity with central lucency is seen in the right upper lung field, suggestive of a cavitary lesion. The size of the lesion appears to be approximately 3-4 cm in diameter. No other significant abnormalities are noted in the lungs, mediastinum, or bony structures. Diseases affecting the immune system were investigated and ruled out. No family history of any pulmonary disease or congenital malformations exists. He was born at full term via a normal vaginal delivery with an APGAR score of 10.",
+    "ground_truth": "Lobectomy"
+  }
+}

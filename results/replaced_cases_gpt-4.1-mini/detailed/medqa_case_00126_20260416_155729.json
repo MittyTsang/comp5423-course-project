@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00126",
+  "timestamp": "2026-04-16T15:56:58.710448",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00126.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Inpatient observation",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Concussion (Mild Traumatic Brain Injury)\n   - Probability: 45%\n   - Supporting Evidence: Recent head trauma with reported headache and agitation; symptoms onset within 1 hour; common in pediatric falls.\n\n2) Epidural Hematoma\n   - Probability: 30%\n   - Supporting Evidence: Head-first fall prone to temporal bone injury; agitation may indicate rising intracranial pressure; headache early symptom; requires prompt recognition.\n\n3) Post-Traumatic Intracerebral Contusion or Hemorrhage\n   - Probability: 20%\n   - Supporting Evidence: Direct head impact can cause cerebral contusion; headache and agitation consistent with underlying brain injury.\n\n2. Key Information Needed:\n- Detailed neurological examination findings (level of consciousness, pupils, focal deficits)\n- Presence of vomiting, loss of consciousness, seizures\n- Mechanism details of the fall (height, impact surface)\n- Vital signs (especially blood pressure, heart rate)\n- Time course of symptom progression\n- Any prior neurological or bleeding disorders\n- Imaging studies (head CT scan urgent if signs of severe injury present)",
+  "test_chooser_result": "1. Recommended Diagnostic Tests:\n\n1) Non-contrast Head CT Scan  \n2) Complete Neurological Examination (including Glasgow Coma Scale)  \n3) Vital Signs Monitoring (including continuous observation)\n\n---\n\n2. Rationale for Each Test:\n\n1) **Non-contrast Head CT Scan:**  \n- Purpose: To quickly identify or rule out intracranial hemorrhage such as epidural hematoma or contusions which may require urgent surgical intervention.  \n- Justification: Given the patient’s mechanism of injury (head-first fall), symptoms (agitation, headache), and a significant probability (30%) of epidural hematoma and 20% of intracerebral hemorrhage, CT scan is critical to rapidly detect life-threatening pathology.  \n- Cost-Effectiveness: Although more expensive than physical examination, CT scan is justified by the high risk of serious injury and need for rapid decision-making; it prevents morbidity and mortality.\n\n2) **Complete Neurological Examination including Glasgow Coma Scale (GCS):**  \n- Purpose: To assess level of consciousness, focal neurological deficits, pupil reaction, and signs of raised intracranial pressure.  \n- Justification: Neurological exam guides urgency and necessity for imaging; worsening neurological status strongly indicates the need for emergent imaging and intervention.  \n- Cost-Effectiveness: Non-invasive, no cost (clinical exam), essential for diagnosis and triage.\n\n3) **Vital Signs Monitoring:**  \n- Purpose: To evaluate for signs of systemic compromise or increased intracranial pressure (e.g., hypertension, bradycardia), and to track symptom progression.  \n- Justification: Changes in vital signs help detect clinical deterioration; essential in triaging and monitoring.  \n- Cost-Effectiveness: Low cost, easy to perform, high clinical value.\n\n---\n\n3. Priority Ranking:\n\n1) **Complete Neurological Examination + Vital Signs Monitoring (can be done simultaneously)**  \n- Because these inform immediate clinical status and need for urgent imaging.  \n- Should be performed immediately upon presentation.\n\n2) **Non-contrast Head CT Scan**  \n- Urgent after initial assessment shows concerning neurological signs or risk due to mechanism and symptoms.  \n- If neurological exam is normal but clinical suspicion remains high (severe headache, agitation), CT still indicated.\n\n---\n\nSummary:  \nImmediate bedside neurological exam and vital sign assessment guide risk stratification; urgent non-contrast head CT is warranted given substantial risk of epidural hematoma and contusion in this clinical scenario to promptly exclude life-threatening hemorrhage.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nMild traumatic brain injury (concussion) without intracranial pathology.\n\n2. **Diagnostic Basis:**  \n- **History:** A 7-year-old boy sustained a head-first fall from a bicycle approximately 1 hour prior to presentation. He did not lose consciousness but reports headache and exhibits agitation.  \n- **Physical Examination:** Vitals stable, large anterior scalp bruise; neurological examination is normal without focal deficits or signs of raised intracranial pressure.  \n- **Investigations:** Non-contrast head CT scan is normal, showing no skull fractures, intracranial hemorrhage, edema, or mass effect. Brain structures appear intact.\n\n3. **Disease Staging/Severity:**  \n- Mild traumatic brain injury (Glasgow Coma Scale of 15, no loss of consciousness, normal CT scan).\n\n4. **Treatment Recommendations:**  \n- Supportive care including analgesia for headache (e.g., acetaminophen).  \n- Close monitoring of neurological status, especially within the first 24–48 hours for any signs of deterioration, such as worsening headache, vomiting, altered consciousness, or focal neurological deficits.  \n- Advise parents about signs of intracranial complications that require immediate medical attention.  \n- Rest from physical activities including cycling until symptom resolution; gradual return to normal activities as tolerated.  \n- Consider follow-up with pediatric neurology or primary care if symptoms persist beyond 1–2 weeks.\n\n5. **Prognosis Assessment:**  \n- Excellent prognosis. Most pediatric patients with mild traumatic brain injury and normal imaging recover fully without long-term neurological sequelae.  \n- Persistent post-concussive symptoms are possible but generally resolve with time and appropriate management.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the clinical scenario as a mild traumatic brain injury (concussion) without intracranial pathology, providing an accurate and detailed assessment consistent with standard clinical practice for a patient observed inpatient for a head injury. However, the ground truth diagnosis labels the encounter as “Inpatient observation,” which is a more general disposition code rather than a clinical diagnosis. There is a slight difference in emphasis: the AI provides a precise clinical diagnosis, whereas the ground truth emphasizes the management setting. The AI’s detailed diagnosis and recommendations are appropriate and align well with accepted guidelines, but since the ground truth focuses on observation status rather than diagnosis specifics, this constitutes a minor discrepancy rather than an error.\n\n3. Strengths of AI diagnosis:  \n- Precise clinical identification of mild traumatic brain injury without intracranial pathology.  \n- Detailed diagnostic reasoning incorporating history, exam, and imaging.  \n- Appropriate staging and severity assessment.  \n- Comprehensive treatment and monitoring recommendations.  \n- Accurate prognosis highlighting the expected favorable outcome.\n\n4. Weaknesses:  \n- The AI does not explicitly align with the ground truth diagnosis label (“Inpatient observation”) which seems to reflect a clinical management disposition rather than a diagnosis.  \n- The AI diagnosis may be considered more detailed than strictly necessary if the focus is only on the disposition code.  \n- No explicit mention of the rationale for admission or observation status, which might have bridged the gap between the clinical diagnosis and the ground truth.",
+  "token_usage": {
+    "hypothesis": 334,
+    "test_chooser": 836,
+    "final_diagnosis": 641,
+    "judge": 772,
+    "total": 2583
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "There is no evidence of hemorrhage, edema, or mass effect.",
+          "The skull bones appear intact without any fractures."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Direct head impact can cause cerebral contusion; headache and agitation consistent with underlying brain injury.",
+          "Key Information Needed:\n- Detailed neurological examination findings (level of consciousness, pupils, focal deficits)\n- Presence of vomiting, loss of consciousness, seizures\n- Mechanism details of the fall (height, impact surface)\n- Vital signs (especially blood pressure, heart rate)\n- Time course of symptom progression\n- Any prior neurological or bleeding disorders\n- Imaging studies (head CT scan urgent if signs of severe injury present)"
+        ],
+        "test_chooser_snippets": [
+          "1) Non-contrast Head CT Scan  \n2) Complete Neurological Examination (including Glasgow Coma Scale)  \n3) Vital Signs Monitoring (including continuous observation)",
+          "1) **Non-contrast Head CT Scan:**  \n- Purpose: To quickly identify or rule out intracranial hemorrhage such as epidural hematoma or contusions which may require urgent surgical intervention."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** Non-contrast head CT scan is normal, showing no skull fractures, intracranial hemorrhage, edema, or mass effect.",
+          "Brain structures appear intact."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 7-year-old boy presents with agitation and headache 1 hour after a head-first fall from a bike.",
+    "full_case_details": "A 7-year-old boy is brought to the emergency department by his mother 1 hour after falling off his bike and landing head-first on the pavement. His mother says that he did not lose consciousness but has been agitated and complaining about a headache since the event. He has no history of serious illness and takes no medications. His temperature is 37.1°C (98.7°F), pulse is 115/min, respirations are 20/min, and blood pressure is 100/65 mm Hg. There is a large bruise on the anterior scalp. Examination, including neurologic examination, shows no other abnormalities. The image is a CT scan of the brain. The scan shows normal brain anatomy with no visible abnormalities or lesions. The ventricles, sulci, and gyri are all within normal limits. There is no evidence of hemorrhage, edema, or mass effect. The skull bones appear intact without any fractures.",
+    "ground_truth": "Inpatient observation"
+  }
+}

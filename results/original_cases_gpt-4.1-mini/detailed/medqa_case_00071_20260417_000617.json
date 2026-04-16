@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00071",
+  "timestamp": "2026-04-17T00:05:41.848167",
+  "source_case_file": "cases\\original_cases\\medqa_case_00071.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Mycoplasma pneumoniae",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1. Acute Otitis Media  \n      - Probability: 40%  \n      - Supporting evidence: Earache, fever, chills, and systemic symptoms consistent with middle ear infection; common in young adults; headache can be referred or from systemic illness.\n\n   2. Viral Upper Respiratory Tract Infection (e.g., Influenza)  \n      - Probability: 35%  \n      - Supporting evidence: Fever, chills, malaise, dry cough, headache, systemic viral prodrome; common cause of these symptoms in young adults.\n\n   3. Sinusitis (possibly secondary bacterial sinus infection)  \n      - Probability: 15%  \n      - Supporting evidence: Headache, fever, malaise, and facial pain potentially related to sinus involvement; often follows or coincides with upper respiratory infections.\n\n2. Key Information Needed for Further Evaluation:\n   - Detailed physical examination findings, including ear inspection (tympanic membrane status), nasal and throat exam  \n   - Sinus tenderness or nasal congestion assessment  \n   - Respiratory exam to identify signs of lower respiratory tract involvement  \n   - Presence or absence of neck stiffness or neurological symptoms (to rule out meningitis)  \n   - Duration and pattern of fever and headache severity/type  \n   - Any recent exposure history or sick contacts  \n   - Basic laboratory work-up: CBC, inflammatory markers, possible microbiological tests (throat swab, ear culture if discharge)  \n   - Consider chest imaging if cough worsens or respiratory symptoms develop",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnoses, here are the recommended diagnostic tests:\n\n### Recommended Diagnostic Tests\n\n1. **Otoscopic Examination and Possible Tympanic Membrane (TM) Evaluation (e.g., Pneumatic Otoscopy)**\n   - **Rationale:** This is a vital bedside test to diagnose or exclude acute otitis media by direct visualization of the tympanic membrane for bulging, erythema, effusion, or perforation. It helps to confirm or rule out the leading diagnosis (40% probability). It is low cost and non-invasive.\n   - **Priority:** 1 (Highest)\n\n2. **Rapid Influenza Diagnostic Test (RIDT) or Respiratory Viral Panel (PCR)**\n   - **Rationale:** Since viral upper respiratory tract infection, especially influenza, is a close second (35%) with overlapping symptoms, confirmation via RIDT or PCR helps guide antiviral treatment and infection control. Although RIDTs have variable sensitivity, they are quick and relatively inexpensive.\n   - **Priority:** 2 (High)\n\n3. **Complete Blood Count (CBC) with Differential and C-Reactive Protein (CRP) or Erythrocyte Sedimentation Rate (ESR)**\n   - **Rationale:** CBC may reveal leukocytosis with neutrophilia suggestive of bacterial infection (supporting sinusitis or bacterial otitis media) or lymphocytosis more typical of viral infections. CRP or ESR can support presence of significant inflammation or bacterial infection, guiding further diagnostic or therapeutic approach. These tests are relatively low cost and standard.\n   - **Priority:** 3\n\n### Additional Notes\n- Sinus imaging (e.g., sinus X-rays or CT) is not recommended initially due to cost and low specificity; consider only if symptoms worsen or persist after initial management.\n- Chest imaging is reserved for worsening cough or signs of lower respiratory infection.\n\n---\n\n### Summary Table:\n\n| Rank | Test                                    | Rationale                                             | Cost-Effectiveness   |\n|-------|----------------------------------------|-------------------------------------------------------|---------------------|\n| 1     | Otoscopic exam (bedside)                | Direct diagnosis of acute otitis media; low cost      | Very High           |\n| 2     | Rapid Influenza Test / Respiratory PCR | Identifies viral etiology; guides treatment           | High                |\n| 3     | CBC + CRP/ESR                          | Supports bacterial vs viral infection differentiation | Moderate            |\n\nThis approach prioritizes confirming the most likely diagnoses in a cost-effective, stepwise manner.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Mycoplasma pneumoniae pneumonia (atypical pneumonia).\n\n2. **Diagnostic Basis:**\n   - **History:**  \n     - Young adult (22 years old).  \n     - 4-day history of unrelenting headache, fever, chills, and malaise — systemic symptoms consistent with infection.  \n     - Earache and dry hacking cough suggest upper and lower respiratory tract involvement.  \n   - **Physical Examination:**  \n     - Mild fever (100.2°F), tachycardia (pulse 104/min), mildly increased respiratory rate (20/min).  \n     - Lung exam revealed mild rhonchi bilaterally in the lower lobes—suggestive of bronchial irritation or airway inflammation.  \n   - **Investigations:**  \n     - Chest X-ray showing patchy, diffuse interstitial infiltrates more pronounced in bilateral lower lobes—typical for atypical pneumonia caused by Mycoplasma pneumoniae.  \n     - Sputum culture showing small, pleomorphic organisms lacking a cell wall—characteristic morphology of Mycoplasma species, which are unique among bacteria due to absence of cell wall, confirmed by specialized staining or culture techniques.\n\n3. **Disease Staging/Severity:**  \n   - This case represents a mild to moderate form of atypical pneumonia.  \n   - The patient is hemodynamically stable with mild symptoms and no signs of hypoxia or severe respiratory distress, indicating non-severe pneumonia.\n\n4. **Treatment Recommendations:**  \n   - **First-line therapy:** Macrolide antibiotics (e.g., azithromycin or clarithromycin) targeting Mycoplasma pneumoniae (which lacks a cell wall and is therefore resistant to beta-lactams).  \n   - Alternatively, doxycycline or fluoroquinolones can be used, especially in macrolide resistance or contraindications.  \n   - Supportive care includes antipyretics, hydration, and monitoring.  \n   - Oral contraceptives should be reviewed considering potential interactions with macrolides.  \n   - Duration typically 7-14 days depending on clinical response.\n\n5. **Prognosis Assessment:**  \n   - Generally excellent prognosis in young, otherwise healthy adults.  \n   - Symptoms typically improve within 48-72 hours of appropriate antibiotic therapy.  \n   - Complications are rare but can include prolonged cough or post-infectious fatigue.  \n   - Close follow-up advised to ensure resolution of symptoms and radiographic improvement.\n\n---\n\n**Summary:** A 22-year-old woman presenting with systemic symptoms, dry cough, interstitial infiltrates on CXR, and detection of a cell wall-deficient organism in sputum culture strongly supports Mycoplasma pneumoniae pneumonia. Macrolide antibiotics are the treatment of choice with expected full recovery.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis precisely identifies Mycoplasma pneumoniae pneumonia as the final diagnosis, consistent with the ground truth. The diagnostic basis is comprehensive, citing relevant clinical presentation, physical findings, radiographic features, and microbiologic evidence characteristic of Mycoplasma infection. The disease severity assessment is appropriate given the mild systemic symptoms and stable vital signs. Treatment recommendations align with current guidelines for atypical pneumonia due to Mycoplasma, highlighting macrolides as first-line therapy and considering alternatives if needed. Prognosis is accurately described with emphasis on favorable outcomes in young healthy adults. Overall, the diagnosis and management plan are thorough, evidence-based, and well-articulated.\n\n3. Strengths of AI diagnosis:  \n- Accurate identification of pathogen and disease classification (atypical pneumonia).  \n- Detailed integration of clinical, radiographic, and microbiologic data supporting diagnosis.  \n- Appropriate and guideline-concordant therapeutic recommendations.  \n- Clear explanation of prognosis and follow-up considerations.  \n- Inclusion of practical clinical advice regarding drug interactions.\n\n4. Weaknesses (if any):  \n- None significant. The AI response is complete and clinically sound without notable errors or omissions. Minor points such as specifying diagnostic test names (e.g., PCR for Mycoplasma) could add depth but are not essential to overall accuracy.",
+  "token_usage": {
+    "hypothesis": 423,
+    "test_chooser": 931,
+    "final_diagnosis": 894,
+    "judge": 969,
+    "total": 3217
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Earache, fever, chills, and systemic symptoms consistent with middle ear infection; common in young adults; headache can be referred or from systemic illness.",
+          "Viral Upper Respiratory Tract Infection (e.g., Influenza)"
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** This is a vital bedside test to diagnose or exclude acute otitis media by direct visualization of the tympanic membrane for bulging, erythema, effusion, or perforation.",
+          "- **Rationale:** Since viral upper respiratory tract infection, especially influenza, is a close second (35%) with overlapping symptoms, confirmation via RIDT or PCR helps guide antiviral treatment and infection control."
+        ],
+        "final_diagnosis_snippets": [
+          "- 4-day history of unrelenting headache, fever, chills, and malaise — systemic symptoms consistent with infection.",
+          "- Earache and dry hacking cough suggest upper and lower respiratory tract involvement."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A chest X-ray shows patchy, diffuse infiltrates of the interstitium bilaterally that is worse in the lower lobes A sputum culture is taken for stereomicroscopy."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "### Additional Notes\n- Sinus imaging (e.g., sinus X-rays or CT) is not recommended initially due to cost and low specificity; consider only if symptoms worsen or persist after initial management."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray showing patchy, diffuse interstitial infiltrates more pronounced in bilateral lower lobes—typical for atypical pneumonia caused by Mycoplasma pneumoniae.",
+          "- Close follow-up advised to ensure resolution of symptoms and radiographic improvement."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 22-year-old woman presents with a 4-day history of unrelenting headache, fever, chills, malaise, earache, and dry hacking cough.",
+    "full_case_details": "A 22-year-old woman presents to her primary care provider with an unrelenting headache accompanied by fever, chills, and malaise for the past 4 days. She also complains of an earache and dry hacking cough. Past medical history is noncontributory. She takes oral contraceptives and a multivitamin with calcium daily. She drinks alcohol socially and smokes occasionally. Today, her temperature is 37.9°C (100.2°F), pulse is 104/min, respiratory rate is 20/min and blood pressure is 102/82 mm Hg. On physical exam, she appears uncomfortable, but not ill. Her heart rate is elevated with a regular rhythm and her lungs have mild rhonchi in the lower lobes bilaterally. A chest X-ray shows patchy, diffuse infiltrates of the interstitium bilaterally that is worse in the lower lobes A sputum culture is taken for stereomicroscopy. The pathogen organism appears small, pleomorphic, and lacks a cell wall.",
+    "ground_truth": "Mycoplasma pneumoniae"
+  }
+}

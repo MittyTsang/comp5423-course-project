@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00297",
+  "timestamp": "2026-04-16T16:01:34.588412",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00297.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "給予靜脈血栓溶解劑（rt-PA）治療",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1) Acute Ischemic Stroke  \n      - Probability: 70%  \n      - Supporting evidence: Sudden onset of left-sided weakness and dysarthria upon waking; presence of vascular risk factors (hypertension, diabetes); common stroke symptoms.\n\n   2) Intracerebral Hemorrhage  \n      - Probability: 15%  \n      - Supporting evidence: Similar acute focal neurological deficits; hypertension is a major risk factor for hemorrhagic stroke; symptoms may present upon awakening.\n\n   3) Hypoglycemia-induced Neurological Deficit  \n      - Probability: 10%  \n      - Supporting evidence: Diabetes history with possible overnight hypoglycemia causing focal symptoms or mimicking stroke; requires exclusion with blood glucose testing.\n\n2. Key Information Needed for Further Evaluation:  \n   - Time last known well and exact time of symptom onset  \n   - Detailed neurological examination findings (NIH Stroke Scale)  \n   - Vital signs including blood pressure and blood glucose level  \n   - Head imaging (non-contrast CT or MRI brain) to distinguish ischemic vs hemorrhagic stroke  \n   - Medication history, especially anticoagulants or antiplatelets  \n   - Cardiac evaluation for possible embolic source (ECG, echocardiography)  \n   - Laboratory studies (CBC, electrolytes, renal function)",
+  "test_chooser_result": "Based on the clinical scenario and differential diagnoses, the following tests are recommended:\n\n1) **Non-contrast Brain CT Scan**  \n   - **Rationale:** Rapidly distinguishes ischemic stroke from intracerebral hemorrhage, which is critical to guide timely treatment decisions (e.g., thrombolysis eligibility). It is widely available, quick, and cost-effective as the first imaging modality.  \n   - **Priority:** 1 (Highest)  \n\n2) **Point-of-care Blood Glucose Test**  \n   - **Rationale:** Hypoglycemia can mimic stroke symptoms and must be excluded immediately. This test is inexpensive, rapid, and essential to rule out treatable metabolic causes.  \n   - **Priority:** 2  \n\n3) **Vital Signs Assessment (including Blood Pressure) and Neurological Examination (NIHSS score)**  \n   - **Rationale:** Blood pressure influences treatment decisions (e.g., thrombolysis thresholds), and neurological exam quantifies stroke severity and guides urgency of intervention. Both are low cost and essential baseline assessments.  \n   - **Priority:** 3  \n\nAdditional tests such as ECG, echocardiogram, and laboratory studies (CBC, electrolytes) are important subsequently but less urgent for immediate management and cost-effectiveness.\n\n---\n\n**Summary Table:**\n\n| Rank | Test                            | Rationale                                         | Cost-Effectiveness          |\n|-------|--------------------------------|--------------------------------------------------|----------------------------|\n| 1     | Non-contrast Brain CT           | Confirm stroke type (ischemic vs hemorrhagic); critical for treatment decisions | High (rapid, guides therapy)|\n| 2     | Point-of-care Blood Glucose    | Exclude hypoglycemia as stroke mimic               | Very high (low cost, rapid) |\n| 3     | Vital Signs + Neurologic Exam  | Assess severity and guide management; BP affects treatment eligibility | High (no extra cost)       |\n\nThese prioritize urgent differentiation of stroke type and exclusion of treatable mimics to optimize patient care and resource use.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute ischemic stroke, likely involving the right cerebral hemisphere.\n\n2. Diagnostic Basis:\n- History: A 70-year-old female with significant vascular risk factors, including longstanding hypertension and diabetes mellitus, presents with acute onset left-sided weakness and dysarthria upon awakening. The symptom onset is estimated between 11 pm (last normal) and 6 am (found symptomatic), consistent with “wake-up stroke.”\n- Physical Exam: Left-sided hemiparesis (weakness) and dysarthria, correlating with right cerebral hemisphere dysfunction.\n- Investigations:\n  - Brain CT scan: No acute hemorrhage or mass effect; normal brain parenchyma. This excludes hemorrhagic stroke and large infarcts with significant edema.\n  - Vital signs: Elevated BP (160/88 mmHg), common in acute stroke.\n  - Normal blood investigations and ECG, excluding metabolic or cardiac arrhythmic causes.\n  - The absence of early ischemic changes on CT is common in acute ischemic stroke within the first few hours.\n\n3. Disease Staging/Severity:\n- National Institutes of Health Stroke Scale (NIHSS) score should be assessed for stroke severity; based on dysarthria and unilateral weakness, likely mild to moderate stroke.\n- Time of symptom onset unknown exactly—wake-up stroke – limits use of intravenous thrombolysis as per guidelines due to uncertain onset time.\n- No hemorrhage on imaging, no large established infarct—favorable for potential endovascular intervention if vascular imaging shows large vessel occlusion.\n\n4. Treatment Recommendations:\n- Immediate management:\n  - Admit to stroke unit.\n  - Supportive care: Maintain oxygenation, hemodynamic stability; manage blood glucose and blood pressure carefully.\n  - Since symptom onset time is uncertain, traditional IV thrombolysis (tPA) is generally contraindicated; however, advanced imaging (such as diffusion-weighted MRI or CT perfusion) may be considered to evaluate salvageable tissue (penumbra) to guide reperfusion therapy.\n- Secondary prevention:\n  - Antiplatelet therapy (aspirin) after exclusion of hemorrhage.\n  - Optimizing blood pressure and glycemic control.\n  - Statin therapy.\n  - Cardiac evaluation for atrial fibrillation or other embolic sources.\n- Physical rehabilitation planning.\n\n5. Prognosis Assessment:\n- Early presentation (within several hours) and absence of hemorrhage are favorable.\n- Prognosis depends on stroke severity, location, and timeliness of treatment.\n- With appropriate care and secondary prevention, many patients improve, but risk of residual deficit remains high given age and comorbidities.\n- Prevention of recurrent stroke is critical.\n\nSummary:\nThis elderly female with vascular risk factors presents with acute left hemiparesis and dysarthria on waking. Brain CT excludes hemorrhage. Clinical presentation and risk factors strongly support an acute ischemic stroke affecting the right hemisphere. Urgent stroke unit management, careful secondary prevention, and rehabilitation are indicated. Further imaging may guide consideration of reperfusion therapies.",
+  "judge_evaluation": "1. Score: 3\n\n2. Justification:  \nThe AI correctly identifies the clinical presentation as an acute ischemic stroke localized to the right cerebral hemisphere, correlating well with the symptoms (left-sided weakness and dysarthria) and imaging findings (no hemorrhage on CT). The AI provides a thorough diagnostic rationale, outlining important clinical points such as symptom onset uncertainty (wake-up stroke) and factors limiting IV thrombolysis, which align with current stroke management principles.\n\nHowever, the ground truth diagnosis specifically states that the patient was given intravenous thrombolytic therapy (rt-PA), implying the treatment decision was to proceed with thrombolysis despite the wake-up stroke scenario. The AI's recommendation stops short of endorsing thrombolysis without definitive advanced imaging or clear symptom onset time, suggesting it as generally contraindicated and recommending advanced imaging to evaluate eligibility.\n\nTherefore, the AI's diagnosis and treatment approach partially agree with the ground truth diagnosis in identifying ischemic stroke and the clinical context but do not affirm the core intervention (rt-PA administration) as done in the ground truth. This discrepancy leads to a score reflecting partial correctness.\n\n3. Strengths of AI diagnosis:  \n- Detailed and logically structured diagnostic reasoning connecting history, physical exam, and imaging.  \n- Awareness of wake-up stroke’s challenges regarding thrombolytic therapy timing and eligibility.  \n- Consideration of guideline-based stroke unit care, secondary prevention, and rehabilitation.  \n- Appropriate differential exclusion of hemorrhagic stroke and cardiac/metabolic causes.\n\n4. Weaknesses:  \n- Does not explicitly justify or advocate the use of intravenous rt-PA despite wake-up stroke, which is the key ground truth diagnosis.  \n- Could better emphasize that advanced imaging may enable safe thrombolysis based on penumbra despite unknown onset time, per recent protocols.  \n- Slight lack of decisiveness on acute reperfusion therapy, which is integral to the ground truth treatment.  \n- NIHSS score estimation is vague; providing an actual score estimate could improve assessment of therapy candidacy.",
+  "token_usage": {
+    "hypothesis": 389,
+    "test_chooser": 795,
+    "final_diagnosis": 919,
+    "judge": 1163,
+    "total": 3266
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "70歲女性，有高血壓及糖尿病史，清晨起床發現說話不清及左側肢體無力。\n一位70歲女性患者，有高血壓、糖尿病病史多年，晚上11點入睡時皆正常，清晨6點起床時，卻發現說話不太清楚，左側肢體無力，早晨6點30分，被家人送至急診室，早晨7點20 分，血壓：160/88 mmHg，所有血液生化檢查、心電圖皆正常，The image is a CT scan of the brain.",
+          "The brain structures appear normal with no visible abnormalities or lesions.",
+          "There is no midline shift or mass effect observed.。"
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Sudden onset of left-sided weakness and dysarthria upon waking; presence of vascular risk factors (hypertension, diabetes); common stroke symptoms.",
+          "- Supporting evidence: Similar acute focal neurological deficits; hypertension is a major risk factor for hemorrhagic stroke; symptoms may present upon awakening."
+        ],
+        "test_chooser_snippets": [
+          "1) **Non-contrast Brain CT Scan**",
+          "It is widely available, quick, and cost-effective as the first imaging modality."
+        ],
+        "final_diagnosis_snippets": [
+          "Diagnostic Basis:\n- History: A 70-year-old female with significant vascular risk factors, including longstanding hypertension and diabetes mellitus, presents with acute onset left-sided weakness and dysarthria upon awakening.",
+          "The symptom onset is estimated between 11 pm (last normal) and 6 am (found symptomatic), consistent with “wake-up stroke.”\n- Physical Exam: Left-sided hemiparesis (weakness) and dysarthria, correlating with right cerebral hemisphere dysfunction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "70歲女性，有高血壓及糖尿病史，清晨起床發現說話不清及左側肢體無力。",
+    "full_case_details": "一位70歲女性患者，有高血壓、糖尿病病史多年，晚上11點入睡時皆正常，清晨6點起床時，卻發現說話不太清楚，左側肢體無力，早晨6點30分，被家人送至急診室，早晨7點20 分，血壓：160/88 mmHg，所有血液生化檢查、心電圖皆正常，The image is a CT scan of the brain. The brain structures appear normal with no visible abnormalities or lesions. The ventricles are symmetrical and there is no evidence of hydrocephalus. The sulci and gyri are well-defined, indicating no signs of atrophy or swelling. The basal ganglia, thalamus, and cerebellum also appear normal. There is no midline shift or mass effect observed.。",
+    "ground_truth": "給予靜脈血栓溶解劑（rt-PA）治療"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00284",
+  "timestamp": "2026-04-16T16:01:02.765445",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00284.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "針對影像異常發現立即與主刀醫師討論並確認手術適當性",
+  "hypothesis_result": "1. Top 3 differential diagnoses\n\n- 肺部轉移癌 (Pulmonary metastasis)  \n  - Probability: 60%  \n  - Supporting evidence: 患者已有胃癌診斷，胃癌常見轉移部位包含肺部，術前影像發現肺部病灶符合轉移可能。  \n\n- 原發性肺癌 (Primary lung cancer)  \n  - Probability: 25%  \n  - Supporting evidence: 肺部疑似病灶不排除為原發性肺癌，尤其年齡較高且有吸菸史者，需進一步鑑別。  \n\n- 肺炎或良性肺部結節（如肉芽腫、感染性病灶）(Infectious or inflammatory lung nodules)  \n  - Probability: 15%  \n  - Supporting evidence: 某些感染或肉芽腫病灶影像亦可能呈現肺部結節影像，術前尚無明確病理證實，需排除感染或良性病變可能。  \n\n2. 進一步評估所需關鍵資訊  \n- 肺部病灶影像細節（CT掃描大小、形態、數量及分佈）  \n- 病史（吸菸史、慢性肺病史、近期感染症狀）  \n- 腫瘤標記物及胃癌分期狀況  \n- 進一步檢查：肺部病灶穿刺活檢結果或支氣管鏡檢查  \n- 全身影像評估是否有其他轉移灶",
+  "test_chooser_result": "根據58歲胃癌患者術前發現肺部疑似轉移病灶，且鑑別診斷涵蓋肺部轉移癌、原發性肺癌及良性病變，以下為推薦檢查：\n\n---\n\n### 1. 推薦檢查項目\n\n#### (1) 高解析肺部電腦斷層掃描（Chest CT with contrast）  \n**目的**：詳細評估肺部病灶的大小、型態、數量及分布，判斷病灶特徵（如邊緣輪廓、鈣化、空洞形成等）及尋找其他潛在轉移灶。  \n**理由**：相較術前初步影像，高解析CT更能精確鑑別轉移癌、原發肺癌或感染性結節，為下一步診斷與治療提供基礎資訊。  \n**成本效益**：非侵入性，成本相對適中，可為後續活檢或治療提供操作指引。  \n**優先度**：第一順位（優先掌握詳細肺部病灶影像特徵）\n\n---\n\n#### (2) 肺部病灶穿刺活檢（CT-guided percutaneous lung biopsy）或支氣管鏡活檢  \n**目的**：取得病灶組織病理，確診肺部病灶性質（轉移癌 vs 原發癌 vs 感染或良性）。  \n**理由**：組織診斷是明確區分診斷的黃金標準，可避免誤判，決定後續治療策略（如手術方案調整或化療標靶治療）。  \n**成本效益**：雖費用與侵入性較高，但對後續管理影響大，故為必要步驟。  \n**優先度**：第二順位（影像評估後，如需確診，必須進行）\n\n---\n\n#### (3) 全身PET-CT掃描  \n**目的**：評估肺部病灶代謝活性、搜尋全身其他轉移灶，並協助分期。  \n**理由**：PET-CT在癌症全身轉移評估的敏感性高，有助鑑別惡性與良性，對治療策劃有重要參考價值。  \n**成本效益**：較高成本，屬進階檢查，建議在影像及活檢結果仍無法確定病灶性質或評估全身轉移情況下使用。  \n**優先度**：第三順位（視前兩者結果及臨床需求決定是否進行）\n\n---\n\n### 2. 總結排序與建議\n\n| 優先順序 | 檢查項目                     | 原因                                       |\n|----------|------------------------------|--------------------------------------------|\n| 1        | 高解析肺部CT                  | 明確肺部病灶影像，判斷性質及範圍           |\n| 2        | 肺部病灶穿刺活檢或支氣管鏡活檢 | 確診病灶性質，影響後續治療決策             |\n| 3        | 全身PET-CT                   | 協助整體癌症分期及篩檢體內其他潛在轉移灶     |\n\n---\n\n### 補充建議\n\n- 病史蒐集：吸菸史、慢性肺病、感染症狀等應一併詳細紀錄，有助判斷風險。  \n- 腫瘤標記物：如CEA、CA19-9等，可輔助監測癌症狀況，但非確診依據。  \n- 術前全身影像（腹部CT、骨掃描等）確認無其他轉移灶。\n\n---\n\n此方案兼顧診斷精確性與成本效益，能有效協助確定肺部病灶性質，為胃癌患者制定最佳治療計劃。",
+  "final_diagnosis": "病患資訊：\n58歲男性，原診斷胃癌，擬行胃癌切除手術。術前麻醉評估中，麻醉科醫師張醫師對肺部是否有轉移病灶產生疑慮，根據提供之胸部X光顯示肺部無明顯病灶，心臟大小正常，無胸腔積液或氣胸，骨骼無異常。\n\n---\n\n1. **最終診斷（Final diagnosis）**  \n   - 胃癌，待手術切除  \n   - 胸部影像學無肺部轉移明顯證據\n\n2. **診斷依據（Diagnostic basis）**  \n   - 病史：58歲男性診斷為胃癌，計劃進行手術切除  \n   - 影像學檢查：胸部X光提示肺野清晰，無肝部轉移或其他異常，無明顯肺部病灶  \n   - 身體檢查：無呼吸困難或肺部異常體徵  \n   - 麻醉前評估時醫師疑慮來源可能為非影像學證據，尚無實質證實肺部轉移\n\n3. **疾病分期與嚴重度（Staging/Severity）**  \n   - 依據目前資料，肺部無明顯遠端轉移  \n   - 暫以局部胃癌（無遠端轉移）評估，分期需結合胃部影像學、腫瘤大小、淋巴結侵犯情況及術中病理結果進行確定\n\n4. **治療建議（Treatment recommendations）**  \n   - 確認無遠端轉移後，依醫囑繼續胃癌切除手術  \n   - 若對肺部轉移有疑慮，建議進一步做胸部電腦斷層（CT），甚至必要時安排肺部影像學或病理學檢查以確診  \n   - 術後根據病理結果及分期考慮輔助化療或其他系統性治療  \n   - 麻醉科及外科醫師應與患者充分溝通手術風險與可能性，避免語言不當致患者疑慮\n\n5. **預後評估（Prognosis assessment）**  \n   - 若無肺部或其他器官遠端轉移，胃癌切除術後預後較佳  \n   - 預後與癌症分期密切相關，早期切除且無淋巴結或遠處轉移者，5年存活率相對較高  \n   - 若肺部轉移確診，則屬晚期胃癌，治療以緩解症狀、延長生命為主，預後不佳\n\n---\n\n**總結建議**：目前無肺部轉移明確證據，可盡速進行胃癌切除術。術前需加強跨科室溝通，避免不必要的誤解造成患者心理壓力。若有肺部病灶疑慮，宜利用胸部CT等進一步診斷確認，做出最適治療決策。",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis aligns well with the ground truth directive of immediately discussing any imaging abnormalities with the attending surgeon to confirm the appropriateness of surgery. It presents a comprehensive preoperative evaluation, emphasizing the lack of definitive pulmonary metastasis on chest X-ray, acknowledges the anesthesiologist’s concerns, and recommends further imaging if needed. The analysis integrates clinical details, imaging results, staging principles, treatment considerations, and prognosis discussion, consistent with standard clinical practice in gastric cancer surgical planning.\n\n3. Strengths of AI diagnosis:  \n- Thorough and systematic approach covering patient history, imaging, clinical examination, staging, treatment options, and prognosis.  \n- Explicitly highlights the need for interdepartmental communication (anesthesia, surgery) aligning with the ground truth emphasis.  \n- Appropriately suggests further diagnostic steps (chest CT) when uncertainty remains, supporting prudent clinical decision-making.  \n- Clear and balanced presentation of facts and recommendations, mindful of patient communication and psychological impact.  \n- Matches the medical context and language expected for a precise perioperative cancer assessment.\n\n4. Weaknesses (if any):  \n- No significant weaknesses; minor potential area would be slightly more direct emphasis on the immediate discussion with the surgeon upon any imaging abnormality, but this is implied within the multidisciplinary communication recommendation. Overall, it fully meets and even exceeds the expected standard.",
+  "token_usage": {
+    "hypothesis": 473,
+    "test_chooser": 1402,
+    "final_diagnosis": 1106,
+    "judge": 1167,
+    "total": 4148
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities.，無法確認是否為肺部轉移。張醫師忍不住喃喃自語：「唉！肺部已有轉移，還能開嗎？」躺在一旁仍然清醒的李先生立即回應：「什麼？羅醫師說可以開刀的，你是說他誤診了嗎？」這一情景張醫師顯然在言語上有些疏失，張醫師除了坦承失言並道歉外。"
+        ],
+        "hypothesis_snippets": [
+          "- 肺炎或良性肺部結節（如肉芽腫、感染性病灶）(Infectious or inflammatory lung nodules)",
+          "進一步評估所需關鍵資訊  \n- 肺部病灶影像細節（CT掃描大小、形態、數量及分佈）  \n- 病史（吸菸史、慢性肺病史、近期感染症狀）  \n- 腫瘤標記物及胃癌分期狀況  \n- 進一步檢查：肺部病灶穿刺活檢結果或支氣管鏡檢查  \n- 全身影像評估是否有其他轉移灶"
+        ],
+        "test_chooser_snippets": [
+          "#### (1) 高解析肺部電腦斷層掃描（Chest CT with contrast）  \n**目的**：詳細評估肺部病灶的大小、型態、數量及分布，判斷病灶特徵（如邊緣輪廓、鈣化、空洞形成等）及尋找其他潛在轉移灶。  \n**理由**：相較術前初步影像，高解析CT更能精確鑑別轉移癌、原發肺癌或感染性結節，為下一步診斷與治療提供基礎資訊。  \n**成本效益**：非侵入性，成本相對適中，可為後續活檢或治療提供操作指引。  \n**優先度**：第一順位（優先掌握詳細肺部病灶影像特徵）",
+          "#### (2) 肺部病灶穿刺活檢（CT-guided percutaneous lung biopsy）或支氣管鏡活檢  \n**目的**：取得病灶組織病理，確診肺部病灶性質（轉移癌 vs 原發癌 vs 感染或良性）。  \n**理由**：組織診斷是明確區分診斷的黃金標準，可避免誤判，決定後續治療策略（如手術方案調整或化療標靶治療）。  \n**成本效益**：雖費用與侵入性較高，但對後續管理影響大，故為必要步驟。  \n**優先度**：第二順位（影像評估後，如需確診，必須進行）"
+        ],
+        "final_diagnosis_snippets": [
+          "- 若對肺部轉移有疑慮，建議進一步做胸部電腦斷層（CT），甚至必要時安排肺部影像學或病理學檢查以確診",
+          "**總結建議**：目前無肺部轉移明確證據，可盡速進行胃癌切除術。術前需加強跨科室溝通，避免不必要的誤解造成患者心理壓力。若有肺部病灶疑慮，宜利用胸部CT等進一步診斷確認，做出最適治療決策。"
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "58歲男性，診斷為胃癌擬進行切除手術，術前麻醉時發現肺部疑似轉移病灶。\n羅醫師要為 58 歲的李先生進行胃癌切除手術，在上麻醉前麻醉科張醫師猛然發現 The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "58歲男性，診斷為胃癌擬進行切除手術，術前麻醉時發現肺部疑似轉移病灶。",
+    "full_case_details": "羅醫師要為 58 歲的李先生進行胃癌切除手術，在上麻醉前麻醉科張醫師猛然發現 The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size and shape appear normal. The diaphragm and costophrenic angles are sharp and well-defined. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no fractures or abnormalities.，無法確認是否為肺部轉移。張醫師忍不住喃喃自語：「唉！肺部已有轉移，還能開嗎？」躺在一旁仍然清醒的李先生立即回應：「什麼？羅醫師說可以開刀的，你是說他誤診了嗎？」這一情景張醫師顯然在言語上有些疏失，張醫師除了坦承失言並道歉外。",
+    "ground_truth": "針對影像異常發現立即與主刀醫師討論並確認手術適當性"
+  }
+}

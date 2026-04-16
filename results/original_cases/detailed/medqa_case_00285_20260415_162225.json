@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00285",
+  "timestamp": "2026-04-15T16:22:05.233896",
+  "source_case_file": "cases\\original_cases\\medqa_case_00285.json",
+  "ground_truth": "急性腎小管壞死",
+  "hypothesis_result": "**Differential Diagnosis List:**\n\n1. **Acute Glomerulonephritis**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient presents with edema, reduced urine output (oliguria), and hemoptysis (coughing up blood), which may suggest renal involvement and possible pulmonary hemorrhage. Recent infections (e.g., post-streptococcal glomerulonephritis) could precede these symptoms.\n\n2. **Pulmonary Embolism**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The combination of hemoptysis and edema could indicate right heart strain due to a pulmonary embolism. Risk factors such as recent immobility, surgery, or a history of thromboembolic events would support this diagnosis.\n\n3. **Minimal Change Disease or Nephrotic Syndrome**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The patient's edema and oliguria are consistent with nephrotic syndrome, which may also lead to hematuria. While hemoptysis is less common, it may occur in severe cases or due to associated conditions.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed urine analysis (including urine protein, blood, and red blood cell casts)\n- Renal function tests (serum creatinine, BUN)\n- Imaging studies (e.g., chest X-ray or CT scan for pulmonary embolism)\n- History of recent infections, medications, or travel history\n- D-dimer and coagulation profile to assess thromboembolic risk",
+  "test_chooser_result": "Based on the case information provided, here are the recommended diagnostic tests:\n\n### 1. **Urinalysis (including urine protein, blood, and red blood cell casts)**\n   - **Rationale:** This test is critical for evaluating renal involvement in the patient's symptoms. A urinalysis can help differentiate between conditions such as acute glomerulonephritis, minimal change disease, and nephrotic syndrome. The presence of proteinuria and red blood cell casts would support a diagnosis of acute glomerulonephritis. Hematuria could also indicate renal pathology. This test is relatively inexpensive and provides essential information for the differential diagnoses.\n   - **Priority Ranking:** 1\n\n### 2. **Renal Function Tests (serum creatinine and BUN)**\n   - **Rationale:** Evaluating renal function is crucial, especially given the patient's oliguria and edema. Elevated serum creatinine and BUN can indicate significant renal impairment, which would support conditions like acute glomerulonephritis or nephrotic syndrome. This test is cost-effective and provides insight into the degree of renal function, which can guide further management.\n   - **Priority Ranking:** 2\n\n### 3. **D-dimer and possibly a CT Pulmonary Angiogram (if clinically indicated)**\n   - **Rationale:** Given the significant risk for pulmonary embolism, a D-dimer test can help rule out thromboembolic events, especially if the result is markedly elevated. If the D-dimer is elevated and suspicion remains high, a CT pulmonary angiogram could be performed to visualize any clots in the pulmonary arteries. While the D-dimer test is cost-effective, the CT pulmonary angiogram is more expensive but may be justified if the clinical suspicion is strong.\n   - **Priority Ranking:** 3\n\n### Summary of Diagnostic Tests:\n1. **Urinalysis** - Essential for assessing renal pathology.\n2. **Renal Function Tests** - Important for evaluating kidney impairment.\n3. **D-dimer** - Useful for assessing thromboembolic risk, with potential follow-up imaging.\n\nThis prioritization allows for a systematic evaluation of the patient's condition, starting with the most informative and cost-effective tests to narrow down the differential diagnoses efficiently.",
+  "final_diagnosis": "### 1. Final Diagnosis\n**Acute Kidney Injury (AKI) with Nephritic Syndrome likely due to Glomerulonephritis.**\n\n### 2. Diagnostic Basis\n**History:**\n- 32-year-old male with no prior medication history.\n- Symptoms began 3 weeks ago: edema, oliguria (reduced urine output), and hemoptysis (coughing up blood).\n\n**Physical Exam:**\n- Weight increased from 60 kg to 65 kg (indicating fluid retention).\n- Blood pressure elevated at 140/100 mmHg (suggesting possible hypertension related to fluid overload or renal impairment).\n\n**Investigations:**\n- Hemoglobin: 8.0 g/dL (anemia).\n- Serum creatinine: 2.0 mg/dL (indicating AKI).\n- Urinalysis: \n  - Red blood cells: 20-30/HPF (hematuria).\n  - RBC casts present (indicative of glomerular injury).\n  - Protein: trace (suggests mild proteinuria).\n- Chest X-ray: bilateral alveolar infiltrates (may indicate pulmonary edema or infection).\n\n### 3. Disease Staging/Severity\n- **AKI Stage:** Likely Stage 2 (based on increase in serum creatinine from baseline of 1.0 mg/dL to 2.0 mg/dL).\n- **Nephritic Syndrome:** Based on clinical findings of hematuria, hypertension, mild proteinuria, and RBC casts.\n\n### 4. Treatment Recommendations\n- **Supportive Care:** \n  - Monitor renal function and electrolytes closely.\n  - Manage blood pressure (consider antihypertensive medications).\n  - Address fluid overload (diuretics if necessary).\n- **Specific Treatment:**\n  - If glomerulonephritis is confirmed, consider corticosteroids or immunosuppressive therapy based on the underlying cause (e.g., post-infectious, IgA nephropathy, etc.).\n- **Referral:** Consider nephrology consultation for further evaluation and management.\n\n### 5. Prognosis Assessment\n- The prognosis largely depends on the underlying cause of the nephritis and the response to treatment. If the cause is identified and appropriate management is initiated, many patients with nephritic syndrome can have a good prognosis with potential for renal recovery. However, if the underlying condition is chronic or progressive, there may be a risk of chronic kidney disease developing. Close follow-up and monitoring will be essential.",
+  "judge_evaluation": "1. **Score:** 2\n\n2. **Justification:** The AI-generated diagnosis of \"Acute Kidney Injury (AKI) with Nephritic Syndrome likely due to Glomerulonephritis\" diverges from the ground truth diagnosis of \"急性腎小管壞死\" (Acute Tubular Necrosis - ATN). While both conditions can present with acute kidney injury, the underlying pathophysiology, clinical features, and management differ significantly. The presence of RBC casts and mild proteinuria suggests glomerular injury, which aligns with nephritic syndrome, but does not address the potential for acute tubular necrosis, which is characterized by different urinalysis findings (e.g., muddy brown casts) and is commonly associated with ischemic or nephrotoxic insults.\n\n3. **Strengths of AI diagnosis:**\n   - The AI accurately identified the patient's symptoms, such as edema, oliguria, and elevated blood pressure, which are relevant to acute kidney injury.\n   - The investigation results, including hematuria and anemia, were correctly noted, indicating an understanding of the clinical picture.\n   - Treatment recommendations included supportive care and potential nephrology referral, which are appropriate management steps for acute kidney injury.\n\n4. **Weaknesses:**\n   - The diagnosis did not consider the specific features of acute tubular necrosis, which is more aligned with the ground truth diagnosis.\n   - The AI's interpretation of urinalysis findings was not consistent with ATN, as it emphasized findings more typical of glomerulonephritis.\n   - The AI failed to recognize that the condition could be acute tubular necrosis, which is a common cause of acute kidney injury, especially in cases with a history of potential nephrotoxic exposure or ischemia, which was not explicitly addressed in the diagnostic rationale.",
+  "token_usage": {
+    "hypothesis": 425,
+    "test_chooser": 880,
+    "final_diagnosis": 785,
+    "judge": 1006,
+    "total": 3096
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "Recent infections (e.g., post-streptococcal glomerulonephritis) could precede these symptoms.",
+          "Risk factors such as recent immobility, surgery, or a history of thromboembolic events would support this diagnosis."
+        ],
+        "test_chooser_snippets": [
+          "**Renal Function Tests (serum creatinine and BUN)**",
+          "- **Rationale:** Evaluating renal function is crucial, especially given the patient's oliguria and edema."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray: bilateral alveolar infiltrates (may indicate pulmonary edema or infection).",
+          "- Monitor renal function and electrolytes closely."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Key Information Needed for Further Evaluation:**\n- Detailed urine analysis (including urine protein, blood, and red blood cell casts)\n- Renal function tests (serum creatinine, BUN)\n- Imaging studies (e.g., chest X-ray or CT scan for pulmonary embolism)\n- History of recent infections, medications, or travel history\n- D-dimer and coagulation profile to assess thromboembolic risk"
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray: bilateral alveolar infiltrates (may indicate pulmonary edema or infection)."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "32歲男性，3週前開始出現水腫、少尿與咳血。",
+    "full_case_details": "32 歲男性病人，最近數年內都沒有吃藥，平常體重 60 kg，血壓 120/80 mmHg，血液肌酸酐 1.0 mg/dL。 3 週前開始出現水腫、少尿與咳血。目前體重 65 kg，血壓 140/100 mmHg，血色素 8.0 g/dL，血液肌酸酐 2.0 mg/dL，尿液紅血球 20～30/HPF，紅血球圓柱體（RBC cast）+，蛋白質 trace，胸部 X 光有兩側肺泡浸潤（alveolar infiltrates）。",
+    "ground_truth": "急性腎小管壞死"
+  }
+}

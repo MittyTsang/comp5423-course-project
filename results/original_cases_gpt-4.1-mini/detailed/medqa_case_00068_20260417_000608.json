@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00068",
+  "timestamp": "2026-04-17T00:05:37.141201",
+  "source_case_file": "cases\\original_cases\\medqa_case_00068.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Exchange transfusion",
+  "hypothesis_result": "1. Differential Diagnoses:\n\na) **Acute ischemic stroke (left hemisphere)**\n- Probability: 40%\n- Supporting evidence: Sudden onset focal neurological deficit affecting right side (hand and leg weakness); classic presentation of stroke; age is less typical but possible.\n\nb) **Multiple sclerosis relapse**\n- Probability: 25%\n- Supporting evidence: Young adult male; focal neurological deficits; diffuse severe body pain can be neuropathic or from spasticity; often presents with asymmetric limb weakness.\n\nc) **Seizure with Todd’s paralysis and generalized muscle pain**\n- Probability: 15%\n- Supporting evidence: Post-ictal weakness on one side can mimic stroke; diffuse severe body pain could relate to muscle soreness after seizure activity.\n\n2. Key information needed:\n- Onset details: exact timing, progression, associated symptoms (e.g., facial weakness, speech difficulty).\n- Past medical history: prior neurological events, seizures, autoimmune disease.\n- Presence of sensory symptoms or pain characteristics.\n- Vital signs and cardiovascular risk factors.\n- Imaging: brain MRI or CT to evaluate for stroke or demyelination.\n- Laboratory tests: inflammatory markers, autoimmune panels.\n- EEG if seizure suspected.\n- Neurological examination details including cranial nerves, reflexes, and sensory testing.",
+  "test_chooser_result": "Based on the clinical presentation and differential, here are the recommended diagnostic tests:\n\n---\n\n### 1. Non-contrast Brain MRI (including diffusion-weighted imaging)\n\n- **Rationale:**  \n  MRI with DWI is the gold standard to detect acute ischemic stroke and can also reveal demyelinating plaques suggestive of MS relapse. It helps differentiate stroke from other pathologies in the brain that could cause sudden hemiparesis.  \n- **Priority:** 1 (Highest)  \n- **Cost-effectiveness:** High yield given moderate probability of stroke and MS in this patient.\n\n---\n\n### 2. EEG (Electroencephalogram)\n\n- **Rationale:**  \n  Considering the possibility of a recent seizure followed by Todd’s paralysis, EEG can detect epileptiform activity or post-ictal changes. Although lower probability than stroke and MS, confirming or ruling out seizure is important since management and prognosis differ substantially.  \n- **Priority:** 2 (Second)  \n- **Cost-effectiveness:** Moderate; EEG is relatively accessible and can avoid unnecessary treatments if positive.\n\n---\n\n### 3. Basic laboratory panel including inflammatory markers (CBC, ESR/CRP), metabolic panel, and autoimmune screening (e.g., ANA)\n\n- **Rationale:**  \n  To assess for systemic inflammation or autoimmune causes contributing to neurological symptoms and diffuse body pain. Inflammatory markers can support MS (though nonspecific) or other autoimmune processes, and CBC/metabolic panel can identify infections or metabolic causes of weakness and pain.  \n- **Priority:** 3 (Third)  \n- **Cost-effectiveness:** Moderate to high; broad screening tests with reasonable yield.\n\n---\n\n### Summary priority order:\n\n1. Brain MRI with DWI  \n2. EEG  \n3. Laboratory panel including inflammatory and autoimmune markers  \n\n---\n\nThis tiered approach maximizes diagnostic clarity, helps narrow differential diagnoses efficiently, and is mindful of cost and clinical utility.",
+  "final_diagnosis": "1. Final Diagnosis:\nIschemic stroke in the left cerebral hemisphere causing right-sided hemiparesis, likely secondary to underlying sickle cell disease (homozygous or compound heterozygous) with vaso-occlusive crisis associated with diffuse body pain.\n\n2. Diagnostic Basis:\n\n- History: A 33-year-old South American immigrant presenting with sudden onset right-sided weakness (arm and leg), consistent with acute focal neurological deficit. He also reports diffuse severe body pain \"experienced before,\" suggestive of recurrent vaso-occlusive pain crises.\n- Physical Exam: Neurological deficit with 2/5 strength on right side corroborates an upper motor neuron lesion localized to the left hemisphere. Vital signs are stable.\n- Investigations: \n   - Head CT: No hemorrhage, ruling out hemorrhagic stroke.\n   - The combination of hemiparesis with diffuse severe body pain in a younger adult immigrant from an endemic region suggests sickle cell disease or a related hemoglobinopathy as a cause of ischemic stroke due to vaso-occlusion.\n   - Additional hematologic studies (not provided here but should be pursued) would include peripheral blood smear showing sickled red cells, hemoglobin electrophoresis confirming sickle hemoglobin (HbS).\n   \n3. Disease Staging/Severity:\n- Acute ischemic stroke with major functional impairment (strength 2/5 indicates severe weakness) but hemodynamically stable.\n- Acute vaso-occlusive crisis causing systemic pain.\n- No information on chronic organ damage or prior strokes; more evaluation required.\n\n4. Treatment Recommendations (Brief):\n- Acute stroke management according to guidelines: Ensure stabilization and evaluate eligibility for reperfusion therapy (thrombolysis or thrombectomy) if within window and no contraindications.\n- Administer supplemental oxygen to optimize oxygenation.\n- Initiate intravenous hydration carefully to reduce sickling and improve perfusion.\n- Start pain management with careful use of opioids for vaso-occlusive crisis.\n- Consider exchange transfusion or simple transfusion to reduce HbS concentration and improve oxygen carrying capacity.\n- Monitor neurological status closely.\n- Long-term: Referral to hematology for sickle cell management; hydroxyurea to reduce crises; stroke prevention with regular transfusions.\n   \n5. Prognosis Assessment:\n- Prognosis depends on the extent of stroke and timely management.\n- Young patients with sickle cell disease have increased risk of recurrent strokes without proper management.\n- Early intervention with transfusion and hydroxyurea improves long-term outcomes.\n- Risk of chronic neurological disability if cerebral infarction is extensive.\n- With appropriate care, many patients can regain significant function but require long-term follow-up for stroke prevention and sickle cell management.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the primary clinical scenario of an ischemic stroke in a young adult with features highly suggestive of sickle cell disease (SCD) and an acute vaso-occlusive crisis. It provides an accurate clinical reasoning pathway through history, examination, and imaging, and integrates appropriate differential diagnosis. The suggested treatment plan appropriately highlights exchange transfusion as a key therapy, alongside stroke management and sickle cell-specific interventions. However, the diagnosis is presented as ischemic stroke secondary to sickle cell disease rather than explicitly stating “Exchange transfusion” as the ground truth diagnosis. Given the ground truth is specifically “Exchange transfusion,” the AI’s focus on the broader diagnosis rather than naming the exact therapeutic procedure as the final diagnosis leads to a minor discordance.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical reasoning linking history, exam, and diagnostic studies.  \n- Accurate identification of ischemic stroke secondary to sickle cell disease.  \n- Well-structured staging and severity assessment.  \n- Appropriate and guideline-concordant treatment recommendations including exchange transfusion.  \n- Consideration of prognosis and long-term management.  \n\n4. Weaknesses:  \n- The AI-generated diagnosis states the condition as ischemic stroke and sickle cell disease crisis rather than naming the specific intervention “Exchange transfusion” as the diagnosis or primary focus.  \n- It does not explicitly prioritize exchange transfusion as the definitive treatment or “diagnosis” in the final summary, which is the expected ground truth label.  \n- Absence of data on actual laboratory confirmation of sickle cell disease (though the AI acknowledges these should be pursued).  \n- Slightly verbose treatment approach dilutes focus on the key intervention.\n\nOverall, the AI’s diagnosis and clinical approach are medically accurate and well-grounded though not fully aligned in nomenclature/format with the ground truth diagnosis focusing primarily on the exchange transfusion procedure.",
+  "token_usage": {
+    "hypothesis": 362,
+    "test_chooser": 743,
+    "final_diagnosis": 796,
+    "judge": 1061,
+    "total": 2962
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT of the head demonstrates no bleeding."
+        ],
+        "hypothesis_snippets": [
+          "a) **Acute ischemic stroke (left hemisphere)**\n- Probability: 40%\n- Supporting evidence: Sudden onset focal neurological deficit affecting right side (hand and leg weakness); classic presentation of stroke; age is less typical but possible.",
+          "c) **Seizure with Todd’s paralysis and generalized muscle pain**\n- Probability: 15%\n- Supporting evidence: Post-ictal weakness on one side can mimic stroke; diffuse severe body pain could relate to muscle soreness after seizure activity."
+        ],
+        "test_chooser_snippets": [
+          "MRI with DWI is the gold standard to detect acute ischemic stroke and can also reveal demyelinating plaques suggestive of MS relapse.",
+          "- **Priority:** 1 (Highest)  \n- **Cost-effectiveness:** High yield given moderate probability of stroke and MS in this patient."
+        ],
+        "final_diagnosis_snippets": [
+          "- Head CT: No hemorrhage, ruling out hemorrhagic stroke.",
+          "- Additional hematologic studies (not provided here but should be pursued) would include peripheral blood smear showing sickled red cells, hemoglobin electrophoresis confirming sickle hemoglobin (HbS)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 33-year-old man presents with sudden onset right hand and right leg weakness and diffuse, severe body pain.",
+    "full_case_details": "A 33-year-old man presents to the emergency department with sudden onset right hand and right leg weakness. The patient was at home cleaning when his symptoms began. He also complains of diffuse and severe pain throughout his entire body which he states he has experienced before. The patient is an immigrant from South America, and his medical history is not known. His temperature is 98.9°F (37.2°C), blood pressure is 128/67 mmHg, pulse is 80/min, respirations are 16/min, and oxygen saturation is 99% on room air. CT of the head demonstrates no bleeding. Physical exam is notable for 2/5 strength in the patient's right arm and right leg.",
+    "ground_truth": "Exchange transfusion"
+  }
+}

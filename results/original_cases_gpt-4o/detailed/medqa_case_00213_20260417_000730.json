@@ -1,0 +1,79 @@
+{
+  "case_id": "medqa_case_00213",
+  "timestamp": "2026-04-17T00:07:14.339929",
+  "source_case_file": "cases\\original_cases\\medqa_case_00213.json",
+  "model": "gpt-4o",
+  "ground_truth": "Sigmoid volvulus",
+  "hypothesis_result": "**Differential Diagnosis List:**\n\n1. **Bowel Obstruction**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** Acute cramping abdominal pain, distension, nausea, vomiting, and constipation are classic symptoms of bowel obstruction. Chronic laxative use can also lead to bowel dysmotility or contribute to impaction and obstruction.\n\n2. **Volvulus**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** Age and institutionalization elevate risk, with volvulus presenting as acute abdominal pain and distension. The history of constipation can be a contributing factor. Commonly affects the elderly, particularly with sigmoid volvulus.\n\n3. **Ileus**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Abdominal distension and constipation following laxative use, as it can disturb normal bowel function. The absence of bowel sounds and systemic factors, such as medication side effects or metabolic imbalances, contribute to development, especially in institutionalized patients.\n\n**Key Information Needed for Further Evaluation:**\n- **Physical Examination Findings:** Assess for bowel sounds, palpable masses, and signs of peritonitis.\n- **Imaging Studies:** Obtain abdominal X-rays or CT scans to visualize possible obstructions, volvulus, or free air (indicating perforation).\n- **Laboratory Tests:** Check electrolytes, complete blood count, and renal function to assess metabolic or septic conditions.\n- **Laxative Use History:** Detailed information about type, duration, and frequency of laxative use.\n- **Medical and Surgical History:** Review any previous abdominal surgeries or comorbidities affecting bowel function.",
+  "test_chooser_result": "For this clinical scenario, the following diagnostic tests are recommended, arranged by priority and supported by a rationale for each:\n\n1. **Abdominal X-ray (Plain Film Imaging)**\n   - **Priority 1**\n   - **Rationale:** An abdominal X-ray is a quick, cost-effective initial imaging study to differentiate between bowel obstruction, volvulus, and ileus. It is particularly useful for identifying signs of bowel obstruction like dilated bowel loops, air-fluid levels, and specific patterns such as the \"coffee bean\" sign seen in sigmoid volvulus. Given the acute presentation, this test provides essential information rapidly and can guide further diagnostic steps.\n\n2. **CT Scan of the Abdomen and Pelvis with Contrast (if X-ray is inconclusive or indicates obstruction)**\n   - **Priority 2**\n   - **Rationale:** A CT scan offers a more detailed evaluation and is the gold standard for diagnosing bowel obstruction, identifying the exact location and cause, such as a volvulus, and distinguishing from ileus. It can visualize ischemia or perforation if they are suspected complications. Although more costly, the CT scan is invaluable for confirming diagnoses suggested by the X-ray and directing surgical or medical intervention.\n\n3. **Complete Blood Count (CBC) and Electrolytes**\n   - **Priority 3**\n   - **Rationale:** These laboratory tests are crucial for assessing the patient's current metabolic state. Electrolyte imbalances can provide evidence for ileus and offer clues if there is systemic involvement or dehydration from vomiting. A CBC can identify signs of infection or inflammation that may suggest complications like ischemia in cases of volvulus and help guide further management.\n\nOverall, this approach balances cost-effectiveness and diagnostic yield, ensuring that critical conditions such as bowel obstruction or volvulus are not missed while allowing for prompt initiation of potentially life-saving interventions.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Sigmoid volvulus.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - Acute onset, cramping abdominal pain, distension, nausea, vomiting, and constipation.\n     - History of chronic constipation and laxative use.\n   - **Physical Examination:**\n     - Patient appears ill with abdominal distension and tenderness in the left lower quadrant.\n     - Tympanic abdomen on percussion indicative of gaseous distension.\n     - Vital signs show mild tachycardia.\n   - **Investigations:**\n     - Elevated white blood cell count suggests potential inflammation or stress response.\n     - Plain abdominal X-ray showing massively dilated loop of large bowel resembling a 'coffee bean' sign, typical of sigmoid volvulus.\n\n3. **Disease Staging/Severity:**\n   - This is an acute condition; staging isn't typically applicable as it's an emergent mechanical obstruction.\n   - Severity assessment focuses on presence of complications like bowel ischemia or perforation which are not suggested in the presented details.\n\n4. **Treatment Recommendations:**\n   - Initial management involves decompression of the volvulus:\n     - Flexible sigmoidoscopy or colonoscopy to attempt detorsion and decompression.\n     - If successful, it should be followed by surgical intervention to prevent recurrence, such as sigmoid resection or sigmoidopexy.\n   - In case of complications such as ischemia or perforation, immediate surgical intervention (laparotomy) may be required.\n\n5. **Prognosis Assessment:**\n   - Prognosis is generally favorable if detorsion is successful and surgical measures are taken to prevent recurrence.\n   - Potential complications include bowel ischemia or perforation, which can significantly worsen outcomes if not promptly addressed.\n   - Early intervention and post-treatment monitoring are critical to ensuring recovery and preventing recurrence.",
+  "judge_evaluation": "1. **Score:** 5\n\n2. **Justification:** The AI-generated diagnosis accurately identifies sigmoid volvulus as the final diagnosis, aligning with the ground truth. The diagnostic basis and proposed interventions are consistent with standard medical practice for this condition. Each aspect of the presentation, from the history and physical examination to the diagnostic investigations, logically supports the diagnosis of sigmoid volvulus. The management recommendations are appropriate for dealing with this emergent condition, considering detorsion via sigmoidoscopy and subsequent surgical prevention strategies.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI has synthesized the symptoms, physical examination findings, and investigation results to arrive at a correct and precise diagnosis.\n   - It correctly recognizes the typical radiographic 'coffee bean' sign as indicative of sigmoid volvulus.\n   - The recommended treatment path including endoscopic decompression followed by surgical intervention is consistent with best practices for managing sigmoid volvulus.\n   - It appropriately assesses the severity and highlights the urgency of addressing potential complications such as ischemia or perforation, reflecting a thorough understanding of the condition's progression and risks.\n   - The prognosis assessment is reasonable, recognizing the favorability upon successful intervention and the need for preventative measures.\n\n4. **Weaknesses:** \n   - There are no significant weaknesses noted in the AI-generated diagnosis as it aligns completely with established medical guidelines for diagnosing and managing sigmoid volvulus. Any subcategorization within aspects such as disease staging or prognosis assessment might have been elaborated, but given the acute nature of the case, the provided information is adequate.",
+  "token_usage": {
+    "hypothesis": 452,
+    "test_chooser": 820,
+    "final_diagnosis": 709,
+    "judge": 806,
+    "total": 2787
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Bowel Obstruction**",
+          "- **Supporting Evidence:** Acute cramping abdominal pain, distension, nausea, vomiting, and constipation are classic symptoms of bowel obstruction."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** An abdominal X-ray is a quick, cost-effective initial imaging study to differentiate between bowel obstruction, volvulus, and ileus.",
+          "It is particularly useful for identifying signs of bowel obstruction like dilated bowel loops, air-fluid levels, and specific patterns such as the \"coffee bean\" sign seen in sigmoid volvulus."
+        ],
+        "final_diagnosis_snippets": [
+          "- This is an acute condition; staging isn't typically applicable as it's an emergent mechanical obstruction.",
+          "- If successful, it should be followed by surgical intervention to prevent recurrence, such as sigmoid resection or sigmoidopexy."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Plain abdominal X-ray shows a massively dilated loop of large bowel without haustra, originating from the pelvis and extending towards the right upper quadrant, resembling a 'coffee bean' sign"
+        ],
+        "hypothesis_snippets": [
+          "- **Imaging Studies:** Obtain abdominal X-rays or CT scans to visualize possible obstructions, volvulus, or free air (indicating perforation)."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal X-ray (Plain Film Imaging)**",
+          "- **Rationale:** An abdominal X-ray is a quick, cost-effective initial imaging study to differentiate between bowel obstruction, volvulus, and ileus."
+        ],
+        "final_diagnosis_snippets": [
+          "- Plain abdominal X-ray showing massively dilated loop of large bowel resembling a 'coffee bean' sign, typical of sigmoid volvulus."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 65-year-old institutionalized man presents with acute onset of cramping abdominal pain, distension, nausea, vomiting, and constipation for 12 hours, with a history of chronic laxative use.",
+    "full_case_details": "An institutionalized 65-year-old man is brought to the emergency department because of abdominal pain and distension for 12 hours. The pain was acute in onset and is a cramping-type pain associated with nausea, vomiting, and constipation. He has a history of chronic constipation and has used laxatives for years. There is no history of inflammatory bowel disease in his family. He has not been hospitalized recently. There is no recent history of weight loss or change in bowel habits. On physical examination, the patient appears ill. The abdomen is distended with tenderness mainly in the left lower quadrant and is tympanic on percussion. The blood pressure is 110/79 mm Hg, heart rate is 100/min, the respiratory rate is 20/min, and the temperature is 37.2°C (99.0°F). The CBC shows an elevated white blood cell count. Plain abdominal X-ray shows a massively dilated loop of large bowel without haustra, originating from the pelvis and extending towards the right upper quadrant, resembling a 'coffee bean' sign",
+    "ground_truth": "Sigmoid volvulus"
+  }
+}

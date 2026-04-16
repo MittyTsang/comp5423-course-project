@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00108",
+  "timestamp": "2026-04-17T00:06:40.031159",
+  "source_case_file": "cases\\original_cases\\medqa_case_00108.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous nitroprusside",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Hypertensive Crisis with Hypertensive Encephalopathy  \n- Probability: 50%  \n- Supporting Evidence: History of hypertension with recent medication non-compliance; acute severe headache and visual disturbances are common manifestations of hypertensive emergency involving the central nervous system.\n\nb) Acute Ischemic Stroke (Posterior Circulation)  \n- Probability: 25%  \n- Supporting Evidence: Sudden onset headache and blurry vision can reflect ischemic events affecting the occipital lobes or brainstem; hypertension is a significant risk factor.\n\nc) Subarachnoid Hemorrhage (SAH)  \n- Probability: 15%  \n- Supporting Evidence: Severe sudden headache often described as \"thunderclap\"; blurred vision may result from increased intracranial pressure or hemorrhagic complication; hypertension may predispose to aneurysm rupture.\n\n2. Key Information Needed for Further Evaluation:  \n- Blood pressure measurements on presentation  \n- Detailed neurological examination (including visual fields, cranial nerves)  \n- Onset and character of headache (e.g., thunderclap vs progressive)  \n- Presence of other neurological symptoms (nausea, vomiting, focal deficits)  \n- Fundoscopic examination looking for papilledema or hypertensive retinopathy  \n- Immediate neuroimaging (non-contrast head CT) to rule out hemorrhage or ischemia  \n- Laboratory tests including basic metabolic panel, coagulation profile  \n- History of previous similar episodes or cardiovascular disease",
+  "test_chooser_result": "1. **Non-contrast Head CT scan of the head**  \n   - **Rationale:** Rapid, widely available imaging modality critical to differentiate hemorrhagic stroke (including subarachnoid hemorrhage) from ischemic stroke and to detect other acute intracranial pathologies (e.g., edema related to hypertensive encephalopathy). Immediate imaging is essential as management differs drastically between hemorrhagic and ischemic causes.  \n   - **Priority:** 1 (Highest priority)\n\n2. **Blood Pressure Measurement (Automated or Manual)**  \n   - **Rationale:** Confirm presence and severity of hypertension to support hypertensive crisis diagnosis. Blood pressure data guides urgent management and helps prioritize diagnosis given the history of medication non-compliance.  \n   - **Priority:** 2 (High priority, bedside, rapid)\n\n3. **Basic Laboratory Testing (including Basic Metabolic Panel, Coagulation Profile)**  \n   - **Rationale:** Evaluates metabolic derangements (e.g., electrolyte abnormalities, renal function which can precipitate or worsen hypertensive emergencies), and assesses bleeding risk before any potential interventions (thrombolysis, invasive procedures).  \n   - **Priority:** 3  \n\n**Summary Priority Ranking:**  \n1. Head CT (Non-contrast)  \n2. Blood pressure measurement  \n3. Basic labs (BMP, coagulation)\n\nThis approach balances urgency, cost-effectiveness, and diagnostic yield to rapidly rule out life-threatening hemorrhage, confirm hypertensive crisis, and gather baseline data to guide therapy.",
+  "final_diagnosis": "1. **Final Diagnosis:**  \nHypertensive emergency with grade III hypertensive retinopathy.\n\n2. **Diagnostic Basis:**  \n- **History:** Known hypertensive patient non-compliant with medication for one week, presenting with severe headache and blurry vision, both suggestive of acute target-organ damage.  \n- **Physical Examination:** Very high blood pressure (245/115 mm Hg) indicating severe hypertension; altered mental status (oriented only to time and person) indicating possible hypertensive encephalopathy or cerebral involvement; bilateral retinal hemorrhages and exudates visible on fundoscopy consistent with grade III hypertensive retinopathy. No focal neurologic deficits. Cardiopulmonary exam unremarkable.  \n- **Investigations:** Normal CBC, electrolytes, glucose, and creatinine exclude anemia, electrolyte imbalance, hypoglycemia, or overt renal failure as immediate causes of symptoms. Normal brain CT scan excludes intracerebral hemorrhage or ischemic stroke. The absence of focal neurologic signs and negative CT scan eliminates overt stroke, supporting hypertensive encephalopathy.\n\n3. **Disease Staging/Severity:**  \nStage 3 hypertensive retinopathy (presence of retinal hemorrhages and exudates without papilledema). The patient meets criteria for hypertensive emergency because of severe hypertension plus acute target organ damage (neurologic symptoms and retinal findings).\n\n4. **Treatment Recommendations:**  \n- Immediate but controlled blood pressure reduction in an intensive care or monitored setting to avoid cerebral hypoperfusion:  \n  - Initiate intravenous antihypertensives such as nicardipine or labetalol with continuous BP monitoring.  \n  - Target initial BP reduction by no more than 25% in the first hour, then gradual decrease to 160/100–110 mm Hg over the next 2–6 hours.  \n- Monitor neurologic status, urine output, and renal function closely.  \n- Restart or adjust chronic antihypertensive regimen once acute phase is controlled.  \n- Address medication compliance and educate patient on importance of adherence.  \n- Ophthalmology consult for follow-up of retinopathy.  \n- Rule out secondary causes if hypertensive emergency recurs or is resistant to treatment.\n\n5. **Prognosis Assessment:**  \n- Prognosis depends on prompt BP control and prevention of further end-organ damage.  \n- With timely and appropriate management, neurologic symptoms and retinopathy may improve, but retinal hemorrhages and exudates could leave some residual vision impairment.  \n- Persistent uncontrolled hypertension increases the risk of stroke, renal failure, heart failure, and mortality.  \n- Long-term prognosis improves significantly with sustained BP control and compliance to therapy.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI diagnosis correctly identifies a hypertensive emergency characterized by severe hypertension and grade III hypertensive retinopathy, supported by appropriate history, examination, and investigations. The disease staging and treatment recommendations align well with current clinical guidelines for hypertensive emergencies, emphasizing controlled BP lowering and monitoring. However, the ground truth diagnosis specifically highlights \"intravenous nitroprusside\" as the diagnosis or primary therapeutic agent, which the AI did not mention. Instead, the AI recommends intravenous nicardipine or labetalol as first-line agents and omits nitroprusside entirely. While nitroprusside remains a viable intravenous antihypertensive, it is generally reserved for specific scenarios due to its side effect profile, and omission does not strongly invalidate the diagnostic and therapeutic approach, but this represents a minor deviation from the ground truth emphasis.\n\n3. Strengths of AI Diagnosis:  \n- Comprehensive synthesis of clinical findings to reach a precise diagnosis of hypertensive emergency with grade III retinopathy.  \n- Appropriate differentiation from other neurological causes via imaging and clinical assessment.  \n- Clear staging of disease severity consistent with ophthalmologic grading.  \n- Detailed, guideline-appropriate treatment plan emphasizing controlled blood pressure reduction and monitoring.  \n- Inclusion of patient education and long-term management considerations.\n\n4. Weaknesses:  \n- Failure to reference or recommend intravenous nitroprusside, which is the ground truth treatment focus.  \n- Although this omission does not detract from the overall correctness, it reflects a slight deviation in therapeutic specificity.  \n- The AI could have mentioned nitroprusside as an alternative intravenous antihypertensive, especially since it was highlighted in the ground truth.  \n\nOverall, the AI evaluation is mostly correct and comprehensive but differs in the choice of intravenous antihypertensive agent.",
+  "token_usage": {
+    "hypothesis": 413,
+    "test_chooser": 716,
+    "final_diagnosis": 812,
+    "judge": 1043,
+    "total": 2984
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A complete blood count and serum concentrations of electrolytes, glucose, and creatinine are within the reference range.",
+          "A CT scan of the brain shows no abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "b) Acute Ischemic Stroke (Posterior Circulation)  \n- Probability: 25%  \n- Supporting Evidence: Sudden onset headache and blurry vision can reflect ischemic events affecting the occipital lobes or brainstem; hypertension is a significant risk factor.",
+          "Key Information Needed for Further Evaluation:  \n- Blood pressure measurements on presentation  \n- Detailed neurological examination (including visual fields, cranial nerves)  \n- Onset and character of headache (e.g., thunderclap vs progressive)  \n- Presence of other neurological symptoms (nausea, vomiting, focal deficits)  \n- Fundoscopic examination looking for papilledema or hypertensive retinopathy  \n- Immediate neuroimaging (non-contrast head CT) to rule out hemorrhage or ischemia  \n- Laboratory tests including basic metabolic panel, coagulation profile  \n- History of previous similar episodes or cardiovascular disease"
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT scan of the head**",
+          "- **Rationale:** Rapid, widely available imaging modality critical to differentiate hemorrhagic stroke (including subarachnoid hemorrhage) from ischemic stroke and to detect other acute intracranial pathologies (e.g., edema related to hypertensive encephalopathy)."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** Normal CBC, electrolytes, glucose, and creatinine exclude anemia, electrolyte imbalance, hypoglycemia, or overt renal failure as immediate causes of symptoms.",
+          "Normal brain CT scan excludes intracerebral hemorrhage or ischemic stroke."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 44-year-old man presents with severe headache and blurry vision for 3 hours, with a history of hypertension and recent medication non-compliance.",
+    "full_case_details": "A 44-year-old man comes to the emergency department because of a severe headache and blurry vision for the past 3 hours. He has hypertension treated with hydrochlorothiazide. He has missed taking his medication for the past week as he was traveling. He is only oriented to time and person. His temperature is 37.1°C (98.8°F), pulse is 92/min and regular, and blood pressure is 245/115 mm Hg. Cardiopulmonary examination shows no abnormalities. Fundoscopy shows bilateral retinal hemorrhages and exudates. Neurologic examination shows no focal findings. A complete blood count and serum concentrations of electrolytes, glucose, and creatinine are within the reference range. A CT scan of the brain shows no abnormalities.",
+    "ground_truth": "Intravenous nitroprusside"
+  }
+}

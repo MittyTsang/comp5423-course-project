@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00078",
+  "timestamp": "2026-04-16T15:55:41.795847",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00078.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Transient ischemic attack",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a. Acute Ischemic Stroke (Right Middle Cerebral Artery territory)  \n      - Probability: 60%  \n      - Supporting evidence: Sudden onset of slurred speech and left-sided facial droop and numbness consistent with a focal neurological deficit; symptom duration of 30 minutes suggests acute event.\n\n   b. Transient Ischemic Attack (TIA)  \n      - Probability: 25%  \n      - Supporting evidence: Similar presentation to stroke but symptoms could be transient; duration of 30 minutes fits typical TIA symptom timeframe.\n\n   c. Bell’s Palsy (Facial Nerve Palsy)  \n      - Probability: 10%  \n      - Supporting evidence: Facial droop and numbness localized to one side of the face; however, slurred speech less typical and numbness uncommon; less likely but possible.\n\n2. Key Information Needed for Further Evaluation:  \n   - Onset characteristics (sudden vs gradual) and progression of symptoms  \n   - Presence of additional neurological deficits (e.g., limb weakness, visual changes)  \n   - Past medical history including vascular risk factors (hypertension, diabetes, atrial fibrillation)  \n   - Medication history and recent events (trauma, infections)  \n   - Vital signs and physical examination including cranial nerve and motor exam  \n   - Imaging studies (non-contrast CT head or MRI brain)  \n   - Laboratory tests (glucose, coagulation profile, CBC)  \n   - Time of symptom onset to determine eligibility for thrombolytic therapy if ischemic stroke is suspected",
+  "test_chooser_result": "1. Non-Contrast CT Head  \n   - Rationale: This is the first-line imaging to rapidly differentiate between ischemic and hemorrhagic stroke, which is critical for acute management and thrombolysis eligibility. It is widely available, fast, and cost-effective. Although MRI is more sensitive for early ischemia, CT is preferred initially in emergency settings.  \n   - Priority: 1 (Highest)\n\n2. Blood Glucose Measurement  \n   - Rationale: Hypoglycemia can mimic stroke symptoms and must be rapidly ruled out, as it is a reversible cause of neurological deficit. The test is low cost and immediately actionable.  \n   - Priority: 2\n\n3. Laboratory Tests: CBC and Coagulation Profile (PT/INR, aPTT)  \n   - Rationale: CBC can identify anemia or infection that may contribute to symptoms. Coagulation profile is important if thrombolytic therapy is considered to check for bleeding risk. These labs are essential for treatment decisions and risk stratification.  \n   - Priority: 3\n\nSummary Priority Ranking:  \n1. Non-Contrast CT Head  \n2. Blood Glucose  \n3. CBC and Coagulation Profile\n\nThese tests provide rapid, actionable information essential to distinguish ischemic stroke from other causes, inform treatment decisions, and exclude mimics, while balancing cost and time efficiency.",
+  "final_diagnosis": "1. Final Diagnosis:\nTransient Ischemic Attack (TIA) — likely due to transient cerebral ischemia affecting the facial motor pathways.\n\n2. Diagnostic Basis:\n\nHistory:\n- Acute onset of left facial droop, slurred speech, and left facial numbness lasting 30 minutes.\n- Risk factors: hypertension, type 2 diabetes mellitus, hypercholesterolemia, long-term smoking (30 pack-years), and age >55 years.\n- No prior similar episodes.\n- Symptoms resolved completely within a short time frame.\n\nPhysical Examination:\n- Left-sided facial droop consistent with a lower motor neuron pattern of facial weakness.\n- Normal muscle strength in limbs.\n- Normal deep tendon reflexes.\n- Intact coordination (finger-nose test) and gait.\n- Presence of right-sided carotid bruit indicating carotid artery atherosclerosis.\n\nInvestigations:\n- Normal brain CT scan with no evidence of acute ischemic stroke or hemorrhage.\n- ECG shows left ventricular hypertrophy, consistent with chronic hypertension.\n- Laboratory findings unremarkable.\n- Symptoms resolution while in hospital further supports transient nature, consistent with TIA.\n\nThe combination of transient neurological deficits suggestive of ischemia in the distribution of the facial nerve (possibly brainstem or cortical representation) plus high vascular risk factors and carotid bruit strongly suggest a TIA secondary to atherosclerotic cerebrovascular disease.\n\n3. Disease Staging/Severity:\n- Transient Ischemic Attack (TIA), defined as neurological deficits lasting less than 24 hours (classically <1 hour without infarction).\n- No established infarction on imaging; symptoms fully resolved.\n- High risk for subsequent stroke given vascular risk profile and carotid bruit.\n\n4. Treatment Recommendations:\n- Immediate:\n  - Hospital admission or close observation.\n  - Initiate antiplatelet therapy (e.g., aspirin 81-325 mg daily) promptly.\n  - Statin therapy optimization (already on atorvastatin; ensure dose adequate for secondary prevention).\n  - Blood pressure control aiming for target <130/80 mmHg.\n  - Glycemic control optimization.\n- Additional work-up:\n  - Carotid Doppler ultrasound to assess severity of carotid stenosis.\n  - Echocardiogram to exclude cardiac sources of embolism.\n  - Holter monitoring if arrhythmia suspected.\n- Lifestyle modifications:\n  - Smoking cessation counseling.\n  - Dietary and physical activity interventions to reduce cardiovascular risk.\n- If significant carotid stenosis (>70%), consider referral for carotid endarterectomy or stenting.\n- Patient education about recognizing stroke symptoms and importance of urgent care.\n\n5. Prognosis Assessment:\n- Prognosis depends on prompt management of risk factors and secondary prevention.\n- Without treatment, risk of ischemic stroke within 90 days after TIA is approximately 10-20%, highest in the first 48 hours.\n- Early initiation of antiplatelet therapy and risk factor modification reduces stroke risk significantly.\n- Long-term prognosis augmented by control of hypertension, diabetes, smoking cessation, and lipid management.\n\nSummary:\nThis is a high-risk patient presenting with a TIA characterized by transient unilateral facial symptoms and slurred speech without imaging evidence of infarction. Immediate secondary prevention with antiplatelet agents, risk factor control, and vascular imaging is essential to reduce the substantial risk of future stroke.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies and describes a Transient Ischemic Attack (TIA) based on clinical presentation of transient unilateral facial symptoms and dysarthria, risk factors, and lack of visible infarction on imaging. The diagnostic reasoning is well-supported by history, examination findings, and investigations. The AI presents a detailed evaluation of severity and risk, appropriate treatment recommendations reflecting current standards of care, and a realistic prognosis assessment. The level of detail corresponds well to the ground truth diagnosis without unsubstantiated or incorrect information.\n\n3. Strengths of AI diagnosis:  \n- Precise and consistent with the clinical scenario and accepted diagnostic criteria for TIA.  \n- Comprehensive integration of history, physical exam, and investigations supporting the diagnosis.  \n- Detailed risk factor assessment and acknowledgment of high stroke risk post-TIA.  \n- Appropriate and guideline-concordant treatment plan including acute management and secondary prevention.  \n- Inclusion of necessary further diagnostics (carotid Doppler, echocardiogram, Holter monitoring).  \n- Patient education and lifestyle modification advice included, reflecting holistic care.  \n- Prognosis section highlights the urgency and importance of early management.\n\n4. Weaknesses (if any):  \n- None significant. Minor possible improvements include specifying exact atorvastatin dose or noting aspirin dose range more precisely, but these do not detract from diagnostic accuracy or clinical management relevance.\n\nOverall, the AI-generated diagnosis is excellent, comprehensive, and clinically appropriate, meriting the highest score.",
+  "token_usage": {
+    "hypothesis": 432,
+    "test_chooser": 703,
+    "final_diagnosis": 1184,
+    "judge": 1101,
+    "total": 3420
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A complete blood count and serum concentrations of creatinine, glucose, and electrolytes are within the reference ranges.",
+          "The image is a CT scan of the brain.",
+          "The brain structures appear normal, with no visible abnormalities or lesions."
+        ],
+        "hypothesis_snippets": [
+          "- Onset characteristics (sudden vs gradual) and progression of symptoms",
+          "- Past medical history including vascular risk factors (hypertension, diabetes, atrial fibrillation)"
+        ],
+        "test_chooser_snippets": [
+          "Non-Contrast CT Head",
+          "It is widely available, fast, and cost-effective."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nTransient Ischemic Attack (TIA) — likely due to transient cerebral ischemia affecting the facial motor pathways.",
+          "- Risk factors: hypertension, type 2 diabetes mellitus, hypercholesterolemia, long-term smoking (30 pack-years), and age >55 years."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 56-year-old woman presents with slurred speech, left facial droop, and left-sided facial numbness for 30 minutes.",
+    "full_case_details": "A 56-year-old woman is brought to the emergency department by her husband because of slurred speech and left facial droop for the past 30 minutes. During this period, she has also had numbness on the left side of her face. She has never had such an episode before. She has hypertension, hypercholesterolemia, and type 2 diabetes mellitus. Her father died of lung cancer 1 week ago. The patient has smoked one pack of cigarettes daily for 30 years. She drinks one glass of wine daily. Her current medications include metformin, sitagliptin, enalapril, and atorvastatin. She is 168 cm (5 ft 6 in) tall and weighs 86 kg (190 lb); BMI is 30.5 kg/m2. She is oriented to time, place, and person. Her temperature is 37°C (98.7°F), pulse is 97/min, and blood pressure is 140/90 mm Hg. Examination shows drooping of the left side of the face. Her speech is clear. Examination shows full muscle strength. Deep tendon reflexes are 2+ bilaterally. A finger-nose test and her gait are normal. Cardiopulmonary examination shows a right-sided carotid bruit. A complete blood count and serum concentrations of creatinine, glucose, and electrolytes are within the reference ranges. An ECG shows left ventricular hypertrophy. The image is a CT scan of the brain. The brain structures appear normal, with no visible abnormalities or lesions. The ventricles and sulci are within normal limits, indicating no signs of hydrocephalus or atrophy. The gray and white matter differentiation is clear, suggesting no acute ischemic changes. There is no evidence of hemorrhage, mass effect, or midline shift. The skull bones are intact without fractures. Overall, the CT scan shows a normal brain anatomy.. On the way back from the CT scan, her presenting symptoms resolve.",
+    "ground_truth": "Transient ischemic attack"
+  }
+}

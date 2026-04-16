@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00254",
+  "timestamp": "2026-04-16T13:08:10.543455",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00254.json",
+  "ground_truth": "Intravenous fluids and electrolyte replacement",
+  "hypothesis_result": "**Differential Diagnosis List**\n\n1. **Postoperative Ileus**\n   - **Probability Estimate:** 50%\n   - **Supporting Evidence:** Common after abdominal surgery, characterized by decreased bowel motility leading to distention and nausea. The absence of bowel sounds on auscultation may support this diagnosis.\n\n2. **Abdominal Compartment Syndrome**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** May develop post-surgery, particularly in patients with significant intra-abdominal fluid accumulation. Symptoms include abdominal distention and nausea; may require imaging or physical examination to assess for tense abdomen.\n\n3. **Bowel Obstruction (Adhesions)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Possible development of adhesions post-cesarean section, leading to obstruction. Symptoms consistent with obstruction include abdominal distention, nausea, and potential vomiting. Imaging studies can help confirm this.\n\n**Key Information Needed for Further Evaluation:**\n- **Physical Examination:** Detailed abdominal exam to assess for tenderness, distention, and bowel sounds. \n- **Imaging Studies:** Abdominal ultrasound or CT scan to evaluate for fluid accumulation, obstructions, or any structural abnormalities.\n- **Laboratory Tests:** Complete blood count (CBC) and electrolytes to assess for signs of infection or electrolyte imbalances. \n- **Patient History:** Details on previous surgeries, current medications, and any other symptoms such as fever or changes in bowel habits.",
+  "test_chooser_result": "Based on the case information and the differential diagnosis list, here are the recommended diagnostic tests, their rationale, and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **Abdominal Imaging (CT Scan or Ultrasound)**\n   - **Rationale:** Given the significant clinical concern for both abdominal compartment syndrome and bowel obstruction, imaging studies are critical for visualizing the abdominal cavity. A CT scan is excellent for evaluating for bowel obstruction, free fluid, or other structural issues. An ultrasound can also help identify fluid collections or obstructions, and may be less costly or imply less radiation exposure if the patient is concerned about radiation.\n   - **Priority Ranking:** **1**\n   - **Cost-Effectiveness:** While a CT scan tends to be more expensive than an ultrasound, its ability to provide comprehensive information makes it invaluable in ruling out serious conditions that could require urgent intervention.\n\n2. **Physical Examination (Focused Abdominal Exam)**\n   - **Rationale:** A detailed abdominal examination is essential in assessing the patient’s current condition. Observing for signs of tenderness, guarding, distention, and bowel sounds can provide initial insight into whether there is a common postoperative complication (like ileus) or a more serious condition (like obstruction or compartment syndrome).\n   - **Priority Ranking:** **2**\n   - **Cost-Effectiveness:** This is a cost-free and immediate step that should be performed before any laboratory or imaging tests. It directly informs further management and reinforces clinical suspicion.\n\n3. **Complete Blood Count (CBC)**\n   - **Rationale:** A CBC can help identify signs of infection (elevated white blood cell count) or anemia (low hemoglobin), which could indicate complications such as an abscess or hemorrhage. Additionally, assessing hematocrit levels can help identify fluid shifts in the abdominal cavity relating to compartment syndrome.\n   - **Priority Ranking:** **3**\n   - **Cost-Effectiveness:** A CBC is relatively inexpensive and provides valuable initial data about the patient’s overall health and potential complications that may need rapid management.\n\n### Summary\n\n1. **Abdominal Imaging (CT Scan or Ultrasound)** - Highest priority due to the need for immediate assessment of serious conditions.\n2. **Physical Examination (Focused Abdominal Exam)** - Essential and cost-free step to gather initial clinical data.\n3. **Complete Blood Count (CBC)** - Valuable and cost-effective routine lab test to check for infection or other systemic issues.\n\nThis approach balances the need for rapid and effective diagnosis while considering cost-effectiveness and the clinical urgency of the situation.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - **Postoperative Ileus**\n\n2. **Diagnostic Basis:**\n   - **History:** \n     - The patient is 32 years old and is 30 hours postoperative from an elective repeat cesarean section.\n     - She presents with painless abdominal distension and nausea, having passed stool only once, suggesting altered bowel function.\n   - **Physical Examination:** \n     - Abdominal examination reveals symmetric distention, absent bowel sounds, and tympanic percussion, indicating a lack of normal bowel activity (normal peristalsis).\n     - No tenderness indicates there's no acute abdominal pain or signs of peritonitis.\n   - **Investigations:** \n     - The plain abdominal radiograph shows significantly dilated bowel loops without free air, consistent with an ileus rather than bowel obstruction.\n     - Laboratory studies show mild dehydration (elevated urea nitrogen, normal serum creatinine), hypokalemia (K+ 3.2 mEq/L), and leukocytosis (11500/mm3), likely due to the stress of surgery.\n\n3. **Disease Staging/Severity:**\n   - **Severity:** Mild to moderate postoperative ileus, as it is expected within 24-72 hours after abdominal surgery. It may be classified as early postoperative ileus given the timing after surgery.\n\n4. **Treatment Recommendations:**\n   - **Initial Management:**\n     - Supportive care, including ensuring adequate hydration and electrolyte balance (addressing hypokalemia).\n     - Encourage ambulation to stimulate bowel motility.\n     - Consider the use of pharmacologic agents such as metoclopramide if nausea persists.\n   - **Patient Education:**\n     - Discuss the expected duration and management of postoperative ileus.\n   - **Monitoring:**\n     - Assess abdominal symptoms, bowel movements, and overall clinical condition regularly.\n\n5. **Prognosis Assessment:**\n   - The prognosis for postoperative ileus is generally good, with most patients resolving their symptoms within a few days with appropriate management.\n   - Complete normalization of bowel function is expected without complications, especially in a patient who is mobilizing and has no signs of complications like perforation or ongoing obstruction. \n\nMonitoring and supportive care are critical, and the patient's condition should be reassessed regularly during recovery.",
+  "judge_evaluation": "1. **Score: 2**\n\n2. **Justification:**\n   - The AI-generated diagnosis of postoperative ileus is not consistent with the ground truth diagnosis of intravenous fluids and electrolyte replacement. While the presence of postoperative ileus is plausible given the patient's history of being 30 hours postoperative from a cesarean section, the emphasis on intravenous fluids and electrolyte replacement as the correct diagnosis indicates that there are underlying issues such as dehydration and electrolyte imbalances that require immediate attention and treatment. The lack of addressing fluid status and electrolyte abnormalities as a primary diagnosis results in a misinterpretation of the underlying condition.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI correctly identified the patient's symptoms, including abdominal distension and nausea.\n   - The history of recent abdominal surgery aligns with the occurrence of post-operative ileus.\n   - The diagnostic basis detailed the physical examination findings and radiographic findings that support the diagnosis of ileus.\n\n4. **Weaknesses (if any):**\n   - The AI's focus on postoperative ileus does not take into account the primary need for intravenous fluids and electrolyte replacement, which are crucial in treating the patient's mild dehydration and hypokalemia. \n   - The AI also fails to incorporate the management of underlying electrolyte abnormalities, which should be a priority alongside the supportive care for postoperative ileus.\n   - The prognosis, while generally positive for postoperative ileus, neglects to address the implications of untreated dehydration and electrolyte imbalance, which can lead to further complications if not managed appropriately. \n\nOverall, although the AI-generated diagnosis identified a potential issue (postoperative ileus), it misaligned with the actual necessary treatment for the described clinical scenario.",
+  "token_usage": {
+    "hypothesis": 401,
+    "test_chooser": 911,
+    "final_diagnosis": 848,
+    "judge": 924,
+    "total": 3084
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 32-year-old woman presents with painless abdominal distention and nausea 30 hours after an elective repeat cesarean section.",
+          "A 32-year-old woman has painless abdominal distention 30 hours after an elective repeat cesarean section.",
+          "The bony structures appear intact without any fractures or abnormalities.."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Common after abdominal surgery, characterized by decreased bowel motility leading to distention and nausea.",
+          "**Bowel Obstruction (Adhesions)**"
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal Imaging (CT Scan or Ultrasound)**",
+          "- **Rationale:** Given the significant clinical concern for both abdominal compartment syndrome and bowel obstruction, imaging studies are critical for visualizing the abdominal cavity."
+        ],
+        "final_diagnosis_snippets": [
+          "- The patient is 32 years old and is 30 hours postoperative from an elective repeat cesarean section.",
+          "- She presents with painless abdominal distension and nausea, having passed stool only once, suggesting altered bowel function."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a plain abdominal radiograph."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- The plain abdominal radiograph shows significantly dilated bowel loops without free air, consistent with an ileus rather than bowel obstruction."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 32-year-old woman presents with painless abdominal distention and nausea 30 hours after an elective repeat cesarean section.",
+    "full_case_details": "A 32-year-old woman has painless abdominal distention 30 hours after an elective repeat cesarean section. She has passed stool once. She has nausea, but no vomiting. Antibiotic prophylaxis was given prior to delivery. She is ambulating without difficulty. Her temperature is 36.7℃ (98.1℉), pulse is 95/min, respiratory rate is 17/min, and blood pressure is 100/70 mm Hg. The lungs are clear to auscultation. The abdominal examination shows symmetric distention, a normal surgical scar, absent bowel sounds, and tympanic percussion without tenderness. The image is a plain abdominal radiograph. The bowel loops are significantly dilated, with the largest diameter measuring approximately 10 cm. There is no evidence of free air under the diaphragm or any other signs of perforation. The bony structures appear intact without any fractures or abnormalities.. The laboratory studies show the following: Hemoglobin 13 g/dL, Leukocyte count 11500/mm3, Neutrophils 70%, Lymphocytes 24%, Serum Na+ 137 mEq/L, K+ 3.2 mEq/L, Cl− 104 mEq/L, HCO3− 23 mEq/L, Urea nitrogen 22 mg/dL, Creatinine 0.8 mg/dL.",
+    "ground_truth": "Intravenous fluids and electrolyte replacement"
+  }
+}

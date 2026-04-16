@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00242",
+  "timestamp": "2026-04-17T00:10:24.278952",
+  "source_case_file": "cases\\original_cases\\medqa_case_00242.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Hyaline arteriosclerosis",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1) Acute Ischemic Stroke  \n      - Probability: 60%  \n      - Supporting Evidence: Sudden onset of unilateral weakness consistent with a vascular event; history of poorly controlled hypertension and diabetes are strong risk factors for cerebrovascular disease.  \n   \n   2) Intracerebral Hemorrhage  \n      - Probability: 25%  \n      - Supporting Evidence: Sudden focal neurological deficit in hypertensive patient; hypertension is a major risk factor for hemorrhagic stroke. Acute presentation within 2 hours typical for hemorrhage as well.\n\n   3) Hypoglycemia-induced Neurological Deficit  \n      - Probability: 10%  \n      - Supporting Evidence: Diabetes with poorly managed glucose control could cause focal neurological signs mimicking stroke; sudden onset motor weakness possible in severe hypoglycemia.\n\n2. Key Information Needed for Further Evaluation:  \n   - Blood glucose level to rule out hypoglycemia  \n   - Non-contrast head CT to differentiate ischemic stroke from hemorrhage  \n   - Blood pressure measurement and management details  \n   - Onset and progression details of weakness (any preceding symptoms)  \n   - Medication history, including anticoagulants or antiplatelets  \n   - Cardiac evaluation (ECG, echocardiogram) for embolic sources  \n   - Laboratory tests: CBC, coagulation profile, electrolytes, renal function",
+  "test_chooser_result": "1. **Non-contrast Head CT Scan**  \n   - **Rationale:** The most urgent and critical test to differentiate between ischemic stroke and intracerebral hemorrhage. Management differs drastically between these two entities (e.g., thrombolytics are contraindicated in hemorrhage). Non-contrast CT is fast, widely available, and cost-effective for initial stroke assessment.  \n   - **Priority:** 1 (Highest priority)  \n\n2. **Point-of-care Blood Glucose Measurement**  \n   - **Rationale:** Hypoglycemia can mimic stroke and is rapidly reversible. It is essential to exclude hypoglycemia early to avoid misdiagnosis and inappropriate treatment. This test is inexpensive, rapid, and can be done bedside.  \n   - **Priority:** 2  \n\n3. **Basic Laboratory Tests (CBC, Coagulation Profile, Electrolytes, Renal Function)**  \n   - **Rationale:** These tests help identify any bleeding diathesis, anemia, or metabolic disturbances that could influence diagnosis, prognosis, or treatment choices. Coagulation profile is particularly important if anticoagulation status is unknown and may impact management decisions. Though important, these tests can be done after urgent imaging and glucose check.  \n   - **Priority:** 3  \n\n---\n\n**Summary Priority Ranking:**  \n1) Non-contrast Head CT  \n2) Blood Glucose Level  \n3) Basic Laboratory Panel (CBC, Coags, Electrolytes, Renal Function)\n\nThese tests balance urgent diagnostic needs, cost-effectiveness, and clinical impact for prompt management decisions. Further cardiac workup and detailed history can be pursued once acute diagnosis is established.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute ischemic stroke affecting the left cerebral hemisphere, with subsequent development of two chronic ischemic infarct lesions seen on repeat imaging one month later.\n\n2. Diagnostic Basis:\n\n- History:\n  Sudden onset right-sided weakness consistent with left hemisphere motor pathway involvement, occurring within the therapeutic window (2 hours). History of poorly controlled hypertension and diabetes mellitus, both major risk factors for ischemic stroke.\n\n- Physical Examination:\n  Focal neurological deficit localized to right upper and lower extremities with reduced strength (3/5 strength on right side), intact sensation, and preserved speech (suggesting no involvement of dominant speech areas or mild deficit).\n\n- Investigations:\n  Initial noncontrast CT head was negative for hemorrhage or established infarct (expected acutely). Repeat CT scan one month later showing two lesions consistent with evolved ischemic infarcts correlating with clinical deficits.\n\n3. Disease Staging/Severity:\nThe National Institutes of Health Stroke Scale (NIHSS) score would roughly correspond to mild-to-moderate severity given unilateral weakness without speech or sensory involvement. Presence of multiple infarct lesions at one month indicates progression or multiple ischemic events.\n\n4. Treatment Recommendations:\n\n- Acute phase (already passed initial window):\n  If within 4.5 hours at presentation, thrombolytic therapy (IV tPA) considered if no contraindications. Not applicable now given 2 hours have passed.\n\n- Secondary prevention:\n  - Initiate antiplatelet therapy (e.g., Aspirin 81–325 mg daily)\n  - Optimize blood pressure control (target <130/80 mm Hg)\n  - Strict glycemic control (HbA1c target per guidelines, usually <7%)\n  - Statin therapy for atherosclerotic risk reduction (e.g., Atorvastatin)\n  - Lifestyle modifications: smoking cessation, diet, exercise\n  - Assess cardiac sources of emboli (e.g., echocardiogram, ECG monitoring)\n  - Rehabilitation: physical and occupational therapy to improve motor function\n\n5. Prognosis Assessment:\nPrognosis depends on severity of neurological deficit, control of vascular risk factors, rehabilitation engagement, and prevention of recurrent stroke. Early mild-to-moderate deficits typically have favorable outcomes with appropriate therapy, but diabetes and hypertension increase risks of recurrent events and poorer recovery. The presence of multiple infarcts may suggest elevated vascular risk, warranting close follow-up and aggressive risk factor management.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:  \nThe ground truth diagnosis is \"Hyaline arteriosclerosis,\" a microvascular pathology primarily related to chronic hypertension and diabetes mellitus, characterized by thickening of small arterial walls leading to end-organ ischemia. The AI-generated diagnosis identifies an \"Acute ischemic stroke with subsequent chronic infarcts,\" focusing on clinical manifestations and imaging findings of cerebral infarcts but does not specifically recognize or address the underlying small vessel pathology of hyaline arteriosclerosis. Although the AI diagnosis correlates with clinical sequelae of vascular disease, it misses the fundamental pathological diagnosis given as ground truth. This indicates a diagnostic direction focused on stroke outcome rather than the underlying microangiopathy.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive clinical and imaging correlation for ischemic stroke.  \n- Appropriate consideration of relevant risk factors (hypertension, diabetes).  \n- Detailed treatment recommendations aligned with stroke management guidelines.  \n- Well-structured staging and prognosis assessment pertinent to ischemic stroke.\n\n4. Weaknesses:  \n- Fails to identify or mention hyaline arteriosclerosis as the underlying vascular pathology, which is the ground truth.  \n- Diagnosis overly oriented toward clinical stroke syndrome without recognizing microvascular disease.  \n- Does not integrate histopathological or microvascular considerations essential to this diagnosis.  \n- Misses opportunity to comment on the pathophysiological mechanism (small vessel hyaline thickening causing ischemia) specifically implied by ground truth.  \n\nIn summary, the AI diagnosis reflects a downstream clinical event (ischemic stroke) without addressing the core microvascular pathology (hyaline arteriosclerosis) specified in the ground truth, indicating an incorrect diagnostic direction in context.",
+  "token_usage": {
+    "hypothesis": 393,
+    "test_chooser": 722,
+    "final_diagnosis": 786,
+    "judge": 960,
+    "total": 2861
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The sensation is intact, and no impairments in balance or ataxias are present.",
+          "An initial noncontrast CT scan of the head is unremarkable A repeat noncontrast CT scan of the head performed a month later reveals two lesions"
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Sudden onset of unilateral weakness consistent with a vascular event; history of poorly controlled hypertension and diabetes are strong risk factors for cerebrovascular disease.",
+          "- Supporting Evidence: Sudden focal neurological deficit in hypertensive patient; hypertension is a major risk factor for hemorrhagic stroke."
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast Head CT Scan**",
+          "Non-contrast CT is fast, widely available, and cost-effective for initial stroke assessment."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nAcute ischemic stroke affecting the left cerebral hemisphere, with subsequent development of two chronic ischemic infarct lesions seen on repeat imaging one month later.",
+          "History of poorly controlled hypertension and diabetes mellitus, both major risk factors for ischemic stroke."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 60-year-old man presents with sudden onset of right-sided weakness for 2 hours, with a history of poorly managed hypertension and diabetes.",
+    "full_case_details": "A 60-year-old man is brought to the emergency department by his wife with a sudden onset of right-sided weakness 2 hours ago. He can speak clearly without difficulty and denies any similar symptoms in the past. Past medical history is significant for hypertension and diabetes, both poorly managed due to medication non-compliance. Family history is significant for heart disease and diabetes in multiple paternal and maternal relatives. His vital signs include: blood pressure 150/88 mm Hg, pulse 86/min, and respiratory rate 15/min. On physical examination, strength is 3/5 on the right and 5/5 on the left upper and lower extremities. The sensation is intact, and no impairments in balance or ataxias are present. An initial noncontrast CT scan of the head is unremarkable A repeat noncontrast CT scan of the head performed a month later reveals two lesions",
+    "ground_truth": "Hyaline arteriosclerosis"
+  }
+}

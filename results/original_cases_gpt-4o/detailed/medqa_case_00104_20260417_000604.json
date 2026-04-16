@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00104",
+  "timestamp": "2026-04-17T00:05:43.122517",
+  "source_case_file": "cases\\original_cases\\medqa_case_00104.json",
+  "model": "gpt-4o",
+  "ground_truth": "Surgical clipping of the aneurysm",
+  "hypothesis_result": "**Differential Diagnoses:**\n\n1. **Subarachnoid Hemorrhage (SAH)**\n   - **Probability Estimate:** 45%\n   - **Supporting Evidence:**\n     - Sudden-onset, severe headache often described as \"thunderclap\" or \"worst headache of life.\"\n     - Accompanied by nausea and vomiting.\n     - Common in middle-aged individuals and requires immediate investigation due to potential severity.\n\n2. **Migraine Headache with Aura**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:**\n     - Global headache with nausea and vomiting.\n     - History of migraines could predispose.\n     - Sudden onset is atypical for migraine but possible.\n\n3. **Acute Hypertension Crisis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:**\n     - Sudden headache coinciding with elevated blood pressure.\n     - Nausea and vomiting can occur with a hypertensive crisis.\n     - Consider previous history of hypertension.\n\n**Key Information Needed for Further Evaluation:**\n\n1. Neurological Examination Findings:\n   - Presence of neck stiffness or neurological deficits.\n   \n2. Imaging Results:\n   - Noncontrasted CT scan of the head to rule out hemorrhage.\n\n3. Vital Signs:\n   - Especially blood pressure readings.\n\n4. Medical History:\n   - Previous history of migraines, hypertension, or anticoagulant use.\n\n5. Additional Symptoms:\n   - Photophobia, phonophobia, or focal neurological signs.\n\nThis comprehensive approach will aid in narrowing down the differential diagnosis and guiding appropriate management.",
+  "test_chooser_result": "For this case, the primary goal is to quickly differentiate between subarachnoid hemorrhage and other potential causes of sudden headache, given its life-threatening nature. Based on the differential diagnoses and available information, here are the recommended diagnostic tests:\n\n1. **Noncontrasted CT Scan of the Head**\n   - **Rationale:** The most critical test to rule out or confirm subarachnoid hemorrhage (SAH). A noncontrasted CT scan is highly sensitive for detecting acute hemorrhage within the first 6-12 hours after symptom onset. As SAH is a potential medical emergency, rapid identification or exclusion of bleeding is paramount.\n   - **Priority Ranking:** 1 (Most urgent and valuable)\n\n2. **Lumbar Puncture (LP)**\n   - **Rationale:** If the noncontrasted CT scan is negative but clinical suspicion for SAH remains high, a lumbar puncture can assess for xanthochromia or elevated red blood cells in the cerebrospinal fluid, which indicates bleeding. This test is essential for confirming SAH in cases where the CT results are equivocal.\n   - **Priority Ranking:** 2 (Dependent on initial CT results)\n\n3. **Blood Pressure Measurement and Neurological Examination**\n   - **Rationale:** Vital signs, particularly blood pressure, can help identify an acute hypertensive crisis as a potential cause. Additionally, a thorough neurological examination, including assessment for neck stiffness, photophobia, or neurological deficits, can provide valuable information to differentiate between SAH and migraine.\n   - **Priority Ranking:** 3 (Important for overall diagnostic context)\n\nGiven the potentially life-threatening nature of subarachnoid hemorrhage, immediate CT scanning is the highest priority. Subsequent testing is guided by initial findings and clinical evaluation. Cost-effectiveness is considered, as a CT scan is an accessible and rapid first-line test in emergency settings.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - The final diagnosis is an acute subarachnoid hemorrhage (SAH), likely due to a ruptured cerebral aneurysm.\n\n2. **Diagnostic Basis:**\n   - **History:**\n     - The patient presents with sudden-onset severe headache described as global, radiating to the neck, associated with nausea and vomiting. This presentation is highly suggestive of a subarachnoid hemorrhage, often termed a \"thunderclap headache.\"\n     - The presence of hypertension and family history of stroke are significant risk factors.\n     - Smoking history further contributes to vascular risk.\n   - **Physical Exam:**\n     - The patient exhibits signs of meningeal irritation with neck stiffness, evidenced by the positive Brudzinski sign (flexion of hips and knees upon neck flexion).\n     - Neurological exam indicates she is alert and oriented with no focal deficits, which supports SAH rather than large-scale cerebral infarction.\n   - **Investigations:**\n     - Computed Tomography (CT) scan shows hyperattenuating material within the subarachnoid space, basal cisterns, and sylvian fissures, consistent with acute subarachnoid hemorrhage.\n\n3. **Disease Staging/Severity:**\n   - The severity of SAH can be classified using the Hunt and Hess scale or the World Federation of Neurological Surgeons (WFNS) grading system. Based on the available information (severe headache, nausea/vomiting, neck stiffness, alert and oriented), it can be estimated as Hunt and Hess Grade II (moderate to severe headache, no neurological deficit other than cranial nerve palsy).\n\n4. **Treatment Recommendations (Brief):**\n   - **Immediate Management:**\n     - Stabilization: Ensure airway patency, adequate ventilation, and hemodynamic stability.\n     - Pain management and antiemetics to manage symptoms.\n     - Monitor and manage intracranial pressure as needed.\n   - **Definitive Treatment:**\n     - Early neurosurgical consultation for consideration of interventions such as endovascular coiling or surgical clipping of the ruptured aneurysm if identified.\n   - **Supportive Measures:**\n     - Blood pressure control, likely with IV labetalol or nicardipine, avoiding acute drops in pressure.\n     - Admission to a neurological intensive care unit for close monitoring.\n   - **Secondary Prevention:**\n     - Address risk factor modification including smoking cessation and long-term hypertension management.\n\n5. **Prognosis Assessment:**\n   - The prognosis of a subarachnoid hemorrhage varies significantly based on the severity of the bleed, rapidity and appropriateness of medical intervention, and overall health status.\n   - Given the alertness and orientation, the immediate prognosis may be cautiously optimistic if prompt intervention can be performed to secure any identified aneurysm.\n   - Long-term outcomes depend on the prevention of complications like vasospasm, hydrocephalus, and rebleeding, emphasizing the need for comprehensive follow-up and risk factor management.",
+  "judge_evaluation": "1. Score: 4 - Mostly correct, minor details differ\n\n2. Justification:\n   - The AI-generated diagnosis accurately identifies the primary medical condition: acute subarachnoid hemorrhage (SAH) likely due to a ruptured cerebral aneurysm. This aligns with typical clinical presentations, patient history, and radiological findings. The AI outlines the nature of SAH with potential risk factors and provides a reasonable assessment of disease severity using clinical grading systems.\n   - However, the ground truth diagnosis mentions \"surgical clipping of the aneurysm,\" implying a confirmed aneurysm that has been surgically managed. The AI recommends neurosurgical consultation with potential treatments, including surgical clipping, but does not confirm it in the final diagnosis. This is a slight deviation from the ground truth in terms of definitive treatment already performed.\n   - The AI provides a comprehensive management plan, addressing immediate stabilization, potential definitive treatments, supportive measures, and secondary prevention.\n\n3. Strengths of AI diagnosis:\n   - Detailed presentation of SAH symptoms and history with contextually relevant risk factors.\n   - Accurate interpretation of CT findings suggestive of SAH.\n   - Inclusion of disease severity grading, which aids in understanding the immediate clinical situation.\n   - Offers a robust set of treatment recommendations, incorporating urgent and longer-term management strategies.\n   - Proposes a reasonable prognosis assessment with considerations for good outcomes based on alertness and orientation.\n\n4. Weaknesses:\n   - The AI lacks confirmation of surgical intervention (\"surgical clipping of the aneurysm\") in its final diagnosis summary, which is crucial as per the ground truth diagnosis.\n   - While the AI discusses options for neurosurgical interventions, it doesn't specify the exact procedure performed, which would have made the diagnosis fully precise.\n\nOverall, the AI-generated diagnosis shows a strong understanding of the condition and appropriate management, with minor discrepancies regarding the confirmation of treatment already performed.",
+  "token_usage": {
+    "hypothesis": 424,
+    "test_chooser": 800,
+    "final_diagnosis": 960,
+    "judge": 1119,
+    "total": 3303
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Cranial nerves II–XII are intact."
+        ],
+        "hypothesis_snippets": [
+          "- Noncontrasted CT scan of the head to rule out hemorrhage."
+        ],
+        "test_chooser_snippets": [
+          "**Noncontrasted CT Scan of the Head**",
+          "A noncontrasted CT scan is highly sensitive for detecting acute hemorrhage within the first 6-12 hours after symptom onset."
+        ],
+        "final_diagnosis_snippets": [
+          "- The presence of hypertension and family history of stroke are significant risk factors.",
+          "- Neurological exam indicates she is alert and oriented with no focal deficits, which supports SAH rather than large-scale cerebral infarction."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 48-year-old woman presents with a 1-hour history of sudden-onset global headache, nausea, and vomiting.",
+    "full_case_details": "A 48-year-old woman is brought to the emergency department because of a 1-hour history of sudden-onset headache associated with nausea and vomiting. The patient reports she was sitting at her desk when the headache began. The headache is global and radiates to her neck. She has hypertension. She has smoked one pack of cigarettes daily for the last 10 years. She drinks alcohol occasionally. Her father had a stroke at the age 58 years. Current medications include hydrochlorothiazide. She is in severe distress. She is alert and oriented to person, place, and time. Her temperature is 38.2°C (100.8°F), pulse is 89/min, respirations are 19/min, and blood pressure is 150/90 mm Hg. Cardiopulmonary examination shows no abnormalities. Cranial nerves II–XII are intact. She has no focal motor or sensory deficits. She flexes her hips and knees when her neck is flexed while lying in a supine position. Hyperattenuating material within the subarachnoid space, including the basal cisterns and sylvian fissures, consistent with acute hemorrhage.",
+    "ground_truth": "Surgical clipping of the aneurysm"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00187",
+  "timestamp": "2026-04-17T00:08:37.579491",
+  "source_case_file": "cases\\original_cases\\medqa_case_00187.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Hospitalization and serial abdominal examinations or imaging",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) Splenic Injury (e.g., laceration or rupture)  \n- Probability estimate: 60%  \n- Supporting evidence: Left upper quadrant tenderness is classic for splenic trauma; abdominal ecchymosis suggests blunt force injury; high-speed MVC is a common mechanism.\n\n2) Intraperitoneal Hemorrhage (e.g., intra-abdominal bleeding from other organs or vessels)  \n- Probability estimate: 25%  \n- Supporting evidence: Abdominal ecchymosis indicates significant trauma; bleeding could be from liver, pancreas, or mesenteric vessels; left upper quadrant pain supports splenic or adjacent structure involvement.\n\n3) Abdominal Wall Trauma with Rectus Sheath Hematoma  \n- Probability estimate: 10%  \n- Supporting evidence: Ecchymosis could represent bleeding in abdominal wall; tenderness may reflect underlying muscle injury; less likely but possible given trauma.\n\n2. Key Information Needed for Further Evaluation  \n- Vital signs and hemodynamic stability (signs of shock)  \n- Abdominal examination details (distension, rebound, guarding)  \n- Laboratory studies (CBC for hemoglobin/hematocrit drop, coagulation profile)  \n- Focused Assessment with Sonography for Trauma (FAST) to detect free fluid  \n- Abdominal CT scan with contrast for detailed organ injury assessment  \n- Mechanism specifics (seatbelt use, intrusion into cabin)  \n- Associated injuries (rib fractures, chest trauma)",
+  "test_chooser_result": "1. Most Valuable Diagnostic Tests:\n\na) Focused Assessment with Sonography in Trauma (FAST) exam  \nb) Contrast-enhanced Abdominal CT scan  \nc) Complete Blood Count (CBC) with hemoglobin and hematocrit  \n\n2. Rationale:\n\na) FAST exam:  \n- Rapid, bedside ultrasound to detect free intraperitoneal fluid (likely blood) indicating internal bleeding.  \n- Non-invasive, no radiation, quick, cost-effective initial screening.  \n- Helps triage urgency and stability to determine if immediate surgery or further imaging needed.\n\nb) Contrast-enhanced Abdominal CT scan:  \n- Gold standard for detailed visualization of solid organ injury, especially the spleen.  \n- Determines injury grade/type and extent of hemorrhage, aiding surgical vs. conservative management.  \n- Necessary if patient stable or stabilized after FAST and labs.\n\nc) CBC (hemoglobin/hematocrit):  \n- Assesses blood loss severity; trending values monitors ongoing bleeding.  \n- Inexpensive and readily available.\n\n3. Priority Ranking:\n\n1) FAST exam: First-line, immediate bedside test to identify bleeding.  \n2) CBC: Simultaneously done with FAST for baseline anemia/bleeding status.  \n3) Abdominal CT with contrast: Next step if FAST positive or patient stabilized, provides detailed injury assessment.\n\nSummary: Start with FAST and CBC due to rapid availability and cost-effectiveness. Proceed to CT scan if stable, to guide definitive management.",
+  "final_diagnosis": "1. Final Diagnosis:\n- Blunt splenic injury: Grade II subcapsular splenic hematoma.\n\n2. Diagnostic Basis:\n- History: High-speed motor vehicle collision (unrestrained passenger), mechanism consistent with blunt abdominal trauma.\n- Physical examination: Abdominal ecchymosis (periumbilical) indicating abdominal trauma, tenderness localized to the left upper quadrant; absence of guarding or rigidity reduces likelihood of peritonitis.\n- Investigations: Contrast-enhanced abdominal CT scan identifying a subcapsular splenic hematoma occupying 8% of the surface area without active contrast extravasation (indicating no active bleeding) and minimal hemoperitoneum.\n\n3. Disease Staging/Severity:\n- According to the American Association for the Surgery of Trauma (AAST) Organ Injury Scale for splenic injuries:\n  - Grade I: Subcapsular hematoma <10% surface area or capsular laceration <1 cm parenchymal depth.\n  - Grade II: Subcapsular hematoma 10–50% surface area or intraparenchymal hematoma <5 cm or laceration 1–3 cm depth.\n  - Given the hematoma is 8%, this is technically Grade I to low-end Grade II; clinical correlation and institutional protocols may define this as Grade I/II.\n- No evidence of active bleeding or hemodynamic instability.\n\n4. Treatment Recommendations:\n- Nonoperative management (NOM) is appropriate given hemodynamic stability, contained hematoma without active extravasation, and minimal hemoperitoneum.\n- Close monitoring in a trauma or surgical ICU setting:\n  - Frequent vital signs and abdominal examinations to detect signs of worsening bleeding.\n  - Serial hemoglobin/hematocrit measurements.\n- Avoid anticoagulants and activities that may increase intra-abdominal pressure.\n- Prepare for intervention if clinical status deteriorates (hemodynamic instability or increasing intra-abdominal bleeding).\n- Patient education and follow-up imaging to ensure hematoma resolution.\n\n5. Prognosis Assessment:\n- Excellent prognosis with nonoperative management in stable patients with low grade splenic injuries.\n- Risk of delayed hemorrhage exists but is low; mortality from isolated splenic injury in this context is minimal.\n- Preservation of the spleen reduces long-term risks of infection related to asplenia.\n\nSummary:\nThis 27-year-old stable patient with a small subcapsular splenic hematoma from blunt trauma demonstrates a low-grade splenic injury suitable for conservative, nonoperative care with close monitoring. Prognosis is favorable.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies the patient’s injury as a blunt splenic injury (subcapsular hematoma) consistent with the clinical scenario and imaging findings. The staging and grading discussion is aligned with AAST criteria, appropriately qualifying the hematoma size near the Grade I/II threshold. The management recommendation for nonoperative care with close observation and serial assessments is standard for hemodynamically stable patients with low-grade splenic injuries and no active bleeding. The prognosis summary is accurate and reflects current evidence-based practice. Overall, the AI diagnosis is precise, comprehensive, and clinically appropriate.\n\n3. Strengths of AI diagnosis:  \n- Accurate integration of history, physical exam, and imaging for diagnosis.  \n- Correct usage of validated organ injury grading scale with nuanced interpretation.  \n- Appropriate and detailed treatment plan emphasizing nonoperative management principles.  \n- Consideration of patient monitoring specifics and potential complications.  \n- Clear, logically structured reasoning supporting the diagnosis and recommendations.\n\n4. Weaknesses (if any):  \n- Minor discrepancy where the AI states the hematoma occupies “8% of the surface area” but grades it as Grade II, whereas the defined Grade II hematoma requires 10–50%; this is acknowledged in the text, and institutional variations may apply.  \n- Could explicitly mention avoidance of activities like contact sports during recovery.  \n- No significant omissions or errors were identified.\n\nOverall, the AI-generated diagnosis and management plan align fully with the ground truth standard hospitalization and serial examinations, meriting the highest score.",
+  "token_usage": {
+    "hypothesis": 405,
+    "test_chooser": 697,
+    "final_diagnosis": 815,
+    "judge": 955,
+    "total": 2872
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "Rectal examination is unremarkable.",
+          "A CT scan of the abdomen with intravenous contrast shows a subcapsular splenic hematoma comprising 8% of the surface area, with no contrast extravasation and minimal blood in the peritoneal cavity"
+        ],
+        "hypothesis_snippets": [
+          "2) Intraperitoneal Hemorrhage (e.g., intra-abdominal bleeding from other organs or vessels)  \n- Probability estimate: 25%  \n- Supporting evidence: Abdominal ecchymosis indicates significant trauma; bleeding could be from liver, pancreas, or mesenteric vessels; left upper quadrant pain supports splenic or adjacent structure involvement.",
+          "3) Abdominal Wall Trauma with Rectus Sheath Hematoma  \n- Probability estimate: 10%  \n- Supporting evidence: Ecchymosis could represent bleeding in abdominal wall; tenderness may reflect underlying muscle injury; less likely but possible given trauma."
+        ],
+        "test_chooser_snippets": [
+          "a) Focused Assessment with Sonography in Trauma (FAST) exam  \nb) Contrast-enhanced Abdominal CT scan  \nc) Complete Blood Count (CBC) with hemoglobin and hematocrit",
+          "a) FAST exam:  \n- Rapid, bedside ultrasound to detect free intraperitoneal fluid (likely blood) indicating internal bleeding."
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Contrast-enhanced abdominal CT scan identifying a subcapsular splenic hematoma occupying 8% of the surface area without active contrast extravasation (indicating no active bleeding) and minimal hemoperitoneum.",
+          "- No evidence of active bleeding or hemodynamic instability."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 27-year-old man presents with abdominal ecchymosis and left upper quadrant tenderness following a high-speed motor vehicle collision.",
+    "full_case_details": "A previously healthy 27-year-old man is brought to the emergency department 35 minutes after being involved in a high-speed motor vehicle collision in which he was an unrestrained passenger. He was ambulatory at the accident scene, with stable vital signs and no major external injuries except abrasions to both upper extremities. On arrival, he is alert and oriented. His temperature is 37.3°C (99.1°F), pulse is 88/min, respirations are 14/min, and blood pressure is 128/74 mm Hg. Abdominal examination shows ecchymosis over the upper abdomen, with tenderness to palpation over the left upper quadrant. There is no guarding or rigidity. Rectal examination is unremarkable. A CT scan of the abdomen with intravenous contrast shows a subcapsular splenic hematoma comprising 8% of the surface area, with no contrast extravasation and minimal blood in the peritoneal cavity",
+    "ground_truth": "Hospitalization and serial abdominal examinations or imaging"
+  }
+}

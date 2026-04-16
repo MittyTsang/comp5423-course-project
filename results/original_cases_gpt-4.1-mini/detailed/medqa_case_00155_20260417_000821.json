@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00155",
+  "timestamp": "2026-04-17T00:07:49.522527",
+  "source_case_file": "cases\\original_cases\\medqa_case_00155.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Malingering",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\na) Acute Pancreatitis  \n- Probability: 40%  \n- Supporting Evidence: Severe abdominal pain rated 10/10, typically epigastric and intractable; absence of nausea/vomiting does not exclude; common in young adults; requires further evaluation of lipase/amylase and imaging.\n\nb) Acute Mesenteric Ischemia  \n- Probability: 25%  \n- Supporting Evidence: Severe out-of-proportion abdominal pain; can present without nausea/vomiting early; young age less common but possible in hypercoagulable states or vasculitis.\n\nc) Perforated Peptic Ulcer  \n- Probability: 20%  \n- Supporting Evidence: Sudden severe abdominal pain; may not always have nausea/vomiting; can be in young adults; clinical exam and imaging needed to confirm pneumoperitoneum.\n\n2. Key Information Needed for Further Evaluation:  \n- Onset, location, character, and radiation of pain  \n- Associated symptoms (fever, diarrhea, hematemesis, melena)  \n- Past medical history (GI disorders, coagulopathies, alcohol/drug use)  \n- Medication and toxin exposure history  \n- Vital signs and physical exam findings (peritoneal signs, guarding, pulses)  \n- Laboratory tests: CBC, metabolic panel, lipase/amylase, lactate  \n- Imaging: abdominal ultrasound, CT abdomen with contrast  \n- Risk factors for thrombosis or vasculitis",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnoses, the following diagnostic tests are recommended:\n\n1. **Serum Lipase (with Amylase)**\n   - **Rationale:** Elevation of lipase is a sensitive and specific marker for acute pancreatitis, the most probable diagnosis (40%). It’s a relatively low-cost blood test that can quickly rule in or out pancreatitis.\n   - **Priority:** 1 (First-line, essential test)\n\n2. **Contrast-Enhanced CT Abdomen**\n   - **Rationale:** CT imaging with IV contrast is the most informative modality to evaluate for acute pancreatitis complications, perforated peptic ulcer (looking for free air/pneumoperitoneum), and mesenteric ischemia (which may show bowel wall changes, vascular occlusion). Although more costly, it provides critical anatomical details influencing management.\n   - **Priority:** 2 (High priority, after initial labs)\n\n3. **Serum Lactate**\n   - **Rationale:** Elevated lactate suggests tissue hypoperfusion or ischemia, supporting diagnosis of mesenteric ischemia (25% probability). It is a simple, low-cost blood test aiding urgent identification of ischemic bowel requiring prompt intervention.\n   - **Priority:** 3 (Important adjunct test)\n\n**Summary Priority Ranking:**\n\n1. Serum Lipase  \n2. Contrast-Enhanced CT Abdomen  \n3. Serum Lactate\n\nThis sequencing balances diagnostic yield, cost-effectiveness, and urgency to clarify the underlying cause of severe abdominal pain.",
+  "final_diagnosis": "1. Final Diagnosis:\n   Somatic symptom disorder presenting as intractable abdominal pain, with a significant component of psychosomatic pain and possible functional pain disorder.\n\n2. Diagnostic Basis:\n   - History: Young adult male with recurrent, severe (10/10) abdominal pain episodes without accompanying gastrointestinal symptoms such as nausea or vomiting, and unremarkable CT imaging, suggesting non-organic etiology. Previous resolution of symptoms with narcotics raises concern for analgesic overuse or drug-seeking behavior.\n   - Past medical history of migraines and depression indicates a history of chronic pain and mood disorders, which often coexist with somatic symptom disorders.\n   - Psychiatric history reveals features of antisocial personality disorder, which may complicate his presentation and compliance.\n   - Physical Examination: No abdominal tenderness, peritonitis, or signs of acute abdomen; no findings to explain severe pain.\n   - Investigations: Repeated imaging (CT) unremarkable; no laboratory abnormalities reported.\n\n3. Disease Staging/Severity:\n   - Severity: Severe functional pain causing frequent emergency department visits and significant distress.\n   - Chronicity: Recurrent episodic presentation over an extended period.\n   - Complicating factors include psychiatric comorbidities.\n\n4. Treatment Recommendations:\n   - Multidisciplinary approach including psychiatry, pain management, psychology, and primary care.\n   - Initiation or optimization of psychiatric treatment targeting depression and personality disorder (e.g., psychotherapy, selective serotonin reuptake inhibitors if indicated).\n   - Cognitive-behavioral therapy (CBT) to address somatic symptoms and coping strategies.\n   - Avoidance of narcotic analgesics to prevent dependence; consider non-opioid pain management strategies.\n   - Patient education regarding the functional nature of pain and realistic expectations.\n   - Close outpatient follow-up to reduce ED visits.\n\n5. Prognosis Assessment:\n   - Prognosis is guarded and depends largely on engagement with psychiatric treatment and adherence to therapy.\n   - Functional somatic syndromes can be chronic and challenging to treat; however, multidisciplinary management improves outcomes.\n   - Risk of opioid dependence is high if narcotic therapy continues without addressing underlying issues.\n   - Improvement is possible with consistent, coordinated care and psychosocial interventions.",
+  "judge_evaluation": "1. Score: 2\n\n2. Justification:\nThe AI-generated diagnosis identifies somatic symptom disorder and possible functional pain disorder as the primary explanation for the patient’s recurrent, severe abdominal pain. While this diagnosis reflects a psychosomatic etiology, it does not capture the ground truth diagnosis of malingering, which specifically implies intentional production or feigning of symptoms for external gain. The AI’s diagnosis leans towards a genuine but psychologically mediated pain condition rather than deliberate symptom fabrication or exaggeration. The lack of acknowledgment of symptom intentionality and possible factitious or malingering behaviors constitutes a significant deviation from the ground truth. Therefore, the diagnostic direction is primarily incorrect.\n\n3. Strengths of AI diagnosis:\n- Comprehensive consideration of psychosomatic and functional pain disorders.\n- Integration of relevant psychiatric comorbidities (depression, antisocial personality disorder).\n- Recognition of normal physical exam and imaging, supporting non-organic pain.\n- Appropriate emphasis on multidisciplinary treatment including psychiatry, psychology, and avoidance of narcotics.\n- Good coverage of chronicity, severity, and prognosis with realistic expectations.\n\n4. Weaknesses:\n- Failure to consider or identify malingering, which involves intentional feigning for external gain (e.g., drug seeking, avoiding responsibilities) and requires different clinical and legal approaches.\n- Overemphasis on somatic symptom disorder, which presumes symptoms are not under volitional control.\n- No clear discussion of motives or secondary gains in symptom presentation, which is essential for diagnosing malingering.\n- Treatment recommendations do not address the need for careful monitoring and possible legal or social interventions often associated with malingering.\n- Prognosis assessment does not acknowledge the typically poor prognosis and difficulty in management when malingering is present.",
+  "token_usage": {
+    "hypothesis": 405,
+    "test_chooser": 709,
+    "final_diagnosis": 655,
+    "judge": 913,
+    "total": 2682
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 26-year-old man presents with intractable 10/10 abdominal pain without nausea or vomiting.",
+          "A 26-year-old man presents to the emergency department with complaints of intractable, 10/10 abdominal pain without nausea or vomiting.",
+          "His CT is unremarkable, and other aspects of his history and physical examination suggest that his complaints may not be organic in etiology."
+        ],
+        "hypothesis_snippets": [
+          "a) Acute Pancreatitis  \n- Probability: 40%  \n- Supporting Evidence: Severe abdominal pain rated 10/10, typically epigastric and intractable; absence of nausea/vomiting does not exclude; common in young adults; requires further evaluation of lipase/amylase and imaging.",
+          "Key Information Needed for Further Evaluation:  \n- Onset, location, character, and radiation of pain  \n- Associated symptoms (fever, diarrhea, hematemesis, melena)  \n- Past medical history (GI disorders, coagulopathies, alcohol/drug use)  \n- Medication and toxin exposure history  \n- Vital signs and physical exam findings (peritoneal signs, guarding, pulses)  \n- Laboratory tests: CBC, metabolic panel, lipase/amylase, lactate  \n- Imaging: abdominal ultrasound, CT abdomen with contrast  \n- Risk factors for thrombosis or vasculitis"
+        ],
+        "test_chooser_snippets": [
+          "**Contrast-Enhanced CT Abdomen**",
+          "- **Rationale:** CT imaging with IV contrast is the most informative modality to evaluate for acute pancreatitis complications, perforated peptic ulcer (looking for free air/pneumoperitoneum), and mesenteric ischemia (which may show bowel wall changes, vascular occlusion)."
+        ],
+        "final_diagnosis_snippets": [
+          "Somatic symptom disorder presenting as intractable abdominal pain, with a significant component of psychosomatic pain and possible functional pain disorder.",
+          "- History: Young adult male with recurrent, severe (10/10) abdominal pain episodes without accompanying gastrointestinal symptoms such as nausea or vomiting, and unremarkable CT imaging, suggesting non-organic etiology."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 26-year-old man presents with intractable 10/10 abdominal pain without nausea or vomiting.",
+    "full_case_details": "A 26-year-old man presents to the emergency department with complaints of intractable, 10/10 abdominal pain without nausea or vomiting. His CT is unremarkable, and other aspects of his history and physical examination suggest that his complaints may not be organic in etiology. His medical record is notable for previous ED visits with similar complaints that had resolved on one occasion with narcotic agents. A previous psychiatric evaluation reports a long history of migraines, depression, and characteristics of antisocial personality disorder.",
+    "ground_truth": "Malingering"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00199",
+  "timestamp": "2026-04-16T13:03:37.432147",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00199.json",
+  "ground_truth": "Intravenous metoprolol",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Aortic Dissection**\n   - **Probability Estimate**: 60%\n   - **Supporting Evidence**: The sudden onset of severe tearing chest pain that radiates to the upper back is classic for aortic dissection. The patient's age (62 years) and potential risk factors such as hypertension or atherosclerosis further increase suspicion.\n\n2. **Myocardial Infarction (MI)**\n   - **Probability Estimate**: 25%\n   - **Supporting Evidence**: While the pain is severe and radiates, and given the patient’s age and potential coronary artery disease, myocardial infarction is a strong consideration. However, a more typical presentation may include additional symptoms such as nausea, diaphoresis, or dyspnea.\n\n3. **Pulmonary Embolism (PE)**\n   - **Probability Estimate**: 15%\n   - **Supporting Evidence**: Acute, severe chest pain can occur with pulmonary embolism, especially if accompanied by tachycardia or dyspnea. However, the classic “tearing” nature of the pain is less characteristic for PE.\n\n### Key Information Needed for Further Evaluation\n- **Vital Signs**: To assess for hemodynamic stability (blood pressure, heart rate, oxygen saturation).\n- **Electrocardiogram (ECG)**: To evaluate for signs of myocardial ischemia or rate abnormalities.\n- **Chest X-ray**: To assess the aorta and look for signs of dissection or other chest pathology.\n- **Troponin levels**: To rule in or out myocardial infarction.\n- **CT Angiography**: If aortic dissection is highly suspected, to visualize the aorta and confirm diagnosis.\n- **History of risk factors**: Such as prior cardiovascular disease, family history, or conditions predisposing to aortic disease or thromboembolic events (e.g., recent surgery, long-haul travel).\n\nPrompt evaluation and management are critical given the potential acuity of the conditions considered.",
+  "test_chooser_result": "Given the acute presentation of this 62-year-old man with severe tearing chest pain radiating to the upper back, it is critical to prioritize diagnostic tests that can quickly confirm or rule out life-threatening conditions such as aortic dissection and myocardial infarction. Here are the recommended diagnostic tests with their rationale and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **CT Angiography of the Chest**\n   - **Rationale**: This is the gold standard for diagnosing aortic dissection. It can quickly visualize the aorta and any potential tears or dissections in the vessel wall. Given the strong clinical suspicion for aortic dissection (estimated 60% probability), this test could provide critical diagnostic information rapidly.\n   - **Priority Ranking**: **1st**. Immediate results would directly influence management, especially if surgery or urgent intervention is needed.\n\n2. **Electrocardiogram (ECG)**\n   - **Rationale**: An ECG is essential to evaluate for any signs of myocardial ischemia that may indicate an impending myocardial infarction. While the likelihood of MI is lower than aortic dissection in this case, it remains a critical condition that needs to be diagnosed promptly due to its potential to cause further complications and fatalities. Detection of any ischemic changes can warrant immediate treatment.\n   - **Priority Ranking**: **2nd**. Quick and cost-effective, an ECG is fundamental in acute chest pain assessments and provides valuable information within minutes.\n\n3. **Troponin Levels**\n   - **Rationale**: Measuring troponin levels helps assess if there has been any myocardial injury, aiding in the confirmation or exclusion of a myocardial infarction. Elevated troponin levels would support the diagnosis of MI, guiding treatment decisions. Given the patient's age and risk factors, ruling out MI remains an essential step despite the more classic presentation leaning toward dissection.\n   - **Priority Ranking**: **3rd**. While not as immediately decisive as CT angiography in confirming dissection, it supports the evaluation of myocardial status and can help tailor management.\n\n### Summary of Prioritization:\n1. **CT Angiography** - Highest priority for direct assessment of aortic dissection.\n2. **Electrocardiogram (ECG)** - Important for ruling out myocardial infarction and is performed quickly.\n3. **Troponin Levels** - To confirm or rule out myocardial injury post initial assessment.\n\nThese tests should be undertaken promptly to ensure timely intervention and management given the acute nature of the presenting symptoms. ",
+  "final_diagnosis": "1. **Final Diagnosis**: Aortic dissection (Type A)\n\n2. **Diagnostic Basis**:\n   - **History**: The patient is a 62-year-old man with a history of essential hypertension and significant smoking history. The key symptom was sudden onset of severe tearing chest pain radiating to the upper back, indicative of an acute aortic dissection.\n   - **Physical Exam**: Vital signs reveal a significant difference in blood pressure between the right and left arms (192/91 mm Hg in the right arm vs. 159/81 mm Hg in the left arm), and diminished pulses in the left leg with absent pulses in the right leg, suggesting compromised blood flow likely due to vascular disruption (dissection).\n   - **Investigations**: The chest X-ray does not show signs of acute complications like pneumothorax or effusion, but the transthoracic echocardiography reveals an intimal flap in the ascending aorta extending to the left subclavian artery, which is characteristic of an aortic dissection.\n\n3. **Disease Staging/Severity**: \n   - This is classified as Type A Aortic Dissection based on the involvement of the ascending aorta. Type A dissections are generally more life-threatening than Type B (which involves only the descending aorta) and require surgical intervention.\n\n4. **Treatment Recommendations**:\n   - Immediate surgical consultation for possible emergency thoracotomy and repair of the aorta.\n   - Continuation of intravenous morphine sulfate for pain management.\n   - Intravenous beta-blockers to control heart rate and lower blood pressure, if not contraindicated by hypotension; additional vasodilators may be added as necessary for blood pressure control.\n   - Monitor closely in an ICU setting for hemodynamic instability and potential complications.\n\n5. **Prognosis Assessment**:\n   - The prognosis for aortic dissection depends significantly on the promptness of diagnosis and intervention. Type A dissections have a higher mortality rate if not treated urgently, with estimates showing a mortality rate of 1-2% per hour during the first 48 hours without surgical intervention. Successful surgical repair can significantly improve survival rates, although complications such as organ ischemia or neurological deficits may still occur post-operatively. Long-term management will require strict control of hypertension and regular follow-up.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-Generated Diagnosis presents a case of aortic dissection (Type A) based on relevant clinical data. However, the ground truth diagnosis specified is \"Intravenous metoprolol,\" which addresses a specific treatment rather than a diagnosis. As such, the AI diagnosis diverges from what was intended as the ground truth and inaccurately interprets the scenario. Additionally, even though many elements in the AI diagnosis are accurate regarding the potential clinical picture of aortic dissection, the relevance of treating with intravenous metoprolol for such a condition was not adequately addressed. The AI does suggest beta-blockers but does not specifically mention metoprolol.\n\n3. **Strengths of AI diagnosis**:\n   - The AI provides a comprehensive evaluation of aortic dissection, detailing the history, physical exam findings, and the importance of immediate surgical intervention, which is critical for patient outcomes.\n   - It correctly identifies the severe nature of Type A dissections and emphasizes the urgency of surgical repair and hemodynamic monitoring.\n   - The inclusion of detailed symptoms and physical exam findings aligns with typical presentations of aortic dissection, showcasing a good understanding of this medical emergency.\n\n4. **Weaknesses**: \n   - The primary weakness is the misalignment with the ground truth diagnosis, which was focused on intravenous metoprolol—a specific treatment aspect rather than an underlying condition.\n   - While the AI highlights the necessity for beta-blockade, it does not specify metoprolol or clarify that this is a specific choice among beta-blockers, missing the opportunity to relate the treatment more closely to the ground truth.\n   - The diagnosis may mislead healthcare professionals by focusing on the dissection without indicating the treatment’s specificity, which can be crucial for managing hypertensive emergencies related to dissection. The severity of the findings may overshadow the acknowledgment of the needed therapeutic approach.",
+  "token_usage": {
+    "hypothesis": 514,
+    "test_chooser": 1022,
+    "final_diagnosis": 838,
+    "judge": 990,
+    "total": 3364
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities.."
+        ],
+        "hypothesis_snippets": [
+          "**Aortic Dissection**",
+          "- **Supporting Evidence**: The sudden onset of severe tearing chest pain that radiates to the upper back is classic for aortic dissection."
+        ],
+        "test_chooser_snippets": [
+          "Given the acute presentation of this 62-year-old man with severe tearing chest pain radiating to the upper back, it is critical to prioritize diagnostic tests that can quickly confirm or rule out life-threatening conditions such as aortic dissection and myocardial infarction.",
+          "**CT Angiography of the Chest**"
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis**: Aortic dissection (Type A)",
+          "The key symptom was sudden onset of severe tearing chest pain radiating to the upper back, indicative of an acute aortic dissection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "ECG shows sinus tachycardia, and The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- **Chest X-ray**: To assess the aorta and look for signs of dissection or other chest pathology."
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- **Investigations**: The chest X-ray does not show signs of acute complications like pneumothorax or effusion, but the transthoracic echocardiography reveals an intimal flap in the ascending aorta extending to the left subclavian artery, which is characteristic of an aortic dissection."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 62-year-old man presents with sudden onset of severe tearing chest pain radiating to the upper back for 90 minutes.",
+    "full_case_details": "A 62-year-old man is brought to the emergency department with a sudden onset of severe chest pain, that he describes as tearing. The pain started 90 minutes back and is now referring to the upper back. There is a history of essential hypertension for the past 17 years. The patient has smoked 20–30 cigarettes daily for the past 27 years. Vital signs reveal: temperature 36.8°C (98.2°F), heart rate 105/min, and blood pressure 192/91 mm Hg in the right arm and 159/81 mm Hg in the left arm. Pulses are absent in the right leg and diminished in the left. ECG shows sinus tachycardia, and The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size and shape appear normal. The diaphragm and costophrenic angles are sharp and well-defined. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and spine, show no fractures or abnormalities.. Transthoracic echocardiography shows an intimal flap arising from the ascending aorta and extended to the left subclavian artery. Intravenous morphine sulfate is started.",
+    "ground_truth": "Intravenous metoprolol"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "case_id": "medqa_case_00178",
+  "timestamp": "2026-04-17T00:08:27.161010",
+  "source_case_file": "cases\\original_cases\\medqa_case_00178.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Foscarnet",
+  "hypothesis_result": "1. Differential Diagnoses:\n\n1) Opportunistic Infection (e.g., Pneumocystis jirovecii pneumonia)\n   - Probability: 40%\n   - Supporting evidence: Immunosuppressed status post-lung transplantation; fever, nonproductive cough, and dyspnea are classical symptoms; risk of atypical infections.\n\n2) Acute Allograft Rejection\n   - Probability: 30%\n   - Supporting evidence: Lung transplant recipient presenting with respiratory symptoms and fever; acute rejection commonly manifests with cough, dyspnea, and pulmonary infiltrates.\n\n3) Bacterial Pneumonia\n   - Probability: 20%\n   - Supporting evidence: Fever and respiratory symptoms can suggest bacterial infection; transplant patients remain at increased risk despite prophylaxis.\n\n2. Key Information Needed for Further Evaluation:\n- Detailed history: time since transplantation, immunosuppressive regimen adherence, recent exposures.\n- Physical examination findings.\n- Chest imaging (e.g., chest X-ray or CT scan) to identify infiltrates or allograft changes.\n- Laboratory tests: CBC with differential, inflammatory markers.\n- Microbiological studies: sputum cultures, blood cultures, bronchoalveolar lavage with staining and PCR for opportunistic pathogens.\n- Lung biopsy if diagnosis remains unclear.\n- Pulmonary function tests.",
+  "test_chooser_result": "1. Recommended Diagnostic Tests (with Priority Ranking):\n\n1) Chest CT Scan (High-Resolution CT of the Chest)  \n   - Rationale: Provides detailed imaging to differentiate among infectious processes, allograft rejection, and other structural changes. Essential to identify infiltrates, ground-glass opacities (common in Pneumocystis jirovecii pneumonia), or signs suggestive of rejection (e.g., airway edema). More sensitive than chest X-ray, impacting clinical management.  \n   - Priority: 1 (Highest)\n\n2) Bronchoalveolar Lavage (BAL) with Microbiological Analysis (including Staining and PCR for Opportunistic Pathogens)  \n   - Rationale: Direct sampling of lower respiratory tract enables detection of Pneumocystis jirovecii, bacterial pathogens, and viruses; PCR increases sensitivity especially for opportunistic infections common in transplant recipients. This helps to confirm or exclude infection as the cause.  \n   - Priority: 2\n\n3) Complete Blood Count with Differential and Inflammatory Markers (e.g., CRP, Procalcitonin)  \n   - Rationale: Helps assess systemic inflammation and infection; neutrophilia may suggest bacterial infection, lymphopenia may reflect immunosuppression. Inflammatory markers support evaluation but are less specific; useful for overall clinical assessment and treatment guidance.  \n   - Priority: 3\n\n2. Additional Tests (if initial tests are inconclusive):  \n- Pulmonary function tests could help assess graft function.  \n- Lung biopsy reserved for cases where diagnosis remains uncertain and treatment decisions depend on confirming rejection versus infection.\n\nSummary: Start with a chest CT to characterize lung findings, combined with BAL to directly identify pathogens. CBC and inflammatory markers complement the clinical picture and guide treatment urgency, balancing diagnostic yield and cost-effectiveness.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   Cytomegalovirus (CMV) pneumonitis in a lung transplant recipient resistant to ganciclovir.\n\n2. **Diagnostic Basis:**\n\n   - **History:**\n     - 45-year-old male with a history of lung transplantation 3 years prior, indicating immunosuppression.\n     - Presentation with fever, nonproductive cough, and dyspnea—suggesting lower respiratory tract infection or pneumonitis.\n   \n   - **Physical Examination:**\n     - Likely signs of respiratory distress and hypoxia (though not specifically described).\n     - Febrile state consistent with infection.\n\n   - **Investigations:**\n     - CT chest: Diffuse bilateral ground-glass opacities, a common radiographic finding in viral pneumonitis.\n     - Transbronchial lung biopsy showing large cells with intranuclear inclusion bodies surrounded by a clear halo (“owl’s eye” inclusions), pathognomonic for CMV infection.\n     - Failure of clinical improvement with ganciclovir suggests CMV strain resistance to ganciclovir.\n     - Subsequent successful treatment with a drug that does not require activation by viral kinases (implying that the resistant virus is deficient in viral kinase), known for efficacy against CMV, HIV, and HBV.\n\n3. **Disease Staging/Severity:**\n   - CMV pneumonitis post-lung transplantation is a severe, life-threatening condition.\n   - The presence of diffuse bilateral ground-glass opacities and respiratory symptoms denotes moderate to severe pneumonitis.\n   - Given treatment failure with ganciclovir and subsequent improvement with alternative therapy, this was a case of refractory or resistant CMV pneumonitis.\n\n4. **Treatment Recommendations:**\n\n   - Initial treatment for CMV pneumonitis involves intravenous ganciclovir.\n   - In cases of ganciclovir resistance, treatment with **Foscarnet** is indicated:\n     - Foscarnet does not require phosphorylation by viral kinases and therefore is active against ganciclovir-resistant CMV.\n     - It has known in vitro activity against HIV and HBV as well.\n   \n   - Supportive care including oxygen supplementation and monitoring.\n   - Adjustment of immunosuppressive therapy as per transplant team guidance to balance infection control and rejection risk.\n   - Monitor renal function during foscarnet therapy due to nephrotoxicity risk.\n\n5. **Prognosis Assessment:**\n\n   - CMV pneumonitis after lung transplantation carries a significant risk of morbidity and mortality.\n   - Early diagnosis and appropriate antiviral treatment significantly improve outcomes.\n   - Ganciclovir-resistant CMV infections are associated with worse prognosis but respond well to foscarnet.\n   - Prognosis depends on timely initiation of effective antiviral therapy, degree of immunosuppression, and potential complications.\n   - Long-term prognosis may be influenced by potential for chronic lung allograft dysfunction secondary to infection.\n\n---\n\n**Summary:**  \nA lung transplant recipient with fever, dyspnea, and diffuse ground-glass opacities on CT who has biopsy-proven CMV pneumonitis with characteristic intranuclear inclusions, and who failed ganciclovir therapy, is diagnosed with ganciclovir-resistant CMV pneumonitis. Treatment with foscarnet is the recommended next step, leading to clinical improvement. Prognosis depends on prompt identification and management of resistance, as well as overall transplant-related factors.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the clinical scenario of CMV pneumonitis in an immunosuppressed lung transplant recipient, with detailed reasoning citing clinical presentation, imaging findings, biopsy results, and antiviral resistance. It correctly recognizes the significance of ganciclovir resistance, the mechanism underlying resistance (viral kinase deficiency), and appropriately recommends foscarnet therapy, which aligns exactly with standard medical knowledge and the ground truth diagnosis. The summarization and prognosis considerations are comprehensive and precise.\n\n3. Strengths of AI diagnosis:  \n- Clear linkage of history, examination, and investigation findings to diagnosis.  \n- Correct identification of CMV pneumonitis and its hallmark diagnostic features (owl’s eye inclusions).  \n- Accurate interpretation of resistance mechanism and rationale for use of foscarnet.  \n- Appropriate staging of disease severity.  \n- Detailed and guideline-concordant treatment recommendations including monitoring and supportive care.  \n- Well-rounded prognosis discussion reflecting standard clinical outcomes.\n\n4. Weaknesses (if any):  \n- None clinically significant. The AI could have briefly mentioned potential side effects of foscarnet besides nephrotoxicity (e.g., electrolyte disturbances) for completeness, but this omission is minor and does not detract from the correctness of diagnosis and management.",
+  "token_usage": {
+    "hypothesis": 364,
+    "test_chooser": 726,
+    "final_diagnosis": 944,
+    "judge": 1105,
+    "total": 3139
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 45-year-old man with a history of lung transplantation presents with fever, nonproductive cough, and dyspnea.",
+          "A 45-year-old man comes to the emergency department with fever, nonproductive cough, and difficulty breathing.",
+          "A CT scan of the chest shows diffuse bilateral ground-glass opacities."
+        ],
+        "hypothesis_snippets": [
+          "1) Opportunistic Infection (e.g., Pneumocystis jirovecii pneumonia)",
+          "- Supporting evidence: Immunosuppressed status post-lung transplantation; fever, nonproductive cough, and dyspnea are classical symptoms; risk of atypical infections."
+        ],
+        "test_chooser_snippets": [
+          "1) Chest CT Scan (High-Resolution CT of the Chest)",
+          "- Rationale: Provides detailed imaging to differentiate among infectious processes, allograft rejection, and other structural changes."
+        ],
+        "final_diagnosis_snippets": [
+          "- Presentation with fever, nonproductive cough, and dyspnea—suggesting lower respiratory tract infection or pneumonitis.",
+          "- Febrile state consistent with infection."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Chest imaging (e.g., chest X-ray or CT scan) to identify infiltrates or allograft changes."
+        ],
+        "test_chooser_snippets": [
+          "More sensitive than chest X-ray, impacting clinical management."
+        ],
+        "final_diagnosis_snippets": [
+          "- CT chest: Diffuse bilateral ground-glass opacities, a common radiographic finding in viral pneumonitis."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 45-year-old man with a history of lung transplantation presents with fever, nonproductive cough, and dyspnea.",
+    "full_case_details": "A 45-year-old man comes to the emergency department with fever, nonproductive cough, and difficulty breathing. Three years ago, he underwent lung transplantation. A CT scan of the chest shows diffuse bilateral ground-glass opacities. Pathologic examination of a transbronchial lung biopsy specimen shows several large cells containing intranuclear inclusions with a clear halo. Treatment with ganciclovir fails to improve his symptoms. He is subsequently treated successfully with another medication. This drug does not require activation by viral kinases and also has known in-vitro activity against HIV and HBV.",
+    "ground_truth": "Foscarnet"
+  }
+}

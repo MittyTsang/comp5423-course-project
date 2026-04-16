@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00176",
+  "timestamp": "2026-04-17T00:08:25.668666",
+  "source_case_file": "cases\\original_cases\\medqa_case_00176.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Positron emission tomography (PET) scan",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses\n\n1) **Benign pulmonary nodule (e.g., granuloma, hamartoma)**\n   - Probability: 50%\n   - Supporting evidence: Asymptomatic patient, never-smoker, incidentally found nodule; benign nodules are common in this demographic and often stable on imaging.\n\n2) **Primary lung cancer (e.g., adenocarcinoma)**\n   - Probability: 30%\n   - Supporting evidence: Lung cancer can occur in never-smokers; adenocarcinoma is the most common subtype in this group; nodules >8mm raise suspicion.\n\n3) **Infectious granulomatous disease (e.g., healed tuberculosis, fungal infection)**\n   - Probability: 20%\n   - Supporting evidence: Granulomatous infections may cause solitary nodules; asymptomatic presentation common in healed or inactive disease.\n\n2. Key Information Needed for Further Evaluation\n- Detailed imaging characteristics: size, shape, margins, calcification pattern, growth on serial imaging\n- Patient history: prior exposure to tuberculosis, endemic fungi, occupational exposures\n- Laboratory tests: tuberculosis screening, fungal serologies if indicated\n- PET-CT scan results if nodule >8mm or has suspicious features\n- Consider biopsy or surgical resection if malignancy risk remains high after noninvasive evaluation",
+  "test_chooser_result": "For this 50-year-old asymptomatic never-smoker with an incidentally discovered lung nodule, the goal is to differentiate benign from malignant or infectious causes in a cost-effective manner.\n\n---\n\n### Recommended Diagnostic Tests\n\n1. **High-Resolution Chest CT with Thin Cuts and Comparison with Prior Imaging (if available)**\n   - **Rationale:** Detailed CT characteristics (size, margins, calcification, growth rate) are vital to risk stratification. Stability over 2 years virtually excludes malignancy. Specific patterns (e.g., popcorn calcifications in hamartoma, central dense calcification for granuloma) suggest benign etiology. Also helps guide need for further imaging or biopsy.\n   - **Priority:** 1 (essential first step)\n\n2. **PET-CT Scan (if nodule >8-10 mm and no definitive benign features on CT)**\n   - **Rationale:** PET-CT evaluates metabolic activity; high uptake suggests malignancy or active infection/inflammation; low uptake suggests benign etiologies. PET strongly guides decision making regarding biopsy versus surveillance. More cost-effective than immediate biopsy; avoids unnecessary invasive procedures.\n   - **Priority:** 2 (indicated based on CT findings and nodule size)\n\n3. **Sputum or Blood Testing for Tuberculosis (e.g., IGRA or TST) and/or Fungal Serology (if epidemiological risk factors present)**\n   - **Rationale:** If clinical history or epidemiology suggests possible granulomatous infections, these tests help identify latent or prior infections and guide further workup or therapy. Testing should be targeted; blanket testing may not be cost-effective.\n   - **Priority:** 3 (selective, based on history/exposures)\n\n---\n\n### Summary Priority Ranking\n\n| Rank | Test                                  | Notes                          |\n|-------|-------------------------------------|--------------------------------|\n| 1     | Detailed Chest CT with thin cuts    | Initial and essential step      |\n| 2     | PET-CT scan                        | For nodules >8-10 mm or suspicious features; guides biopsy decisions |\n| 3     | Targeted TB/fungal testing          | If exposure risk or endemic area; assists in diagnosing infectious granulomas |\n\n---\n\n**Avoid upfront biopsy** unless imaging and clinical data strongly suggest malignancy or infection that cannot be otherwise clarified.\n\nThis approach balances diagnostic yield, patient safety, and cost-effectiveness in evaluating incidental lung nodules in an asymptomatic never-smoker.",
+  "final_diagnosis": "1. **Final Diagnosis:**\n   - Incidentally discovered solitary pulmonary nodule (SPN), 8.5 mm in size, likely benign given patient's profile; specific etiology undetermined at this stage.\n\n2. **Diagnostic Basis:**\n   - **History:** \n     - 50-year-old male, asymptomatic, never-smoker.\n     - Occupational exposure: works in a dairy factory (raises consideration for exposure to zoonotic infections or hypersensitivity pneumonitis but no respiratory symptoms).\n     - No recent respiratory infections or systemic symptoms such as fever or weight loss.\n   - **Physical Examination:** \n     - Vital signs stable and within normal limits.\n     - Normal lung auscultation, no signs of respiratory compromise.\n   - **Investigations:**\n     - Chest radiograph incidentally noted an 8.5 mm nodule.\n     - CT confirmed size and presence of a solitary lung nodule without associated lymphadenopathy or other abnormalities.\n     - No systemic features or laboratory data provided suggesting active infection or malignancy.\n\n3. **Disease Staging/Severity:**\n   - Not applicable as the diagnosis is a solitary pulmonary nodule without evidence of malignancy or systemic disease.\n   - The nodule size is <1 cm, placing it in the intermediate risk category for malignancy depending on radiographic features and risk factors.\n\n4. **Treatment Recommendations:**\n   - Given asymptomatic status, nodule size <1 cm, and absence of risk factors (e.g., smoking), initial management follows established guidelines:\n     - Serial imaging follow-up with low-dose CT every 6-12 months to monitor for changes in size or characteristics for up to 2 years.\n     - PET-CT or biopsy generally reserved for nodules >8 mm with suspicious features or growth on serial imaging.\n   - Counsel patient on signs and symptoms necessitating earlier reassessment (cough, hemoptysis, weight loss).\n   - Consider occupational history assessment for possible exposure to infectious agents if clinically indicated but no active intervention at this time.\n   \n5. **Prognosis Assessment:**\n   - Favorable prognosis given the small size of the nodule, absence of symptoms, and lack of risk factors.\n   - Most small, incidentally found nodules in non-smokers are benign.\n   - Regular follow-up is essential to detect any early changes suggestive of malignancy or other pathology.\n\n**Summary:** This is an incidentally detected 8.5 mm solitary pulmonary nodule in a healthy, asymptomatic 50-year-old never-smoker. Current evidence does not suggest malignancy or infection. Recommended management is CT surveillance with watchful waiting, ensuring patient education and timely follow-up.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis thoroughly addresses the clinical scenario of an incidentally discovered solitary pulmonary nodule (SPN), detailing patient history, examination, imaging findings, risk stratification, and appropriate management consistent with current guidelines. The AI recommends serial imaging follow-up, which is appropriate for this patient profile and nodule size. However, the Ground Truth diagnosis provided is simply \"Positron emission tomography (PET) scan,\" which appears to be the single diagnostic modality referenced rather than a complete diagnostic assessment or final diagnosis. The AI diagnosis offers a more comprehensive clinical interpretation. Because the ground truth is limited and the AI provides a broad diagnostic framework including PET as a possible next step, the AI’s approach is largely correct but differs in focus and completeness relative to the Ground Truth.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive incorporation of clinical history, examination, and imaging findings.  \n- Appropriate risk stratification of the nodule.  \n- Evidence-based management recommendations consistent with guidelines.  \n- Consideration of occupational exposure and counseling on symptom monitoring.  \n- Clear prognosis assessment highlighting favorable outcome.\n\n4. Weaknesses:  \n- The AI's diagnosis may be seen as more detailed clinical interpretation rather than directly matching the Ground Truth (“PET scan”) which is a diagnostic test, not a diagnosis entity.  \n- No explicit recommendation to perform PET scan immediately; AI suggests PET or biopsy only if suspicious features or growth, whereas Ground Truth might imply PET scan is definitive next step.  \n- Potential ambiguity in aligning the Ground Truth (test) with the AI-generated diagnostic narrative.",
+  "token_usage": {
+    "hypothesis": 381,
+    "test_chooser": 874,
+    "final_diagnosis": 804,
+    "judge": 998,
+    "total": 3057
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The nodule was discovered incidentally when a chest radiograph was performed to rule out pneumonia The nodule is 8.5 mm in size and was confirmed by CT The patient is otherwise healthy, has never smoked, and exercises regularly.",
+          "The patient works in a dairy factory."
+        ],
+        "hypothesis_snippets": [
+          "3) **Infectious granulomatous disease (e.g., healed tuberculosis, fungal infection)**",
+          "- Supporting evidence: Granulomatous infections may cause solitary nodules; asymptomatic presentation common in healed or inactive disease."
+        ],
+        "test_chooser_snippets": [
+          "For this 50-year-old asymptomatic never-smoker with an incidentally discovered lung nodule, the goal is to differentiate benign from malignant or infectious causes in a cost-effective manner.",
+          "**High-Resolution Chest CT with Thin Cuts and Comparison with Prior Imaging (if available)**"
+        ],
+        "final_diagnosis_snippets": [
+          "- Occupational exposure: works in a dairy factory (raises consideration for exposure to zoonotic infections or hypersensitivity pneumonitis but no respiratory symptoms).",
+          "- No recent respiratory infections or systemic symptoms such as fever or weight loss."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The nodule was discovered incidentally when a chest radiograph was performed to rule out pneumonia The nodule is 8.5 mm in size and was confirmed by CT The patient is otherwise healthy, has never smoked, and exercises regularly."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- Chest radiograph incidentally noted an 8.5 mm nodule.",
+          "- The nodule size is <1 cm, placing it in the intermediate risk category for malignancy depending on radiographic features and risk factors."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 50-year-old man presents for management of an incidentally discovered lung nodule; he is asymptomatic and a never-smoker.",
+    "full_case_details": "A 50-year-old man presents to his primary care physician for management of a lung nodule. The nodule was discovered incidentally when a chest radiograph was performed to rule out pneumonia The nodule is 8.5 mm in size and was confirmed by CT The patient is otherwise healthy, has never smoked, and exercises regularly. The patient works in a dairy factory. He has had no symptoms during this time. His temperature is 97.6°F (36.4°C), blood pressure is 122/81 mmHg, pulse is 83/min, respirations are 12/min, and oxygen saturation is 98% on room air. Physical exam including auscultation of the lungs is unremarkable.",
+    "ground_truth": "Positron emission tomography (PET) scan"
+  }
+}

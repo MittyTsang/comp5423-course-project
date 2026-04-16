@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00045",
+  "timestamp": "2026-04-17T00:05:02.144840",
+  "source_case_file": "cases\\original_cases\\medqa_case_00045.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Unfractionated heparin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a. Pulmonary Embolism (Probability: 50%)\n      - Supporting evidence: Sudden severe dyspnea; rapid deterioration to unresponsiveness; common in young women, especially if risk factors like recent surgery, immobilization, oral contraceptive use, or thrombophilia are present.\n\n   b. Acute Myocardial Infarction leading to Cardiogenic Shock (Probability: 20%)\n      - Supporting evidence: Sudden dyspnea and altered consciousness may result from acute heart failure or cardiogenic shock; consider if risk factors such as smoking, hypertension, or family history exist.\n\n   c. Status Epilepticus with Postictal Hypoventilation/Anoxia (Probability: 15%)\n      - Supporting evidence: Unresponsiveness following acute event; severe dyspnea might be secondary to hypoventilation; relevant if witnessed seizure activity or prior history of epilepsy.\n\n2. Key Information Needed for Further Evaluation:\n   - Detailed history including any preceding symptoms, medical history, medication use, recent immobilization or travel\n   - Vital signs and physical examination focusing on respiratory, cardiovascular, and neurological systems\n   - Oxygen saturation and arterial blood gases\n   - Electrocardiogram (ECG)\n   - Chest imaging (Chest X-ray, CT pulmonary angiography if PE suspected)\n   - Laboratory tests: D-dimer, cardiac enzymes, complete blood count, electrolytes\n   - Neurological assessment or EEG if seizure suspected",
+  "test_chooser_result": "Given the clinical presentation and the differential diagnosis probabilities, here are the recommended diagnostic tests with rationale and priority:\n\n**1. Electrocardiogram (ECG)**\n- **Rationale:** \n  - Rapid, inexpensive, bedside test that can detect signs of right heart strain suggestive of pulmonary embolism (e.g., S1Q3T3 pattern), arrhythmias, or ischemia consistent with myocardial infarction.\n  - Helps differentiate cardiac causes and may guide urgent management.\n- **Priority:** 1 (highest priority)\n\n**2. Arterial Blood Gas (ABG) and Oxygen Saturation Measurement**\n- **Rationale:**\n  - Provides immediate information on gas exchange efficiency, hypoxemia severity, and acid-base status.\n  - Hypoxemia and respiratory alkalosis or acidosis can support pulmonary embolism or respiratory failure.\n- **Priority:** 2\n\n**3. Chest Imaging: Start with Chest X-Ray (CXR), followed by CT Pulmonary Angiography (CTPA) if PE suspected**\n- **Rationale:**\n  - Chest X-ray is a cost-effective initial imaging to rule out other causes, such as pneumothorax or pneumonia.\n  - If PE remains the leading diagnosis, CTPA is the gold standard for confirmation.\n- **Priority:** 3\n\n---\n\n**Summary: Priority Ranking of Tests:**\n\n1. ECG — to rapidly identify cardiac cause and suggest PE\n2. ABG + pulse oximetry — to evaluate oxygenation and ventilation status\n3. Chest X-ray -> CTPA if indicated — to confirm PE and exclude other thoracic pathology\n\nLaboratory tests such as D-dimer and cardiac enzymes can be considered based on initial findings, but given the critical presentation and high pre-test probability of PE, imaging should not be delayed.\n\nNeurological assessment and EEG are lower priority unless seizure activity is witnessed or suspected after ruling out immediate life-threatening cardiac or pulmonary issues.",
+  "final_diagnosis": "1. **Final Diagnosis:**\nMassive acute pulmonary embolism (PE) causing hemodynamic instability and cardiogenic shock.\n\n2. **Diagnostic Basis:**\n\n- **History:** Sudden onset of severe dyspnea in a young adult is highly suggestive of pulmonary embolism. The rapid progression to unresponsiveness suggests severe hypoxia or shock.\n\n- **Physical Examination:** On arrival, the patient is unresponsive, tachycardic (pulse 160/min), tachypneic (respirations 32/min), and hypotensive (BP 60/30 mm Hg), indicating hemodynamic compromise. These signs are consistent with right ventricular failure and cardiogenic shock secondary to massive PE.\n\n- **Investigations:** CT pulmonary angiography (CTPA) demonstrates extensive emboli in both pulmonary arteries confirming the diagnosis of massive bilateral pulmonary embolism.\n\nThe drug given that inhibits both thrombin and factor Xa suggests administration of unfractionated heparin (UFH) or a direct oral anticoagulant (DOAC) like dabigatran or a factor Xa inhibitor (like apixaban or rivaroxaban); however, UFH is preferred in hemodynamically unstable patients.\n\n3. **Disease Staging/Severity:**\n\n- This case represents **massive (high-risk) pulmonary embolism** characterized by:\n\n  - Hemodynamic instability: hypotension (systolic BP <90 mm Hg or a drop of ≥40 mm Hg for >15 min)\n  - Signs of shock (unresponsiveness likely due to poor cerebral perfusion)\n  - Extensive clot burden on imaging\n\n- Massive PE has the highest mortality risk compared to submassive or low-risk PE.\n\n4. **Treatment Recommendations:**\n\n- **Immediate management:**\n  - Airway management, oxygen supplementation, and circulatory support with fluid resuscitation carefully administered (avoid fluid overload that may worsen RV failure).\n  - Vasopressors (e.g., norepinephrine) to maintain hemodynamic stability.\n\n- **Definitive treatment:**\n  - Systemic thrombolytic therapy (e.g., alteplase 100 mg IV over 2 hours) is indicated due to massive PE, hemodynamic instability, and high risk of death.\n  - Unfractionated heparin continued during and after thrombolysis, as it can be rapidly reversed if bleeding occurs.\n  - If thrombolysis is contraindicated or fails, consider surgical embolectomy or catheter-directed thrombolysis.\n\n- **Long-term anticoagulation:** After initial therapy, anticoagulation with a DOAC or vitamin K antagonist is continued for at least 3 months, adjusted based on risk factors.\n\n5. **Prognosis Assessment:**\n\n- Massive PE is associated with high in-hospital mortality rates (up to 30% or higher without treatment).\n- Early recognition and aggressive treatment with thrombolysis improve survival.\n- Prognosis depends on the rapidity of intervention, presence of comorbid conditions, and adequacy of cardiopulmonary support.\n- Survivors may have risk of chronic thromboembolic pulmonary hypertension (CTEPH) necessitating follow-up.\n\n---\n\n**Summary:** The patient has a massive pulmonary embolism causing cardiogenic shock. Diagnosis is based on sudden severe dyspnea, hemodynamic collapse, and CT angiography findings. Treatment requires immediate thrombolysis and supportive care. Prognosis is guarded but can be improved with prompt intervention.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the clinical scenario as massive acute pulmonary embolism with hemodynamic instability and shock. The diagnostic reasoning, clinical features, and interpretation of imaging findings are appropriate and well-supported. The therapeutic approach emphasizing thrombolysis and unfractionated heparin in hemodynamically unstable patients is correct and aligns with current guidelines. However, the AI diagnosis does not explicitly clarify or link \"Unfractionated heparin\" as the definitive \"ground truth diagnosis,\" but rather presents it as part of the treatment regimen. Given the ground truth diagnosis is simply \"Unfractionated heparin,\" the AI's diagnosis extends beyond the medication to the underlying condition. While comprehensive and mostly correct, this represents a minor discrepancy in focus—diagnosing a disease rather than identifying the drug.\n\n3. Strengths of AI diagnosis:  \n- Correct identification and detailed reasoning for massive PE with shock.  \n- Comprehensive description of history, exam, and imaging correlates.  \n- Appropriate staging and risk stratification.  \n- Evidence-based treatment recommendations including thrombolysis and unfractionated heparin usage.  \n- Inclusion of prognosis and potential complications.  \n\n4. Weaknesses:  \n- The AI diagnosis reads as a disease diagnosis rather than specifying \"Unfractionated heparin\" as the diagnosis or focus, which is the stated ground truth.  \n- Some ambiguity regarding anticoagulant options with perhaps unnecessary mention of DOACs in the acute unstable setting where UFH is preferred.  \n- No direct statement identifying unfractionated heparin as the definitive therapeutic intervention or diagnosis to tie back to the ground truth.  \n\nOverall, the AI provides an excellent clinical diagnostic assessment of massive PE and its management but is not precisely congruent with the ground truth of \"Unfractionated heparin\" as a diagnosis per se. Hence, the rating of 4.",
+  "token_usage": {
+    "hypothesis": 402,
+    "test_chooser": 795,
+    "final_diagnosis": 895,
+    "judge": 1218,
+    "total": 3310
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT angiography of the chest shows extensive pulmonary embolism in both lungs.",
+          "She is given a drug that inhibits both thrombin and factor Xa."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting evidence: Sudden severe dyspnea; rapid deterioration to unresponsiveness; common in young women, especially if risk factors like recent surgery, immobilization, oral contraceptive use, or thrombophilia are present.",
+          "Acute Myocardial Infarction leading to Cardiogenic Shock (Probability: 20%)"
+        ],
+        "test_chooser_snippets": [
+          "Electrocardiogram (ECG)**\n- **Rationale:**",
+          "- Rapid, inexpensive, bedside test that can detect signs of right heart strain suggestive of pulmonary embolism (e.g., S1Q3T3 pattern), arrhythmias, or ischemia consistent with myocardial infarction."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** CT pulmonary angiography (CTPA) demonstrates extensive emboli in both pulmonary arteries confirming the diagnosis of massive bilateral pulmonary embolism.",
+          "The drug given that inhibits both thrombin and factor Xa suggests administration of unfractionated heparin (UFH) or a direct oral anticoagulant (DOAC) like dabigatran or a factor Xa inhibitor (like apixaban or rivaroxaban); however, UFH is preferred in hemodynamically unstable patients."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Chest imaging (Chest X-ray, CT pulmonary angiography if PE suspected)"
+        ],
+        "test_chooser_snippets": [
+          "Chest Imaging: Start with Chest X-Ray (CXR), followed by CT Pulmonary Angiography (CTPA) if PE suspected**\n- **Rationale:**",
+          "- Chest X-ray is a cost-effective initial imaging to rule out other causes, such as pneumothorax or pneumonia."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 35-year-old woman presents with sudden onset of severe dyspnea and subsequent unresponsiveness.",
+    "full_case_details": "A 35-year-old woman is brought to the emergency department 30 minutes after the onset of severe dyspnea. On arrival, she is unresponsive. Her pulse is 160/min, respirations are 32/min, and blood pressure is 60/30 mm Hg. CT angiography of the chest shows extensive pulmonary embolism in both lungs. She is given a drug that inhibits both thrombin and factor Xa.",
+    "ground_truth": "Unfractionated heparin"
+  }
+}

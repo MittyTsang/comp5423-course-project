@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00219",
+  "timestamp": "2026-04-16T15:57:25.171970",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00219.json",
+  "model": "gpt-4o",
+  "ground_truth": "Pancreatic ductal injury",
+  "hypothesis_result": "1. **Pancreatic Injury**\n   - **Probability Estimate**: 40%\n   - **Supporting Evidence**: The handlebar impact to the epigastrium combined with vomiting and upper abdominal pain strongly suggests pancreatic trauma, which can result from direct impact to the abdomen. Fever might indicate inflammation or infection secondary to the injury.\n   \n2. **Duodenal Hematoma**\n   - **Probability Estimate**: 30%\n   - **Supporting Evidence**: Blunt abdominal trauma can lead to duodenal injury, and a hematoma can cause obstruction, leading to vomiting. The onset of symptoms a few days post-injury fits with a developing hematoma and subsequent obstruction.\n\n3. **Splenic Injury**\n   - **Probability Estimate**: 20%\n   - **Supporting Evidence**: Although less likely given the location of the impact, splenic injury still warrants consideration due to its common association with blunt abdominal trauma and potential to cause fever and referred pain.\n\n**Key Information Needed for Further Evaluation:**\n- **Imaging Results**: Obtain an abdominal CT scan for direct visualization of potential injuries to the pancreas, duodenum, and spleen.\n- **Laboratory Tests**: Serum amylase and lipase levels to assess for pancreatic involvement.\n- **Abdominal Examination**: Tenderness localization, guarding, or rigidity to further delineate the nature of the injury.\n- **Hemodynamic Status**: Blood pressure and heart rate to check for signs of internal bleeding.\n- **History and Timeline Clarification**: Confirm exact timing of symptom onset in relation to the accident for correlation with typical injury patterns.",
+  "test_chooser_result": "Given the clinical scenario and initial differential diagnoses, here are the most valuable diagnostic tests to perform, along with their rationale and priority ranking:\n\n1. **Abdominal CT Scan (with IV Contrast)**\n   - **Rationale**: An abdominal CT scan with contrast is the most comprehensive imaging modality for assessing potential intra-abdominal injuries following blunt trauma. It is particularly useful for visualizing pancreatic injuries and identifying hematomas, including those in the duodenum. It can also evaluate the spleen and other intra-abdominal organs for injury or bleeding. This imaging test provides rapid, detailed visualization, which is critical for making an accurate diagnosis and informing the need for potential surgical intervention.\n   - **Priority Ranking**: 1\n   \n2. **Serum Amylase and Lipase Levels**\n   - **Rationale**: These laboratory tests are essential for evaluating potential pancreatic injury. Elevated levels of amylase and lipase, especially lipase which is more specific, suggest pancreatitis, which can occur due to pancreatic trauma. These tests are relatively quick and cost-effective, providing valuable information about pancreatic involvement.\n   - **Priority Ranking**: 2\n\n3. **Focused Abdominal Sonography for Trauma (FAST)**\n   - **Rationale**: FAST is a bedside ultrasound examination that can quickly identify free fluid in the abdomen, which may indicate bleeding from a splenic injury or other organ damage. While not as detailed as a CT scan, it is non-invasive, has no radiation exposure, and can be performed rapidly and repeatedly to monitor the patient's condition, especially in unstable patients.\n   - **Priority Ranking**: 3\n\nThese tests are chosen for their ability to provide rapid, reliable, and comprehensive information about the potential injuries noted in the differential diagnosis, balancing both effectiveness and cost considerations. The CT scan remains the top priority for definitively identifying and characterizing the specific injuries.",
+  "final_diagnosis": "**Final Diagnosis:**\nDuodenal hematoma secondary to blunt abdominal trauma.\n\n**Diagnostic Basis:**\n\n1. **History:**\n   - The patient was involved in a high-speed motorcycle accident, with a direct impact from the handlebars to the epigastrium.\n   - Presenting symptoms include worsening upper abdominal pain, fever, poor appetite, and vomiting four days after the incident.\n\n2. **Physical Examination:**\n   - Initial examination showed a tender, erythematous area over the epigastrium, but a soft and non-distended abdomen.\n   - Follow-up examination shows worsening symptoms suggestive of an evolving abdominal issue.\n   - Vital signs during follow-up show a pulse of 91/min and blood pressure of 135/82 mm Hg.\n\n3. **Investigations:**\n   - The initial CT scan showed normal radiodensity of the liver, spleen, and kidneys, patent vessels, and no free fluid or air in the peritoneal cavity. The bowel loops did not show obstruction or dilation, indicating the absence of immediate visceral injury.\n   - The gradual onset of symptoms suggests a developing condition likely related to the initial trauma, consistent with a duodenal hematoma which can cause obstruction and subsequent symptoms as is currently evident.\n\n**Disease Staging/Severity:**\n- The condition is likely at the stage where it is causing mechanical obstruction of the duodenum leading to symptoms of nausea, vomiting, and poor appetite.\n- Assessment of the hematoma size and impact on the surrounding structures would be necessary for comprehensive staging.\n\n**Treatment Recommendations:**\n- Admit the patient for observation and supportive care.\n- Nasogastric decompression to relieve symptoms associated with gastric outlet obstruction.\n- Maintain the patient on intravenous fluids and correct any electrolyte imbalances.\n- Pain management with appropriate analgesics.\n- Monitor closely for signs of deterioration or complications.\n- If symptoms persist or worsen, surgical intervention may be necessary, although most duodenal hematomas resolve with conservative management over time.\n\n**Prognosis Assessment:**\n- Typically, the prognosis for a blunt abdominal trauma resulting in a duodenal hematoma is favorable with conservative management, especially in young and otherwise healthy individuals.\n- Most hematomas resolve within 1-3 weeks with appropriate non-surgical care.\n- Surgical intervention is rarely required unless complications arise or conservative measures fail.\n\nOverall, the patient should be carefully monitored for any changes in his clinical presentation, and interventions should be escalated appropriately if conservative measures do not result in symptom resolution.",
+  "judge_evaluation": "1. **Score:** 2 - Wrong diagnostic direction\n\n2. **Justification:** The AI-generated diagnosis identifies the condition as a duodenal hematoma, whereas the ground truth diagnosis is a pancreatic ductal injury. Duodenal hematomas and pancreatic injuries can present with abdominal pain post-blunt trauma but differ in pathophysiology, management, and implications. The AI diagnosis highlights some valid aspects of blunt abdominal trauma, but it diverges significantly by identifying the wrong structure affected and not recognizing the pancreatic ductal injury, which likely impacts the clinical management and prognosis.\n\n3. **Strengths of AI Diagnosis:**\n   - The history and physical examination sections are thorough and tie the symptoms to the trauma event correctly.\n   - The AI diagnosis lists appropriate initial management steps for the suspected condition such as observation, supportive care, and symptom management.\n   - Prognosis and treatment recommendations for a duodenal hematoma are largely appropriate if that were the correct diagnosis.\n\n4. **Weaknesses:**\n   - The AI fails to recognize the pancreatic ductal injury, which is crucial as the management and prognosis for a pancreatic injury differ significantly from that of a duodenal hematoma.\n   - Important investigation details are lacking; a high suspicion of pancreatic injury might warrant specific imaging with a focus on pancreatic evaluation, such as MRCP or repeat focused abdominal CT scans.\n   - The condition's progression and symptom profile are more indicative of potential complications related to pancreatic injury, such as pancreatic enzyme leakage or associated inflammation, which are unaddressed.\n   - The diagnostic direction assumes a mechanical obstruction (duodenal hematoma) without sufficient imaging back-up to confirm such a condition versus the possibility of subtle pancreatic ductal injury effects not visible on an initial CT scan.",
+  "token_usage": {
+    "hypothesis": 444,
+    "test_chooser": 822,
+    "final_diagnosis": 890,
+    "judge": 985,
+    "total": 3141
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A 27-year-old man presents with worsening upper abdominal pain, fever, and vomiting four days after a high-speed motorcycle accident involving handlebar impact to the epigastrium.",
+          "The image is a CT scan of the abdomen.",
+          "The vertebral column shows no fractures or deformities."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence**: The handlebar impact to the epigastrium combined with vomiting and upper abdominal pain strongly suggests pancreatic trauma, which can result from direct impact to the abdomen.",
+          "Fever might indicate inflammation or infection secondary to the injury."
+        ],
+        "test_chooser_snippets": [
+          "**Abdominal CT Scan (with IV Contrast)**",
+          "- **Rationale**: An abdominal CT scan with contrast is the most comprehensive imaging modality for assessing potential intra-abdominal injuries following blunt trauma."
+        ],
+        "final_diagnosis_snippets": [
+          "- The patient was involved in a high-speed motorcycle accident, with a direct impact from the handlebars to the epigastrium.",
+          "- The initial CT scan showed normal radiodensity of the liver, spleen, and kidneys, patent vessels, and no free fluid or air in the peritoneal cavity."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 27-year-old man presents with worsening upper abdominal pain, fever, and vomiting four days after a high-speed motorcycle accident involving handlebar impact to the epigastrium.",
+    "full_case_details": "A 27-year-old-man is brought to the emergency department 30 minutes after being involved in a motorcycle accident. He lost control at high speed and was thrown forward onto the handlebars. On arrival, he is alert and responsive. He has abdominal pain and superficial lacerations on his left arm. Vital signs are within normal limits. Examination shows a tender, erythematous area over his epigastrium. The abdomen is soft and non-distended. The image is a CT scan of the abdomen. The liver, spleen, and kidneys are visible with normal radiodensity. No abnormal masses or lesions are observed in these organs. The abdominal aorta and inferior vena cava appear patent without any signs of aneurysm or thrombosis. The vertebral column shows no fractures or deformities. There is no evidence of free fluid or air in the peritoneal cavity. The bowel loops do not show any signs of obstruction or abnormal dilation.. Treatment with analgesics is begun, the lacerations are cleaned and dressed, and the patient is discharged home after 2 hours of observation. Four days later, the patient returns to the emergency department with gradually worsening upper abdominal pain, fever, poor appetite, and vomiting. His pulse is 91/min and blood pressure is 135/82 mm Hg.",
+    "ground_truth": "Pancreatic ductal injury"
+  }
+}

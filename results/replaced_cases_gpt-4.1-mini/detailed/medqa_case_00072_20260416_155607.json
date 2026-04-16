@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00072",
+  "timestamp": "2026-04-16T15:55:13.203753",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00072.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Intravenous methylprednisolone",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Spinal Cord Injury (e.g., acute traumatic spinal cord contusion or compression)\n   - Probability: 60%\n   - Supporting evidence: Bilateral leg tingling and paralysis immediately following a motor vehicle accident strongly suggest traumatic spinal cord involvement.\n\n2) Cauda Equina Syndrome\n   - Probability: 20%\n   - Supporting evidence: Bilateral lower limb neurological deficits can also arise from injury or compression to the lumbosacral nerve roots in the cauda equina region, especially with trauma.\n\n3) Spinal Epidural Hematoma\n   - Probability: 15%\n   - Supporting evidence: Post-traumatic spinal hematoma can cause acute compression leading to bilateral neurological signs, and may present similarly following blunt trauma.\n\n2. Key Information Needed for Further Evaluation:\n- Detailed neurological examination focusing on sensory level, motor strength, reflexes, and sphincter function\n- Imaging studies: emergent MRI of the spine to assess for cord compression, hematoma, or vertebral fractures\n- History specifics: exact mechanism of injury, loss of consciousness, timing of symptom onset\n- Vital signs and signs of systemic injury or shock\n- Bladder and bowel function status",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, here are the recommended diagnostic tests:\n\n---\n\n### 1. MRI of the Spine (Emergent, focusing on thoracic and lumbar regions)\n**Rationale:**  \n- MRI is the gold standard for assessing spinal cord integrity, detecting cord contusions, edema, compression, and epidural hematomas.  \n- It provides detailed soft tissue contrast necessary to differentiate between spinal cord injury, epidural hematoma, and nerve root compression (cauda equina syndrome).  \n- Early diagnosis guides urgent management decisions (e.g., surgical decompression).\n\n**Priority:** 1 (Highest priority)\n\n---\n\n### 2. Detailed Neurological Examination (including assessment of sensory level, motor strength, reflexes, and sphincter tone/function)\n**Rationale:**  \n- Critical for localizing the lesion (spinal cord vs. nerve roots).  \n- Helps distinguish between upper motor neuron signs (spinal cord injury) and lower motor neuron signs (cauda equina syndrome).  \n- Assessment of bladder and bowel function can indicate severity and urgency.  \n- Non-costly and immediately available bedside test.\n\n**Priority:** 2\n\n---\n\n### 3. Plain Radiographs (X-rays) of the Spine (if MRI not immediately available)\n**Rationale:**  \n- Useful for initial screening of vertebral fractures or gross spinal instability.  \n- Less costly and more accessible than MRI, but limited soft tissue detail.  \n- Can guide need for urgent immobilization and further imaging.\n\n**Priority:** 3 (Only if MRI is delayed)\n\n---\n\n### Summary of Priority Ranking:\n1. Emergent MRI of the spine  \n2. Detailed neurological examination  \n3. Spine X-rays (if MRI unavailable immediately)\n\n---\n\n### Additional Notes:\n- If MRI is delayed, start with X-rays and stabilize the spine.  \n- Close monitoring of vital signs and bladder function is essential concurrently.  \n- Consider consultation with neurosurgery or spine specialist early after imaging.\n\n---\n\nPlease advise if you need recommendations on further investigations or management steps.",
+  "final_diagnosis": "1. Final Diagnosis:\nAcute spinal cord injury (SCI) at the thoracic level, consistent with a spinal cord contusion or transection causing incomplete paraplegia below the umbilicus, without radiographic evidence of vertebral fracture or dislocation (likely a spinal cord concussion or cord injury without radiographic abnormality [SCIWORA]).\n\n2. Diagnostic Basis:\n- History: Motor vehicle accident with acute onset bilateral leg tingling and paralysis.\n- Physical Examination: Absence of pinprick sensation below the umbilicus (indicative of sensory level around T10), loss of rectal tone (suggesting involvement of sacral segments and possible spinal shock), severe weakness in bilateral lower extremities (1/5 motor strength), preserved upper extremity strength (5/5) indicating injury below cervical levels.\n- Imaging: Normal lateral lumbar spine X-ray and sagittal lumbar CT showing no fractures, dislocations, or canal compromise, indicating a spinal cord injury without accompanying bony injury.\n\nThe neurological deficit pattern and sensory level below the umbilicus correspond approximately to a thoracic spinal cord lesion; clinical correlation suggests injury likely around T10 level.\n\n3. Disease Staging/Severity:\n- Neurological level of injury: Thoracic (around T10 dermatome).\n- Severity: Severe incomplete spinal cord injury (American Spinal Injury Association [ASIA] Impairment Scale likely B or C, given some sensory preservation is unclear but motor is severely impaired).\n- Presence of spinal shock: Suggested by areflexia/absent rectal tone acutely.\n\n4. Treatment Recommendations:\n- Immediate immobilization and spinal precautions to prevent further injury.\n- High-dose intravenous methylprednisolone therapy is controversial but may be considered within 8 hours of injury based on institutional protocols.\n- Supportive care including neurogenic shock management if hypotension occurs.\n- Urinary catheterization and bowel regimen for neurogenic bladder and bowel dysfunction.\n- Early consultation with spine surgery and neurology/neurosurgery services.\n- MRI of the entire spine (if not yet done) to evaluate for spinal cord edema, hemorrhage, or ligamentous injury.\n- Rehabilitation planning with physiotherapy and occupational therapy.\n- Pain control and thromboprophylaxis.\n\n5. Prognosis Assessment:\n- Prognosis depends on the degree and completeness of the injury.\n- The absence of fractures and dislocations is favorable.\n- Early neurological improvement within days to weeks correlates with better outcomes.\n- Persistent loss of motor and sensory function below the lesion implies potentially permanent paraplegia.\n- Comprehensive rehabilitation can improve functional independence but significant disability risk remains.",
+  "judge_evaluation": "1. Score: 4\n\n2. Justification:  \nThe AI-generated diagnosis correctly identifies an acute thoracic spinal cord injury without radiographic abnormalities (likely SCIWORA) with appropriate clinical correlations based on history, examination, and imaging. It accurately describes the neurological findings suggesting a thoracic-level lesion and appropriately stages the injury severity. The treatment recommendations include intravenous methylprednisolone, consistent with the ground truth diagnosis, and note the controversy around its use. The AI also recommends appropriate supportive care, imaging, and consultations. However, the AI diagnosis focuses primarily on the diagnosis and management of the spinal cord injury rather than explicitly naming \"Intravenous methylprednisolone\" as the diagnosis or central therapeutic intervention. Instead, intravenous methylprednisolone is described as part of treatment, not the diagnosis, which is a subtle yet relevant distinction. Given that the ground truth diagnosis is \"Intravenous methylprednisolone,\" which is a treatment rather than a diagnosis, the AI’s report is mostly on point for the actual clinical diagnosis but does not address the discrepancy in terminology.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and detailed clinical reasoning integrating history, exam, and imaging.  \n- Appropriate neurological localization and staging.  \n- Clear, evidence-based treatment consideration including IV methylprednisolone within clinical context.  \n- Balanced discussion of prognosis and recommendations.  \n- Demonstrates good understanding of SCI without radiographic abnormality.\n\n4. Weaknesses:  \n- The AI diagnosis treats intravenous methylprednisolone as treatment, not diagnosis, which may not align with the ground truth terminology.  \n- Does not explicitly clarify or reconcile the concept of \"Intravenous methylprednisolone\" as the diagnosis or primary label.  \n- Could improve by emphasizing that methylprednisolone is a therapeutic intervention rather than a diagnosis per se.",
+  "token_usage": {
+    "hypothesis": 348,
+    "test_chooser": 757,
+    "final_diagnosis": 899,
+    "judge": 1020,
+    "total": 3024
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "On physical examination, pinprick sensation is absent below the umbilicus and there is no rectal tone.",
+          "The vertebral bodies from L1 to L5 are visible, with normal alignment and no evidence of fractures or dislocations.",
+          "The spinous processes and laminae are intact, and there are no visible abnormalities in the surrounding soft tissues."
+        ],
+        "hypothesis_snippets": [
+          "Key Information Needed for Further Evaluation:\n- Detailed neurological examination focusing on sensory level, motor strength, reflexes, and sphincter function\n- Imaging studies: emergent MRI of the spine to assess for cord compression, hematoma, or vertebral fractures\n- History specifics: exact mechanism of injury, loss of consciousness, timing of symptom onset\n- Vital signs and signs of systemic injury or shock\n- Bladder and bowel function status"
+        ],
+        "test_chooser_snippets": [
+          "MRI of the Spine (Emergent, focusing on thoracic and lumbar regions)\n**Rationale:**  \n- MRI is the gold standard for assessing spinal cord integrity, detecting cord contusions, edema, compression, and epidural hematomas.",
+          "Detailed Neurological Examination (including assessment of sensory level, motor strength, reflexes, and sphincter tone/function)\n**Rationale:**  \n- Critical for localizing the lesion (spinal cord vs."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nAcute spinal cord injury (SCI) at the thoracic level, consistent with a spinal cord contusion or transection causing incomplete paraplegia below the umbilicus, without radiographic evidence of vertebral fracture or dislocation (likely a spinal cord concussion or cord injury without radiographic abnormality [SCIWORA]).",
+          "- Physical Examination: Absence of pinprick sensation below the umbilicus (indicative of sensory level around T10), loss of rectal tone (suggesting involvement of sacral segments and possible spinal shock), severe weakness in bilateral lower extremities (1/5 motor strength), preserved upper extremity strength (5/5) indicating injury below cervical levels."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a lateral X-ray of the lumbar spine."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [
+          "Plain Radiographs (X-rays) of the Spine (if MRI not immediately available)\n**Rationale:**  \n- Useful for initial screening of vertebral fractures or gross spinal instability.",
+          "Spine X-rays (if MRI unavailable immediately)"
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nAcute spinal cord injury (SCI) at the thoracic level, consistent with a spinal cord contusion or transection causing incomplete paraplegia below the umbilicus, without radiographic evidence of vertebral fracture or dislocation (likely a spinal cord concussion or cord injury without radiographic abnormality [SCIWORA]).",
+          "- Imaging: Normal lateral lumbar spine X-ray and sagittal lumbar CT showing no fractures, dislocations, or canal compromise, indicating a spinal cord injury without accompanying bony injury."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 27-year-old man presents with bilateral leg tingling and paralysis following a motor vehicle accident.",
+    "full_case_details": "A 27-year-old man is brought to the emergency department after a motor vehicle accident. He complains of tingling of his legs, and he is unable to move them. His temperature is 36.5°C (97.7°F), the blood pressure is 110/75 mm Hg, and the pulse is 88/min. On physical examination, pinprick sensation is absent below the umbilicus and there is no rectal tone. Muscle strength in the lower extremities is 1/5 bilaterally. He has 5/5 strength in his bilateral upper extremities. The image is a lateral X-ray of the lumbar spine. The vertebral bodies from L1 to L5 are visible, with normal alignment and no evidence of fractures or dislocations. The intervertebral disc spaces appear preserved without signs of significant degeneration. The spinous processes and laminae are intact, and there are no visible abnormalities in the surrounding soft tissues. and The image is a sagittal CT scan of the lumbar spine. The vertebral bodies from L1 to S1 are visible, with normal alignment and no evidence of fractures or dislocations. The intervertebral disc spaces appear preserved without signs of significant degeneration or herniation. The spinal canal is patent, and there are no visible abnormalities in the surrounding soft tissues..",
+    "ground_truth": "Intravenous methylprednisolone"
+  }
+}

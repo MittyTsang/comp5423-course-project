@@ -1,0 +1,73 @@
+{
+  "case_id": "medqa_case_00083",
+  "timestamp": "2026-04-16T12:54:08.151080",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00083.json",
+  "ground_truth": "Lateral medulla",
+  "hypothesis_result": "### Differential Diagnosis\n\n1. **Acute Ischemic Stroke**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** Sudden onset of vision changes, weakness, dizziness, and a fall suggest a neurological event. The acute presentation and the patient's age are significant risk factors for stroke.\n\n2. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** Similar symptoms as a stroke but typically resolve within 24 hours. The time frame of symptoms (90 minutes ago) may indicate a temporary loss of blood flow to the brain.\n\n3. **Intracranial Hemorrhage**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** The sudden vision changes and collapse could be a result of bleeding in the brain, especially in a patient with risk factors such as hypertension. Emergent imaging is typically required to rule this out.\n\n### Key Information Needed for Further Evaluation\n\n1. **Neurological Examination:** Assess the patient’s level of consciousness, motor strength, coordination, sensory function, and any signs of lateralization.\n2. **Imaging Studies:** A rapid CT scan or MRI of the brain to evaluate for ischemic changes, hemorrhage, or other structural abnormalities.\n3. **Medical History:** Obtain details on comorbid conditions (e.g., hypertension, diabetes), medication use, recent head trauma, and family history of cerebrovascular disease.\n4. **Vital Signs:** Monitor blood pressure, heart rate, and oxygen saturation to assess stability and hemodynamic status.\n5. **Laboratory Tests:** Consider obtaining a complete blood count, coagulation profile, electrolytes, and glucose level to identify any metabolic causes or coagulation issues.\n\nPrompt evaluation and management are critical in these scenarios.",
+  "test_chooser_result": "Given the acute presentation of symptoms in this 55-year-old man, the key diagnostic tests should prioritize rapid and effective identification of the most likely conditions based on the differential diagnosis. Here are the 2-3 most valuable diagnostic tests, ranked by priority:\n\n### Recommended Diagnostic Tests\n\n1. **Non-contrast CT Scan of the Head**\n   - **Rationale:** A CT scan is quickly performed and is the gold standard for the initial evaluation of acute stroke. It can differentiate between hemorrhagic and ischemic stroke. Given the critical need to determine if there is an intracranial hemorrhage (which requires immediate intervention), a non-contrast CT scan should be the first test performed in this context. It is widely available, cost-effective, and provides rapid imaging.\n   - **Priority Ranking:** 1\n\n2. **Neurological Examination**\n   - **Rationale:** A thorough neurological examination can provide immediate clinical insights into the nature of the patient's condition, including degree of impairment (such as motor deficits, speech disturbances, etc.), and can help identify any lateralizing signs of stroke. While this is not a diagnostic test in the traditional sense, it is a critical component of the evaluation that informs immediate management and urgency of treatment.\n   - **Priority Ranking:** 2\n\n3. **Complete Blood Count (CBC) and Coagulation Profile (PT/INR, aPTT)**\n   - **Rationale:** Understanding the patient's hematologic status is important, particularly to evaluate for any underlying coagulopathy that may have contributed to an ischemic event or to assess bleeding risk for those who may require acute intervention. CBC can also help rule out other metabolic or hematological issues that could be causing the symptoms, such as severe anemia. While not as immediate as CT imaging, this test is essential before considering any thrombolytic therapy should it be an ischemic stroke.\n   - **Priority Ranking:** 3\n\n### Summary of Priority Ranking\n\n1. **Non-contrast CT Scan of the Head**\n2. **Neurological Examination**\n3. **Complete Blood Count and Coagulation Profile**\n\nThis approach ensures timely diagnosis and management of potential acute stroke events while also addressing critical aspects of the patient’s health and stability.",
+  "final_diagnosis": "### 1. Final Diagnosis\n**Ischemic Stroke (Right-sided Hemispheric Stroke with Left-Sided Hemianesthesia and Right-Sided Arm Weakness)**\n\n### 2. Diagnostic Basis\n- **History:** The patient experienced sudden vision changes, weakness (notably in the right arm), dizziness, and a fall, which are classical indicators of a cerebrovascular event. \n- **Physical Exam:** Neurological examination revealed horizontal nystagmus, pronounced weakness (3/5 strength) in the right arm, ataxia of the right arm, and absent pinprick sensation in the left arm and left leg, indicating a neurological deficit consistent with a stroke. The leaning to one side suggests a dominance of right-sided issues.\n- **Investigations:** A CT scan of the brain showed no visible abnormalities, lesions, or signs of hemorrhage. The lack of acute ischemic changes on CT does not rule out a stroke, particularly if the event occurred within a time frame too early for ischemic changes to be evident on imaging or suggests a transient ischemic attack (TIA) instead of completed stroke.\n\n### 3. Disease Staging/Severity\n- The severity can be categorized as a **mild to moderate acute ischemic stroke** based on the neurological deficits observed (3/5 strength in the right arm and ataxia) alongside the presence of sensory deficits. The rapid onset and specific symptoms lead to this conclusion, despite the normal CT findings.\n\n### 4. Treatment Recommendations\n- **Immediate Management:**\n  1. Assess eligibility for thrombolytic therapy (tPA) if the stroke is ischemic and within the therapeutic time window (typically within 3 to 4.5 hours onset).\n  2. Initiate aspirin therapy unless contraindicated.\n  \n- **Supportive Care:**\n  1. Monitor neurological status closely.\n  2. Manage blood pressure and glucose levels.\n  3. Begin rehabilitation assessments for occupational and speech therapy.\n  \n- **Follow-up Imaging:**\n  1. Consider MRI for more sensitive detection of acute strokes if clinical status allows.\n\n### 5. Prognosis Assessment\n- The prognosis after an ischemic stroke varies depending on the extent of underlying vascular disease, the area of the brain impacted, and timeliness of treatment.\n- Early intervention, especially if within the therapeutic window for thrombolytic therapy, can greatly improve outcomes. \n- Patients may experience variable recovery and rehabilitation outcomes; those with mild symptoms often have better recovery rates.\n- Overall, timely medical intervention, rehabilitation, and addressing risk factors are crucial for improving prognosis and preventing future strokes. Regular follow-up and ongoing monitoring will be essential to assess recovery and adjust treatment plans accordingly.",
+  "judge_evaluation": "1. **Score: 2**\n\n2. **Justification:**\n   The AI-generated diagnosis of \"Ischemic Stroke (Right-sided Hemispheric Stroke with Left-Sided Hemianesthesia and Right-Sided Arm Weakness)\" is misaligned with the ground truth diagnosis of \"Lateral Medulla.\" The lateral medulla involves specific clinical syndromes, particularly Wallenberg syndrome, which can cause symptoms such as contralateral loss of pain and temperature sensation, dysphagia, and ipsilateral cerebellar signs, rather than isolated motor weakness and sensory deficits localized to the left arm and leg. Therefore, the diagnosis is directed towards the wrong area of the brain, leading to inaccuracies in identifying the nature of the stroke.\n\n3. **Strengths of AI diagnosis:**\n   - The AI analysis showcases a systematic approach in gathering the history, performing a physical exam, and interpreting imaging studies. \n   - It provides a structured framework for assessing the severity and management of the suspected stroke, including appropriate treatment recommendations such as thrombolytic therapy and supportive care.\n   - The mention of considering follow-up imaging (MRI) is prudent for further evaluation in cases where initial CT scans are inconclusive.\n\n4. **Weaknesses:**\n   - Significant misunderstanding of the specific brain region affected, as the diagnosis fails to address the nature of symptoms typically associated with lateral medullary infarcts.\n   - The interpretation of symptoms, particularly weakness and sensory loss, misattributes hemiparesis and contralateral sensory deficits without considering the distinct deficits seen in lateral medullary strokes, such as vertigo, ataxia, and dysphagia which were not appropriately integrated.\n   - Recommendations are based on flawed assumptions about the stroke mechanism, leading to potential mismanagement in a real-world scenario.\n",
+  "token_usage": {
+    "hypothesis": 464,
+    "test_chooser": 911,
+    "final_diagnosis": 903,
+    "judge": 1033,
+    "total": 3311
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the brain.",
+          "The brain structures appear normal, with no visible abnormalities or lesions.",
+          "There is no evidence of hemorrhage, mass effect, or midline shift."
+        ],
+        "hypothesis_snippets": [
+          "The acute presentation and the patient's age are significant risk factors for stroke.",
+          "- **Supporting Evidence:** The sudden vision changes and collapse could be a result of bleeding in the brain, especially in a patient with risk factors such as hypertension."
+        ],
+        "test_chooser_snippets": [
+          "Given the acute presentation of symptoms in this 55-year-old man, the key diagnostic tests should prioritize rapid and effective identification of the most likely conditions based on the differential diagnosis.",
+          "**Non-contrast CT Scan of the Head**"
+        ],
+        "final_diagnosis_snippets": [
+          "- **Investigations:** A CT scan of the brain showed no visible abnormalities, lesions, or signs of hemorrhage.",
+          "The lack of acute ischemic changes on CT does not rule out a stroke, particularly if the event occurred within a time frame too early for ischemic changes to be evident on imaging or suggests a transient ischemic attack (TIA) instead of completed stroke."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 55-year-old man presents with sudden vision changes, weakness, dizziness, and a fall 90 minutes ago.",
+    "full_case_details": "A 55-year-old man is brought to the emergency department by his wife after falling down. About 90 minutes ago, they were standing in their kitchen making lunch and chatting when he suddenly complained that he could not see as well, felt weak, and was getting dizzy. He began to lean to 1 side, and he eventually fell to the ground. He did not hit his head. In the emergency department, he is swaying while seated, generally leaning to the right. The general physical exam is unremarkable. The neurologic exam is notable for horizontal nystagmus, 3/5 strength in the right arm, ataxia of the right arm, and absent pinprick sensation in the left arm and left leg. The image is a CT scan of the brain. The brain structures appear normal, with no visible abnormalities or lesions. The ventricles and sulci are within normal limits, indicating no signs of hydrocephalus or atrophy. The gray and white matter differentiation is clear, suggesting no acute ischemic changes. There is no evidence of hemorrhage, mass effect, or midline shift. Overall, the CT scan shows a normal brain anatomy without any pathological findings..",
+    "ground_truth": "Lateral medulla"
+  }
+}

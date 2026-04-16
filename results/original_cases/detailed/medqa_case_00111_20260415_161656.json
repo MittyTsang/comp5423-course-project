@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00111",
+  "timestamp": "2026-04-15T16:16:30.917216",
+  "source_case_file": "cases\\original_cases\\medqa_case_00111.json",
+  "ground_truth": "Aminocaproic acid",
+  "hypothesis_result": "**Top 3 Differential Diagnoses**\n\n1. **Pulmonary Embolism (PE)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Sudden onset sharp chest pain and shortness of breath, risk factors such as age, and potential history of immobility or recent surgery.\n\n2. **Acute Coronary Syndrome (ACS)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** Sharp chest pain that may be pleuritic, possible radiation to the arm or jaw, presence of risk factors such as hypertension, hyperlipidemia, or a family history of heart disease.\n\n3. **Pneumothorax**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Sudden sharp chest pain and dyspnea, particularly if there is a history of smoking or lung disease, or recent trauma.\n\n**Key Information Needed for Further Evaluation**\n- Vital signs (heart rate, blood pressure, respiratory rate, oxygen saturation)\n- Detailed history (including risk factors, recent travel, and any history of chest trauma)\n- Physical examination findings (e.g., lung sounds, presence of jugular venous distension)\n- ECG and cardiac biomarkers to assess for ACS\n- D-dimer and possibly a CT pulmonary angiogram to evaluate for PE\n- Chest X-ray to assess for pneumothorax or other lung pathology.",
+  "test_chooser_result": "Based on the case information provided and the initial differential diagnoses, here are the recommended diagnostic tests, along with their rationale and priority ranking:\n\n### Recommended Diagnostic Tests\n\n1. **D-dimer Test**\n   - **Rationale:** D-dimer is a fibrin degradation product that is elevated in cases of thromboembolic events, including pulmonary embolism. Given the significant probability of PE (30%) in this case, a D-dimer test can help rule out this condition. A negative D-dimer result can effectively exclude PE, especially in patients with low to moderate pre-test probability.\n   - **Priority Ranking:** 1\n\n2. **Electrocardiogram (ECG)**\n   - **Rationale:** An ECG is essential in evaluating acute coronary syndrome (ACS). It helps in identifying ST-segment changes or other abnormalities that suggest ischemia or infarction. Given the 25% probability of ACS, this test is critical for early intervention and management if ischemic changes are present.\n   - **Priority Ranking:** 2\n\n3. **Chest X-ray**\n   - **Rationale:** A chest X-ray is a quick and cost-effective initial imaging study that can help identify a pneumothorax, pleural effusion, or other lung pathology. Considering the 20% probability of pneumothorax and the acute symptoms of chest pain and shortness of breath, a chest X-ray is an important step for further evaluation.\n   - **Priority Ranking:** 3\n\n### Summary\n- **D-dimer Test** (Priority 1): Key for evaluating the probability of PE.\n- **Electrocardiogram (ECG)** (Priority 2): Crucial for assessing ACS.\n- **Chest X-ray** (Priority 3): Valuable for ruling out pneumothorax and other lung conditions.\n\nThese tests provide a systematic approach to evaluating the most likely conditions while being cost-effective and timely for clinical decision-making.",
+  "final_diagnosis": "### 1. Final Diagnosis\n**Intracranial hemorrhage secondary to thrombolytic therapy for pulmonary embolism.**\n\n### 2. Diagnostic Basis\n- **History**: The patient presented with sharp chest pain and shortness of breath, which are common symptoms of pulmonary embolism (PE). The acute onset of neurological deficits (right-sided weakness and slurred speech) after the administration of tissue plasminogen activator (tPA) suggests a complication of treatment.\n  \n- **Physical Exam**: Vital signs indicated tachycardia (pulse 110/min) and hypotension (blood pressure 86/70 mm Hg), consistent with significant pulmonary embolism. Neurological examination would reveal deficits consistent with a left-sided intracerebral event (right-sided weakness and slurred speech).\n\n- **Investigations**:\n  - **CT Angiography of the Chest**: Revealed a large embolus in the right pulmonary artery, confirming the diagnosis of pulmonary embolism.\n  - **CT Scan of the Head**: Showed a large left-sided intracranial hemorrhage, indicating a complication of the tPA therapy.\n  - **Laboratory Studies**: Elevated prothrombin time (PT) and partial thromboplastin time (PTT) indicate coagulopathy, likely exacerbated by the thrombolytic agent. Normal bleeding time suggests that platelet function is intact.\n\n### 3. Disease Staging/Severity\n- The pulmonary embolism is classified as severe due to the large embolus and the associated hemodynamic instability (hypotension).\n- The intracranial hemorrhage is classified as a significant complication of thrombolytic therapy, likely a hemorrhagic transformation, which can be life-threatening.\n\n### 4. Treatment Recommendations\n- **Immediate management of intracranial hemorrhage**: \n  - Consideration of reversal agents for the thrombolytic agent (e.g., aminocaproic acid or tranexamic acid).\n  - Surgical intervention (e.g., neurosurgical consultation for possible evacuation of the hemorrhage) may be necessary depending on the size and location of the hemorrhage and the patient's clinical status.\n  \n- **Management of pulmonary embolism**:\n  - Continued anticoagulation with heparin or low-molecular-weight heparin (LMWH) after stabilization, if the hemorrhage is controlled.\n  - Supportive care including fluids and vasopressors for hypotension.\n\n### 5. Prognosis Assessment\n- The prognosis is guarded due to the significant intracranial hemorrhage, which carries a high risk of morbidity and mortality. The patient's overall outcome will depend on:\n  - The size and location of the hemorrhage.\n  - The patient's neurological status and response to treatment.\n  - The management of the underlying pulmonary embolism and the patient's hemodynamic stability.\n  \nIn general, the presence of a large intracranial hemorrhage following thrombolytic therapy for a pulmonary embolism indicates a serious clinical scenario, and careful monitoring and management are critical for improving outcomes.",
+  "judge_evaluation": "1. **Score**: 4\n\n2. **Justification**: The AI-generated diagnosis identifies a critical condition (intracranial hemorrhage secondary to thrombolytic therapy) that can arise from the treatment of pulmonary embolism with tPA. This aligns with the complications that can occur during thrombolytic therapy. The diagnostic basis includes relevant clinical history, physical examination findings, and imaging studies, which support the diagnosis of both pulmonary embolism and the resulting intracranial hemorrhage. However, the specific mention of \"aminocaproic acid\" as the ground truth diagnosis is not directly addressed in the AI-generated assessment, leading to a minor discrepancy in the overall focus of the diagnosis.\n\n3. **Strengths of AI diagnosis**:\n   - The AI correctly identifies the sequence of events leading to the intracranial hemorrhage, linking it to the administration of tPA for pulmonary embolism.\n   - It provides a thorough evaluation of the patient's clinical presentation, including vital signs and neurological deficits, which are crucial for understanding the patient's condition.\n   - The treatment recommendations are appropriate and reflect current clinical practices for managing both the hemorrhage and the underlying pulmonary embolism.\n\n4. **Weaknesses**:\n   - The AI diagnosis does not explicitly mention the use of aminocaproic acid as a reversal agent for thrombolytic therapy, which is the focal point of the ground truth diagnosis.\n   - While it addresses the complications of thrombolytic therapy, it could have more clearly articulated the role of aminocaproic acid in the context of this specific case, leading to a more complete understanding of the management strategies.\n   - The prognosis assessment is somewhat vague and could benefit from more detail on how the intracranial hemorrhage's characteristics (e.g., size, location) specifically influence patient outcomes.",
+  "token_usage": {
+    "hypothesis": 384,
+    "test_chooser": 775,
+    "final_diagnosis": 864,
+    "judge": 1105,
+    "total": 3128
+  },
+  "accuracy_score": 4,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT angiography of the chest shows a large embolus at the right pulmonary artery.",
+          "Pharmacotherapy with a tissue plasminogen activator is administered.",
+          "CT scan of the head shows a large, left-sided intracranial hemorrhage."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Sudden onset sharp chest pain and shortness of breath, risk factors such as age, and potential history of immobility or recent surgery.",
+          "- **Supporting Evidence:** Sharp chest pain that may be pleuritic, possible radiation to the arm or jaw, presence of risk factors such as hypertension, hyperlipidemia, or a family history of heart disease."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** D-dimer is a fibrin degradation product that is elevated in cases of thromboembolic events, including pulmonary embolism.",
+          "A negative D-dimer result can effectively exclude PE, especially in patients with low to moderate pre-test probability."
+        ],
+        "final_diagnosis_snippets": [
+          "The acute onset of neurological deficits (right-sided weakness and slurred speech) after the administration of tissue plasminogen activator (tPA) suggests a complication of treatment.",
+          "- **CT Angiography of the Chest**: Revealed a large embolus in the right pulmonary artery, confirming the diagnosis of pulmonary embolism."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Key Information Needed for Further Evaluation**\n- Vital signs (heart rate, blood pressure, respiratory rate, oxygen saturation)\n- Detailed history (including risk factors, recent travel, and any history of chest trauma)\n- Physical examination findings (e.g., lung sounds, presence of jugular venous distension)\n- ECG and cardiac biomarkers to assess for ACS\n- D-dimer and possibly a CT pulmonary angiogram to evaluate for PE\n- Chest X-ray to assess for pneumothorax or other lung pathology."
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray**",
+          "- **Rationale:** A chest X-ray is a quick and cost-effective initial imaging study that can help identify a pneumothorax, pleural effusion, or other lung pathology."
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 54-year-old woman presents with sharp chest pain and shortness of breath for 1 day.",
+    "full_case_details": "A 54-year-old woman comes to the emergency department because of sharp chest pain and shortness of breath for 1 day. Her temperature is 37.8°C (100°F), pulse is 110/min, respirations are 30/min, and blood pressure is 86/70 mm Hg. CT angiography of the chest shows a large embolus at the right pulmonary artery. Pharmacotherapy with a tissue plasminogen activator is administered. Six hours later, she develops right-sided weakness and slurred speech. Laboratory studies show elevated prothrombin and partial thromboplastin times and normal bleeding time. CT scan of the head shows a large, left-sided intracranial hemorrhage.",
+    "ground_truth": "Aminocaproic acid"
+  }
+}

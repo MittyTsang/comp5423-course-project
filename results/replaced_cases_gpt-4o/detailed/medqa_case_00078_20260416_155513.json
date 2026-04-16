@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00078",
+  "timestamp": "2026-04-16T15:54:53.230915",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00078.json",
+  "model": "gpt-4o",
+  "ground_truth": "Transient ischemic attack",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Acute Ischemic Stroke**\n   - **Probability Estimate:** 65%\n   - **Supporting Evidence:** The sudden onset of slurred speech, facial droop, and facial numbness are classic signs of a cerebrovascular event, particularly one that affects the brain's right hemisphere due to its control over the left side of the face. The patient's age is consistent with the increased risk of vascular events. The transient nature of the symptoms also suggests a transient ischemic attack (TIA), which could progress to a full stroke.\n\n2. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** The brief duration of symptoms (30 minutes) is characteristic of a TIA, also known as a \"mini-stroke,\" where neurological function is temporarily disrupted but recovers fully within 24 hours. TIAs are often precursors to more serious strokes, making immediate medical attention crucial.\n\n3. **Bell's Palsy**\n   - **Probability Estimate:** 10%\n   - **Supporting Evidence:** Although less likely given the slurred speech, Bell's Palsy could cause facial droop and numbness; however, it typically does not cause slurred speech and usually affects facial functions over days rather than minutes. It often results in partial-to-complete paralysis and primarily involves the facial nerve.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed medical history, including risk factors for stroke such as hypertension, diabetes, atrial fibrillation, and prior TIAs or strokes.\n- Neurological examination to assess the extent of deficit in other regions and confirm side dominance.\n- Imaging studies, particularly a CT scan or MRI of the brain, to identify signs of ischemia or infarction.\n- Vascular studies, including carotid ultrasound or MR angiography, to evaluate blood vessels supplying the brain.\n- Recent medication history and any anticoagulant or antiplatelet therapy being received.",
+  "test_chooser_result": "Given the provided case information and differential diagnoses, the following diagnostic tests are recommended:\n\n1. **Non-contrast CT Scan of the Brain**\n   - **Rationale:** This is the most immediate and accessible imaging modality to rule out hemorrhagic stroke versus ischemic stroke, a critical step when evaluating a patient with acute neurological symptoms. While a CT scan is excellent for detecting bleeding, it may not show early ischemic changes. However, it's essential in determining the appropriate treatment path, as thrombolytic therapy is contraindicated in hemorrhagic stroke.\n   - **Priority Ranking:** 1 (High priority) – Immediate imaging is crucial in acute stroke evaluation to determine treatment eligibility (e.g., for thrombolysis).\n\n2. **MRI of the Brain with Diffusion-Weighted Imaging (DWI)**\n   - **Rationale:** If the CT scan of the brain is unremarkable for acute ischemia but clinical suspicion remains high, an MRI can better visualize early ischemic changes and confirm the diagnosis of acute ischemic stroke or TIA. Diffusion-weighted imaging is particularly sensitive to acute ischemia and can detect changes within minutes of the onset.\n   - **Priority Ranking:** 2 (Medium priority) – Provides high-quality data on brain ischemia, especially if ct results are inconclusive and symptoms suggest a possible stroke or TIA.\n\n3. **Carotid Duplex Ultrasound or MR Angiography (MRA)**\n   - **Rationale:** Evaluating blood flow in the carotid arteries is essential, especially if a TIA or stroke is suspected, as carotid artery stenosis can be a contributing factor. This test can identify significant stenosis or occlusions, guiding potential surgical or interventional treatments.\n   - **Priority Ranking:** 3 (Medium priority) – Important for assessing underlying vascular causes and planning future management, particularly if the patient is amenable to endarterectomy or stenting.\n\nOverall, these tests provide a comprehensive approach to confirming an ischemic event, ruling out hemorrhage, and assessing vascular pathology that could guide acute and secondary prevention strategies. Cost-effectiveness is maintained by starting with the most accessible and rapid tests (CT scan), followed by more sophisticated imaging based on initial findings and clinical evolution.",
+  "final_diagnosis": "**Final Diagnosis:**\nTransient Ischemic Attack (TIA)\n\n**Diagnostic Basis:**\n\n1. **History:**\n   - Sudden onset of slurred speech and left facial droop.\n   - Numbness on the left side of the face, lasting for about 30 minutes.\n   - Medical history of hypertension, hypercholesterolemia, and type 2 diabetes mellitus, which are significant risk factors for cerebrovascular disease.\n   - Smoking history (one pack daily for 30 years), which increases the risk of vascular disease.\n   - Recent stress due to father's death, potentially increasing susceptibility to a vascular event.\n\n2. **Physical Examination:**\n   - Left-sided facial drooping and numbness, which resolved spontaneously.\n   - Normal muscle strength and reflexes, further supporting the transient nature of the event.\n   - Right-sided carotid bruit indicating possible carotid artery stenosis or atherosclerosis.\n\n3. **Investigations:**\n   - Normal CT scan of the brain, indicating no hemorrhage or ischemic stroke.\n   - ECG indicating left ventricular hypertrophy, suggesting long-standing hypertension.\n   - Normal lab results for CBC, creatinine, glucose, and electrolytes, ruling out acute metabolic derangements.\n\n**Disease Staging/Severity:**\n- TIA does not have stages like a stroke but indicates a high risk of impending stroke. The carotid bruit suggests significant carotid artery disease, adding severity to her cerebrovascular risk profile.\n\n**Treatment Recommendations:**\n1. **Acute Management:**\n   - Aspirin to reduce the risk of stroke.\n   - Consider high-intensity statin therapy to further reduce cardiovascular risk.\n\n2. **Long-term Management:**\n   - Optimize control of hypertension, diabetes, and hypercholesterolemia.\n   - Smoking cessation advice and support.\n   - Lifestyle modifications including diet changes and regular exercise to reduce BMI.\n   - Carotid ultrasound and potentially carotid angiography to assess stenosis and consider interventions like endarterectomy or stenting if indicated.\n   - Referral to a smoking cessation program and possible psychological support due to recent bereavement.\n\n**Prognosis Assessment:**\n- Immediate prognosis after resolving a TIA is favorable; however, the risk of stroke is significant without proper management of underlying risk factors.\n- Long-term prognosis requires aggressive management of cardiovascular risk factors and lifestyle changes to reduce the chance of future cerebrovascular events. Regular follow-up and reassessment of vascular status are crucial.",
+  "judge_evaluation": "1. **Score:** 5 - Completely correct, precise diagnosis\n\n2. **Justification:** The AI-generated diagnosis perfectly matches the ground truth diagnosis of Transient Ischemic Attack (TIA). The AI has appropriately assessed both clinical signs and risk factors to support the diagnosis and has formulated a comprehensive treatment plan that aligns with standard medical guidelines for TIA management.\n\n3. **Strengths of AI Diagnosis:**\n   - **Comprehensive Evaluation:** The AI accurately identified key clinical symptoms such as sudden onset of slurred speech, facial droop, and numbness which resolved within a short time frame, characteristic of TIA.\n   - **Risk Factor Analysis:** It thoroughly considered the patient's significant risk factors including hypertension, diabetes, hypercholesterolemia, smoking, and stress, correlating these with an increased risk of cerebrovascular events.\n   - **Appropriate Investigations:** The AI correctly interpreted diagnostic investigations, noting normal CT findings as consistent with TIA (which does not cause permanent ischemic damage) and identifying carotid bruit as a potential source of emboli.\n   - **Thoughtful Management Plan:** It recommended evidence-based acute and long-term management strategies including aspirin therapy, statin use, lifestyle modifications, and further vascular assessment for carotid artery disease. Additionally, it included psychological support due to recent bereavement.\n   - **Prognosis Consideration:** It provided a reasoned prognosis emphasizing the importance of managing risk factors to prevent future strokes.\n\n4. **Weaknesses:** \n   - There are no apparent weaknesses in the AI-generated diagnosis in this instance. All components from history, examination, investigation interpretation, to management and prognosis are thoughtfully addressed in line with accepted medical practice for TIA. \n\nThis evaluation confirms the AI's successful application of clinical data in formulating an accurate diagnosis and management plan.",
+  "token_usage": {
+    "hypothesis": 508,
+    "test_chooser": 958,
+    "final_diagnosis": 1013,
+    "judge": 988,
+    "total": 3467
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A complete blood count and serum concentrations of creatinine, glucose, and electrolytes are within the reference ranges.",
+          "The image is a CT scan of the brain.",
+          "The brain structures appear normal, with no visible abnormalities or lesions."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** The sudden onset of slurred speech, facial droop, and facial numbness are classic signs of a cerebrovascular event, particularly one that affects the brain's right hemisphere due to its control over the left side of the face.",
+          "- **Supporting Evidence:** The brief duration of symptoms (30 minutes) is characteristic of a TIA, also known as a \"mini-stroke,\" where neurological function is temporarily disrupted but recovers fully within 24 hours."
+        ],
+        "test_chooser_snippets": [
+          "**Non-contrast CT Scan of the Brain**",
+          "While a CT scan is excellent for detecting bleeding, it may not show early ischemic changes."
+        ],
+        "final_diagnosis_snippets": [
+          "- Medical history of hypertension, hypercholesterolemia, and type 2 diabetes mellitus, which are significant risk factors for cerebrovascular disease.",
+          "- Normal CT scan of the brain, indicating no hemorrhage or ischemic stroke."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 56-year-old woman presents with slurred speech, left facial droop, and left-sided facial numbness for 30 minutes.",
+    "full_case_details": "A 56-year-old woman is brought to the emergency department by her husband because of slurred speech and left facial droop for the past 30 minutes. During this period, she has also had numbness on the left side of her face. She has never had such an episode before. She has hypertension, hypercholesterolemia, and type 2 diabetes mellitus. Her father died of lung cancer 1 week ago. The patient has smoked one pack of cigarettes daily for 30 years. She drinks one glass of wine daily. Her current medications include metformin, sitagliptin, enalapril, and atorvastatin. She is 168 cm (5 ft 6 in) tall and weighs 86 kg (190 lb); BMI is 30.5 kg/m2. She is oriented to time, place, and person. Her temperature is 37°C (98.7°F), pulse is 97/min, and blood pressure is 140/90 mm Hg. Examination shows drooping of the left side of the face. Her speech is clear. Examination shows full muscle strength. Deep tendon reflexes are 2+ bilaterally. A finger-nose test and her gait are normal. Cardiopulmonary examination shows a right-sided carotid bruit. A complete blood count and serum concentrations of creatinine, glucose, and electrolytes are within the reference ranges. An ECG shows left ventricular hypertrophy. The image is a CT scan of the brain. The brain structures appear normal, with no visible abnormalities or lesions. The ventricles and sulci are within normal limits, indicating no signs of hydrocephalus or atrophy. The gray and white matter differentiation is clear, suggesting no acute ischemic changes. There is no evidence of hemorrhage, mass effect, or midline shift. The skull bones are intact without fractures. Overall, the CT scan shows a normal brain anatomy.. On the way back from the CT scan, her presenting symptoms resolve.",
+    "ground_truth": "Transient ischemic attack"
+  }
+}

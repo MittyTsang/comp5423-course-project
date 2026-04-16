@@ -1,0 +1,71 @@
+{
+  "case_id": "medqa_case_00051",
+  "timestamp": "2026-04-15T16:14:33.677517",
+  "source_case_file": "cases\\original_cases\\medqa_case_00051.json",
+  "ground_truth": "Intravenous alteplase therapy",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Stroke (Ischemic or Hemorrhagic)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** Acute onset of neurological symptoms such as weakness, speech difficulties, or altered consciousness. Risk factors such as hypertension, diabetes, or a history of cardiovascular disease may be present.\n\n2. **Transient Ischemic Attack (TIA)**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Sudden onset of neurological deficits that resolve within 24 hours, often within minutes. Symptoms may include unilateral weakness or sensory loss, which point towards a vascular event.\n\n3. **Seizure with Postictal State**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Witnessed seizure activity prior to neurological symptoms or confusion, potential postictal weakness (Todd's paralysis), and a history of seizures or epilepsy may be present.\n\n### Key Information Needed for Further Evaluation\n- **Neurological Examination:** Detailed assessment of motor strength, sensory function, reflexes, cranial nerve function, and level of consciousness.\n- **Imaging Studies:** Non-contrast CT or MRI of the brain to evaluate for stroke or structural abnormalities.\n- **History and Risk Factors:** Comprehensive medical history including any history of vascular disease, recent head trauma, or seizure disorders. \n- **Laboratory Tests:** Blood glucose levels, electrolyte panel, coagulation profile, and toxicology screening to rule out metabolic causes or substance use.",
+  "test_chooser_result": "Based on the acute onset of neurological symptoms and the differential diagnoses provided, I recommend the following 2-3 diagnostic tests:\n\n### Recommended Diagnostic Tests\n\n1. **Non-Contrast CT Scan of the Brain**\n   - **Rationale:** This is the first-line imaging study in acute neurological evaluations, particularly to assess for ischemic or hemorrhagic stroke. It provides rapid results and can identify acute intracranial hemorrhages, large ischemic strokes, and other structural abnormalities. Given the high probability of stroke (40%), this test is crucial for immediate management.\n   - **Priority Ranking:** 1\n\n2. **Neurological Examination**\n   - **Rationale:** A thorough neurological examination helps assess the extent and nature of neurological deficits. It can provide critical information regarding the specific areas of the brain affected and help guide further diagnostic testing and treatment. While it may not be a \"test\" in the traditional sense, its findings will inform the urgency and type of additional studies needed.\n   - **Priority Ranking:** 2\n\n3. **Blood Glucose Level and Electrolyte Panel**\n   - **Rationale:** Obtaining blood glucose levels is essential to rule out hypoglycemia, which can mimic stroke-like symptoms or seizures. An electrolyte panel is also important to identify any metabolic disturbances that could contribute to neurological symptoms. These tests are cost-effective and can be done quickly at the bedside.\n   - **Priority Ranking:** 3\n\n### Summary of Priority and Rationale\n1. **Non-Contrast CT Scan of the Brain** - Most critical for distinguishing between stroke types and directing immediate treatment.\n2. **Neurological Examination** - Essential for assessing deficits and guiding further management.\n3. **Blood Glucose Level and Electrolyte Panel** - Important for ruling out metabolic causes of neurological symptoms.\n\nBy prioritizing these tests, we can efficiently narrow down the differential diagnosis while ensuring the patient receives timely and appropriate care.",
+  "final_diagnosis": "### 1. Final Diagnosis:\nThe patient is likely experiencing a transient ischemic attack (TIA) given the acute onset of neurological symptoms with a non-contrast CT scan showing no evidence of intracranial hemorrhage or early ischemic changes.\n\n### 2. Diagnostic Basis:\n- **History**: The patient presented with acute neurological symptoms, which may include sudden weakness, numbness, difficulty speaking, or visual disturbances. These symptoms are characteristic of a TIA, which typically resolves within 24 hours.\n- **Physical Examination**: Neurological examination may reveal focal deficits consistent with a TIA, such as weakness in one limb or facial droop.\n- **Investigations**: \n  - Non-contrast CT scan of the head was performed, showing no intracranial hemorrhage or early ischemic changes. This helps rule out hemorrhagic stroke and indicates that there are no acute structural lesions.\n  - The elevated blood pressure (174/102 mm Hg) suggests possible underlying hypertension, a known risk factor for cerebrovascular events.\n\n### 3. Disease Staging/Severity:\n- **Severity**: While the TIA itself does not have a formal staging system, it is critical to recognize that it is a warning sign of potential future strokes. The severity can be assessed using the ABCD² score, which evaluates risk factors such as age, blood pressure, clinical features, duration of symptoms, and diabetes status. Immediate evaluation and management are crucial to prevent subsequent strokes.\n\n### 4. Treatment Recommendations:\n- **Immediate Management**:\n  - Initiate antiplatelet therapy, such as aspirin (if not contraindicated), to reduce the risk of stroke.\n  - Manage elevated blood pressure, potentially starting antihypertensive medication.\n- **Further Evaluation**:\n  - Urgent vascular imaging, such as carotid ultrasound or CT angiography, to assess for stenosis or occlusion.\n  - Consider cardiac evaluation (ECG, echocardiogram) to rule out cardiac sources of embolism.\n- **Lifestyle Modifications**: Counsel the patient on lifestyle changes, including diet, exercise, smoking cessation, and control of diabetes if applicable.\n\n### 5. Prognosis Assessment:\nThe prognosis after a TIA can vary significantly. Patients who experience a TIA are at a higher risk for a subsequent stroke, particularly within the first few days to weeks following the event. With appropriate management and lifestyle modifications, the risk can be significantly reduced. Long-term prognosis will depend on underlying risk factors, adherence to treatment, and lifestyle changes. Regular follow-up for comprehensive risk factor management is essential.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-generated diagnosis suggests that the patient is experiencing a transient ischemic attack (TIA), which is a reasonable consideration given the acute neurological symptoms and the non-contrast CT findings. However, the ground truth diagnosis indicates that the patient is receiving intravenous alteplase therapy, which is typically indicated for acute ischemic stroke (AIS) rather than TIA. The distinction is critical, as TIA does not warrant thrombolytic therapy, whereas acute ischemic stroke does if criteria are met. Therefore, the AI's diagnosis is misaligned with the treatment being administered.\n\n3. **Strengths of AI diagnosis**:\n   - The AI correctly identifies the acute onset of neurological symptoms and the lack of hemorrhage on CT as indicative of a cerebrovascular event.\n   - It recognizes the importance of managing risk factors such as hypertension, which is relevant in the context of cerebrovascular disease.\n   - The recommendation for antiplatelet therapy and further evaluation is appropriate for a TIA.\n\n4. **Weaknesses**:\n   - The AI fails to recognize that intravenous alteplase is specifically used for acute ischemic stroke and not for TIA, leading to a fundamental misdiagnosis.\n   - It does not address the critical time window and eligibility criteria for administering alteplase, which is essential in the context of acute stroke management.\n   - The AI does not mention the need for immediate neurological intervention or monitoring that would be necessary in the case of an acute stroke receiving thrombolytic therapy.\n   - The assessment of severity and prognosis is somewhat relevant but does not align with the acute treatment scenario presented.",
+  "token_usage": {
+    "hypothesis": 395,
+    "test_chooser": 780,
+    "final_diagnosis": 691,
+    "judge": 987,
+    "total": 2853
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "A plain CT scan of the patient's head is performed immediately and the result is shown: The non-contrast head CT shows no evidence of intracranial hemorrhage or early ischemic changes."
+        ],
+        "hypothesis_snippets": [
+          "Risk factors such as hypertension, diabetes, or a history of cardiovascular disease may be present.",
+          "**Seizure with Postictal State**"
+        ],
+        "test_chooser_snippets": [
+          "**Non-Contrast CT Scan of the Brain**",
+          "It provides rapid results and can identify acute intracranial hemorrhages, large ischemic strokes, and other structural abnormalities."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nThe patient is likely experiencing a transient ischemic attack (TIA) given the acute onset of neurological symptoms with a non-contrast CT scan showing no evidence of intracranial hemorrhage or early ischemic changes.",
+          "These symptoms are characteristic of a TIA, which typically resolves within 24 hours."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A patient presents for emergency evaluation following the acute onset of neurological symptoms.",
+    "full_case_details": "A plain CT scan of the patient's head is performed immediately and the result is shown: The non-contrast head CT shows no evidence of intracranial hemorrhage or early ischemic changes. His temperature is 37.1°C (98.8°F), pulse is 101/min and blood pressure is 174/102 mm Hg.",
+    "ground_truth": "Intravenous alteplase therapy"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "case_id": "medqa_case_00181",
+  "timestamp": "2026-04-16T15:57:36.319230",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00181.json",
+  "model": "gpt-4.1",
+  "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)",
+  "hypothesis_result": "1. Differential Diagnoses\n\n**a. Acute Myocardial Infarction (STEMI/NSTEMI)**\n   - Probability: 50%\n   - Supporting evidence: Sudden, severe chest pain radiating to left arm, associated with dyspnea; classic presentation for acute coronary syndrome.\n\n**b. Aortic Dissection**\n   - Probability: 30%\n   - Supporting evidence: Sudden-onset severe chest pain radiating to the back, migratory pain; age is consistent with risk group.\n\n**c. Pulmonary Embolism**\n   - Probability: 15%\n   - Supporting evidence: Acute onset chest pain and shortness of breath; less classic for arm radiation but still possible.\n\n2. Key Information Needed\n- Risk factors: Hypertension, diabetes, hyperlipidemia, smoking, family history, connective tissue disease.\n- Past medical history and medications.\n- Presence of diaphoresis, nausea, or syncope.\n- Blood pressure in both arms.\n- Physical exam: Murmur, pulse deficits, signs of heart failure.\n- ECG and cardiac biomarkers.\n- Chest X-ray.\n- D-dimer, troponins.\n- Hemodynamic stability (vital signs).",
+  "test_chooser_result": "Certainly! Here is the test selection, with rationale and priority, for this patient with a high-risk chest pain presentation:\n\n---\n\n**1. Electrocardiogram (ECG)**\n   - **Rationale:**  \n      - Most cost-effective and rapid initial test for ruling in/out acute myocardial infarction (STEMI/NSTEMI), which is the leading differential (50% probability).\n      - Will show ST-elevations, new LBBB, or other ischemic changes in MI, and may also provide hints for other causes (RV strain in PE, signs of pericardial disease, etc.).\n      - Immediate impact on management (e.g., emergent cath lab for STEMI).\n   - **Priority:** **1 (highest priority, do immediately at bedside)**\n\n---\n\n**2. Cardiac Troponin (high-sensitivity troponin T or I)**\n   - **Rationale:**  \n      - Most sensitive and specific biomarker for myocardial injury; key for diagnosing NSTEMI.\n      - Interpreted alongside ECG for diagnosis of ACS.\n      - Relatively low cost, rapid turnaround, minimal patient risk.\n   - **Priority:** **2 (draw at the same time as other labs, very high priority)**\n\n---\n\n**3. Chest X-ray (CXR)**\n   - **Rationale:**  \n      - Quick, accessible, and relatively low-cost.\n      - Helps evaluate for alternative diagnoses (e.g., wide mediastinum in aortic dissection, pulmonary infiltrates, pneumothorax).\n      - May show heart failure, or signs suspicious for PE (e.g., Westermark's sign, although rare).\n      - Assists in evaluation of emergent life threats.\n   - **Priority:** **3 (urgent, but after ECG and troponin/labs drawn)**\n\n---\n\n**Honorable Mention:**\n- **Bedside Focused Transthoracic Echocardiogram** (if immediately available): Valuable if aortic dissection or tamponade suspected, or if hemodynamic instability ensues.\n- **D-dimer**: Is useful mainly to rule out PE in low/intermediate probability, but not as helpful in this high-risk scenario.\n- **CT Angiography (Chest/Aorta, \"Triple Rule-Out\")**: Can definitively evaluate for PE, dissection, and MI, but is more costly, less immediately available, and generally performed after exclusion of STEMI.\n\n---\n\n**Summary Table:**\n\n| Rank | Test       | Rationale                                                                                 | Cost-Effectiveness |\n|------|------------|------------------------------------------------------------------------------------------|--------------------|\n| 1    | ECG        | Rapid, sensitive for MI/ischemia, guides immediate management                            | Excellent          |\n| 2    | Troponin   | Sensitive for MI/NSTEMI, changes management, guides admission/treatment                   | Excellent          |\n| 3    | Chest X-ray| Assesses for mediastinal widening (dissection), alternate causes, adjunct for critical dx | Very good          |\n\n---\n\n**Conclusion:**  \n**Immediately obtain ECG and cardiac troponin, followed closely by chest X-ray.** These tests are highest yield, cost-effective, and will have the greatest immediate impact on both diagnosis and management among the given differential diagnoses. Further tests (CT-Angio, echocardiogram, D-dimer) should be based on initial results and clinical course.",
+  "final_diagnosis": "Certainly, here is a systematic assessment:\n\n---\n\n**1. Final Diagnosis:**  \n**Acute aortic dissection (type B, uncomplicated)**\n\n---\n\n**2. Diagnostic Basis**\n\n**A. History**\n- **Sudden-onset, severe chest pain**: sharp, described as migrating to the left arm and back—a classic description for aortic dissection (“tearing” or “ripping” pain radiating to the back).\n- **Shortness of breath:** common with acute chest syndromes.\n- **Risk factors:** Marked hypertension; history of significant tobacco use (smoking 1 pack/day × 30 years).\n\n**B. Physical Exam**\n- **Severe distress**\n- **Tachycardia** (HR 105/min) and **hypertension** (BP 170/90 mmHg)\n- No mention of pulse deficits, new murmurs, or neurologic deficits.\n\n**C. Investigations**\n- **ECG:** Sinus tachycardia, LV hypertrophy, no ischemic changes; helps rule out acute coronary syndrome.\n- **Chest CT scan:**  \n  - The heart and great vessels “appear normal in size and shape”—suggests absence of rupture, impending rupture, or pericardial tamponade.\n  - No pulmonary pathology or bony injury.\n  - In the context of the presenting signs, symptoms, and the likely imaging findings, this is most consistent with an aortic dissection not involving the ascending aorta (i.e., Stanford type B).\n- **No signs of pleural effusion/pneumothorax:** argues against pulmonary embolism or chest trauma.\n\n---\n\n**3. Disease Staging/Severity**\n\n- **Stanford Type B (descending aorta, not involving the ascending aorta)**\n- **Uncomplicated**\n  - No evidence of end-organ ischemia, malperfusion, impending rupture, or shock.\n\n---\n\n**4. Treatment Recommendations (Brief)**\n\n- **Immediate goals:** Reduce shear stress on the aorta by aggressive blood pressure and heart rate control.\n  - **IV beta blocker (e.g., esmolol or labetalol):** First-line for lowering HR and BP.\n  - **Add vasodilator (e.g., nitroprusside or nicardipine) if goal BP not reached.**  \n    *Target BP: systolic 100–120 mmHg, HR < 60 bpm.*\n- **Close hemodynamic monitoring in an ICU/step-down unit.**\n- **Serial imaging** to assess dissection progression.\n- **Consult vascular/cardiothoracic surgery:** Even type B cases may rarely need intervention if complicated, but most are managed medically.\n- **Pain management and smoking cessation counseling.**\n\n---\n\n**5. Prognosis Assessment**\n\n- **With prompt, effective medical management, uncomplicated type B aortic dissection has a good short-term prognosis (in-hospital mortality ≤10%)**.\n- **Highest early mortality risk is in the first 48 hours.**\n- **Long-term risk:** Possible late complications include aneurysmal dilation, recurrent dissection, or malperfusion—necessitating regular long-term follow-up with imaging and aggressive blood pressure control.  \n- **Risk of recurrence or progression increases with uncontrolled hypertension or continued smoking.**\n\n---\n\n**Summary Table**\n\n| Section        | Key Points                                                                      |\n|----------------|--------------------------------------------------------------------------------|\n| **Diagnosis**  | Acute aortic dissection (type B, uncomplicated)                                |\n| **Basis**      | Sudden migratory chest/back pain, hypertension, classic CT findings            |\n| **Staging**    | Stanford type B, no complications                                              |\n| **Treatment**  | Immediate BP/HR control (IV beta blocker), ICU monitoring, consult surgery     |\n| **Prognosis**  | Good with early medical therapy; long-term risks require follow-up & control   |\n\n---\n\n**References:**  \n- 2022 ACC/AHA Guidelines on Aortic Disease  \n- UpToDate: \"Management of acute type B aortic dissection\"\n\nIf you need expanded discussion or guidance for complicated cases, please indicate.",
+  "judge_evaluation": "1. **Score:** 5 (Completely correct, precise diagnosis)\n\n---\n\n2. **Justification:**\n\nThe AI-generated diagnosis is *precise* and *comprehensive*. The patient’s presenting history (sudden severe chest pain radiating to the back, hypertension, smoking), exam findings (distress, high BP, tachycardia), and investigations (sinus tachycardia without ischemia, normal great vessels structure on CT, no pulmonary injury or effusion) are systematically reviewed and interpreted. The diagnosis of **acute type B aortic dissection (uncomplicated)** aligns with clinical guidelines and textbook knowledge. The explanation for using intravenous beta-blockade as the cornerstone of initial therapy (to reduce shear stress) is correctly emphasized, and subsequent management steps (ICU monitoring, possible surgical consultation, follow-up imaging, and risk reduction) are covered. Prognosis and long-term management are fairly summarized.\n\n---\n\n3. **Strengths of AI Diagnosis:**\n\n- **Systematic organization:** The review traces the logical sequence from symptoms to diagnosis and management.\n- **Accurate identification:** Key findings supporting the diagnosis are clearly stated (pain characteristics, imaging, risk factors).\n- **Guideline-based management:** Treatment recommendations (IV beta-blocker, target BP/HR, possible vasodilators, ICU admission, surgical consult) are in line with current ACC/AHA guidelines.\n- **Nuanced prognosis:** Recognizes the difference between type A and type B mortality/prevalence and highlights the importance of follow-up.\n- **Documentation:** Provides references to authoritative sources.\n- **Summary Table:** Enhances clarity, especially for multidisciplinary communication.\n\n---\n\n4. **Weaknesses:**\n\n- **Physical exam detail:** No explicit discussion of possible pulse deficits or neurologic findings, though absence is implied; could be clearer here.\n- **Imaging findings:** Description could mention direct CT evidence of \"dissection flap\" or \"false lumen\" for completeness, but this may be limited by the source information.\n- **Further workup:** Brief mention of serial imaging, but does not elaborate on frequency or modalities.\n- **Exclusion:** Could state more explicitly how other causes of chest pain (e.g., MI, PE) were ruled out beyond “no ischemic changes” and “no pulmonary involvement” for clarity.\n\nDespite these minor limitations, the diagnosis and rationale are robust and well supported.\n\n---\n\n**Overall:**  \nThe AI-generated diagnosis matches ground truth exactly, with a thorough clinical evaluation and management plan. **Score: 5.**",
+  "token_usage": {
+    "hypothesis": 354,
+    "test_chooser": 1047,
+    "final_diagnosis": 1143,
+    "judge": 1487,
+    "total": 4031
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the chest.",
+          "The bony structures, including the ribs and vertebrae, show no signs of fractures or lesions.."
+        ],
+        "hypothesis_snippets": [
+          "Acute Myocardial Infarction (STEMI/NSTEMI)**",
+          "Aortic Dissection**"
+        ],
+        "test_chooser_snippets": [
+          "Here is the test selection, with rationale and priority, for this patient with a high-risk chest pain presentation:",
+          "Electrocardiogram (ECG)**"
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:**  \n**Acute aortic dissection (type B, uncomplicated)**",
+          "History**\n- **Sudden-onset, severe chest pain**: sharp, described as migrating to the left arm and back—a classic description for aortic dissection (“tearing” or “ripping” pain radiating to the back)."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Chest X-ray."
+        ],
+        "test_chooser_snippets": [
+          "Chest X-ray (CXR)**",
+          "| Rank | Test       | Rationale                                                                                 | Cost-Effectiveness |\n|------|------------|------------------------------------------------------------------------------------------|--------------------|\n| 1    | ECG        | Rapid, sensitive for MI/ischemia, guides immediate management                            | Excellent          |\n| 2    | Troponin   | Sensitive for MI/NSTEMI, changes management, guides admission/treatment                   | Excellent          |\n| 3    | Chest X-ray| Assesses for mediastinal widening (dissection), alternate causes, adjunct for critical dx | Very good          |"
+        ],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 48-year-old man presents with sudden-onset severe chest pain migrating to the left arm and back, associated with shortness of breath.",
+    "full_case_details": "A 48-year-old man is brought to the emergency department 1 hour after the sudden onset of chest pain and shortness of breath. He describes the pain as severe and occasionally migrating to his left arm and back. He has hypertension treated with hydrochlorothiazide and lisinopril. He has smoked one pack of cigarettes daily for 30 years. On exam, he is in severe distress. His pulse is 105/min, respirations are 22/min, and blood pressure is 170/90 mm Hg. An ECG shows sinus tachycardia and left ventricular hypertrophy. The image is a CT scan of the chest. The lungs are clear, with no visible masses or nodules. The heart and great vessels appear normal in size and shape. No pleural effusion or pneumothorax is observed. The bony structures, including the ribs and vertebrae, show no signs of fractures or lesions..",
+    "ground_truth": "Intravenous beta-blocker therapy (e.g., labetalol)"
+  }
+}

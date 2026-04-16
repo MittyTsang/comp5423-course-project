@@ -1,0 +1,77 @@
+{
+  "case_id": "medqa_case_00269",
+  "timestamp": "2026-04-16T15:58:13.734537",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00269.json",
+  "model": "gpt-4o",
+  "ground_truth": "於圖中標示3處（頸外動脈）進行結紮",
+  "hypothesis_result": "1. **Top 3 Differential Diagnoses:**\n\n   a. **Hemorrhagic Shock**\n      - **Probability Estimate:** 85%\n      - **Supporting Evidence:** The patient presents with persistent bleeding and hypotension following significant facial trauma. Open fractures can lead to substantial blood loss, causing shock.\n\n   b. **Facial Artery Laceration**\n      - **Probability Estimate:** 70%\n      - **Supporting Evidence:** Severe facial impact can result in laceration of major facial arteries, contributing to ongoing bleeding and hemorrhagic shock symptoms.\n\n   c. **Cerebral Contusion/Intracranial Injury**\n      - **Probability Estimate:** 60%\n      - **Supporting Evidence:** High-impact facial trauma in a motor vehicle accident raises suspicion for intracranial injuries, which may cause altered consciousness and contribute to secondary shock.\n\n2. **Key Information Needed for Further Evaluation:**\n\n   - **Vital Signs:** Continuous monitoring to assess hemodynamic stability and potential complications.\n   - **Imaging Studies:** CT of the face and brain to identify bone fractures, lacerations, and intracranial injuries.\n   - **Laboratory Tests:** Complete blood count, coagulation profile, and arterial blood gases to evaluate the extent of blood loss and metabolic status.\n   - **Neurological Examination:** To assess for any signs of brain injury or impairment.\n   - **Surgical Exploration Findings:** Direct examination during surgery to assess the extent of vascular injury and plan appropriate interventions.",
+  "test_chooser_result": "Given the clinical scenario and differential diagnoses provided, selecting the most valuable diagnostic tests requires balancing urgency, potential impact on management, and cost-effectiveness. Here's a recommended prioritization:\n\n1. **CT Scan of the Face and Brain**\n   - **Rationale:** A CT scan is critical in assessing both facial injuries and the potential for intracranial damage in a high-impact trauma case. It will help in identifying fractures, assessing vascular damage, and ruling out or confirming cerebral contusion or other intracranial injuries, which might necessitate urgent intervention.\n   - **Priority Ranking:** 1\n   \n2. **Complete Blood Count (CBC) and Coagulation Profile**\n   - **Rationale:** This test is essential to evaluate the extent of blood loss due to hemorrhagic shock. It will provide information on hemoglobin/hematocrit levels, platelet count, and whether there is any coagulation abnormality contributing to ongoing bleeding. The direction from this test will guide fluid resuscitation and any required blood product administration.\n   - **Priority Ranking:** 2\n\n3. **Arterial Blood Gas (ABG) Analysis**\n   - **Rationale:** An ABG is crucial for assessing the patient's metabolic status in the context of shock. It provides information on acid-base balance, oxygenation, and ventilation, which is vital in managing the patient's respiratory and metabolic needs during critical care.\n   - **Priority Ranking:** 3\n\nThese tests are prioritized based on their ability to rapidly provide critical information necessary for the management of the patient's immediate clinical needs, combined with cost-effectiveness considerations given their relevance to acute intervention.",
+  "final_diagnosis": "1. Final Diagnosis:\nThe final diagnosis is an open fracture of the right maxilla with associated severe facial trauma and hypovolemic shock due to uncontrolled hemorrhage.\n\n2. Diagnostic Basis:\n- **History:** A 25-year-old male involved in a motor vehicle accident causing severe facial impact, presenting with continuous bleeding and hypotensive shock.\n- **Physical Examination:** Notable for severe facial trauma, particularly around the maxillary region with obvious open fracture. Signs of hypovolemic shock include low blood pressure (systolic BP of 50 mmHg) and signs of ongoing bleeding.\n- **Investigations:**\n  - Imaging: X-ray of the neck shows no cervical spine fractures or dislocations. Carotid and vertebral arteries appear patent, ruling out stenosis or occlusion.\n  - Surgical Exploration: Direct observation of the open fracture, active bleeding, and condition of vascular structures during attempted hemostasis in the operating room.\n\n3. Disease Staging/Severity:\nThe condition is acute and life-threatening due to severe hemorrhage and hypovolemic shock. Immediate intervention is critical. The open fracture suggests a Class 3 or 4 fracture, which indicates involvement of the maxillofacial complex, requiring urgent surgical intervention.\n\n4. Treatment Recommendations:\n- **Immediate Management**: Perform emergency surgical intervention to control bleeding. Consider ligation or embolization of the external carotid artery branches supplying the facial region.\n- **Stabilization**: Aggressive fluid resuscitation with crystalloids and blood products to manage shock.\n- **Surgical Treatment**: Definitive surgical repair of the maxillary fracture once the patient is hemodynamically stable.\n- **Further Management**: Continuous monitoring and supportive care in an intensive care setting post-surgery. Coordination with maxillofacial surgery and possibly interventional radiology for further assessments and interventions.\n\n5. Prognosis Assessment:\n- The short-term prognosis is guarded until the bleeding is controlled and hemodynamic stability is achieved. \n- The long-term prognosis will depend on the severity of the injury, the success of surgical interventions, and the presence of any associated injuries or complications.\n- With effective hemostasis and surgical repair, full recovery is possible, although there may be residual functional or cosmetic issues depending on the extent of the initial trauma and surgical outcomes.",
+  "judge_evaluation": "1. Score: 3 - Partially correct\n\n2. Justification: \nThe AI-generated diagnosis appropriately identifies the major elements of the medical case: a severe maxillofacial injury resulting from a motor vehicle accident, leading to hypovolemic shock due to hemorrhage. It correctly identifies the location of the fracture (right maxilla) and the immediacy of the condition due to ongoing bleeding and hypotensive shock. However, the ground truth diagnosis specifically points to the need for ligation of three areas of the external carotid artery (ECA), whereas the AI suggests general intervention without directly citing the specific surgical need as outlined in the ground truth.\n\n3. Strengths of AI diagnosis:\n- Comprehensive assessment of the patient's condition, highlighting crucial elements like the open fracture and hypovolemic shock.\n- Identifies necessary immediate management actions like fluid resuscitation and surgical intervention to control bleeding.\n- Acknowledges the importance of multidisciplinary collaboration and further management in an intensive care setting.\n- Gives a realistic prognosis based on the current clinical findings and proposed interventions.\n\n4. Weaknesses:\n- Fails to provide the specific surgical detail found in the ground truth diagnosis, such as the exact location for ligating the external carotid artery.\n- While it mentions the control of hemorrhage, it does not explicitly detail the ECA ligation in three points, which was a fundamental aspect of the original diagnosis plan.\n- It could be more precise in linking the identified fracture to the specific surgical action needed beyond the general mentions of the ECA branches.",
+  "token_usage": {
+    "hypothesis": 426,
+    "test_chooser": 749,
+    "final_diagnosis": 829,
+    "judge": 923,
+    "total": 2927
+  },
+  "accuracy_score": 3,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "It shows the cervical spine and surrounding vascular structures.",
+          "The vertebral bodies are well-aligned, with no visible fractures or dislocations."
+        ],
+        "hypothesis_snippets": [
+          "Open fractures can lead to substantial blood loss, causing shock.",
+          "- **Supporting Evidence:** Severe facial impact can result in laceration of major facial arteries, contributing to ongoing bleeding and hemorrhagic shock symptoms."
+        ],
+        "test_chooser_snippets": [
+          "Given the clinical scenario and differential diagnoses provided, selecting the most valuable diagnostic tests requires balancing urgency, potential impact on management, and cost-effectiveness.",
+          "**CT Scan of the Face and Brain**"
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nThe final diagnosis is an open fracture of the right maxilla with associated severe facial trauma and hypovolemic shock due to uncontrolled hemorrhage.",
+          "Diagnostic Basis:\n- **History:** A 25-year-old male involved in a motor vehicle accident causing severe facial impact, presenting with continuous bleeding and hypotensive shock."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "25歲男性，因車禍導致臉部嚴重撞擊及右側上顎骨開放性骨折，伴隨持續出血及低血壓休克。\n胡先生是一位25歲的研究所學生，臉部因車禍嚴重撞擊，造成右側上顎骨開放性骨折。因持續出血、收縮壓降低至50 mmHg，於手術室中進行止血失敗，主刀醫師當機立斷，於右側頸部打開一約10公分傷口，暴露頸動脈竇附近大血管構造，打算阻斷顏面血液供應，以達到止血的目的。請參閱附圖 The image is an X-ray of the neck."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": [
+          "- Imaging: X-ray of the neck shows no cervical spine fractures or dislocations."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "25歲男性，因車禍導致臉部嚴重撞擊及右側上顎骨開放性骨折，伴隨持續出血及低血壓休克。",
+    "full_case_details": "胡先生是一位25歲的研究所學生，臉部因車禍嚴重撞擊，造成右側上顎骨開放性骨折。因持續出血、收縮壓降低至50 mmHg，於手術室中進行止血失敗，主刀醫師當機立斷，於右側頸部打開一約10公分傷口，暴露頸動脈竇附近大血管構造，打算阻斷顏面血液供應，以達到止血的目的。請參閱附圖 The image is an X-ray of the neck. It shows the cervical spine and surrounding vascular structures. The vertebral bodies are well-aligned, with no visible fractures or dislocations. The intervertebral disc spaces appear normal. The carotid arteries are clearly visualized bilaterally, showing no signs of stenosis or occlusion. The vertebral arteries also appear patent without any significant narrowing. No abnormal masses or lesions are observed in the soft tissues of the neck.。",
+    "ground_truth": "於圖中標示3處（頸外動脈）進行結紮"
+  }
+}

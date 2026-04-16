@@ -1,0 +1,74 @@
+{
+  "case_id": "medqa_case_00045",
+  "timestamp": "2026-04-15T16:14:15.012073",
+  "source_case_file": "cases\\original_cases\\medqa_case_00045.json",
+  "ground_truth": "Unfractionated heparin",
+  "hypothesis_result": "### Differential Diagnosis List\n\n1. **Pulmonary Embolism (PE)**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** Sudden onset of severe dyspnea in a patient of this age may suggest PE, especially if there's a history of recent immobility (e.g., long flight, surgery) or risk factors such as oral contraceptive use or a history of deep vein thrombosis.\n\n2. **Aortic Dissection**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** The acute presentation of dyspnea and potential for unresponsiveness can be indicative of an aortic dissection, especially if there are associated symptoms such as chest pain or back pain. The classic demographic includes middle-aged individuals.\n\n3. **Anaphylaxis**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Sudden onset of severe dyspnea could also point towards anaphylaxis, particularly if there is a known allergy or exposure to an allergen (e.g., food, medication, insect sting). The rapid progression can lead to unresponsiveness if not treated promptly.\n\n### Key Information Needed for Further Evaluation\n- **History and Physical Examination:** \n  - Recent travel or immobility history\n  - Medication use, allergies, and any known exposures\n  - Vital signs (blood pressure, heart rate, respiratory rate, oxygen saturation)\n  - Auscultation findings (wheezing, crackles, or absence of breath sounds)\n  \n- **Diagnostic Tests:**\n  - Chest imaging (CT pulmonary angiography for PE or chest X-ray for aortic dissection)\n  - ECG to assess for cardiac involvement\n  - Laboratory tests including complete blood count, D-dimer, and cardiac biomarkers\n  - Anaphylaxis workup if indicated (tryptase levels, history of exposure to allergens) \n\nThis information will help narrow down the diagnosis and guide management.",
+  "test_chooser_result": "Based on the differential diagnosis and the clinical presentation of the 35-year-old woman with sudden onset dyspnea and unresponsiveness, I recommend the following diagnostic tests:\n\n### Recommended Diagnostic Tests\n\n1. **CT Pulmonary Angiography (CTPA)**\n   - **Rationale:** Given the high probability (40%) of pulmonary embolism (PE), CTPA is the gold standard for diagnosing this condition. It allows for rapid visualization of the pulmonary vasculature to identify occlusions. The urgency of the patient's presentation warrants immediate evaluation for potentially life-threatening PE.\n   - **Priority:** **High** - Immediate life-threatening condition.\n\n2. **Electrocardiogram (ECG)**\n   - **Rationale:** An ECG is essential to evaluate for any cardiac involvement, which can be present in both aortic dissection and PE. It helps rule out acute myocardial infarction or arrhythmias, which could also explain the acute dyspnea and unresponsiveness. The ECG can provide critical information regarding the heart's electrical activity and is a quick, non-invasive test.\n   - **Priority:** **Medium** - Important for evaluating differential diagnoses and immediate management.\n\n3. **D-Dimer**\n   - **Rationale:** A D-dimer test is useful to rule out thrombotic events such as PE. In cases where the D-dimer is significantly elevated, it would support the suspicion of PE and warrant further imaging. While it is less specific, it can help in the overall assessment of the likelihood of thromboembolic disease.\n   - **Priority:** **Medium-Low** - While not definitive, it aids in the diagnostic process and can help prioritize further imaging.\n\n### Summary of Priority Ranking\n1. **CT Pulmonary Angiography (CTPA)** - High Priority for potential life-threatening condition.\n2. **Electrocardiogram (ECG)** - Medium Priority for cardiac assessment and immediate management.\n3. **D-Dimer** - Medium-Low Priority to support or rule out PE and guide further testing.\n\nThis approach balances the immediacy of life-threatening conditions with the need for a thorough and cost-effective diagnostic strategy.",
+  "final_diagnosis": "### Final Diagnosis:\n**Acute Pulmonary Embolism (PE)** due to extensive bilateral thromboembolic disease.\n\n### Diagnostic Basis:\n1. **History:**\n   - Sudden onset of severe dyspnea.\n   - Unresponsiveness suggests a significant compromise in respiratory and/or cardiovascular function.\n   - Patient's age (35 years) and acute presentation raise suspicion for thromboembolic events.\n\n2. **Physical Exam:**\n   - Vital signs: Tachycardia (pulse 160/min), tachypnea (respirations 32/min), profound hypotension (blood pressure 60/30 mm Hg).\n   - Unresponsive state indicates possible compromised cerebral perfusion, potentially due to hypoxia or hypotension.\n\n3. **Investigations:**\n   - **CT Angiography of the Chest:** Revealed extensive pulmonary embolism in both lungs, confirming the diagnosis of acute pulmonary embolism.\n   - Additional tests (e.g., arterial blood gas, D-dimer levels) could further support the diagnosis, but the CT findings are definitive.\n\n### Disease Staging/Severity:\n- **Severity Classification:** \n  - The patient presents with signs of massive pulmonary embolism, evidenced by severe hypotension and altered mental status. This is classified as a high-risk (massive) pulmonary embolism, which has a significantly higher mortality risk.\n\n### Treatment Recommendations:\n1. **Immediate Resuscitation:**\n   - Administer oxygen to treat hypoxia.\n   - Initiate intravenous fluids to address hypotension, monitoring closely for signs of fluid overload.\n   - Administer vasopressors (e.g., norepinephrine) if hypotension persists despite fluid resuscitation.\n\n2. **Anticoagulation:**\n   - Administer a direct thrombin inhibitor or factor Xa inhibitor (e.g., rivaroxaban, apixaban) as indicated, given the acute nature of the embolism.\n\n3. **Consider Thrombolysis:**\n   - Evaluate the need for thrombolytic therapy (e.g., alteplase) due to the severity of the PE and the patient's hemodynamic instability.\n\n4. **Monitoring:**\n   - Continuous monitoring in a critical care setting for hemodynamic stability and response to treatment.\n\n### Prognosis Assessment:\n- The prognosis in cases of massive pulmonary embolism is poor if not treated promptly. The mortality rate can be high, particularly when there is acute cardiovascular collapse (as indicated by hypotension and unresponsiveness).\n- With appropriate and timely intervention (e.g., anticoagulation, potential thrombolysis), the prognosis can improve significantly; however, the risk of persistent pulmonary hypertension and other complications remains.\n- The overall mortality rate for massive PE can be as high as 30% in untreated cases, but effective management can reduce this risk considerably. Continuous monitoring and supportive care are crucial for improving outcomes.",
+  "judge_evaluation": "1. **Score:** 2\n\n2. **Justification:** The AI-generated diagnosis of \"Acute Pulmonary Embolism (PE)\" is not aligned with the ground truth diagnosis of \"Unfractionated heparin.\" While the clinical presentation and diagnostic findings suggest a severe case of pulmonary embolism, the core issue at hand is the management and treatment with unfractionated heparin, which is a critical aspect of treating thromboembolic disease. The AI's focus on the acute PE diagnosis overlooks the importance of anticoagulation therapy, specifically unfractionated heparin, which is a key component in the management of such cases.\n\n3. **Strengths of AI Diagnosis:**\n   - The AI accurately identifies the acute presentation of severe dyspnea, hypotension, and altered mental status, which are critical indicators of a massive pulmonary embolism.\n   - The diagnostic basis is well-structured, including a thorough history, physical examination findings, and the use of CT angiography to confirm the presence of pulmonary emboli.\n   - The treatment recommendations are appropriate for managing a patient with massive pulmonary embolism, including resuscitation, anticoagulation, and consideration for thrombolysis.\n\n4. **Weaknesses:**\n   - The primary weakness lies in the failure to recognize unfractionated heparin as the essential treatment modality, which is the ground truth diagnosis. This oversight could lead to inadequate management of the patient's condition.\n   - The AI's focus on the diagnosis of PE without emphasizing the specific treatment with unfractionated heparin may lead to confusion regarding the best course of action in an acute setting.\n   - The prognosis assessment, while addressing the severity of the condition, does not connect back to the critical role of unfractionated heparin in improving outcomes for patients with pulmonary embolism.",
+  "token_usage": {
+    "hypothesis": 493,
+    "test_chooser": 929,
+    "final_diagnosis": 774,
+    "judge": 1077,
+    "total": 3273
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "CT angiography of the chest shows extensive pulmonary embolism in both lungs.",
+          "She is given a drug that inhibits both thrombin and factor Xa."
+        ],
+        "hypothesis_snippets": [
+          "- **Supporting Evidence:** Sudden onset of severe dyspnea in a patient of this age may suggest PE, especially if there's a history of recent immobility (e.g., long flight, surgery) or risk factors such as oral contraceptive use or a history of deep vein thrombosis.",
+          "**Aortic Dissection**"
+        ],
+        "test_chooser_snippets": [
+          "**CT Pulmonary Angiography (CTPA)**",
+          "- **Rationale:** Given the high probability (40%) of pulmonary embolism (PE), CTPA is the gold standard for diagnosing this condition."
+        ],
+        "final_diagnosis_snippets": [
+          "- Unresponsiveness suggests a significant compromise in respiratory and/or cardiovascular function.",
+          "- **CT Angiography of the Chest:** Revealed extensive pulmonary embolism in both lungs, confirming the diagnosis of acute pulmonary embolism."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Chest imaging (CT pulmonary angiography for PE or chest X-ray for aortic dissection)"
+        ],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 35-year-old woman presents with sudden onset of severe dyspnea and subsequent unresponsiveness.",
+    "full_case_details": "A 35-year-old woman is brought to the emergency department 30 minutes after the onset of severe dyspnea. On arrival, she is unresponsive. Her pulse is 160/min, respirations are 32/min, and blood pressure is 60/30 mm Hg. CT angiography of the chest shows extensive pulmonary embolism in both lungs. She is given a drug that inhibits both thrombin and factor Xa.",
+    "ground_truth": "Unfractionated heparin"
+  }
+}

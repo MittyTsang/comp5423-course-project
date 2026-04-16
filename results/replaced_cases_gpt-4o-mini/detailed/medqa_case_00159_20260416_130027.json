@@ -1,0 +1,72 @@
+{
+  "case_id": "medqa_case_00159",
+  "timestamp": "2026-04-16T13:00:05.040222",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00159.json",
+  "ground_truth": "Intravenous hydration with normal saline",
+  "hypothesis_result": "### Differential Diagnoses\n\n1. **Acute Arterial Occlusion (e.g., Embolism or Thrombosis)**\n   - **Probability Estimate:** 60%\n   - **Supporting Evidence:** Sudden-onset severe pain indicates potential acute ischemia; the patient's history of intermittent claudication suggests underlying vascular insufficiency, increasing the likelihood of a thrombotic event.\n\n2. **Deep Vein Thrombosis (DVT)**\n   - **Probability Estimate:** 25%\n   - **Supporting Evidence:** The presentation of unilateral leg pain and a history of intermittent claudication may suggest venous occlusion, especially if accompanied by swelling, warmth, or erythema.\n\n3. **Muscle Tear or Strain**\n   - **Probability Estimate:** 15%\n   - **Supporting Evidence:** Acute onset of leg pain could be associated with muscle injury, although the patient's claudication suggests a more vascular issue; thus, it is less likely but still considered.\n\n### Key Information Needed for Further Evaluation\n- **Physical Examination Findings:** Assess for pulses, any neurological deficits, signs of compartment syndrome, swelling, or Homan's sign.\n- **Imaging Studies:** Doppler ultrasound of the leg to assess for DVT; CT angiography or MR angiography to evaluate for arterial occlusion.\n- **Laboratory Tests:** D-dimer level to rule out DVT, complete blood count, and coagulation profile to assess for any underlying clotting disorders.\n- **History of Recent Trauma or Surgery:** To rule out potential causes of acute pain and vascular issues.",
+  "test_chooser_result": "Given the case of a 54-year-old male with sudden-onset severe right leg pain, an established history of intermittent claudication, and the differential diagnoses you've provided, I recommend the following diagnostic tests:\n\n### Recommended Diagnostic Tests\n\n1. **Doppler Ultrasound of the Leg (Priority #1)**\n   - **Rationale:** This non-invasive test is crucial for assessing the presence of a Deep Vein Thrombosis (DVT) and can help evaluate venous occlusion. Given the significant probability (25%) of DVT in the differential diagnosis and its implications for management, this test is both valuable and cost-effective. Additionally, it can be done quickly and has no radiation exposure.\n  \n2. **CT Angiography (Priority #2)**\n   - **Rationale:** This imaging modality is essential for evaluating potential acute arterial occlusion (e.g., embolism or thrombosis), which has a higher probability (60%). It provides detailed images of the blood vessels and can quickly identify occlusion, allowing for timely intervention. While CT angiography may involve higher costs and radiation exposure compared to Doppler ultrasound, the urgency of diagnosing conditions that can lead to limb loss makes it a critical next step.\n  \n3. **D-dimer Level (Priority #3)**\n   - **Rationale:** Measuring D-dimer levels is useful in the assessment of suspected DVT, particularly when considering the risk factors. Although a negative D-dimer result does not definitively rule out clotting disorders, it is cost-effective and helps guide the need for further imaging studies. In the context of this patient, it is a practical adjunct to assess the likelihood of thromboembolic events.\n\n### Summary of Priority Ranking\n1. **Doppler Ultrasound of the Leg** - Fast, non-invasive, and critical for ruling out DVT.\n2. **CT Angiography** - Essential for assessing acute arterial occlusion; more urgent due to higher probability.\n3. **D-dimer Level** - Cost-effective lab test to evaluate the presence of clotting; assists in decision-making regarding imaging.\n\nBy focusing on the tests with the highest yield regarding patient management, we can efficiently rule out or confirm the most pressing concerns, especially since time is of the essence in acute vascular conditions.",
+  "final_diagnosis": "### 1. Final Diagnosis\nAcute limb ischemia due to an embolic or thrombotic event.\n\n### 2. Diagnostic Basis\n- **History**: The patient has presented with sudden-onset severe right leg pain that started 3 hours prior and has a history of intermittent claudication for the past 4 months. His risk factors include type 2 diabetes mellitus, hypercholesterolemia, hypertension, and a significant smoking history.\n  \n- **Physical Exam**: The right popliteal and pedal pulses are absent, indicating a decrease or loss of blood flow to the right leg. Bilateral femoral pulses are palpable, which helps to localize the problem to distal arterial flow.\n\n- **Investigations**: \n  - The initial laboratory tests showed elevated creatinine (1.5 mg/dL) and hyperglycemia (166 mg/dL) which may suggest some level of greater vascular compromise. \n  - The CT scan of the lower leg showed no acute structural abnormalities but is primarily non-diagnostic for vascular occlusion. The primary findings around the absence of pedal pulses and history align with acute limb ischemia.\n\n### 3. Disease Staging/Severity\nThis condition can be classified using the Rutherford classification. Given the acute onset of severe pain, absent pulses, and the patient's claudication history, he likely falls into Rutherford category IIb (acute limb ischemia with severe pain and absent pulses, but not yet irreversible tissue damage). Given the timing of 3 hours from symptom onset, it is critical to address this quickly to prevent further progression.\n\n### 4. Treatment Recommendations\n1. **Immediate Surgical Intervention**: Consider vascular surgery for either thrombectomy or angioplasty depending on the findings during exploration.\n2. **Anticoagulation Therapy**: Initiate intravenous heparin to prevent further thrombus formation.\n3. **Pain Management**: Administer pain medication as needed.\n4. **Postoperative Care**: Monitor for complications which may include reocclusion, compartment syndrome, or need for further intervention.\n\n### 5. Prognosis Assessment\nThe prognosis is time-sensitive in cases of acute limb ischemia. If treated promptly, there is a reasonable chance to salvage the limb and restore function. However, delays in intervention can lead to irreversible tissue damage, which may result in limb loss and complications such as necrosis. Factors such as the patient's underlying conditions (diabetes and vascular health) and adherence to risk factor modification post-recovery will significantly influence long-term outcomes. The patient will need extensive lifestyle modifications, including smoking cessation and better management of diabetes and cholesterol levels, to improve vascular health going forward.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-generated diagnosis of \"Acute limb ischemia due to an embolic or thrombotic event\" is indeed a plausible diagnosis given the patient's presentation of sudden-onset severe leg pain, absent peripheral pulses, and relevant medical history. However, the grounds for the recommended treatment, which includes intravenous hydration with normal saline, appears to be absent in this context since the primary management of acute limb ischemia would typically involve urgent revascularization strategies rather than merely hydration. Thus, the proposal does not correlate with the ground truth diagnosis of intravenous hydration.\n\n3. **Strengths of AI diagnosis**:\n   - The AI accurately identifies the urgency and severity of the patient's condition based on the clinical presentation.\n   - There is a thorough consideration of risk factors and history.\n   - The classification of the condition (Rutherford classification) is properly addressed, indicating an understanding of disease severity.\n\n4. **Weaknesses (if any)**:\n   - The diagnosis does not align with the ground truth treatment recommendation of intravenous hydration with normal saline, which may have been considered if the patient had additional signs of dehydration or renal impairment independent of the acute limb ischemia.\n   - Failure to emphasize other critical interventions that should accompany the diagnosis, such as immediate revascularization and anticoagulation therapy, could mislead management.\n   - The AI-generated response may sway the clinician's focus away from urgent surgical intervention, leading to delays in treatment that could ultimately jeopardize limb viability. \n\nOverall, while the diagnosis itself is relevant and addresses an important medical emergency, it diverges significantly from the provided treatment plan of intravenous hydration, which suggests a lack of alignment in terms of urgency and approach.",
+  "token_usage": {
+    "hypothesis": 431,
+    "test_chooser": 892,
+    "final_diagnosis": 923,
+    "judge": 1012,
+    "total": 3258
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a CT scan of the lower leg.",
+          "The scan shows a cross-sectional view of the leg, with the bones and soft tissues clearly visible.",
+          "The bones appear to be intact, with no obvious fractures or abnormalities."
+        ],
+        "hypothesis_snippets": [
+          "- **Imaging Studies:** Doppler ultrasound of the leg to assess for DVT; CT angiography or MR angiography to evaluate for arterial occlusion."
+        ],
+        "test_chooser_snippets": [
+          "Given the significant probability (25%) of DVT in the differential diagnosis and its implications for management, this test is both valuable and cost-effective.",
+          "**CT Angiography (Priority #2)**"
+        ],
+        "final_diagnosis_snippets": [
+          "His risk factors include type 2 diabetes mellitus, hypercholesterolemia, hypertension, and a significant smoking history.",
+          "- The CT scan of the lower leg showed no acute structural abnormalities but is primarily non-diagnostic for vascular occlusion."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 54-year-old male presents with sudden-onset severe right leg pain for 3 hours and a 4-month history of intermittent claudication.",
+    "full_case_details": "A 54-year-old man comes to the emergency department because of severe pain in his right leg that began suddenly 3 hours ago. He has had repeated cramping in his right calf while walking for the past 4 months, but it has never been this severe. He has type 2 diabetes mellitus, hypercholesterolemia, and hypertension. Current medications include insulin, enalapril, aspirin, and simvastatin. He has smoked one pack of cigarettes daily for 33 years. He does not drink alcohol. His pulse is 103/min and blood pressure is 136/84 mm Hg. Femoral pulses are palpable bilaterally. The popliteal and pedal pulses are absent on the right. Laboratory studies show: Hemoglobin 16.1 g/dL; Serum Urea nitrogen 14 mg/dL, Glucose 166 mg/dL, Creatinine 1.5 mg/dL. The image is a CT scan of the lower leg. The scan shows a cross-sectional view of the leg, with the bones and soft tissues clearly visible. The bones appear to be intact, with no obvious fractures or abnormalities. The soft tissues also appear normal, without any signs of swelling, inflammation, or other pathological changes. The overall appearance of the leg structures is consistent with a healthy, normal lower leg anatomy..",
+    "ground_truth": "Intravenous hydration with normal saline"
+  }
+}

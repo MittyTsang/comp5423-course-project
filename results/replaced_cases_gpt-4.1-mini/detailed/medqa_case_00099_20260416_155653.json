@@ -1,0 +1,81 @@
+{
+  "case_id": "medqa_case_00099",
+  "timestamp": "2026-04-16T15:56:11.596514",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00099.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Inpatient admission for treatment with ceftriaxone and azithromycin",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   1. **Community-Acquired Pneumonia (CAP)**\n      - Probability: 70%\n      - Supporting Evidence: Acute onset of fever, productive cough with purulent sputum, pleuritic chest pain, dyspnea, and chills are classic signs; age and symptom duration also compatible.\n\n   2. **Acute Exacerbation of Chronic Bronchitis**\n      - Probability: 15%\n      - Supporting Evidence: Similar respiratory symptoms with sputum production; could be in elderly patients with underlying chronic lung disease, although chest pain is less typical.\n\n   3. **Pulmonary Embolism with Infarction**\n      - Probability: 10%\n      - Supporting Evidence: Sudden chest pain and dyspnea with fever can be seen; less typical sputum production but can be present if infarction causes secondary infection.\n\n2. Key Information Needed for Further Evaluation:\n   - Past medical history including COPD, asthma, or heart disease\n   - Smoking history\n   - Vital signs and oxygen saturation\n   - Physical exam focusing on lung auscultation and signs of consolidation or effusion\n   - Chest imaging (e.g., chest X-ray)\n   - Laboratory studies: CBC with differential, sputum Gram stain and culture\n   - Assessment for risk factors for thromboembolism (e.g., immobility, recent surgery)\n   - Blood cultures if sepsis suspected",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnoses, here are the recommended diagnostic tests:\n\n1. **Chest X-ray (CXR)**\n   - **Rationale:** Essential to establish or exclude pneumonia by identifying lung consolidation, infiltrates, or pleural effusion. Helps differentiate CAP from other causes such as pulmonary embolism (may show infarct or pleural-based wedge-shaped opacity) and can also identify other pathology like congestive heart failure or chronic lung changes.\n   - **Priority:** 1 (highest priority)\n\n2. **Complete Blood Count (CBC) with differential**\n   - **Rationale:** To assess leukocytosis and neutrophilia supporting bacterial infection. Also helpful to detect anemia or thrombocytopenia which may influence management.\n   - **Priority:** 2\n\n3. **Sputum Gram stain and culture**\n   - **Rationale:** Identifies likely bacterial pathogens causing pneumonia or bronchitis, enabling targeted antibiotic therapy. Particularly valuable if patient is ill and empiric coverage needs to be tailored.\n   - **Priority:** 3\n\n**Additional Considerations (if warranted after initial tests):**  \n- Blood cultures if suspicion for sepsis or bacteremia is high.  \n- D-dimer or CT pulmonary angiography if pulmonary embolism remains a concern after initial evaluation.\n\n**Summary Priority Ranking:**  \n1. Chest X-ray  \n2. CBC with differential  \n3. Sputum Gram stain and culture\n\nThese tests are cost-effective, readily available, and provide critical information to confirm diagnosis, guide treatment, and exclude serious alternative diagnoses.",
+  "final_diagnosis": "1. **Final Diagnosis:**\nCommunity-acquired pneumonia (CAP), right upper lobe, likely bacterial etiology.\n\n2. **Diagnostic Basis:**\n\n- **History:**  \n  - Acute onset (2 days) of fever, chest pain, productive cough with greenish-yellow sputum, malaise, chills, and dyspnea.  \n  - Presence of risk factors: age >65, smoking history, type 2 diabetes (immunocompromised host factors).  \n\n- **Physical Examination:**  \n  - Fever (39.0°C), tachycardia (pulse 110/min), tachypnea (33/min), and signs of respiratory distress.  \n  - Auscultation revealing crackles localized to the right upper lobe, consistent with lung parenchymal involvement.  \n\n- **Laboratory Investigations:**  \n  - Leukocytosis (12,300/mm³), indicating infection.  \n  - Elevated erythrocyte sedimentation rate (60 mm/h), supporting inflammatory/infectious process.  \n  - Urea nitrogen within normal limits, no signs of severe renal dysfunction.  \n\n- **Imaging:**  \n  - Chest X-ray showing localized opacity consistent with consolidation in the right upper lobe. No pleural effusion or pneumothorax detected.  \n\nThese findings are classic for bacterial pneumonia, likely community-acquired given presentation and absence of hospitalization or risk factors for nosocomial infection.\n\n3. **Disease Staging/Severity:**\n\nUsing the Pneumonia Severity Index (PSI) or CURB-65, we assess severity:\n\n- Age: 67 years (+1 point)  \n- Confusion: absent (0)  \n- Urea nitrogen: 15 mg/dL (within normal, no points)  \n- Respiratory rate: 33/min (>30, +1 point)  \n- Blood pressure: 143/88 mm Hg (not hypotensive, 0 points)  \n- Pulse: elevated but not part of CURB-65\n\nTotal CURB-65 score = 2 points (age and respiratory rate). This indicates **moderate severity** pneumonia, warranting hospitalization.\n\n4. **Treatment Recommendations:**\n\n- **Antibiotic therapy:**  \n  - Empiric treatment targeting common typical and atypical CAP pathogens. Example:  \n    - **For hospitalized patients (non-ICU):**  \n      - Option 1: Respiratory fluoroquinolone (e.g., levofloxacin 750 mg daily)  \n      - Option 2: Beta-lactam (e.g., ceftriaxone 1-2 g IV daily) plus a macrolide (e.g., azithromycin 500 mg IV/PO daily)  \n  - Consider coverage for Streptococcus pneumoniae, Haemophilus influenzae, atypicals (Mycoplasma, Chlamydophila).  \n- **Supportive care:**  \n  - Oxygen supplementation to maintain saturation > 92%.  \n  - Antipyretics and hydration.  \n  - Monitor blood glucose closely due to diabetes and risk of hyperglycemia.  \n- **Smoking cessation counseling.**\n\n- **Hospital admission:** Based on severity and comorbidities.\n\n5. **Prognosis Assessment:**\n\n- With timely and appropriate therapy, prognosis is generally favorable.  \n- Complications such as respiratory failure, sepsis, or abscess formation are possible but less likely with prompt treatment.  \n- Underlying diabetes and smoking history increase risks of complications and recurrence; therefore, close follow-up is advised.  \n- Mortality risk is low to moderate in this patient category if treated appropriately.\n\n---\n\n**Summary:** This 67-year-old woman has moderate severity community-acquired bacterial pneumonia localized to the right upper lobe, likely common bacterial etiology. Hospitalization with empiric intravenous antibiotics and supportive care is recommended. Prognosis is good with standard treatment, though her comorbid diabetes and smoking history suggest a need for vigilance.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis aligns well with the ground truth inpatient admission diagnosis for ceftriaxone and azithromycin treatment. It accurately identifies the condition as community-acquired pneumonia with a bacterial etiology localized to the right upper lobe, consistent with the clinical presentation and imaging findings. The diagnostic rationale is well-supported by history, physical examination, lab, and imaging data. The severity assessment using CURB-65 score is appropriate, and the treatment recommendations correspond precisely with standard guidelines for non-ICU hospitalized CAP patients, including the use of ceftriaxone plus azithromycin. The prognosis and need for hospitalization are also correctly addressed.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive and systematic approach to diagnosis.  \n- Appropriate use and interpretation of clinical data and severity scoring systems.  \n- Evidence-based antibiotic recommendations consistent with current standards for moderate severity CAP.  \n- Clear explanation of rationale for inpatient management.  \n- Consideration of patient comorbidities and their impact on prognosis and follow-up.\n\n4. Weaknesses:  \n- No significant weaknesses noted. The AI diagnosis is precise and clinically sound, matching the ground truth.",
+  "token_usage": {
+    "hypothesis": 412,
+    "test_chooser": 725,
+    "final_diagnosis": 1211,
+    "judge": 1184,
+    "total": 3532
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "There is an area of increased opacity in the right upper lobe, which could be indicative of consolidation or infection."
+        ],
+        "hypothesis_snippets": [
+          "- Supporting Evidence: Acute onset of fever, productive cough with purulent sputum, pleuritic chest pain, dyspnea, and chills are classic signs; age and symptom duration also compatible.",
+          "- Supporting Evidence: Similar respiratory symptoms with sputum production; could be in elderly patients with underlying chronic lung disease, although chest pain is less typical."
+        ],
+        "test_chooser_snippets": [
+          "Helps differentiate CAP from other causes such as pulmonary embolism (may show infarct or pleural-based wedge-shaped opacity) and can also identify other pathology like congestive heart failure or chronic lung changes.",
+          "- **Rationale:** To assess leukocytosis and neutrophilia supporting bacterial infection."
+        ],
+        "final_diagnosis_snippets": [
+          "**Final Diagnosis:**\nCommunity-acquired pneumonia (CAP), right upper lobe, likely bacterial etiology.",
+          "- Acute onset (2 days) of fever, chest pain, productive cough with greenish-yellow sputum, malaise, chills, and dyspnea."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- Chest imaging (e.g., chest X-ray)"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray (CXR)**",
+          "Chest X-ray  \n2."
+        ],
+        "final_diagnosis_snippets": [
+          "- Chest X-ray showing localized opacity consistent with consolidation in the right upper lobe."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 67-year-old woman presents with a 2-day history of fever, chest pain, cough with greenish-yellow sputum, malaise, chills, and dyspnea.",
+    "full_case_details": "A 67-year-old woman is brought to the emergency department for evaluation of fever, chest pain, and a cough that has produced a moderate amount of greenish-yellow sputum for the past 2 days. During this period, she has had severe malaise, chills, and difficulty breathing. Her past medical history is significant for hypertension, hypercholesterolemia, and type 2 diabetes, for which she takes lisinopril, atorvastatin, and metformin. She has smoked one pack of cigarettes daily for 20 years. Her vital signs show her temperature is 39.0°C (102.2°F), pulse is 110/min, respirations are 33/min, and blood pressure is 143/88 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 94%. Crackles are heard on auscultation of the right upper lobe. Laboratory studies show a leukocyte count of 12,300/mm3, an erythrocyte sedimentation rate of 60 mm/h, and urea nitrogen of 15 mg/dL. The image is a chest X-ray. There is an area of increased opacity in the right upper lobe, which could be indicative of consolidation or infection. The left lung appears clear. The heart size and shape are normal. No pleural effusion or pneumothorax is observed.",
+    "ground_truth": "Inpatient admission for treatment with ceftriaxone and azithromycin"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "medqa_case_00292",
+  "timestamp": "2026-04-16T16:01:18.668438",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00292.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "血液透析",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n1) Congestive Heart Failure (CHF)  \n- Probability: 40%  \n- Supporting evidence: 呼吸困難及全身倦怠常見於CHF，患者有高血壓史為主要危險因子。食慾不振及失眠亦可因心功能不全引起。\n\n2) 躁鬱症或重度抑鬱症 (Mood Disorder, Major Depression)  \n- Probability: 25%  \n- Supporting evidence: 全身倦怠、失眠及食慾不振為典型抑鬱症狀；慢性疾病史如糖尿病、高血壓增加精神疾病風險。\n\n3) 慢性阻塞性肺疾病急性加重 (COPD exacerbation)  \n- Probability: 20%  \n- Supporting evidence: 呼吸困難為主訴，倦怠可能因缺氧或呼吸肌疲勞；需排除肺部感染。糖尿病與心肺疾病常共存。\n\n2. 關鍵需補充資料：  \n- 生命徵象（血壓、心率、呼吸速率、氧飽和度）  \n- 身體檢查結果（心肺聽診、周邊水腫）  \n- 胸部X光及心臟超音波結果  \n- 實驗室數據（心肌酵素、BNP、血氧、血糖、腎功能）  \n- 精神狀態評估  \n- 病史細節：發病時間、症狀進展、過去肺部疾病史、用藥情況",
+  "test_chooser_result": "依據該患者的臨床狀況（57歲男性，有高血壓及糖尿病，主訴全身倦怠、失眠、食慾不振及呼吸困難），且根據初步鑑別診斷（CHF、躁鬱症或重度抑鬱症、COPD急性加重），建議以下檢查：\n\n---\n\n### 1. BNP（B型利鈉肽）與心臟超音波（echocardiography）\n\n**理由：**  \n- BNP為心衰竭診斷敏感指標，高值暗示心臟壓力增加。  \n- 心臟超音波可直接評估心臟收縮及舒張功能、心室大小及瓣膜狀況，有助確定是否存在CHF及其嚴重程度。  \n- 此組合能有效區分心衰與肺部問題所致呼吸困難。\n\n---\n\n### 2. 胸部X光檢查（CXR）\n\n**理由：**  \n- 簡單快速，可評估肺部是否有感染、肺氣腫、肺水腫或心影增大等。  \n- 有助排除或支持COPD急性加重及心衰合併肺部水腫的可能。\n\n---\n\n### 3. 精神狀態評估（如臨床訪談或標準化量表：PHQ-9、HAMD）\n\n**理由：**  \n- 全身倦怠、失眠及食慾不振同時也符精神疾病表現。  \n- 精神評估能輔助診斷躁鬱症或重度抑鬱症，避免誤判為純器質性疾病。  \n- 便宜、無侵入性，且有臨床指導意義。\n\n---\n\n### 優先順位建議\n\n1. **BNP + 心臟超音波**（首要檢查，確認或排除心衰）  \n2. **胸部X光**（快速篩查肺部問題及心臟大小）  \n3. **精神狀態評估**（評估精神疾病可能）\n\n---\n\n### 小結\n\n| 檢查項目       | 主要目的                        | 優點                         | 優先順序 |\n|----------------|-------------------------------|------------------------------|----------|\n| BNP + 心臟超音波 | 診斷及評估心衰                | 精確、具指標意義             | 1        |\n| 胸部X光         | 排除肺部感染、水腫或COPD嚴重性 | 快速、成本低                 | 2        |\n| 精神狀態評估    | 評估抑鬱或躁鬱症               | 無創、低成本                 | 3        |\n\n如果檢查結果指向心衰或COPD急性加重，後續可依情況追加血氣分析及心肌酵素等深入檢查。",
+  "final_diagnosis": "1. 最終診斷：\n   - 慢性腎臟病末期（End-Stage Renal Disease, ESRD），高度懷疑為糖尿病腎病變導致\n   - 伴隨貧血（腎性貧血）、營養不良狀態（低白蛋白血症）、尿蛋白大量流失\n\n2. 診斷依據：\n   - 病史：患者有高血壓及糖尿病多年病史，糖尿病已使用胰島素治療，且過去半年血清 creatinine 逐月上升，顯示腎功能惡化。\n   - 臨床表現：全身倦怠、失眠、食慾不振、呼吸困難，皆為末期腎衰竭常見症狀（尿毒症表現）。\n   - 實驗室數據：\n     * Creatinine 9.6 mg/dL，BUN 106 mg/dL：明顯尿毒症，腎功能極差。\n     * Hb 9.2 g/dL：腎性貧血。\n     * Albumin 2 g/dL：低白蛋白血症，可能反映營養差或慢性疾病狀態。\n     * 尿蛋白 923 mg/dL：大量蛋白尿，支持腎臟病變。\n   - 影像學：胸部X光正常，排出肺部感染或心臟擴大等其他併發症。\n\n3. 疾病分期/嚴重度：\n   - 根據KDIGO慢性腎臟病分期，患者GFR約明顯低於15 mL/min/1.73m²，已屬於末期慢性腎臟病（Stage 5，ESRD）。\n\n4. 治療建議：\n   - 急性期：\n     * 立即啟動腎臟替代療法（血液透析或腹膜透析）。\n     * 糖尿病及高血壓血糖控制，調整藥物以避免腎毒性。\n     * 貧血處理，考慮紅血球生成素（ESA）及適當鐵劑補充。\n     * 處理低白蛋白及營養支持，評估營養狀況加強飲食或營養補充。\n   - 長期管理：\n     * 繼續透析治療或評估腎臟移植可能性。\n     * 控制心血管風險因素。\n     * 健康教育與定期追蹤，監測電解質、體液狀態。\n\n5. 預後評估：\n   - 以末期腎臟病患者而言，若無接受腎臟替代療法（如透析或移植），預後不佳，生命週期縮短。\n   - 穿越適當治療後，生活質量可改善，但仍存心血管疾病及感染風險。\n   - 合併多重慢性病史（糖尿病、高血壓）增加治療複雜度與死亡率。\n\n總結：此患者已經進入末期腎臟病，須立即開始透析治療並進行相關合併症管理，以改善症狀並延長生命。",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:  \nThe AI-generated diagnosis accurately identifies the patient as having end-stage renal disease (ESRD) likely caused by diabetic nephropathy, which aligns with the ground truth diagnosis of “血液透析” (hemodialysis). The AI incorporates comprehensive clinical data, including history, lab results, and symptomatology, to justify the diagnosis. It correctly assesses the CKD stage, notes complications such as anemia and hypoalbuminemia, and recommends appropriate immediate initiation of renal replacement therapy (dialysis). The prognosis and long-term management considerations are consistent with accepted clinical guidelines. Overall, the diagnosis is thorough, precise, and well supported.\n\n3. Strengths of AI diagnosis:  \n- Comprehensive integration of clinical data supporting the diagnosis  \n- Clear staging and pathophysiological explanation consistent with ESRD due to diabetic nephropathy  \n- Detailed treatment recommendations including dialysis initiation and management of comorbidities  \n- Proper interpretation of laboratory values and clinical presentations  \n- Inclusion of prognostic information and emphasis on multidisciplinary care\n\n4. Weaknesses (if any):  \n- None significant. The AI diagnosis uses a slightly more detailed clinical narrative than the ground truth label (“血液透析”) alone, but this adds clarity rather than detracts. The diagnosis perfectly matches the context and requirement.",
+  "token_usage": {
+    "hypothesis": 491,
+    "test_chooser": 1175,
+    "final_diagnosis": 1137,
+    "judge": 1161,
+    "total": 3964
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The bony structures, including the ribs and spine, show no fractures or abnormalities."
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": false,
+      "mentioned_in_test_chooser": false,
+      "mentioned_in_final_diagnosis": false,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": false,
+      "evidence": {
+        "case_snippets": [
+          "57歲男性，因全身倦怠、失眠、食慾不振及呼吸困難住院，有高血壓及糖尿病史。\n一位 57 歲男性病患因為全身倦怠、失眠、食慾不振以及呼吸困難而住院，他患有高血壓、糖尿病多年，正接受胰島素治療。過去半年每個月檢查的 creatinine 數值依序為 5.2 mg/dL，6.7 mg/dL，6.4 mg/dL， 7.0 mg/dL，7.2 mg/dL。住院檢查的結果為 Hb 9.2 g/dL，BUN 106 mg/dL，creatinine 9.6 mg/dL，albumin 2 g/dL，spot urine protein 923 mg/dL，The image is a chest X-ray.",
+          "Overall, the radiograph appears normal without any evident pathological findings.。"
+        ],
+        "hypothesis_snippets": [],
+        "test_chooser_snippets": [],
+        "final_diagnosis_snippets": []
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": false,
+      "both_used": false
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "57歲男性，因全身倦怠、失眠、食慾不振及呼吸困難住院，有高血壓及糖尿病史。",
+    "full_case_details": "一位 57 歲男性病患因為全身倦怠、失眠、食慾不振以及呼吸困難而住院，他患有高血壓、糖尿病多年，正接受胰島素治療。過去半年每個月檢查的 creatinine 數值依序為 5.2 mg/dL，6.7 mg/dL，6.4 mg/dL， 7.0 mg/dL，7.2 mg/dL。住院檢查的結果為 Hb 9.2 g/dL，BUN 106 mg/dL，creatinine 9.6 mg/dL，albumin 2 g/dL，spot urine protein 923 mg/dL，The image is a chest X-ray. The lungs are clear, with no visible signs of consolidation or masses. The heart size and shape appear normal. The diaphragm is well-defined, and the costophrenic angles are sharp, indicating no pleural effusion. The bony structures, including the ribs and spine, show no fractures or abnormalities. Overall, the radiograph appears normal without any evident pathological findings.。",
+    "ground_truth": "血液透析"
+  }
+}

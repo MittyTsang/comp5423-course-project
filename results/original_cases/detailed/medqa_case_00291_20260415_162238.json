@@ -1,0 +1,76 @@
+{
+  "case_id": "medqa_case_00291",
+  "timestamp": "2026-04-15T16:22:18.601614",
+  "source_case_file": "cases\\original_cases\\medqa_case_00291.json",
+  "ground_truth": "多發性骨髓瘤",
+  "hypothesis_result": "**Top 3 Differential Diagnoses:**\n\n1. **Osteoporotic Vertebral Fracture**\n   - **Probability Estimate:** 40%\n   - **Supporting Evidence:** The patient is a 67-year-old female, which puts her at higher risk for osteoporosis and vertebral fractures. The persistent back pain with no history of trauma is suggestive.\n\n2. **Spinal Stenosis**\n   - **Probability Estimate:** 30%\n   - **Supporting Evidence:** Spinal stenosis commonly presents in older adults with back pain, particularly in the lumbar region. Symptoms may be exacerbated by prolonged standing or walking, although not specified here.\n\n3. **Malignancy (e.g., Metastatic Disease)**\n   - **Probability Estimate:** 20%\n   - **Supporting Evidence:** Although the patient reports no significant past medical history, persistent back pain in an older adult raises concern for malignancy, especially if there are any subtle weight changes or constitutional symptoms not fully disclosed.\n\n**Key Information Needed for Further Evaluation:**\n- Detailed history of pain characteristics (location, radiation, alleviating/aggravating factors).\n- Neurological examination to assess for any signs of nerve compression or deficits.\n- Imaging studies (X-ray, MRI) to evaluate for fractures, stenosis, or tumors.\n- Laboratory tests (CBC, calcium levels, alkaline phosphatase) to assess for signs of malignancy or metabolic bone disease.",
+  "test_chooser_result": "Based on the clinical information provided and the differential diagnoses, here are the recommended diagnostic tests:\n\n### Recommended Diagnostic Tests:\n\n1. **X-ray of the Spine**\n   - **Rationale:** X-rays are a cost-effective and readily available imaging modality that can quickly identify osteoporotic fractures, alignment issues, or other structural abnormalities in the vertebrae. Given the high probability of an osteoporotic vertebral fracture in this patient, this test should be prioritized to confirm or rule out this diagnosis.\n   - **Priority Ranking:** 1\n\n2. **MRI of the Spine**\n   - **Rationale:** If the X-ray findings are inconclusive or if there are neurological deficits, an MRI of the spine is essential to evaluate for spinal stenosis, soft tissue abnormalities, or malignancy. MRI provides detailed images of soft tissues and can help identify nerve compression or any lesions indicative of metastatic disease.\n   - **Priority Ranking:** 2\n\n3. **Complete Blood Count (CBC) and Serum Calcium Levels**\n   - **Rationale:** A CBC can help identify any signs of infection or anemia, while serum calcium levels can provide insight into potential metabolic bone disease or malignancy. Low calcium or abnormalities in CBC could correlate with underlying malignancy or bone metabolism issues. This blood work is not as definitive as imaging but can provide supporting evidence for further investigation.\n   - **Priority Ranking:** 3\n\n### Summary of Test Priority:\n1. **X-ray of the Spine** - First line to evaluate for osteoporotic fractures.\n2. **MRI of the Spine** - Second line if neurological deficits are present or X-ray is inconclusive.\n3. **CBC and Serum Calcium Levels** - Basic laboratory tests to assess for anemia, infection, or metabolic issues.\n\nThese tests are prioritized based on their ability to provide critical information for diagnosis while considering cost-effectiveness and the patient's clinical scenario.",
+  "final_diagnosis": "### 1. Final Diagnosis:\nPrimary hyperparathyroidism (PHPT) secondary to hypercalcemia, likely due to a parathyroid adenoma or malignancy, leading to osteoporotic vertebral compression fractures.\n\n### 2. Diagnostic Basis:\n- **History**: The patient is a 67-year-old female with a one-month history of persistent back pain, which can be indicative of vertebral compression fractures. No significant past medical history, fever, or nutritional deficiencies were reported.\n- **Physical Exam**: Tenderness over the thoracic spine is likely, given the reported back pain and fractures.\n- **Investigations**:\n  - **Imaging**: X-rays confirmed compression fractures at T7, T10, and T11.\n  - **Laboratory Results**:\n    - **Albumin**: 2.5 gm/dL (low, indicating potential malnutrition or chronic disease)\n    - **Total Protein**: 10.1 gm/dL (elevated, suggesting possible monoclonal gammopathy or other plasma cell disorders)\n    - **Calcium**: 11.0 mg/dL (elevated, indicating hypercalcemia)\n  - The combination of elevated calcium, low albumin, and high total protein suggests a possible underlying malignancy or metabolic disorder, often seen in primary hyperparathyroidism.\n\n### 3. Disease Staging/Severity:\n- **Severity**: The presence of multiple vertebral compression fractures indicates significant osteoporosis, increasing the risk of further skeletal complications.\n- **Staging**: While specific staging for hyperparathyroidism is not standard, the presence of hypercalcemia and symptomatic vertebral fractures suggests a more advanced disease state that requires intervention.\n\n### 4. Treatment Recommendations:\n- **Surgical Intervention**: Referral to endocrinology for further evaluation and potential parathyroidectomy if a parathyroid adenoma is suspected.\n- **Medical Management**: \n  - Initiate hydration and consider bisphosphonates or calcitonin for hypercalcemia management.\n  - Vitamin D supplementation if deficient, and calcium monitoring.\n- **Pain Management**: Analgesics for back pain and possibly referral to physical therapy for rehabilitation.\n- **Follow-up**: Regular monitoring of calcium, albumin, and total protein levels, along with follow-up imaging to assess vertebral stability.\n\n### 5. Prognosis Assessment:\nThe prognosis largely depends on the underlying cause of hypercalcemia and the success of surgical intervention. If a parathyroid adenoma is confirmed and surgically removed, the prognosis is generally favorable, with potential resolution of symptoms and prevention of further fractures. However, if the hypercalcemia is due to malignancy or a more complex condition, the prognosis may be guarded and would require further evaluation and management. Overall, early intervention is crucial to improve outcomes and quality of life.",
+  "judge_evaluation": "1. **Score**: 2\n\n2. **Justification**: The AI-generated diagnosis of primary hyperparathyroidism (PHPT) secondary to hypercalcemia is not consistent with the ground truth diagnosis of multiple myeloma (多發性骨髓瘤). While the AI identifies elevated calcium levels and vertebral compression fractures, these findings can also be seen in multiple myeloma, which is characterized by the presence of monoclonal proteins and other related abnormalities. The diagnostic basis does not address the key features of multiple myeloma, such as the presence of a monoclonal protein spike, bone marrow infiltration, or renal impairment, which are crucial for the diagnosis. Thus, the AI's direction is wrong as it suggests a different underlying pathology.\n\n3. **Strengths of AI Diagnosis**:\n   - The AI correctly identifies the presence of hypercalcemia and vertebral compression fractures, which are relevant findings.\n   - It provides a structured approach to diagnosis, including history, physical examination, investigations, treatment recommendations, and prognosis assessment.\n\n4. **Weaknesses**:\n   - The AI fails to recognize the primary characteristics of multiple myeloma, such as the necessity for serum protein electrophoresis to identify monoclonal gammopathy.\n   - It does not consider other relevant laboratory findings, such as renal function tests, which are important in the context of multiple myeloma.\n   - The treatment recommendations focus on hyperparathyroidism rather than addressing the specific treatment protocols for multiple myeloma, which may include chemotherapy, immunotherapy, or targeted therapies.\n   - The prognosis assessment is based on the assumption of a parathyroid adenoma, neglecting the complexities and potential severity of multiple myeloma.",
+  "token_usage": {
+    "hypothesis": 398,
+    "test_chooser": 774,
+    "final_diagnosis": 810,
+    "judge": 1061,
+    "total": 3043
+  },
+  "accuracy_score": 2,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "**Osteoporotic Vertebral Fracture**",
+          "- **Supporting Evidence:** The patient is a 67-year-old female, which puts her at higher risk for osteoporosis and vertebral fractures."
+        ],
+        "test_chooser_snippets": [
+          "- **Rationale:** X-rays are a cost-effective and readily available imaging modality that can quickly identify osteoporotic fractures, alignment issues, or other structural abnormalities in the vertebrae.",
+          "Given the high probability of an osteoporotic vertebral fracture in this patient, this test should be prioritized to confirm or rule out this diagnosis."
+        ],
+        "final_diagnosis_snippets": [
+          "Final Diagnosis:\nPrimary hyperparathyroidism (PHPT) secondary to hypercalcemia, likely due to a parathyroid adenoma or malignancy, leading to osteoporotic vertebral compression fractures.",
+          "Diagnostic Basis:\n- **History**: The patient is a 67-year-old female with a one-month history of persistent back pain, which can be indicative of vertebral compression fractures."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": false,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": false,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [],
+        "hypothesis_snippets": [
+          "- Imaging studies (X-ray, MRI) to evaluate for fractures, stenosis, or tumors."
+        ],
+        "test_chooser_snippets": [
+          "**X-ray of the Spine**",
+          "- **Rationale:** X-rays are a cost-effective and readily available imaging modality that can quickly identify osteoporotic fractures, alignment issues, or other structural abnormalities in the vertebrae."
+        ],
+        "final_diagnosis_snippets": [
+          "- **Imaging**: X-rays confirmed compression fractures at T7, T10, and T11."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "67歲女性，主訴持續性背痛一個月，無特別病史、發燒或營養不良。",
+    "full_case_details": "一位67歲的女性，無特別病史、發燒或營養不良狀況。主訴一個月來有持續性背痛，第七、十、十一胸椎壓迫性骨折，椎莖（pedicle）及椎間盤完整。血液檢顯示 Albumin: 2.5 gm/dL ; Total protein: 10.1 gm/dL ; Ca（calcium）: 11.0 mg/dL。",
+    "ground_truth": "多發性骨髓瘤"
+  }
+}

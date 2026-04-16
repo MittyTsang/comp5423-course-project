@@ -1,0 +1,82 @@
+{
+  "case_id": "medqa_case_00245",
+  "timestamp": "2026-04-16T15:59:57.582639",
+  "source_case_file": "cases\\replaced_cases\\medqa_case_00245.json",
+  "model": "gpt-4.1-mini",
+  "ground_truth": "Adenocarcinoma of the lung",
+  "hypothesis_result": "1. Top 3 Differential Diagnoses:\n\n   a. **Lung Cancer (Primary bronchogenic carcinoma)**  \n      - Probability: 50%  \n      - Supporting evidence: Progressive cough over 1 year, significant weight loss (15 kg), hemoptysis—classic signs consistent with malignancy, especially in older adults.\n\n   b. **Pulmonary Tuberculosis (Active TB)**  \n      - Probability: 30%  \n      - Supporting evidence: Chronic cough, weight loss, hemoptysis; TB is common in elderly and can present with these constitutional and respiratory symptoms.\n\n   c. **Chronic Pulmonary Infection (e.g., Lung abscess, fungal infection)**  \n      - Probability: 15%  \n      - Supporting evidence: Chronic symptoms including cough and weight loss; hemoptysis could result from cavitary lesions or chronic infection.\n\n2. Key Information Needed for Further Evaluation:\n   - Smoking history and occupational/environmental exposures  \n   - Past medical history including prior TB exposure or immunosuppression  \n   - Detailed physical examination findings (e.g., lymphadenopathy, chest auscultation)  \n   - Imaging studies: Chest X-ray and CT scan of the chest  \n   - Sputum analysis: cytology, acid-fast bacilli staining, and culture  \n   - Laboratory tests: CBC, inflammatory markers, tumor markers if indicated  \n   - Possible bronchoscopy for direct visualization and biopsy",
+  "test_chooser_result": "Based on the clinical presentation and differential diagnosis, the priority is to distinguish between malignancy, tuberculosis, and chronic infection efficiently and cost-effectively.\n\n### Recommended Diagnostic Tests (Top 3)\n\n1. **Chest X-ray (CXR)**\n   - **Rationale:**  \n     Initial imaging to identify lung masses, cavitary lesions, or infiltrates typical of malignancy, TB, or chronic infection. It is inexpensive, widely available, rapid, and can guide further imaging or invasive procedures.\n   - **Priority:** 1 (First-line)\n\n2. **Sputum Analysis:**\n   - **a. Acid-fast bacilli (AFB) smear and culture**  \n     To detect active Mycobacterium tuberculosis infection, which supports the TB diagnosis.\n   - **b. Cytology**  \n     To detect malignant cells, especially squamous cell carcinoma or adenocarcinoma exfoliated into the sputum.\n   - **Rationale:**  \n     Non-invasive, relatively cost-effective tests that directly target specific differential diagnoses—TB and lung cancer.\n   - **Priority:** 2 (Immediately after imaging)\n\n3. **Chest CT Scan**\n   - **Rationale:**  \n     Provides detailed evaluation of lung parenchyma, mediastinum, and lymph nodes. Helps characterize lesions seen on CXR, assess tumor resectability if cancer, detect cavities suggestive of TB or abscess, and guide biopsy.\n   - **Priority:** 3 (After initial tests)\n\n---\n\n### Summary of Priority Ranking and Justification:\n| Rank | Test                        | Purpose                                     | Cost-effectiveness & Impact                     |\n|-------|-----------------------------|---------------------------------------------|------------------------------------------------|\n| 1     | Chest X-ray                 | Initial lung imaging; screening for lesions | Low cost; guides next steps                      |\n| 2     | Sputum AFB smear & cytology | Detect TB and malignant cells non-invasively | Moderate cost; can confirm diagnosis, avoiding delay |\n| 3     | Chest CT (contrast if appropriate) | Detailed lesion characterization          | Higher cost but highly informative; prioritizes biopsy planning |\n\n---\n\n**Additional notes:**  \nIf sputum studies and imaging are inconclusive, proceed to bronchoscopy with biopsy as next step, considering risks and cost.\n\nThis stepwise approach balances diagnostic yield, cost, and invasiveness appropriately according to the clinical context.",
+  "final_diagnosis": "1. Final Diagnosis:\nPrimary lung adenocarcinoma presenting as a solitary pulmonary nodule in a 69-year-old woman.\n\n2. Diagnostic Basis:\n- History: The patient has a 1-year history of progressive cough and fatigue, with a 4-month history of significant weight loss (15 kg) and recent hemoptysis, which are red flags suggestive of malignancy.\n- Physical Exam: Frailty and pallor indicate systemic illness and possible anemia; expiratory wheeze suggests airway irritation or localized obstruction.\n- Investigations: Chest X-ray shows a well-defined, 2 cm solitary pulmonary nodule in the right mid-lung zone without lymphadenopathy or other lung abnormalities. The nodule biopsy (histopathology) confirms adenocarcinoma of the lung.\n\n3. Disease Staging/Severity:\n- Initial imaging suggests a solitary nodule with no evident lymphadenopathy or metastasis on chest X-ray.\n- Further staging is needed including:\n  - Contrast-enhanced chest CT to assess local extent and mediastinal lymph nodes.\n  - PET-CT to evaluate metabolic activity and distant metastases.\n  - Brain MRI to rule out CNS metastasis.\n  - Pulmonary function tests to evaluate surgical candidacy.\n- If confined to the lung with no nodal involvement or metastasis, likely stage IA or IB non-small cell lung cancer (NSCLC).\n\n4. Treatment Recommendations:\n- For early-stage NSCLC (stage I), surgical resection (video-assisted thoracoscopic lobectomy or segmentectomy) is the treatment of choice.\n- If patient is not a surgical candidate, stereotactic body radiotherapy (SBRT) is an alternative.\n- Adjuvant chemotherapy may be indicated for higher stage (II or greater) disease.\n- Multidisciplinary approach with thoracic surgery, medical oncology, and pulmonology is essential.\n\n5. Prognosis Assessment:\n- Early-stage lung adenocarcinoma has a 5-year survival rate of approximately 70-90% after complete surgical resection.\n- Prognosis worsens with lymph node involvement, distant metastasis, and patient's overall performance status.\n- Early diagnosis and treatment significantly improve outcomes.\n- Close follow-up with imaging and clinical evaluation is required to monitor for recurrence.\n\nSummary:\nThis 69-year-old woman has early-stage lung adenocarcinoma presenting as a solitary pulmonary nodule with constitutional symptoms and hemoptysis. Comprehensive staging and timely surgical management offer the best chance for cure.",
+  "judge_evaluation": "1. Score: 5\n\n2. Justification:\nThe AI-generated diagnosis precisely matches the ground truth diagnosis of lung adenocarcinoma. The diagnostic rationale is thorough, appropriately correlating clinical presentation, imaging findings, histopathology, and the need for comprehensive staging. The disease staging and treatment recommendations align well with current guidelines for early-stage non-small cell lung cancer, including the emphasis on surgery and multidisciplinary management. Prognostic information is accurate and relevant. There are no significant inaccuracies or omissions.\n\n3. Strengths of AI diagnosis:\n- Clear, well-structured final diagnosis consistent with ground truth.\n- Logical and complete diagnostic reasoning incorporating history, exam, imaging, and pathology.\n- Correct identification of required additional staging investigations.\n- Evidence-based treatment recommendations tailored to early-stage NSCLC.\n- Realistic prognosis and follow-up advice.\n- Professional and comprehensive presentation suitable for clinical use.\n\n4. Weaknesses (if any):\n- Minor omission: does not explicitly mention molecular testing for EGFR, ALK, or other mutations, which is standard in adenocarcinoma for targeted therapy planning, although this is typically relevant after staging.\n- No mention of smoking history, which, although not always present, could add epidemiological context.\n- The chest X-ray findings alone are limited for staging; the diagnosis relies heavily on biopsy confirmation, which AI does note, but including CT findings initially would strengthen the staging section.\n\nOverall, these minor points do not detract significantly from the accuracy and completeness of the diagnosis.",
+  "token_usage": {
+    "hypothesis": 407,
+    "test_chooser": 885,
+    "final_diagnosis": 863,
+    "judge": 927,
+    "total": 3082
+  },
+  "accuracy_score": 5,
+  "imaging_usage": {
+    "ct": {
+      "modality": "ct",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "She is relatively active and follows a healthy diet."
+        ],
+        "hypothesis_snippets": [
+          "**Pulmonary Tuberculosis (Active TB)**",
+          "**Chronic Pulmonary Infection (e.g., Lung abscess, fungal infection)**"
+        ],
+        "test_chooser_snippets": [
+          "Based on the clinical presentation and differential diagnosis, the priority is to distinguish between malignancy, tuberculosis, and chronic infection efficiently and cost-effectively.",
+          "Initial imaging to identify lung masses, cavitary lesions, or infiltrates typical of malignancy, TB, or chronic infection."
+        ],
+        "final_diagnosis_snippets": [
+          "- Physical Exam: Frailty and pallor indicate systemic illness and possible anemia; expiratory wheeze suggests airway irritation or localized obstruction.",
+          "- Contrast-enhanced chest CT to assess local extent and mediastinal lymph nodes."
+        ]
+      }
+    },
+    "xray": {
+      "modality": "xray",
+      "mentioned_in_case": true,
+      "mentioned_in_hypothesis": true,
+      "mentioned_in_test_chooser": true,
+      "mentioned_in_final_diagnosis": true,
+      "mentioned_in_judge": true,
+      "likely_used_in_reasoning": true,
+      "evidence": {
+        "case_snippets": [
+          "The image is a chest X-ray."
+        ],
+        "hypothesis_snippets": [
+          "- Imaging studies: Chest X-ray and CT scan of the chest"
+        ],
+        "test_chooser_snippets": [
+          "**Chest X-ray (CXR)**",
+          "### Summary of Priority Ranking and Justification:\n| Rank | Test                        | Purpose                                     | Cost-effectiveness & Impact                     |\n|-------|-----------------------------|---------------------------------------------|------------------------------------------------|\n| 1     | Chest X-ray                 | Initial lung imaging; screening for lesions | Low cost; guides next steps                      |\n| 2     | Sputum AFB smear & cytology | Detect TB and malignant cells non-invasively | Moderate cost; can confirm diagnosis, avoiding delay |\n| 3     | Chest CT (contrast if appropriate) | Detailed lesion characterization          | Higher cost but highly informative; prioritizes biopsy planning |"
+        ],
+        "final_diagnosis_snippets": [
+          "- Investigations: Chest X-ray shows a well-defined, 2 cm solitary pulmonary nodule in the right mid-lung zone without lymphadenopathy or other lung abnormalities.",
+          "Disease Staging/Severity:\n- Initial imaging suggests a solitary nodule with no evident lymphadenopathy or metastasis on chest X-ray."
+        ]
+      }
+    },
+    "summary": {
+      "ct_used": true,
+      "xray_used": true,
+      "both_used": true
+    }
+  },
+  "case_snapshot": {
+    "initial_info": "A 69-year-old woman presents with a 1-year history of progressive cough and fatigue, and a 4-month history of significant weight loss (15 kg) and recent hemoptysis.",
+    "full_case_details": "A 69-year-old woman presents to her physician’s office with cough, increasing fatigue, and reports an alarming loss of 15 kg (33 lb) weight over the last 4 months. She says that she has observed this fatigue and cough to be present over the past year, but pushed it aside citing her age as a reason. The cough has been progressing and the weight loss is really worrying her. She also observed blood-tinged sputum twice over the last week. Past medical history is noncontributory. She does not smoke and does not use recreational drugs. She is relatively active and follows a healthy diet. Today, her vitals are normal. On examination, she appears frail and pale. At auscultation, her lung has a slight expiratory wheeze. The image is a chest X-ray. A well-defined, round opacity is visible in the right mid-lung zone, measuring approximately 2 cm in diameter. The lungs are otherwise clear with no signs of consolidation or pleural effusion. The heart size and mediastinal contours appear normal. No bony abnormalities are noted. The nodule is biopsied by interventional radiology.",
+    "ground_truth": "Adenocarcinoma of the lung"
+  }
+}
