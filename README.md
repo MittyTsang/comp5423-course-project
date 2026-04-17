@@ -65,23 +65,15 @@ The **Vision Module** serves as the bridge between medical imaging and diagnosti
 
 The vision module is built upon **Hulu-Med**, a transparent generalist medical vision-language model. Follow these steps to install:
 
-#### Step 1: Clone Repository
-
-```bash
-# Clone the vision module repository
-git clone https://github.com/ZJUI-AI4H/Hulu-Med.git
-cd Hulu-Med
-```
-
-#### Step 2: Create Conda Environment
+#### Step 1. Create Conda Environment
 
 ```bash
 # Create a new conda environment with Python 3.10
-conda create -n hulumed python=3.10
-conda activate hulumed
+conda create -n medagent python=3.10
+conda activate medagent
 ```
 
-#### Step 3: Install PyTorch and Dependencies
+#### Step 2: Install PyTorch and Dependencies
 
 ```bash
 # PyTorch and torchvision for CUDA 11.8
@@ -96,11 +88,9 @@ pip install transformers==4.51.2 accelerate==1.7.0
 # Video processing and image handling
 pip install decord ffmpeg-python imageio opencv-python
 
-# 3D medical image support (NIfTI format)
-pip install nibabel
 ```
 
-#### Step 4: Install Additional Dependencies
+#### Step 3: Install Additional Dependencies
 
 ```bash
 # Install remaining requirements
@@ -117,237 +107,87 @@ VLLM_USE_PRECOMPILED=1 pip install git+https://github.com/jiangsongtao/vllm.git
 pip install decord ffmpeg imageio
 ```
 
----
+## 6. Vision Module Implementation
 
-## 6. Quick Start Guide
+The vision module is implemented through a set of Python scripts in the `vision_module/` directory:
 
-### Using HuggingFace Transformers (Recommended)
+### Core Scripts
 
-#### Text-Only Example
+#### 1. `inference.py` - Medical Image Inference
+**Purpose**: Processes medical images (CT scans, X-rays) using Hulu-Med-14B to generate clinical findings descriptions.
 
-```python
-from transformers import AutoModelForCausalLM, AutoProcessor
-import torch
+**Functionality**:
+- Loads Hulu-Med-14B model with memory optimization (gradient checkpointing, chunked image encoding)
+- Processes medical images from specified directories
+- Generates natural language clinical findings
+- Outputs results in JSON format with image-text pairs
 
-model_path = "ZJU-AI4H/Hulu-Med-7B"
-
-# Load model and processor
-model = AutoModelForCausalLM.from_pretrained(
-    model_path,
-    trust_remote_code=True,
-    torch_dtype="bfloat16",
-    device_map="auto",
-    attn_implementation="flash_attention_2",
-)
-
-processor = AutoProcessor.from_pretrained(
-    model_path,
-    trust_remote_code=True
-)
-
-tokenizer = processor.tokenizer
-
-# Create conversation
-conversation = [
-    {
-        "role": "user",
-        "content": [
-            {"type": "text", "text": "Hello, I have a headache, what should I eat?"},
-        ]
-    }
-]
-
-# Process and generate
-inputs = processor(
-    conversation=conversation,
-    return_tensors="pt",
-    add_generation_prompt=True
-)
-
-inputs = {k: v.to(model.device) if isinstance(v, torch.Tensor) else v 
-          for k, v in inputs.items()}
-
-with torch.inference_mode():
-    output_ids = model.generate(
-        **inputs,
-        do_sample=True,
-        modals=['text'],
-        temperature=0.6,
-        max_new_tokens=4096,
-        use_cache=True,
-        pad_token_id=tokenizer.eos_token_id,
-    )
-
-outputs = processor.batch_decode(
-    output_ids,
-    skip_special_tokens=True,
-    use_think=False
-)[0].strip()
-print(outputs)
+**Usage**:
+```bash
+python vision_module/inference.py
 ```
 
-#### 2D Medical Image Example
-
-```python
-from transformers import AutoModelForCausalLM, AutoProcessor
-import torch
-
-model_path = "ZJU-AI4H/Hulu-Med-7B"
-
-model = AutoModelForCausalLM.from_pretrained(
-    model_path,
-    trust_remote_code=True,
-    torch_dtype="bfloat16",
-    device_map="auto",
-    attn_implementation="flash_attention_2",
-)
-
-processor = AutoProcessor.from_pretrained(model_path, trust_remote_code=True)
-
-# Example: Analyze a chest X-ray
-conversation = [
-    {
-        "role": "user",
-        "content": [
-            {
-                "type": "image",
-                "image": {
-                    "image_path": "./path/to/chest_xray.jpg",
-                }
-            },
-            {
-                "type": "text",
-                "text": "Generate a detailed medical report for this chest X-ray image, including findings and impressions."
-            },
-        ]
-    }
-]
-
-inputs = processor(
-    conversation=conversation,
-    add_system_prompt=True,
-    add_generation_prompt=True,
-    return_tensors="pt"
-)
-
-inputs = {k: v.cuda() if isinstance(v, torch.Tensor) else v 
-          for k, v in inputs.items()}
-
-if "pixel_values" in inputs:
-    inputs["pixel_values"] = inputs["pixel_values"].to(torch.bfloat16)
-
-output_ids = model.generate(**inputs, max_new_tokens=1024)
-outputs = processor.batch_decode(
-    output_ids,
-    skip_special_tokens=True,
-    use_think=False
-)[0].strip()
-print(outputs)
-```
-
-#### 3D Medical Image Example (CT/MRI)
-
-```python
-# Example: Analyze a 3D CT scan with NIfTI format
-conversation = [
-    {
-        "role": "user",
-        "content": [
-            {
-                "type": "3d",
-                "3d": {
-                    "image_path": "./path/to/ct_scan.nii",
-                    "nii_num_slices": 180,
-                    "nii_axis": 2,  # 0=sagittal, 1=coronal, 2=axial
-                }
-            },
-            {
-                "type": "text",
-                "text": "Generate a medical report for this 3D CT scan."
-            },
-        ]
-    }
-]
-
-inputs = processor(
-    conversation=conversation,
-    add_system_prompt=True,
-    add_generation_prompt=True,
-    return_tensors="pt"
-)
-
-inputs = {k: v.cuda() if isinstance(v, torch.Tensor) else v 
-          for k, v in inputs.items()}
-
-if "pixel_values" in inputs:
-    inputs["pixel_values"] = inputs["pixel_values"].to(torch.bfloat16)
-
-output_ids = model.generate(**inputs, max_new_tokens=1024)
-outputs = processor.batch_decode(
-    output_ids,
-    skip_special_tokens=True,
-    use_think=False
-)[0].strip()
-print(outputs)
-```
+**Output**: JSON file containing generated medical findings for each image
 
 ---
 
-## 7. Available Models
+#### 2. `benchmark.py` - Evaluation & Quality Assessment  
+**Purpose**: Evaluates the quality of generated medical descriptions against ground truth reports using multiple metrics.
 
-Hulu-Med provides multiple model variants:
+**Supported Metrics**:
+- **ROUGE** (ROUGE-1, ROUGE-2, ROUGE-L): Lexical similarity and recall
+- **BLEU-4**: Precision of medical terminology phrasing
+- **BERTScore**: Semantic similarity using Bio_ClinicalBERT
 
-| Model | Parameters | Base | HuggingFace |
-|-------|-----------|------|------------|
-| Hulu-Med-4B | 4B | Qwen3-VL-4B | [🤗 Link](https://huggingface.co/ZJU-AI4H/Hulu-Med-4B) |
-| **Hulu-Med-7B** | 7B | Qwen2.5-7B | [🤗 Link](https://huggingface.co/ZJU-AI4H/Hulu-Med-7B) |
-| Hulu-Med-14B | 14B | Qwen3-14B | [🤗 Link](https://huggingface.co/ZJU-AI4H/Hulu-Med-14B) |
-| Hulu-Med-32B | 32B | Qwen2.5-32B | [🤗 Link](https://huggingface.co/ZJU-AI4H/Hulu-Med-32B) |
+**Supports Multiple Datasets**:
+- **CT Dataset**: CT-RATE with reference reports
+- **X-ray Dataset**: MIMIC-CXR with radiologist ground truth
 
-*Recommended: Start with Hulu-Med-7B for a good balance between performance and resource requirements*
+**Usage**:
+```bash
+# Evaluate X-ray model outputs (default)
+python vision_module/benchmark.py xray
+
+# Evaluate CT model outputs
+python vision_module/benchmark.py ct
+```
+
+**Output**: Evaluation metrics (ROUGE, BLEU, BERTScore) for both Findings and Impressions sections
 
 ---
 
-## 8. Project Structure
+#### 3. `evaluate.py` - Batch Inference & Evaluation
+**Purpose**: Processes a batch of medical volumes and stores evaluation results.
+
+**Functionality**:
+- Loads medical volume data from CT-RATE dataset
+- Generates descriptions for each volume
+- Stores both generated text and evaluation metadata
+- Optimized for batch processing with memory management
+
+**Usage**:
+```bash
+python vision_module/evaluate.py
+```
+
+
+
+## 7. Project Structure
 
 ```
 comp5423-course-project/
-├── README.md              # Chinese version
-├── README_EN.md          # English version (this file)
-├── vision_module/        # Vision Module Integration
-│   ├── Hulu-Med/        # Hulu-Med model and inference code
-│   └── inference.py     # Custom inference wrapper
+├── README.md              # Project overview
+├── README_EN.md          # English version
+├── vision_module/        # Vision Module Implementation
+│   ├── Hulu-Med/              # Hulu-Med model repository
+│   ├── VISION_MODULE_REPORT.md      # Technical report (English)
+│   ├── inference.py       # Medical image inference script
+│   ├── benchmark.py       # Quality evaluation script
+│   └── evaluate.py        # Batch evaluation script
 ├── mai_dx/              # MAI-DxO Framework
 ├── cases/               # Test cases and examples
 ├── results/             # Evaluation results
 └── MedQA/              # MedQA dataset files
 ```
 
----
 
-## 9. Citation
-
-If you use this multimodal diagnostic system in your research, please cite:
-
-```bibtex
-@misc{jiang2025hulumedtransparentgeneralistmodel,
-      title={Hulu-Med: A Transparent Generalist Model towards Holistic Medical Vision-Language Understanding}, 
-      author={Jiang, Songtao and Wang, Yuan and Song, Sibo and others},
-      year={2025},
-      eprint={2510.08668},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV}
-}
-```
-
----
-
-## 10. License
-
-This project is released under the Apache 2.0 License. See [LICENSE](LICENSE) for details.
-
----
-
-## 11. Contact & Support
-
-For issues, questions, or contributions related to the vision module integration, please refer to the main project repository or create an issue in the GitHub repository.
