@@ -97,16 +97,6 @@ pip install decord ffmpeg-python imageio opencv-python
 pip install -r requirements.txt
 ```
 
-#### Optional: vLLM Installation (For Faster Inference)
-
-For serving and high-throughput inference scenarios:
-
-```bash
-# Install from patched vLLM fork with vision support
-VLLM_USE_PRECOMPILED=1 pip install git+https://github.com/jiangsongtao/vllm.git
-pip install decord ffmpeg imageio
-```
-
 ## 6. Vision Module Implementation
 
 The vision module is implemented through a set of Python scripts in the `vision_module/` directory:
