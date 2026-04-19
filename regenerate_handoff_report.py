@@ -180,33 +180,34 @@ def write_markdown(
     report: Dict,
 ) -> None:
     lines: List[str] = []
-    lines.append("# 多模型对比自解释报告（可直接交接）")
+    lines.append("# Multi-Model Comparison Report for Assessment Review")
     lines.append("")
-    lines.append(f"- 生成时间：{report['generated_at']}")
-    lines.append("- 配对文件（每个模型使用同模型 baseline；若缺失则回退到默认 baseline）：")
+    lines.append(f"- Generated at: {report['generated_at']}")
+    lines.append("- Paired summary files (model-specific baseline when available; otherwise fallback baseline):")
     for model in sorted(model_paths.keys()):
         b_path = model_baseline_paths.get(model, fallback_baseline_path)
         m_path = model_paths[model]
         lines.append(f"  - `{model}`: baseline=`{b_path}` ; compared=`{m_path}`")
-    lines.append(f"- 默认回退 baseline：`{fallback_baseline_path}`")
+    lines.append(f"- Default fallback baseline: `{fallback_baseline_path}`")
     lines.append("")
-    lines.append("## 1. 报告目的（给接手同学先看）")
+    lines.append("## 1. Purpose")
     lines.append("")
-    lines.append("这份报告用于支持后续写报告/PPT/presentation，目标是让阅读者不看代码也能理解：")
-    lines.append("1. 本次实验比较了什么（baseline vs 集成视觉模块后）。")
-    lines.append("2. 每个模型的效果、成本、影像证据使用情况。")
-    lines.append("3. 哪些病例提升最大、哪些退化最大，便于讲案例。")
+    lines.append("This report is prepared for assignment assessment and is intended to be readable without code inspection.")
+    lines.append("It documents:")
+    lines.append("1. The experimental comparison setup (baseline vs. vision-integrated pipeline).")
+    lines.append("2. Model-wise effectiveness, token cost, and imaging-evidence usage.")
+    lines.append("3. Case-level best improvements and worst degradations for transparent discussion.")
     lines.append("")
-    lines.append("## 2. 关键指标定义（避免歧义）")
+    lines.append("## 2. Metric Definitions")
     lines.append("")
-    lines.append("- **accuracy_score**：每例诊断由 Judge 打分，范围 1-5，越高越好。")
-    lines.append("- **Δaccuracy**：`model - baseline`。大于0是提升，小于0是退化。")
-    lines.append("- **ct_used/xray_used/both_used**：该例推理中是否使用了 CT/X-ray 证据。")
-    lines.append("- **acc_per_1k_tokens**：每消耗 1000 tokens 换来的 accuracy，总体性价比指标。")
+    lines.append("- **accuracy_score**: per-case score assigned by Judge, in the range 1-5 (higher is better).")
+    lines.append("- **delta_accuracy**: `model - baseline`; positive means improvement and negative means degradation.")
+    lines.append("- **ct_used/xray_used/both_used**: whether CT/X-ray evidence is used during reasoning for a case.")
+    lines.append("- **acc_per_1k_tokens**: total accuracy gained per 1000 tokens, as a cost-effectiveness indicator.")
     lines.append("")
-    lines.append("## 3. 总览结论（一页就能讲清）")
+    lines.append("## 3. Executive Overview")
     lines.append("")
-    lines.append("| 模型 | Baseline Source | Avg Acc (Baseline) | Avg Acc (Model) | ΔAvg Acc | Improved/Degraded/Unchanged | ΔTokens(total) | acc/1k tokens (Baseline -> Model) |")
+    lines.append("| Model | Baseline Source | Avg Acc (Baseline) | Avg Acc (Model) | Delta Avg Acc | Improved/Degraded/Unchanged | Delta Tokens (total) | acc/1k tokens (Baseline -> Model) |")
     lines.append("|---|---|---:|---:|---:|---:|---:|---:|")
     for r in report["models"]:
         lines.append(
@@ -220,108 +221,256 @@ def write_markdown(
             f"{r['cost_effect']['baseline_acc_per_1k_tokens']:.3f} -> {r['cost_effect']['model_acc_per_1k_tokens']:.3f} |"
         )
     lines.append("")
-    lines.append("## 4. 分模型详细解读（可直接转成每模型 1-2 页）")
+    lines.append("## 4. Model-by-Model Findings")
     lines.append("")
     for r in report["models"]:
         lines.append(f"### 4.{report['models'].index(r)+1} `{r['model']}`")
         lines.append("")
-        lines.append("**A) 效果层面**")
+        lines.append("**A) Effectiveness**")
         lines.append(
-            f"- 平均准确度：{r['overall_accuracy']['baseline']['mean']:.3f} -> {r['overall_accuracy']['model']['mean']:.3f}（Δ {r['overall_accuracy']['delta_mean']:+.3f}）"
+            f"- Mean accuracy: {r['overall_accuracy']['baseline']['mean']:.3f} -> {r['overall_accuracy']['model']['mean']:.3f} (delta {r['overall_accuracy']['delta_mean']:+.3f})"
         )
         lines.append(
-            f"- 配对结果：提升 {r['paired_delta']['improved_cases']} 例，退化 {r['paired_delta']['degraded_cases']} 例，不变 {r['paired_delta']['unchanged_cases']} 例"
+            f"- Paired outcomes: improved {r['paired_delta']['improved_cases']}, degraded {r['paired_delta']['degraded_cases']}, unchanged {r['paired_delta']['unchanged_cases']}"
         )
         lines.append(
-            f"- Δaccuracy 分布区间：[{r['paired_delta']['min']:.0f}, {r['paired_delta']['max']:.0f}]，均值 {r['paired_delta']['mean']:+.3f}"
+            f"- Delta-accuracy range: [{r['paired_delta']['min']:.0f}, {r['paired_delta']['max']:.0f}], mean {r['paired_delta']['mean']:+.3f}"
         )
         lines.append("")
-        lines.append("**B) 影像证据使用层面**")
+        lines.append("**B) Imaging-Evidence Usage**")
         lines.append(
-            f"- CT 使用率：{r['modality_usage_pct']['baseline_ct_pct']:.2f}% -> {r['modality_usage_pct']['model_ct_pct']:.2f}%"
+            f"- CT usage rate: {r['modality_usage_pct']['baseline_ct_pct']:.2f}% -> {r['modality_usage_pct']['model_ct_pct']:.2f}%"
         )
         lines.append(
-            f"- X-ray 使用率：{r['modality_usage_pct']['baseline_xray_pct']:.2f}% -> {r['modality_usage_pct']['model_xray_pct']:.2f}%"
+            f"- X-ray usage rate: {r['modality_usage_pct']['baseline_xray_pct']:.2f}% -> {r['modality_usage_pct']['model_xray_pct']:.2f}%"
         )
         lines.append(
-            f"- Both 使用率：{r['modality_usage_pct']['baseline_both_pct']:.2f}% -> {r['modality_usage_pct']['model_both_pct']:.2f}%"
+            f"- Both-used rate: {r['modality_usage_pct']['baseline_both_pct']:.2f}% -> {r['modality_usage_pct']['model_both_pct']:.2f}%"
         )
         lines.append(
-            f"- 分层Δ均值（ct/xray/both_or_none）："
+            f"- Stratified mean deltas (ct/xray/both_or_none): "
             f"{r['stratified_delta_mean']['ct_used']['delta_mean']:+.3f} / "
             f"{r['stratified_delta_mean']['xray_used']['delta_mean']:+.3f} / "
             f"{r['stratified_delta_mean']['both_or_none']['delta_mean']:+.3f}"
         )
         lines.append("")
-        lines.append("**C) 成本-效果层面**")
+        lines.append("**C) Cost-Effectiveness**")
         lines.append(
-            f"- 总 tokens：{r['cost_effect']['baseline_total_tokens']:,.0f} -> {r['cost_effect']['model_total_tokens']:,.0f}（Δ {r['cost_effect']['delta_total_tokens']:+,.0f}）"
+            f"- Total tokens: {r['cost_effect']['baseline_total_tokens']:,.0f} -> {r['cost_effect']['model_total_tokens']:,.0f} (delta {r['cost_effect']['delta_total_tokens']:+,.0f})"
         )
         lines.append(
-            f"- 每例 tokens：{r['cost_effect']['baseline_tokens_per_case']:.2f} -> {r['cost_effect']['model_tokens_per_case']:.2f}（Δ {r['cost_effect']['delta_tokens_per_case']:+.2f}）"
+            f"- Tokens per case: {r['cost_effect']['baseline_tokens_per_case']:.2f} -> {r['cost_effect']['model_tokens_per_case']:.2f} (delta {r['cost_effect']['delta_tokens_per_case']:+.2f})"
         )
         lines.append(
-            f"- 性价比 acc/1k tokens：{r['cost_effect']['baseline_acc_per_1k_tokens']:.3f} -> {r['cost_effect']['model_acc_per_1k_tokens']:.3f}"
+            f"- Efficiency (acc/1k tokens): {r['cost_effect']['baseline_acc_per_1k_tokens']:.3f} -> {r['cost_effect']['model_acc_per_1k_tokens']:.3f}"
         )
         lines.append("")
-        lines.append("**D) 案例级证据（各取 Top5）**")
-        lines.append("- 提升 Top5（case_id, baseline, model, Δ, ct_used, xray_used）")
+        lines.append("**D) Case-Level Evidence (Top 5 each)**")
+        lines.append("- Top 5 improved cases (case_id, baseline, model, delta, ct_used, xray_used)")
         for row in r["top5_improved"]:
             lines.append(
                 f"  - {row['case_id']}: {row['accuracy_baseline']:.0f} -> {row['accuracy_model']:.0f} (Δ {row['delta_accuracy']:+.0f}), "
                 f"ct={int(row['ct_used_model'])}, xray={int(row['xray_used_model'])}"
             )
-        lines.append("- 退化 Top5（case_id, baseline, model, Δ, ct_used, xray_used）")
+        lines.append("- Top 5 degraded cases (case_id, baseline, model, delta, ct_used, xray_used)")
         for row in r["top5_degraded"]:
             lines.append(
                 f"  - {row['case_id']}: {row['accuracy_baseline']:.0f} -> {row['accuracy_model']:.0f} (Δ {row['delta_accuracy']:+.0f}), "
                 f"ct={int(row['ct_used_model'])}, xray={int(row['xray_used_model'])}"
             )
         lines.append("")
-    lines.append("## 5. 给汇报同学的建议讲法（可直接当提纲）")
+    lines.append("## 5. Suggested Reviewer-Facing Narrative")
     lines.append("")
-    lines.append("1. 先讲实验问题：视觉模块是否稳定提升诊断，并且值不值得成本。")
-    lines.append("2. 用总览表给结论：不同模型增益差异明显，不能只看单模型。")
-    lines.append("3. 展示影像使用分层：回答“影像相关病例上是否真正有效”。")
-    lines.append("4. 用 Top 退化病例解释失败模式，用 Top 提升病例解释优势场景。")
-    lines.append("5. 最后给部署建议：按目标（准确率优先/成本优先）选模型。")
+    lines.append("1. State the question: does the vision-integrated pipeline improve diagnostic quality at acceptable cost?")
+    lines.append("2. Use the overview table to show that gains vary by model and should be judged per model.")
+    lines.append("3. Use stratified imaging usage to discuss whether gains are concentrated in imaging-relevant cases.")
+    lines.append("4. Use top degraded and top improved cases to explain failure modes and strengths.")
+    lines.append("5. Conclude with model selection guidance under accuracy-first vs cost-first priorities.")
     lines.append("")
-    lines.append("## 6. 复现实验最小命令")
+    lines.append("## 6. Complete Project Runbook (End-to-End)")
+    lines.append("")
+    lines.append("### 6.1 Environment and Dependencies")
+    lines.append("")
+    lines.append("1. Create and activate a Python 3.10+ environment.")
+    lines.append("2. Install dependencies from the project root.")
+    lines.append("3. Configure API credentials in `.env`.")
     lines.append("")
     lines.append("```bash")
-    lines.append("python batch_diagnosis.py --all --cases-dir cases\\\\replaced_cases --results-subdir replaced_cases_<model> --model <model> --workers <N>")
-    lines.append("python analyze_results.py")
-    lines.append("python regenerate_handoff_report.py")
+    lines.append("# from repository root")
+    lines.append("python -m venv .venv")
+    lines.append("# Linux/macOS:")
+    lines.append("source .venv/bin/activate")
+    lines.append("# Windows PowerShell:")
+    lines.append("# .venv\\\\Scripts\\\\Activate.ps1")
+    lines.append("")
+    lines.append("pip install -r requirements.txt")
     lines.append("```")
+    lines.append("")
+    lines.append("`.env` (required for diagnosis/fidelity; image generation can also use BLTCY_* keys):")
+    lines.append("")
+    lines.append("```env")
+    lines.append("OPENAI_API_BASE=https://your-openai-compatible-endpoint")
+    lines.append("OPENAI_API_KEY=your_primary_key")
+    lines.append("# Optional:")
+    lines.append("# OPENAI_API_KEYS=key1,key2,key3")
+    lines.append("# OPENAI_MODEL=gpt-4o-mini")
+    lines.append("# BLTCY_API_KEY=...                # optional for image generation relay")
+    lines.append("# BLTCY_API_KEYS=key1,key2,key3   # optional for image generation relay")
+    lines.append("```")
+    lines.append("")
+    lines.append("### 6.2 Required Input Data Layout")
+    lines.append("")
+    lines.append("- Raw MedQA rebuild input (if rebuilding cases):")
+    lines.append("  - `MedQA\\\\data_clean\\\\questions\\\\US\\\\train.jsonl`")
+    lines.append("  - `MedQA\\\\data_clean\\\\questions\\\\Taiwan\\\\train.jsonl`")
+    lines.append("  - `MedQA\\\\data_clean\\\\questions\\\\Mainland\\\\train.jsonl`")
+    lines.append("- Main pipeline case sets:")
+    lines.append("  - `cases\\\\original_cases\\\\*.json`")
+    lines.append("  - `cases\\\\replaced_cases\\\\*.json`")
+    lines.append("- Fidelity text dictionaries (GT vs inferred):")
+    lines.append("  - `cases\\\\ct_images_dict.json` / `cases\\\\ct_images_dict_inferenced.json`")
+    lines.append("  - `cases\\\\xray_images_dict.json` / `cases\\\\xray_images_dict_inferenced.json`")
+    lines.append("")
+    lines.append("### 6.3 Optional: Rebuild Cases and Imaging Dictionaries from Raw MedQA")
+    lines.append("")
+    lines.append("```bash")
+    lines.append("python process_medqa_v3.py")
+    lines.append("```")
+    lines.append("")
+    lines.append("Outputs are refreshed in `cases\\\\`, including:")
+    lines.append("- `medqa_case_*.json`")
+    lines.append("- `ct_images_dict.json`")
+    lines.append("- `xray_images_dict.json`")
+    lines.append("")
+    lines.append("### 6.4 Optional: Generate Synthetic CT/X-ray Images")
+    lines.append("")
+    lines.append("```bash")
+    lines.append("python generate_medical_images.py --model nano-banana-2 --workers 8")
+    lines.append("```")
+    lines.append("")
+    lines.append("Main outputs:")
+    lines.append("- `cases\\\\ct_images\\\\*`")
+    lines.append("- `cases\\\\x_ray_images\\\\*`")
+    lines.append("")
+    lines.append("### 6.5 Run Batch Diagnosis (Baseline and Vision-Replaced Cohorts)")
+    lines.append("")
+    lines.append("Single-model example:")
+    lines.append("")
+    lines.append("```bash")
+    lines.append("# Baseline cohort")
+    lines.append("python batch_diagnosis.py --all --cases-dir cases\\\\original_cases --results-subdir original_cases_gpt-4o --model gpt-4o --workers 8")
+    lines.append("")
+    lines.append("# Vision-replaced cohort")
+    lines.append("python batch_diagnosis.py --all --cases-dir cases\\\\replaced_cases --results-subdir replaced_cases_gpt-4o --model gpt-4o --workers 8")
+    lines.append("```")
+    lines.append("")
+    lines.append("Multi-model matrix example:")
+    lines.append("")
+    lines.append("```bash")
+    lines.append("for model in gpt-4o gpt-4.1 gpt-4.1-mini gpt-4o-mini; do")
+    lines.append("  python batch_diagnosis.py --all --cases-dir cases\\\\original_cases --results-subdir original_cases_${model} --model ${model} --workers 8")
+    lines.append("  python batch_diagnosis.py --all --cases-dir cases\\\\replaced_cases --results-subdir replaced_cases_${model} --model ${model} --workers 8")
+    lines.append("done")
+    lines.append("```")
+    lines.append("")
+    lines.append("Per run outputs:")
+    lines.append("- Detailed case files: `results\\\\<results_subdir>\\\\detailed\\\\*.json`")
+    lines.append("- Summary file: `results\\\\<results_subdir>\\\\summary\\\\summary_*.json`")
+    lines.append("")
+    lines.append("### 6.6 Analyze Baseline-vs-New Comparison")
+    lines.append("")
+    lines.append("Default analysis pair:")
+    lines.append("")
+    lines.append("```bash")
+    lines.append("python analyze_results.py")
+    lines.append("```")
+    lines.append("")
+    lines.append("Custom pair example:")
+    lines.append("")
+    lines.append("```bash")
+    lines.append("python analyze_results.py \\")
+    lines.append("  --baseline-summary results\\\\original_cases_gpt-4o\\\\summary\\\\summary_YYYYMMDD_HHMMSS.json \\")
+    lines.append("  --new-summary results\\\\replaced_cases_gpt-4o\\\\summary\\\\summary_YYYYMMDD_HHMMSS.json \\")
+    lines.append("  --baseline-detailed-dir results\\\\original_cases_gpt-4o\\\\detailed \\")
+    lines.append("  --new-detailed-dir results\\\\replaced_cases_gpt-4o\\\\detailed \\")
+    lines.append("  --top-n 5")
+    lines.append("```")
+    lines.append("")
+    lines.append("Outputs are written to `results\\\\comparison_analysis\\\\<timestamp>\\\\`.")
+    lines.append("")
+    lines.append("### 6.7 Optional: Run Fidelity Evaluation (GT Text vs Inferred Text)")
+    lines.append("")
+    lines.append("```bash")
+    lines.append("python run_fidelity_inference.py --model gpt-4.1-mini --workers 12")
+    lines.append("```")
+    lines.append("")
+    lines.append("Outputs:")
+    lines.append("- `results\\\\fidelity_eval\\\\fidelity_summary_*.json`")
+    lines.append("- `results\\\\fidelity_eval\\\\fidelity_rows_*.json`")
+    lines.append("- `results\\\\fidelity_eval\\\\fidelity_rows_*.csv`")
+    lines.append("")
+    lines.append("### 6.8 Generate the Final Reviewer Report")
+    lines.append("")
+    lines.append("```bash")
+    lines.append("python regenerate_handoff_report.py")
+    lines.append("# or")
+    lines.append("bash generate_report.sh")
+    lines.append("```")
+    lines.append("")
+    lines.append("Final outputs:")
+    lines.append("- `results\\\\handoff_report\\\\handoff_report_<timestamp>.md`")
+    lines.append("- `results\\\\handoff_report\\\\handoff_report_<timestamp>.json`")
+    lines.append("- `results\\\\handoff_report\\\\handoff_overview_<timestamp>.csv`")
+    lines.append("")
+    lines.append("### 6.9 Vision Module Component Validation (Standalone)")
+    lines.append("")
+    lines.append("Before running these scripts, update hard-coded paths at the top of each file:")
+    lines.append("- `vision_module\\\\inference.py` (e.g., `image_dir`, `output_json_path`)")
+    lines.append("- `vision_module\\\\benchmark.py` (dataset JSON/CSV paths in `DATASET_CONFIG`)")
+    lines.append("- `vision_module\\\\evaluate.py` (e.g., `csv_path`, `base_volume_path`, `output_json_path`)")
+    lines.append("")
+    lines.append("```bash")
+    lines.append("# image-to-text inference")
+    lines.append("python vision_module/inference.py")
+    lines.append("")
+    lines.append("# benchmark generated reports against references")
+    lines.append("python vision_module/benchmark.py xray")
+    lines.append("python vision_module/benchmark.py ct")
+    lines.append("")
+    lines.append("# batch evaluation on CT volumes")
+    lines.append("python vision_module/evaluate.py")
+    lines.append("```")
+    lines.append("")
+    lines.append("Use this track for component-level VLM validation; use Sections 6.5-6.8 for the end-to-end assignment pipeline.")
     lines.append("")
 
     if report.get("fidelity_eval"):
         f = report["fidelity_eval"]
-        lines.append("## 7. 合成影像保真度评估（Text_GT vs Text_生成）")
+        lines.append("## 7. Synthetic Image Fidelity (Text_GT vs. Text_generated)")
         lines.append("")
-        lines.append(f"- 评分模型：`{f.get('model','')}`")
-        lines.append(f"- 样本规模：总计 {f.get('total_items', 0)}（CT {f.get('ct_items', 0)}，X-ray {f.get('xray_items', 0)}）")
-        lines.append("- 说明：该评分强调临床语义是否一致，弱化表述风格差异。")
+        lines.append(f"- Scoring model: `{f.get('model','')}`")
+        lines.append(f"- Sample size: total {f.get('total_items', 0)} (CT {f.get('ct_items', 0)}, X-ray {f.get('xray_items', 0)})")
+        lines.append("- Note: scoring emphasizes clinical semantic consistency over stylistic wording differences.")
         lines.append("")
         overall = f.get("overall", {})
         lines.append(
-            f"- Overall LLM score(0-100): {overall.get('llm_score_100_mean', 0):.2f}；"
-            f"score(1-5): {overall.get('llm_score_5_mean', 0):.2f}"
+            f"- Overall LLM score (0-100): {overall.get('llm_score_100_mean', 0):.2f}; "
+            f"score (1-5): {overall.get('llm_score_5_mean', 0):.2f}"
         )
         lines.append(
-            f"- 高保真率(>=80): {overall.get('high_fidelity_rate_pct', 0):.2f}%；"
-            f"优秀率(score>=4): {overall.get('excellent_rate_pct', 0):.2f}%"
+            f"- High-fidelity rate (>=80): {overall.get('high_fidelity_rate_pct', 0):.2f}%; "
+            f"excellent rate (score>=4): {overall.get('excellent_rate_pct', 0):.2f}%"
         )
         if "critical_finding_coverage_pct" in overall:
             lines.append(
-                f"- 关键发现覆盖率：{overall.get('critical_finding_coverage_pct', 0):.2f}%；"
-                f"平均矛盾数/例：{overall.get('contradiction_per_item_mean', 0):.3f}；"
-                f"平均重大无依据新增/例：{overall.get('major_unsupported_per_item_mean', 0):.3f}"
+                f"- Critical-finding coverage: {overall.get('critical_finding_coverage_pct', 0):.2f}%; "
+                f"mean contradictions per item: {overall.get('contradiction_per_item_mean', 0):.3f}; "
+                f"mean major unsupported additions per item: {overall.get('major_unsupported_per_item_mean', 0):.3f}"
             )
         bym = f.get("by_modality", {})
         if bym:
             lines.append("")
-            lines.append("| 模态 | n | LLM-100均值 | LLM-5均值 | 高保真率(>=80) | 关键发现覆盖率 |")
+            lines.append("| Modality | n | Mean LLM-100 | Mean LLM-5 | High-fidelity rate (>=80) | Critical-finding coverage |")
             lines.append("|---|---:|---:|---:|---:|---:|")
             for m in ["ct", "xray"]:
                 if m in bym:
